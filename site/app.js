@@ -3,12 +3,13 @@
 // is only ever inserted with textContent (never innerHTML), and links are
 // restricted to http(s).
 import { startStreams } from "./streams.js";
+import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql } from "./kql.js";
 
 const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", technique: "#6fd6ff" };
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-const state = { data: null, ents: {}, arts: {}, stories: {}, related: {} };
+const state = { data: null, ents: {}, arts: {}, stories: {}, related: {}, cves: {}, cveList: [], iocs: [], iocsByArticle: {} };
 const $ = (id) => document.getElementById(id);
 
 // ---------- tiny DOM helpers ----------
@@ -72,6 +73,86 @@ async function load() {
     (state.related[b] ||= []).push({ key: a, w });
   }
   for (const k in state.related) state.related[k].sort((x, y) => y.w - x.w);
+  try {
+    const cr = await fetch("data/cves.json", { cache: "no-cache" });
+    if (cr.ok) {
+      const cv = await cr.json();
+      state.cveList = cv.cves || [];
+      for (const c of state.cveList) state.cves[c.id] = c;
+    }
+  } catch { /* CVE intel is optional */ }
+  try {
+    const ir = await fetch("data/iocs.json", { cache: "no-cache" });
+    if (ir.ok) {
+      state.iocs = (await ir.json()).iocs || [];
+      for (const i of state.iocs) for (const a of i.articles) (state.iocsByArticle[a] ||= []).push(i);
+    }
+  } catch { /* IOC exports are optional */ }
+}
+
+function iocsForArticles(ids) {
+  const seen = new Map();
+  for (const id of ids) for (const i of state.iocsByArticle[id] || []) seen.set(`${i.kind}:${i.value}`, i);
+  return [...seen.values()];
+}
+
+function download(filename, text, type = "text/csv") {
+  const url = URL.createObjectURL(new Blob([text], { type }));
+  const a = el("a", { download: filename });
+  a.href = url;
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+async function copyText(text, button) {
+  try {
+    await navigator.clipboard.writeText(text);
+    flash(button, "Copied ✓");
+  } catch {
+    flash(button, "Select & copy below");
+  }
+}
+function flash(button, msg) {
+  const old = button.textContent;
+  button.textContent = msg;
+  setTimeout(() => { button.textContent = old; }, 1600);
+}
+
+// "Microsoft Sentinel" section for a drawer: Copy KQL, show KQL, IOC CSV.
+function sentinelSection(title, { cves = [], iocs = [] }, slug) {
+  const kql = bundleKql(title, { cves, iocs });
+  const pre = el("pre", { class: "kql hidden" }, kql);
+  const copyBtn = el("button", { class: "btn", type: "button" }, "Copy KQL");
+  copyBtn.addEventListener("click", () => { pre.classList.remove("hidden"); copyText(kql, copyBtn); });
+  const showBtn = el("button", { class: "btn ghost", type: "button" }, "Show KQL");
+  showBtn.addEventListener("click", () => { pre.classList.toggle("hidden"); showBtn.textContent = pre.classList.contains("hidden") ? "Show KQL" : "Hide KQL"; });
+  const csvBtn = iocs.length ? el("button", { class: "btn ghost", type: "button",
+    onclick: () => download(`ThreatIntelKit_${slug}_IOCs.csv`, iocCsv(iocs)) }, `Download IOCs (${iocs.length})`) : null;
+  const kinds = {};
+  for (const i of iocs) kinds[i.kind] = (kinds[i.kind] || 0) + 1;
+  return el("section", {},
+    el("h4", {}, "Microsoft Sentinel"),
+    el("div", { class: "dim", style: { fontSize: "12px", marginBottom: "8px" } },
+      cves.length ? `Exposure query for ${cves.length} CVE${cves.length > 1 ? "s" : ""}. ` : "",
+      iocs.length ? `Hunting queries for ${iocs.length} indicator${iocs.length > 1 ? "s" : ""} (${Object.entries(kinds).map(([k, n]) => `${n} ${k}`).join(", ")}).`
+        : "No indicators published in our sources for this item yet."),
+    el("div", { class: "btnrow" }, copyBtn, showBtn, csvBtn),
+    el("div", { class: "warn" }, "Starting templates for hunting: review, scope and tune before use. Not validated detections."),
+    pre);
+}
+
+// ---------- CVE helpers ----------
+const pct = (x, d = 1) => (x == null ? "–" : `${(x * 100).toFixed(d)}%`);
+function cveBadges(c) {
+  if (!c) return [];
+  const out = [];
+  if (c.kev) out.push(el("span", { class: "badge kev", title: "CISA Known Exploited Vulnerability" }, "KEV"));
+  else if (c.exploited_reported) out.push(el("span", { class: "badge itw", title: "Reported exploited in the news" }, "ITW"));
+  if (c.kev && c.kev.ransomware) out.push(el("span", { class: "badge rw", title: "Known ransomware use" }, "RANSOMWARE"));
+  if (c.poc_count) out.push(el("span", { class: "badge poc", title: "Public exploit / proof of concept" }, `POC ${c.poc_count}`));
+  return out;
 }
 
 // ---------- header ----------
@@ -191,7 +272,11 @@ function renderCard(e) {
   const meta = [];
   meta.push(`${e.count_7d} this week · ${e.count_30d} in 30d`);
   if (e.type === "actor") meta.push(e.aliases.length ? `aka ${e.aliases.slice(0, 2).join(", ")}` : (e.detail.motivation || "group"));
-  else if (e.type === "cve") meta.push(e.detail.kev ? `KEV · ${e.detail.kev.vendor} ${e.detail.kev.product}` : `${e.sources.length} sources`);
+  else if (e.type === "cve") {
+    const d = e.detail;
+    meta.splice(0, 1, `EPSS ${pct(d.epss)} · CVSS ${d.cvss ?? "–"}`);
+    meta.push(d.product || (d.kev ? `${d.kev.vendor} ${d.kev.product}` : `${e.sources.length} sources`));
+  }
   else if (e.type === "technique") meta.push(e.detail.name || "");
   else meta.push(`${e.sources.length} sources`);
   // Activity bars: articles per day over the last 14 days.
@@ -201,6 +286,7 @@ function renderCard(e) {
     el("div", { class: "tab" }, el("span", {}, `${TYPE_LABEL[e.type]}${e.attack_id && e.type !== "technique" ? " / " + e.attack_id : ""}`), el("span", {}, e.score.toFixed(0))),
     el("div", { class: "name" }, e.type === "technique" ? `${e.name}` : e.name),
     el("div", { class: "meta" }, ...meta.map((m) => el("div", {}, m))),
+    e.type === "cve" ? el("div", { class: "badges" }, ...cveBadges(state.cves[e.name])) : null,
     el("div", { class: "bars" }, ...days.map((d) => el("i", { style: { height: `${(d / peak) * 100}%` } }))),
   );
   card.dataset.key = e.key;
@@ -296,10 +382,35 @@ function renderPanels() {
       el("div", { class: "t" }, sev(s.severity), s.title),
       el("div", { class: "s" }, `${s.articles.length} reports · ${s.sources.slice(0, 3).join(", ")} · ${ago(s.last_seen)}`))));
 
+  // Exports panel (Sentinel)
+  const ex = d.exports || { total: 0, by_kind: {} };
+  const mkBtn = (label, fn) => { const b = el("button", { class: "btn ghost", type: "button" }, label); b.addEventListener("click", () => fn(b)); return b; };
+  const kevExposure = [...new Set([...d.kev.map((k) => k.cve),
+    ...state.cveList.filter((c) => c.exploited_reported).slice(0, 40).map((c) => c.id)])];
+  $("p-exports").replaceChildren(
+    el("div", { class: "mono", style: { fontSize: "12px" } }, `${ex.total} indicators · `,
+      ...Object.entries(ex.by_kind).map(([k, n]) => el("span", { class: "dim" }, `${n} ${k}  `))),
+    el("div", { class: "btnrow", style: { marginTop: "8px" } },
+      el("a", { class: "btn", href: "exports/ThreatIntelKit_IOCs.csv", download: "ThreatIntelKit_IOCs.csv" }, "Watchlist CSV"),
+      el("a", { class: "btn", href: "exports/threat-intel-kit.stix.json", download: "threat-intel-kit.stix.json" }, "STIX 2.1 bundle")),
+    el("div", { class: "btnrow" },
+      mkBtn("Copy watchlist KQL", (b) => copyText(watchlistKql(), b)),
+      mkBtn("Copy STIX check KQL", (b) => copyText(stixImportedKql(), b)),
+      mkBtn(`Copy exploited-CVE exposure KQL (${kevExposure.length})`, (b) => copyText(cveExposureKql(kevExposure, "Exploited CVEs (KEV + news)"), b))),
+    el("div", { class: "warn" }, "Templates for hunting: review before use. Watchlist name: ThreatIntelKit_IOCs, search key: Indicator. STIX imports land in ThreatIntelIndicators. TLP:CLEAR (public sources)."));
+
+  const vendors = d.vendors || [];
+  const vmax = Math.max(...vendors.map((v) => v.cves.length), 1);
+  $("p-vendors").replaceChildren(...(vendors.length ? vendors.slice(0, 12).map((v) =>
+    el("div", { class: "bar-row", title: v.products.join(", "), onclick: () => { location.hash = "#/cves"; } },
+      el("span", { class: "lbl" }, v.vendor, v.exploited_7d ? el("span", { class: "badge kev", style: { marginLeft: "6px" } }, `+${v.exploited_7d} 7d`) : null),
+      el("span", { class: "track" }, el("i", { style: { width: `${(v.cves.length / vmax) * 100}%` } })),
+      el("span", { class: "n" }, v.cves.length))) : [el("div", { class: "dim" }, "Vendor trends appear after the next pipeline run.")]));
   $("kev-n").textContent = d.kev.length;
   $("p-kev").replaceChildren(...d.kev.slice(0, 14).map((k) =>
     el("div", { class: "list-row", onclick: () => (location.hash = `#/e/${encodeURIComponent("cve:" + k.cve)}`) },
-      el("div", { class: "t mono" }, k.ransomware ? el("span", { class: "sev critical" }, "ransomware") : null, k.cve),
+      el("div", { class: "t mono" }, k.ransomware ? el("span", { class: "sev critical" }, "ransomware") : null, k.cve,
+        state.cves[k.cve] && state.cves[k.cve].epss != null ? el("span", { class: "dim" }, `  EPSS ${pct(state.cves[k.cve].epss)}`) : null),
       el("div", { class: "s" }, `${k.vendor} ${k.product} · added ${k.added}`))));
 
   const tactics = Object.entries(d.tactics).slice(0, 10).map(([name, n]) => ({ key: "", name, count_30d: n }));
@@ -358,6 +469,7 @@ function articleRow(a) {
 }
 
 function openEntity(key) {
+  if (key.startsWith("cve:") && state.cves[key.slice(4)]) return openCve(key.slice(4));
   const e = state.ents[key];
   if (!e) { openDrawer(el("div", { class: "head" }, el("h2", {}, "Not found"))); return; }
   const days = activity(e, 30), peak = Math.max(...days, 1);
@@ -394,7 +506,85 @@ function openEntity(key) {
     related.length ? el("section", {}, el("h4", {}, "Correlated with"), el("div", {}, ...related.map((r) => chip(r.key)))) : null,
     iocs.length ? el("section", {}, el("h4", {}, "Indicators (as published, defanged)"),
       ...iocs.map((i) => el("div", { class: "ioc" }, `${i.type}  ${i.value}`))) : null,
+    (e.type === "actor" || e.type === "malware") ? sentinelSection(`${TYPE_LABEL[e.type]}: ${e.name}`, {
+      cves: [...new Set([
+        ...related.filter((r) => r.key.startsWith("cve:")).map((r) => r.key.slice(4)),
+        ...state.cveList.filter((c) => (e.type === "actor" ? c.actors : c.malware).includes(e.name)).map((c) => c.id),
+      ])],
+      iocs: iocsForArticles(e.articles),
+    }, e.name.replace(/[^A-Za-z0-9_-]+/g, "_")) : null,
     el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...arts.map(articleRow)),
+  );
+}
+
+function daysBetween(a, b) {
+  if (!a || !b) return null;
+  return Math.round((new Date(b) - new Date(a)) / 86400000);
+}
+
+function cveTimeline(t) {
+  const steps = [
+    ["Published (NVD)", t.disclosed], ["First PoC", t.first_poc],
+    ["Exploited in the wild", t.exploited], ["Added to KEV", t.kev_added],
+  ];
+  const base = t.disclosed;
+  return el("div", { class: "timeline" }, ...steps.map(([label, date], i) => {
+    const gap = i && base && date ? daysBetween(base, date) : null;
+    return el("div", { class: `step ${date ? "on" : ""}` },
+      el("i", {}),
+      el("div", { class: "lbl" }, label),
+      el("div", { class: "date mono" }, date || "—"),
+      gap != null ? el("div", { class: "gap mono" }, gap === 0 ? "same day" : `${gap > 0 ? "+" : ""}${gap}d`) : null);
+  }));
+}
+
+function openCve(id) {
+  const c = state.cves[id];
+  if (!c) return;
+  const arts = c.articles.map((a) => state.arts[a]).filter(Boolean);
+  const cv = c.cvss || {};
+  const trend = c.epss_trend ? (c.epss_trend > 0 ? ` ▲${pct(c.epss_trend, 2)}` : ` ▼${pct(-c.epss_trend, 2)}`) : "";
+  const product = c.kev ? `${c.kev.vendor} ${c.kev.product}` : c.products.length ? `${c.products[0].vendor} ${c.products[0].product}` : "";
+  openDrawer(
+    el("div", { class: "head", style: tc("cve") },
+      el("div", { class: "kind" }, "CVE", cv.score != null ? ` · CVSS ${cv.score} ${cv.severity || ""}` : ""),
+      el("h2", {}, c.id),
+      product ? el("div", { class: "dim" }, product) : null,
+      el("div", { class: "badges", style: { marginTop: "6px" } }, ...cveBadges(c)),
+      el("div", { style: { marginTop: "6px", fontSize: "12px" } },
+        el("a", { href: `https://nvd.nist.gov/vuln/detail/${c.id}`, target: "_blank", rel: "noopener noreferrer" }, "NVD ↗"), "  ·  ",
+        el("a", { href: `https://www.cve.org/CVERecord?id=${c.id}`, target: "_blank", rel: "noopener noreferrer" }, "CVE.org ↗"), "  ·  ",
+        el("a", { href: `https://www.first.org/epss/`, target: "_blank", rel: "noopener noreferrer" }, "About EPSS ↗"))),
+    el("section", {},
+      el("div", { class: "kv" },
+        el("div", {}, el("div", { class: "k" }, "EPSS"), el("div", { class: "v" }, pct(c.epss)),
+          el("div", { class: "dim mono", style: { fontSize: "10.5px" } }, `${c.epss_percentile != null ? "top " + pct(1 - c.epss_percentile) : ""}${trend}`)),
+        el("div", {}, el("div", { class: "k" }, `CVSS ${cv.version || ""}`), el("div", { class: "v" }, cv.score ?? "–"),
+          el("div", { class: "dim mono", style: { fontSize: "10.5px" } }, cv.severity || (c.nvd_status ? `NVD: ${c.nvd_status}` : "not yet in NVD"))),
+        el("div", {}, el("div", { class: "k" }, "Mentions"), el("div", { class: "v" }, `${c.mentions_7d}/${c.mentions_30d}`),
+          el("div", { class: "dim mono", style: { fontSize: "10.5px" } }, "7d / 30d"))),
+      el("h4", { style: { marginTop: "14px" } }, "Exploitation timeline"),
+      cveTimeline(c.timeline)),
+    c.description ? el("section", {}, el("h4", {}, "Description (NVD)"), el("div", { class: "dim" }, c.description),
+      c.cwes.length ? el("div", { class: "mono dim", style: { fontSize: "11px", marginTop: "6px" } }, c.cwes.join(" · ")) : null) : null,
+    c.products.length ? el("section", {}, el("h4", {}, "Affected products"),
+      el("div", {}, ...c.products.map((p) => el("span", { class: "chip", style: { "--tc": "#c9b8ff" } }, `${p.vendor} ${p.product}`.trim())))) : null,
+    c.kev ? el("section", {}, el("h4", {}, "CISA Known Exploited Vulnerability"), el("div", {}, c.kev.name),
+      el("div", { class: "dim mono", style: { fontSize: "11.5px" } },
+        `Added ${c.kev.added} · federal patch deadline ${c.kev.due}${c.kev.ransomware ? " · known ransomware use" : ""}`)) : null,
+    (c.actors.length || c.malware.length) ? el("section", {}, el("h4", {}, "Linked actors & malware (from our correlations)"),
+      el("div", {}, ...c.actors.map((n) => chip(`actor:${n}`)), ...c.malware.map((n) => chip(`malware:${n}`)))) : null,
+    (c.exploits.length || c.pocs.length) ? el("section", {}, el("h4", {}, `Public exploits & PoCs (${c.poc_count})`),
+      ...c.exploits.map((x) => el("div", { class: "list-row" },
+        el("div", { class: "t" }, el("a", { href: x.url, target: "_blank", rel: "noopener noreferrer" }, `EDB-${x.id}`), ` ${x.title}`),
+        el("div", { class: "s" }, `Exploit-DB · ${x.type || ""} · ${x.date || ""}${x.verified ? " · verified" : ""}`))),
+      ...c.pocs.map((p) => el("div", { class: "list-row" },
+        el("div", { class: "t" }, el("a", { href: p.url, target: "_blank", rel: "noopener noreferrer" }, p.repo)),
+        el("div", { class: "s" }, `GitHub · ★${p.stars} · created ${(p.created || "").slice(0, 10)}${p.description ? " · " + p.description : ""}`))),
+      el("div", { class: "dim", style: { fontSize: "11px", marginTop: "6px" } },
+        "PoC repositories are unvetted third-party code. Review before running anything.")) : null,
+    sentinelSection(c.id, { cves: [c.id], iocs: iocsForArticles(c.articles) }, c.id),
+    arts.length ? el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...arts.map(articleRow)) : null,
   );
 }
 
@@ -410,6 +600,10 @@ function openStory(id) {
     s.summary ? el("section", {}, el("h4", {}, "Summary"), el("div", {}, s.summary)) : null,
     el("section", {}, el("h4", {}, "Linked by"), el("div", {}, ...s.shared_entities.map(chip))),
     el("section", {}, el("h4", {}, "All entities"), el("div", {}, ...s.entities.map(chip))),
+    sentinelSection(`Story: ${s.title}`, {
+      cves: s.entities.filter((k) => k.startsWith("cve:")).map((k) => k.slice(4)),
+      iocs: iocsForArticles(s.articles),
+    }, `story-${s.id}`),
     el("section", {}, el("h4", {}, "Reports"), ...arts.map(articleRow)));
 }
 
@@ -489,6 +683,50 @@ function viewFeed() {
   return [el("h2", {}, "Feed"), el("div", { class: "toolbar" }, q, src), list];
 }
 
+function viewCves() {
+  const body = el("tbody");
+  const q = el("input", { placeholder: "Search CVE, vendor, product, actor…", "aria-label": "Search CVEs" });
+  const filter = el("select", { "aria-label": "Filter" },
+    el("option", { value: "" }, "All CVEs"), el("option", { value: "kev" }, "KEV only"),
+    el("option", { value: "itw" }, "Exploited (KEV or news)"), el("option", { value: "poc" }, "Public PoC"),
+    el("option", { value: "rw" }, "Ransomware"), el("option", { value: "epss10" }, "EPSS ≥ 10%"));
+  const draw = () => {
+    const term = q.value.toLowerCase();
+    const f = filter.value;
+    body.replaceChildren(...state.cveList.filter((c) => {
+      if (f === "kev" && !c.kev) return false;
+      if (f === "itw" && !c.exploited_reported) return false;
+      if (f === "poc" && !c.poc_count) return false;
+      if (f === "rw" && !(c.kev && c.kev.ransomware)) return false;
+      if (f === "epss10" && !(c.epss >= 0.1)) return false;
+      if (!term) return true;
+      const hay = [c.id, c.description, ...c.products.map((p) => `${p.vendor} ${p.product}`), c.kev ? `${c.kev.vendor} ${c.kev.product}` : "", ...c.actors, ...c.malware].join(" ").toLowerCase();
+      return hay.includes(term);
+    }).slice(0, 300).map((c) => {
+      const product = c.kev ? `${c.kev.vendor} ${c.kev.product}` : c.products.length ? `${c.products[0].vendor} ${c.products[0].product}` : "";
+      return el("tr", { onclick: () => (location.hash = `#/e/${encodeURIComponent("cve:" + c.id)}`) },
+        el("td", { style: { color: "var(--c-cve)" } }, c.id),
+        el("td", { class: "dim" }, product),
+        el("td", {}, pct(c.epss)),
+        el("td", {}, c.cvss ? `${c.cvss.score}` : "–"),
+        el("td", {}, ...cveBadges(c)),
+        el("td", {}, `${c.mentions_7d}/${c.mentions_30d}`),
+        el("td", { class: "dim" }, c.timeline.exploited || "–"),
+        el("td", {}, Math.round(c.score)));
+    }));
+  };
+  q.addEventListener("input", draw);
+  filter.addEventListener("change", draw);
+  draw();
+  return [el("h2", {}, "CVE intelligence"),
+    el("p", { class: "dim", style: { marginTop: "-6px" } },
+      "Ranked by exploit likelihood (EPSS), confirmed exploitation (CISA KEV, ransomware), news mentions, public exploits and CVSS."),
+    el("div", { class: "toolbar" }, q, filter),
+    state.cveList.length ? el("table", { class: "ents" },
+      el("thead", {}, el("tr", {}, ...["CVE", "Product", "EPSS", "CVSS", "Signals", "Mentions 7d/30d", "Exploited", "Rank"].map((h) => el("th", {}, h)))), body)
+      : el("div", { class: "dim" }, "CVE intelligence will appear after the next pipeline run.")];
+}
+
 function viewAbout() {
   const d = state.data;
   return [el("h2", {}, "About"),
@@ -502,7 +740,7 @@ function viewAbout() {
 // ---------- routing ----------
 function route(fromNav = true) {
   const h = decodeURIComponent(location.hash || "#/");
-  const views = { "#/stories": viewStories, "#/entities": viewEntities, "#/feed": viewFeed, "#/about": viewAbout };
+  const views = { "#/stories": viewStories, "#/cves": viewCves, "#/entities": viewEntities, "#/feed": viewFeed, "#/about": viewAbout };
   const detail = h.startsWith("#/e/") || h.startsWith("#/s/");
   if (!detail) {
     state.returnTo = h;

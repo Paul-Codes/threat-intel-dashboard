@@ -12,6 +12,8 @@
 - **Extracts** structured intel from each article with Claude (structured outputs): actors with aliases and motivation, malware, CVEs, ATT&CK techniques, targeted sectors and countries, IOCs, severity and a two-line summary.
 - **Normalises** names against MITRE ATT&CK, so *Cozy Bear*, *Midnight Blizzard* and *NOBELIUM* all become **APT29**. Technique IDs that don't exist in ATT&CK are dropped, which guards against AI mistakes.
 - **Correlates** reports that share an actor, malware family or CVE across **independent sources** into stories, scores what's trending, and builds a co-occurrence graph. Roundup posts ("Weekly Recap") are excluded from linking so they don't chain unrelated stories together.
+- **CVE intelligence** (no AI cost): EPSS exploit probability (FIRST), CVSS, CWE and affected products (NVD), public exploits (Exploit-DB) and proof-of-concept repos (PoC-in-GitHub), CISA KEV and ransomware use, plus the actors and malware reported alongside each CVE. Each CVE gets an exploitation timeline (disclosed → first PoC → exploited in the wild → added to KEV) and a rank combining EPSS, KEV, ransomware, mentions, PoCs and CVSS. Vendors are ranked by exploited CVEs.
+- **Microsoft Sentinel exports**: "Copy KQL" on every story, actor, malware and CVE: a `DeviceTvmSoftwareVulnerabilities` exposure query, and IOC hunts across `DeviceNetworkEvents`, `DnsEvents`, `CommonSecurityLog`, `DeviceFileEvents`, `EmailEvents`/`EmailUrlInfo` and `SigninLogs`. Indicators are refanged in queries and defanged on screen. Also a watchlist CSV for `_GetWatchlist('ThreatIntelKit_IOCs')` and a STIX 2.1 bundle for Sentinel Threat Intelligence (`ThreatIntelIndicators`). **All KQL is a starting template to review, not a validated detection.**
 - **Briefs**: once a day Claude writes an analyst briefing from the top correlated stories, with a concrete defensive action for each.
 - **Publishes** a static site to GitHub Pages. There's no server, no database and nothing to attack.
 
@@ -45,6 +47,9 @@ A GitHub Action runs the pipeline (every 6 hours when the schedule is enabled, o
 | `src/threat_intel_kit/attack.py` | MITRE ATT&CK index and alias resolver |
 | `src/threat_intel_kit/correlate.py` | Entities, links, stories, scoring |
 | `src/threat_intel_kit/brief.py` | Daily briefing |
+| `src/threat_intel_kit/cve_intel.py` | EPSS, NVD, Exploit-DB, PoC-in-GitHub, timelines, vendor trends |
+| `src/threat_intel_kit/exports.py` | IOC normalisation, Sentinel watchlist CSV, STIX 2.1 bundle |
+| `site/kql.js` | KQL templates built in the browser |
 | `site/` | The dashboard: plain HTML/CSS/JS, three.js for the core, no build step |
 
 ## Run it locally
@@ -57,6 +62,8 @@ export ANTHROPIC_API_KEY=sk-ant-...      # optional: enable Claude
 uv run threat-intel-kit
 python3 -m http.server 8765 --directory site   # open http://localhost:8765
 ```
+
+Optional: a free [NVD API key](https://nvd.nist.gov/developers/request-an-api-key) as the `NVD_API_KEY` secret speeds up NVD lookups 10x (without it, about 60 new CVEs are enriched per run).
 
 Settings (environment variables): `TIK_MODEL` (default `claude-sonnet-5-5`), `TIK_MAX_NEW` (new articles per run, default 40), `TIK_EXTRACT_EFFORT` (default `low`), `TIK_BRIEF_EFFORT` (default `medium`), `TIK_KEEP_DAYS` (default 45).
 
@@ -73,6 +80,12 @@ Settings (environment variables): `TIK_MODEL` (default `claude-sonnet-5-5`), `TI
 ## Cost
 
 Each run processes only articles it hasn't seen, capped at 40 per run and 120 Claude calls per day (`TIK_MAX_AI_PER_DAY`). Code pushes never call Claude; only the schedule and manual runs do. With Claude Sonnet 5.5 at low effort that's roughly a penny per article. Lower `TIK_MAX_NEW` or point `TIK_MODEL` at a smaller model to spend less.
+
+## Using the Sentinel exports
+
+1. **Watchlist:** download `exports/ThreatIntelKit_IOCs.csv` from the dashboard (Sentinel / Exports panel). In Sentinel, go to **Watchlists → New**, name it `ThreatIntelKit_IOCs`, set the search key to `Indicator`, and upload the file. Then use "Copy watchlist KQL".
+2. **STIX:** download `exports/threat-intel-kit.stix.json`. In Sentinel, go to **Threat intelligence → Import → Import from a file** (STIX format). The indicators appear in `ThreatIntelIndicators`; "Copy STIX check KQL" lists them.
+3. **Per item:** open any story, actor or CVE and use **Copy KQL**. Each block is a separate query, so click into one and press Run. CVE exposure queries use Defender TVM tables, so run them in Defender XDR advanced hunting or Sentinel in the Defender portal.
 
 ## Security notes
 

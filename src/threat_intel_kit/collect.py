@@ -90,8 +90,8 @@ def fetch_full_text(url: str) -> str:
     return text[:ARTICLE_TEXT_LIMIT]
 
 
-def fetch_kev(days: int = 30) -> list[dict]:
-    """CISA Known Exploited Vulnerabilities added in the last `days` days."""
+def fetch_kev(days: int | None = 30) -> list[dict]:
+    """CISA Known Exploited Vulnerabilities added in the last `days` days (None = all)."""
     try:
         resp = httpx.get(KEV_URL, headers=HEADERS, timeout=60, follow_redirects=True)
         resp.raise_for_status()
@@ -99,7 +99,7 @@ def fetch_kev(days: int = 30) -> list[dict]:
     except (httpx.HTTPError, json.JSONDecodeError) as exc:
         print(f"[kev] fetch failed: {exc}")
         return []
-    cutoff = time.time() - days * 86400
+    cutoff = time.time() - days * 86400 if days is not None else 0
     recent = []
     for v in catalog.get("vulnerabilities", []):
         added = datetime.fromisoformat(v["dateAdded"]).replace(tzinfo=timezone.utc)

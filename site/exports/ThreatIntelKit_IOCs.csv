@@ -1,0 +1,7 @@
+Indicator,Type,FirstSeen,LastSeen,Actor,Malware,SourceUrl
+aibigdatausa.com,Domain,2026-11-30,2026-11-30,,GreedyRat; Kimwolf; daemon12138,https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html
+nas-lh.com,Domain,2026-11-30,2026-11-30,,GreedyRat; Kimwolf; daemon12138,https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html
+a2.xlopz.cn,Domain,2026-11-30,2026-11-30,Godfather Tech; SQLRCE0,China Dragon C2; Fisher; Flying Eagle; Galaxy V6; Ink Shadow V2; Mighty Eagle 2.0; Night Dragon; Octopus Goes Overseas; Panda V6; Panda V7,https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html
+45.131.244.7,IPv4,2026-11-27,2026-11-28,,,https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html
+45.131.247.10,IPv4,2026-11-28,2026-11-28,,,https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html
+passqa1.pcloud.com,Domain,2026-11-27,2026-11-27,,,https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/

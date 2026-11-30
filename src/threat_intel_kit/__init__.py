@@ -15,7 +15,8 @@ warnings.filterwarnings("ignore", category=Warning, module="urllib3")
 from . import config  # noqa: E402
 from .attack import Resolver, load_index  # noqa: E402
 from .collect import fetch_all_feeds, fetch_full_text, fetch_kev  # noqa: E402
-from .correlate import correlate  # noqa: E402
+from . import cve_intel, exports  # noqa: E402
+from .correlate import ROUNDUP_RE, correlate  # noqa: E402
 from .heuristic import HeuristicExtractor  # noqa: E402
 
 MAX_ENTITIES = 80
@@ -100,11 +101,56 @@ def process_new(store: dict, entries: list[dict], heuristic: HeuristicExtractor,
     return dict(stats)
 
 
-def build_dashboard(store: dict, feed_status: dict, kev: list[dict], resolver: Resolver) -> dict:
+def build_cve_intel(result: dict, kev: list[dict], kev_all: list[dict]) -> dict:
+    """EPSS / NVD / exploit enrichment for every CVE we track (no Claude calls).
+
+    Tracks CVEs mentioned in articles plus KEV additions from the last 30 days;
+    `kev_all` (the whole catalogue) flags older KEV entries that are in the news.
+    """
+    entities = result["entities"]
+    cve_ids = sorted({e["name"] for e in entities.values() if e["type"] == "cve"} | {k["cve"] for k in kev})
+    cache = cve_intel.load_cache()
+    estats = cve_intel.enrich(cve_ids, cache)
+    exploitdb = cve_intel.fetch_exploitdb()
+    articles_by_id = {
+        art["id"]: {"id": art["id"], "title": art["title"], "published": published.isoformat(),
+                    "extraction": ext, "entity_keys": [f"{t}:{n}" for t, found in norm.items() for n in found]}
+        for art, ext, published, norm in result["items"]
+    }
+    roundups = {art["id"] for art, *_ in result["items"] if ROUNDUP_RE.search(art["title"])}
+    view = cve_intel.build_cve_view(cve_ids, cache, exploitdb, kev_all, entities, articles_by_id, roundups)
+    cve_intel.save_cache(cache)
+    print(f"[cve] {len(view['cves'])} CVEs, {estats}, exploit-db index {len(exploitdb)} CVEs")
+    return view
+
+
+def build_dashboard(store: dict, feed_status: dict, kev: list[dict], resolver: Resolver,
+                    kev_all: list[dict] | None = None, with_cve_intel: bool = True) -> tuple[dict, dict | None, list]:
     articles = [{"id": k, **v} for k, v in store["articles"].items()]
     result = correlate(articles, resolver, kev)
     entities = result["entities"]
     now = _now()
+
+    cve_view = build_cve_intel(result, kev, kev_all or kev) if with_cve_intel else None
+    ioc_export = exports.write_exports(result["items"], entities)
+    print(f"[exports] {ioc_export['summary']}")
+    if cve_view:
+        # Rank CVE cards by the CVE-intel score (EPSS + KEV + mentions + PoCs + CVSS)
+        # and give the cards the headline numbers.
+        by_id = {r["id"]: r for r in cve_view["cves"]}
+        for e in entities.values():
+            r = by_id.get(e["name"]) if e["type"] == "cve" else None
+            if r:
+                e["score"] = round(r["score"] / 3, 2)
+                e["detail"].update({
+                    "epss": r["epss"], "epss_percentile": r["epss_percentile"],
+                    "cvss": (r["cvss"] or {}).get("score"), "cvss_severity": (r["cvss"] or {}).get("severity"),
+                    "poc_count": r["poc_count"], "exploited": r["exploited_reported"],
+                    "ransomware": bool(r["kev"] and r["kev"].get("ransomware")),
+                    "product": (f"{r['kev']['vendor']} {r['kev']['product']}" if r["kev"]
+                                else (f"{r['products'][0]['vendor']} {r['products'][0]['product']}".strip()
+                                      if r["products"] else "")),
+                })
 
     ranked = sorted(entities.values(), key=lambda e: e["score"], reverse=True)
     top: dict[str, dict] = {}
@@ -170,6 +216,8 @@ def build_dashboard(store: dict, feed_status: dict, kev: list[dict], resolver: R
     return {
         "generated_at": now.isoformat(),
         "mode": "ai" if methods.get("ai") else "heuristic",
+        "vendors": (cve_view or {}).get("vendors", [])[:15],
+        "exports": ioc_export["summary"],
         "stats": {
             "feeds_total": len(feed_status),
             "feeds_ok": sum(1 for f in feed_status.values() if f["ok"]),
@@ -194,7 +242,7 @@ def build_dashboard(store: dict, feed_status: dict, kev: list[dict], resolver: R
         "tactics": dict(tactic_counts.most_common()),
         "sectors": dict(sector_counts.most_common(12)),
         "countries": dict(country_counts.most_common(12)),
-    }
+    }, cve_view, ioc_export["iocs"]
 
 
 def run(use_ai: bool, refresh_attack: bool = False) -> None:
@@ -208,14 +256,16 @@ def run(use_ai: bool, refresh_attack: bool = False) -> None:
 
     store = load_store()
     entries, feed_status = fetch_all_feeds()
-    kev = fetch_kev(days=30)
-    print(f"[collect] {len(entries)} feed entries, {len(kev)} KEV entries (30d)")
+    kev_all = fetch_kev(days=None)
+    month_ago = (started - timedelta(days=30)).date().isoformat()
+    kev = [k for k in kev_all if k["added"] >= month_ago]
+    print(f"[collect] {len(entries)} feed entries, {len(kev)} KEV entries (30d) of {len(kev_all)}")
 
     stats = process_new(store, entries, heuristic, ai)
     print(f"[extract] {stats}")
     prune(store)
 
-    dashboard = build_dashboard(store, feed_status, kev, resolver)
+    dashboard, cve_view, iocs = build_dashboard(store, feed_status, kev, resolver, kev_all=kev_all)
 
     # One AI briefing per day (cheap, and the picture rarely changes faster).
     today = started.date().isoformat()
@@ -239,6 +289,12 @@ def run(use_ai: bool, refresh_attack: bool = False) -> None:
     save_store(store)
     config.SITE_DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
     config.SITE_DATA_FILE.write_text(json.dumps(dashboard, ensure_ascii=False, separators=(",", ":")))
+    (config.SITE_DATA_FILE.parent / "iocs.json").write_text(
+        json.dumps({"generated_at": dashboard["generated_at"], "iocs": iocs}, ensure_ascii=False, separators=(",", ":")))
+    if cve_view is not None:
+        (config.SITE_DATA_FILE.parent / "cves.json").write_text(
+            json.dumps({"generated_at": dashboard["generated_at"], **cve_view},
+                       ensure_ascii=False, separators=(",", ":")))
     s = dashboard["stats"]
     print(f"[publish] {s['articles_30d']} articles, {len(dashboard['entities'])} entities, "
           f"{s['stories']} stories -> {config.SITE_DATA_FILE.relative_to(config.ROOT)}")

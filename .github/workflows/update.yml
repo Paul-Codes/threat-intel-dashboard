@@ -58,6 +58,7 @@ jobs:
           ANTHROPIC_IDENTITY_TOKEN_FILE: ${{ runner.temp }}/gha-oidc-token
           TIK_MAX_NEW: ${{ inputs.max_new || '40' }}
           TIK_MAX_AI_PER_DAY: "120"
+          NVD_API_KEY: ${{ secrets.NVD_API_KEY }}   # optional; empty if the secret isn't set
         run: |
           umask 077
           # GitHub OIDC tokens last ~5 minutes and are single-use, and the SDK

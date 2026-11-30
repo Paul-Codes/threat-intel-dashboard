@@ -1,0 +1,959 @@
+{
+ "type": "bundle",
+ "id": "bundle--73cc097f-f3ec-44b9-903d-be90d2b26db4",
+ "objects": [
+  {
+   "type": "identity",
+   "spec_version": "2.1",
+   "id": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "name": "Threat Intel Kit",
+   "identity_class": "system",
+   "description": "Automated correlation of public threat reporting (github.com/Paul-Codes/threat-intel-dashboard)."
+  },
+  {
+   "type": "marking-definition",
+   "spec_version": "2.1",
+   "id": "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9",
+   "created": "2017-01-20T00:00:00.000Z",
+   "definition_type": "tlp",
+   "name": "TLP:WHITE",
+   "definition": {
+    "tlp": "white"
+   }
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "malware",
+   "id": "malware--059fe38c-9718-5320-a6a9-991009a3ee81",
+   "name": "GreedyRat",
+   "is_family": true
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "malware",
+   "id": "malware--e57edf67-28a1-571e-8008-f725efdac8f6",
+   "name": "Kimwolf",
+   "is_family": true
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "malware",
+   "id": "malware--a42d635f-d105-593a-a004-cb52d3f24a00",
+   "name": "daemon12138",
+   "is_family": true
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "indicator",
+   "id": "indicator--b648a7db-22c9-5545-a774-e79b7a4b9e0c",
+   "name": "Domain: aibigdatausa[.]com",
+   "description": "Indicator published in public threat reporting linked to GreedyRat, Kimwolf, daemon12138. Sources: The Hacker News.",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[domain-name:value = 'aibigdatausa.com']",
+   "pattern_type": "stix",
+   "pattern_version": "2.1",
+   "valid_from": "2026-11-30T16:38:52.000Z",
+   "valid_until": "2027-02-28T21:30:52.000Z",
+   "confidence": 60,
+   "labels": [
+    "threat-intel-kit",
+    "malware:GreedyRat",
+    "malware:Kimwolf",
+    "malware:daemon12138"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+    }
+   ]
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "indicator",
+   "id": "indicator--e7bae429-08fb-5828-a47d-aa15d009cc6b",
+   "name": "Domain: nas-lh[.]com",
+   "description": "Indicator published in public threat reporting linked to GreedyRat, Kimwolf, daemon12138. Sources: The Hacker News.",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[domain-name:value = 'nas-lh.com']",
+   "pattern_type": "stix",
+   "pattern_version": "2.1",
+   "valid_from": "2026-11-30T16:38:52.000Z",
+   "valid_until": "2027-02-28T21:30:52.000Z",
+   "confidence": 60,
+   "labels": [
+    "threat-intel-kit",
+    "malware:GreedyRat",
+    "malware:Kimwolf",
+    "malware:daemon12138"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+    }
+   ]
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "threat-actor",
+   "id": "threat-actor--f5b3a2be-12c9-51cf-9734-d42ff478c3ce",
+   "name": "Godfather Tech",
+   "aliases": [
+    "教父科技"
+   ],
+   "threat_actor_types": [
+    "unknown"
+   ]
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "threat-actor",
+   "id": "threat-actor--0040a724-2b1d-584f-912d-b89bf2117b50",
+   "name": "SQLRCE0",
+   "aliases": [],
+   "threat_actor_types": [
+    "unknown"
+   ]
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "malware",
+   "id": "malware--06dfebe5-6e17-5c98-bd86-75573e1bb994",
+   "name": "China Dragon C2",
+   "is_family": true
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "malware",
+   "id": "malware--b7b1b415-f469-5af9-b0ee-edd46bda2ee1",
+   "name": "Fisher",
+   "is_family": true
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "malware",
+   "id": "malware--687d930c-b4a9-53f7-8ab1-ffc96b9cf482",
+   "name": "Flying Eagle",
+   "is_family": true
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "malware",
+   "id": "malware--fed275d8-1dca-5983-9300-b7b8901d4767",
+   "name": "Galaxy V6",
+   "is_family": true
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "malware",
+   "id": "malware--2f45c007-6a3a-55d0-ad11-ff04e5bd9fd6",
+   "name": "Ink Shadow V2",
+   "is_family": true
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "malware",
+   "id": "malware--53008380-603a-5d6f-a90a-ebc4cd755dae",
+   "name": "Mighty Eagle 2.0",
+   "is_family": true
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "malware",
+   "id": "malware--2590975d-d7ba-587b-920a-eb78df05375b",
+   "name": "Night Dragon",
+   "is_family": true
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "malware",
+   "id": "malware--e116bfea-e1bf-5574-98aa-8e604bdeb275",
+   "name": "Octopus Goes Overseas",
+   "is_family": true
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "malware",
+   "id": "malware--82c0e4ea-1ba9-5662-9e8d-b6ab206ba628",
+   "name": "Panda V6",
+   "is_family": true
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "malware",
+   "id": "malware--e625b3ae-390a-500c-8ebb-557dc1f65690",
+   "name": "Panda V7",
+   "is_family": true
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "indicator",
+   "id": "indicator--c872cc2a-79a1-52f9-86a3-4eaf32e4aa71",
+   "name": "Domain: a2.xlopz[.]cn",
+   "description": "Indicator published in public threat reporting linked to Godfather Tech, SQLRCE0, China Dragon C2, Fisher, Flying Eagle, Galaxy V6, Ink Shadow V2, Mighty Eagle 2.0, Night Dragon, Octopus Goes Overseas, Panda V6, Panda V7. Sources: The Hacker News.",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[domain-name:value = 'a2.xlopz.cn']",
+   "pattern_type": "stix",
+   "pattern_version": "2.1",
+   "valid_from": "2026-11-30T08:51:11.000Z",
+   "valid_until": "2027-02-28T21:30:52.000Z",
+   "confidence": 60,
+   "labels": [
+    "threat-intel-kit",
+    "actor:Godfather Tech",
+    "actor:SQLRCE0",
+    "malware:China Dragon C2",
+    "malware:Fisher",
+    "malware:Flying Eagle"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
+    }
+   ]
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "indicator",
+   "id": "indicator--0615d0d3-ef53-5c2c-a4d1-b297b52d6dda",
+   "name": "IPv4: 45[.]131.244.7",
+   "description": "Indicator published in public threat reporting. Sources: BleepingComputer, The Hacker News.",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '45.131.244.7']",
+   "pattern_type": "stix",
+   "pattern_version": "2.1",
+   "valid_from": "2026-11-27T19:26:04.000Z",
+   "valid_until": "2027-02-28T21:30:52.000Z",
+   "confidence": 40,
+   "labels": [
+    "threat-intel-kit"
+   ],
+   "external_references": [
+    {
+     "source_name": "BleepingComputer",
+     "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+    }
+   ]
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "indicator",
+   "id": "indicator--f8822374-21ae-5fd6-9ba8-2f0f3e1062c1",
+   "name": "IPv4: 45[.]131.247.10",
+   "description": "Indicator published in public threat reporting. Sources: The Hacker News.",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '45.131.247.10']",
+   "pattern_type": "stix",
+   "pattern_version": "2.1",
+   "valid_from": "2026-11-28T08:08:11.000Z",
+   "valid_until": "2027-02-28T21:30:52.000Z",
+   "confidence": 40,
+   "labels": [
+    "threat-intel-kit"
+   ],
+   "external_references": [
+    {
+     "source_name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+    }
+   ]
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "indicator",
+   "id": "indicator--8fc5dc68-cb8d-59f1-a11b-16b3a9bd5d46",
+   "name": "Domain: passqa1.pcloud[.]com",
+   "description": "Indicator published in public threat reporting. Sources: BleepingComputer.",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[domain-name:value = 'passqa1.pcloud.com']",
+   "pattern_type": "stix",
+   "pattern_version": "2.1",
+   "valid_from": "2026-11-27T19:26:04.000Z",
+   "valid_until": "2027-02-28T21:30:52.000Z",
+   "confidence": 40,
+   "labels": [
+    "threat-intel-kit"
+   ],
+   "external_references": [
+    {
+     "source_name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/"
+    }
+   ]
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--72b177eb-0da2-5dd2-a29a-f535a6cbadba",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--b648a7db-22c9-5545-a774-e79b7a4b9e0c",
+   "target_ref": "malware--059fe38c-9718-5320-a6a9-991009a3ee81"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--e4e313bf-4452-5976-8a8a-99c189bb3c39",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--b648a7db-22c9-5545-a774-e79b7a4b9e0c",
+   "target_ref": "malware--a42d635f-d105-593a-a004-cb52d3f24a00"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--404ba542-5fe1-5bd7-b9ba-045585025622",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--b648a7db-22c9-5545-a774-e79b7a4b9e0c",
+   "target_ref": "malware--e57edf67-28a1-571e-8008-f725efdac8f6"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--eb9d2852-e1bc-57b3-986d-8ab4e1e02670",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c872cc2a-79a1-52f9-86a3-4eaf32e4aa71",
+   "target_ref": "malware--06dfebe5-6e17-5c98-bd86-75573e1bb994"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--7102db5b-ae68-5355-80bd-13e10405a7b4",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c872cc2a-79a1-52f9-86a3-4eaf32e4aa71",
+   "target_ref": "malware--2590975d-d7ba-587b-920a-eb78df05375b"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--4e22e40e-f954-596e-ad97-9648181bd60e",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c872cc2a-79a1-52f9-86a3-4eaf32e4aa71",
+   "target_ref": "malware--2f45c007-6a3a-55d0-ad11-ff04e5bd9fd6"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--e0ede589-d36a-5b75-ad33-5f3bd422d806",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c872cc2a-79a1-52f9-86a3-4eaf32e4aa71",
+   "target_ref": "malware--53008380-603a-5d6f-a90a-ebc4cd755dae"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--2b199632-1c27-537b-bd58-d13302a27b62",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c872cc2a-79a1-52f9-86a3-4eaf32e4aa71",
+   "target_ref": "malware--687d930c-b4a9-53f7-8ab1-ffc96b9cf482"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--8ded82ad-aa7c-5399-9db1-e6bcc3c58ffc",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c872cc2a-79a1-52f9-86a3-4eaf32e4aa71",
+   "target_ref": "malware--82c0e4ea-1ba9-5662-9e8d-b6ab206ba628"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--4d77f06c-c22e-52d5-9667-341bc4c9f8f2",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c872cc2a-79a1-52f9-86a3-4eaf32e4aa71",
+   "target_ref": "malware--b7b1b415-f469-5af9-b0ee-edd46bda2ee1"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--2499e3a2-0fb9-57f2-884b-0dc4edd0f42d",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c872cc2a-79a1-52f9-86a3-4eaf32e4aa71",
+   "target_ref": "malware--e116bfea-e1bf-5574-98aa-8e604bdeb275"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--0f0cbbd4-f568-593a-8ed7-8099cca5cfa4",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c872cc2a-79a1-52f9-86a3-4eaf32e4aa71",
+   "target_ref": "malware--e625b3ae-390a-500c-8ebb-557dc1f65690"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--d023d704-2b22-5e16-8b98-d9d17e875611",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c872cc2a-79a1-52f9-86a3-4eaf32e4aa71",
+   "target_ref": "malware--fed275d8-1dca-5983-9300-b7b8901d4767"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--5a6ec2e4-a6d2-5d5f-b8d4-a3b69640021f",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c872cc2a-79a1-52f9-86a3-4eaf32e4aa71",
+   "target_ref": "threat-actor--0040a724-2b1d-584f-912d-b89bf2117b50"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--c192511b-6495-59f1-a3a4-a448d06075cf",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--c872cc2a-79a1-52f9-86a3-4eaf32e4aa71",
+   "target_ref": "threat-actor--f5b3a2be-12c9-51cf-9734-d42ff478c3ce"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--65e2b333-dae7-54b3-8973-fd73d8610258",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--e7bae429-08fb-5828-a47d-aa15d009cc6b",
+   "target_ref": "malware--059fe38c-9718-5320-a6a9-991009a3ee81"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--da1af907-8f81-5126-9eb3-958dee3d6a39",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--e7bae429-08fb-5828-a47d-aa15d009cc6b",
+   "target_ref": "malware--a42d635f-d105-593a-a004-cb52d3f24a00"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--499cee27-3c7b-55de-aeff-5a3f1d98118d",
+   "relationship_type": "indicates",
+   "source_ref": "indicator--e7bae429-08fb-5828-a47d-aa15d009cc6b",
+   "target_ref": "malware--e57edf67-28a1-571e-8008-f725efdac8f6"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--ff991873-3150-54f0-a8a6-4402c81ce79f",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--0040a724-2b1d-584f-912d-b89bf2117b50",
+   "target_ref": "malware--06dfebe5-6e17-5c98-bd86-75573e1bb994"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--3c0af480-7e61-5f9a-9456-c53f55562468",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--0040a724-2b1d-584f-912d-b89bf2117b50",
+   "target_ref": "malware--2590975d-d7ba-587b-920a-eb78df05375b"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--7e7c2b40-ced2-527a-a0e0-b33220571162",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--0040a724-2b1d-584f-912d-b89bf2117b50",
+   "target_ref": "malware--2f45c007-6a3a-55d0-ad11-ff04e5bd9fd6"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--f18ae7e3-2798-5161-b6a2-f4ee89a52f1a",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--0040a724-2b1d-584f-912d-b89bf2117b50",
+   "target_ref": "malware--53008380-603a-5d6f-a90a-ebc4cd755dae"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--625b8d01-ee68-5521-8e4f-3c67c67aec52",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--0040a724-2b1d-584f-912d-b89bf2117b50",
+   "target_ref": "malware--687d930c-b4a9-53f7-8ab1-ffc96b9cf482"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--2b9c65d3-1f86-522a-848d-8c82692f072a",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--0040a724-2b1d-584f-912d-b89bf2117b50",
+   "target_ref": "malware--82c0e4ea-1ba9-5662-9e8d-b6ab206ba628"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--c869a79f-87da-5a27-9a35-6f3beddcc859",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--0040a724-2b1d-584f-912d-b89bf2117b50",
+   "target_ref": "malware--b7b1b415-f469-5af9-b0ee-edd46bda2ee1"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--33a3bc70-682f-501c-a34c-0ac2fae31e2a",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--0040a724-2b1d-584f-912d-b89bf2117b50",
+   "target_ref": "malware--e116bfea-e1bf-5574-98aa-8e604bdeb275"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--40c951b4-aa52-5647-976d-3ea48fea1e96",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--0040a724-2b1d-584f-912d-b89bf2117b50",
+   "target_ref": "malware--e625b3ae-390a-500c-8ebb-557dc1f65690"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--f7f56316-7872-56d5-a5ef-80bb113042da",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--0040a724-2b1d-584f-912d-b89bf2117b50",
+   "target_ref": "malware--fed275d8-1dca-5983-9300-b7b8901d4767"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--4143d6fd-1a9d-5e85-ac95-0ddff11fbb18",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--f5b3a2be-12c9-51cf-9734-d42ff478c3ce",
+   "target_ref": "malware--06dfebe5-6e17-5c98-bd86-75573e1bb994"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--513c02c3-9165-51d6-a942-09e7a984e54e",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--f5b3a2be-12c9-51cf-9734-d42ff478c3ce",
+   "target_ref": "malware--2590975d-d7ba-587b-920a-eb78df05375b"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--bd485202-168e-5f2f-a0b2-347b96c8c520",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--f5b3a2be-12c9-51cf-9734-d42ff478c3ce",
+   "target_ref": "malware--2f45c007-6a3a-55d0-ad11-ff04e5bd9fd6"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--b30a028f-7094-5088-85af-d9d906cc113f",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--f5b3a2be-12c9-51cf-9734-d42ff478c3ce",
+   "target_ref": "malware--53008380-603a-5d6f-a90a-ebc4cd755dae"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--bd77e11d-3059-5678-86da-a820982876f1",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--f5b3a2be-12c9-51cf-9734-d42ff478c3ce",
+   "target_ref": "malware--687d930c-b4a9-53f7-8ab1-ffc96b9cf482"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--9e3913e7-0b11-56aa-8476-b8244c3b29b3",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--f5b3a2be-12c9-51cf-9734-d42ff478c3ce",
+   "target_ref": "malware--82c0e4ea-1ba9-5662-9e8d-b6ab206ba628"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--e68dc182-e439-5aae-8fe9-42ec9174e4c1",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--f5b3a2be-12c9-51cf-9734-d42ff478c3ce",
+   "target_ref": "malware--b7b1b415-f469-5af9-b0ee-edd46bda2ee1"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--4c78c14b-b6a3-51b4-a7ea-3a01ff404b7a",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--f5b3a2be-12c9-51cf-9734-d42ff478c3ce",
+   "target_ref": "malware--e116bfea-e1bf-5574-98aa-8e604bdeb275"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--5a0ad2d2-a071-5056-a18f-9ef99b636a5b",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--f5b3a2be-12c9-51cf-9734-d42ff478c3ce",
+   "target_ref": "malware--e625b3ae-390a-500c-8ebb-557dc1f65690"
+  },
+  {
+   "spec_version": "2.1",
+   "created": "2026-11-30T21:30:52.000Z",
+   "modified": "2026-11-30T21:30:52.000Z",
+   "created_by_ref": "identity--cda42cb3-8377-5903-af60-801642f0c945",
+   "object_marking_refs": [
+    "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"
+   ],
+   "type": "relationship",
+   "id": "relationship--060ebbc8-2779-5a79-9f68-069cc6fddb4a",
+   "relationship_type": "uses",
+   "source_ref": "threat-actor--f5b3a2be-12c9-51cf-9734-d42ff478c3ce",
+   "target_ref": "malware--fed275d8-1dca-5983-9300-b7b8901d4767"
+  }
+ ]
+}

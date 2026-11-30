@@ -122,6 +122,45 @@ button { font: inherit; color: inherit; }
   padding: 1px 5px; background: rgba(6, 5, 11, 0.7); pointer-events: none; letter-spacing: 0.06em;
 }
 
+.card .badges { display: flex; gap: 3px; padding: 0 8px 6px; flex-wrap: wrap; }
+.badge {
+  display: inline-block; font: 600 9px var(--mono); letter-spacing: 0.08em; padding: 1px 5px;
+  border: 1px solid currentColor; text-transform: uppercase; white-space: nowrap; vertical-align: middle;
+}
+.badge.kev { color: var(--red); }
+.badge.itw { color: var(--pink); }
+.badge.rw { color: #ff8a3d; }
+.badge.poc { color: var(--amber); }
+td .badge { margin-right: 3px; }
+
+/* buttons, KQL */
+.btnrow { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 6px; }
+.btn {
+  display: inline-block; font: 600 11px var(--mono); letter-spacing: 0.06em; padding: 6px 10px; cursor: pointer;
+  background: color-mix(in srgb, var(--pink) 22%, transparent); color: var(--text);
+  border: 1px solid var(--pink); text-decoration: none !important;
+}
+.btn:hover { background: color-mix(in srgb, var(--pink) 38%, transparent); }
+.btn.ghost { background: transparent; border-color: var(--line-hi); color: var(--violet-soft); }
+.btn.ghost:hover { border-color: var(--pink); color: var(--text); }
+.warn { font: 10.5px var(--mono); color: var(--amber); opacity: 0.85; margin-top: 4px; }
+pre.kql {
+  margin: 8px 0 0; padding: 10px; max-height: 360px; overflow: auto; white-space: pre;
+  background: #07050d; border: 1px solid var(--line); color: var(--violet-soft); font: 11px/1.5 var(--mono);
+  user-select: text;
+}
+
+/* CVE exploitation timeline */
+.timeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; position: relative; margin-top: 4px; }
+.timeline::before { content: ""; position: absolute; left: 6px; right: 6px; top: 6px; height: 2px; background: var(--line-hi); }
+.timeline .step { position: relative; padding-top: 18px; font-size: 11px; }
+.timeline .step i { position: absolute; top: 0; left: 0; width: 14px; height: 14px; border-radius: 50%;
+  background: var(--bg-2); border: 2px solid var(--line-hi); }
+.timeline .step.on i { background: var(--c-cve); border-color: var(--c-cve); box-shadow: 0 0 10px var(--c-cve); }
+.timeline .lbl { color: var(--dim); font-size: 10.5px; padding-right: 6px; }
+.timeline .date { color: var(--text); font-size: 11.5px; }
+.timeline .gap { color: var(--faint); font-size: 10px; }
+
 /* ---------- panel grid ---------- */
 .grid {
   display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; padding: 10px;
