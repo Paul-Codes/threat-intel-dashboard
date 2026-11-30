@@ -25,21 +25,31 @@
    "collected": "2026-11-30T20:16:55.436060+00:00",
    "extraction": {
     "actors": [],
-    "countries": [],
+    "countries": [
+     "Japan"
+    ],
     "cves": [],
     "iocs": [],
     "malware": [],
     "relevant": true,
     "sectors": [
-     "defense",
-     "finance"
+     "retail",
+     "e-commerce",
+     "technology",
+     "finance",
+     "aviation"
     ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "high",
+    "summary": "New Balance Japan disclosed a third-party data breach exposing 3.74 million customer records after an unauthorized party accessed PLAID's KARTE customer analytics platform. The KARTE breach affects 570 Japanese companies including ZOZO, DHC, Sumitomo Mitsui Banking Corp., Peach Aviation, World Co., EPOS Card, Shimamura and Goldwin.",
+    "techniques": [
+     {
+      "attack_id": "T1199",
+      "behaviour": "Compromise of third-party KARTE service to access customer data shared by client companies"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-29T15:16:42+00:00",
    "source": "BleepingComputer",
    "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
@@ -205,27 +215,40 @@
    "extraction": {
     "actors": [
      {
-      "aliases": [],
+      "aliases": [
+       "Gothic Panda enterprises"
+      ],
       "attributed_country": null,
-      "evidence": "",
+      "evidence": "webpage header was reportedly altered to display the message \"Hacked by Gothic Panda enterprises\"",
       "motivation": "unknown",
-      "name": "APT3"
+      "name": "Gothic Panda"
      }
     ],
-    "countries": [],
+    "countries": [
+     "Czechia",
+     "Andorra",
+     "Portugal"
+    ],
     "cves": [],
     "iocs": [],
     "malware": [],
     "relevant": true,
     "sectors": [
-     "government"
+     "government",
+     "law enforcement",
+     "media"
     ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "medium",
+    "summary": "Czech authorities took the Citizen Portal, Public Administration Portal and eDoklady digital ID app offline after an attempted cyberattack in which the portal header reportedly displayed \"Hacked by Gothic Panda enterprises\"; no data leak was found. Similar defacements bearing the same message hit Andorra's national police, government sites and a newspaper, as well as Porto municipality and Portugal's Public Prosecutor's Office, though attribution to APT3 is unconfirmed.",
+    "techniques": [
+     {
+      "attack_id": "T1491.002",
+      "behaviour": "Defaced public-facing government and media websites with hacker message"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T13:15:00+00:00",
    "source": "The Record",
    "title": "Czechia suspends government portals, digital ID service after cyberattack",
@@ -561,122 +584,95 @@
     "actors": [
      {
       "aliases": [],
-      "attributed_country": null,
-      "evidence": "",
-      "motivation": "unknown",
+      "attributed_country": "Iran",
+      "evidence": "An Iranian cyber espionage group known as Volant Manticore is targeting Cypriot entities",
+      "motivation": "espionage",
+      "name": "Volant Manticore"
+     },
+     {
+      "aliases": [],
+      "attributed_country": "Iran",
+      "evidence": "Volant Manticore is likely an offshoot of the Iranian threat group MuddyWater",
+      "motivation": "espionage",
       "name": "MuddyWater"
+     },
+     {
+      "aliases": [],
+      "attributed_country": "North Korea",
+      "evidence": "The North Korean threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories",
+      "motivation": "unknown",
+      "name": "PolinRider"
+     },
+     {
+      "aliases": [
+       "LookingFrog"
+      ],
+      "attributed_country": "China",
+      "evidence": "The implants have been attributed to the China-linked espionage group Witchetty (aka LookingFrog)",
+      "motivation": "espionage",
+      "name": "Witchetty"
      }
     ],
-    "countries": [],
+    "countries": [
+     "Cyprus"
+    ],
     "cves": [
-     "CVE-2026-103406",
-     "CVE-2026-103782",
-     "CVE-2026-103788",
-     "CVE-2026-107904",
-     "CVE-2026-114508",
-     "CVE-2026-114952",
-     "CVE-2026-115557",
-     "CVE-2026-119579",
-     "CVE-2026-119853",
-     "CVE-2026-120382",
-     "CVE-2026-120704",
-     "CVE-2026-120705",
-     "CVE-2026-121357",
-     "CVE-2026-121481",
-     "CVE-2026-123167",
-     "CVE-2026-123168",
-     "CVE-2026-123172",
-     "CVE-2026-123253",
-     "CVE-2026-123266",
-     "CVE-2026-123903",
-     "CVE-2026-123910",
-     "CVE-2026-123911",
-     "CVE-2026-123912",
-     "CVE-2026-124251",
-     "CVE-2026-124283",
-     "CVE-2026-129242",
-     "CVE-2026-129243",
-     "CVE-2026-129244",
-     "CVE-2026-129245",
-     "CVE-2026-129514",
-     "CVE-2026-129713",
-     "CVE-2026-130167",
-     "CVE-2026-130411",
-     "CVE-2026-130465",
-     "CVE-2026-130466",
-     "CVE-2026-130467",
-     "CVE-2026-130468",
-     "CVE-2026-130469",
-     "CVE-2026-131202",
-     "CVE-2026-131253",
-     "CVE-2026-131287",
-     "CVE-2026-131304",
-     "CVE-2026-132165",
-     "CVE-2026-132802",
-     "CVE-2026-132803",
-     "CVE-2026-132804",
-     "CVE-2026-132805",
-     "CVE-2026-132806",
-     "CVE-2026-132807",
-     "CVE-2026-132808",
-     "CVE-2026-132877",
-     "CVE-2026-133275",
-     "CVE-2026-133303",
-     "CVE-2026-133311",
-     "CVE-2026-133323",
-     "CVE-2026-133324",
-     "CVE-2026-133325",
-     "CVE-2026-133555",
-     "CVE-2026-134401",
-     "CVE-2026-134815",
      "CVE-2026-136716",
-     "CVE-2026-136834",
-     "CVE-2026-136835",
-     "CVE-2026-136836",
-     "CVE-2026-136837",
-     "CVE-2026-28336",
-     "CVE-2026-47501",
-     "CVE-2026-50691",
-     "CVE-2026-76411",
-     "CVE-2026-76414",
-     "CVE-2026-76415",
-     "CVE-2026-76416",
-     "CVE-2026-76417",
-     "CVE-2026-76421",
-     "CVE-2026-76422",
-     "CVE-2026-76430",
-     "CVE-2026-76515",
-     "CVE-2026-76516",
-     "CVE-2026-76535",
-     "CVE-2026-82315",
-     "CVE-2026-82316",
-     "CVE-2026-82319",
-     "CVE-2026-82320",
-     "CVE-2026-82321",
-     "CVE-2026-82322",
-     "CVE-2026-82981",
-     "CVE-2026-86312",
-     "CVE-2026-96805",
-     "CVE-2026-99362"
+     "CVE-2026-132165",
+     "CVE-2026-129514"
     ],
     "iocs": [],
     "malware": [
-     "ShadowPad"
+     "KuboShell",
+     "Homa Framework",
+     "ShadowPad",
+     "VShell",
+     "Coruna",
+     "DarkSword"
     ],
     "relevant": true,
     "sectors": [
-     "defense",
-     "education",
+     "technology",
+     "software development",
      "finance",
      "government",
-     "technology"
+     "education"
     ],
-    "severity": "medium",
-    "summary": "",
-    "techniques": []
+    "severity": "critical",
+    "summary": "Weekly recap covering active exploitation of Drupal core flaw CVE-2026-136716, a 1Password backend breach via a compromised employee GitHub account, exploitation of Hex.pm CVE-2026-129514, Iranian Volant Manticore targeting Cyprus, and North Korean PolinRider poisoning over 7,600 GitHub repositories. It also notes an AI-assisted intrusion at an African stock exchange with Witchetty implants, ShadowPad/VShell C2 infrastructure, access sales on dark forums, and iOS exploit warnings.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploited Drupal and Hex.pm vulnerabilities for takeover/command execution"
+     },
+     {
+      "attack_id": "T1078",
+      "behaviour": "Used compromised employee GitHub account to access 1Password backend"
+     },
+     {
+      "attack_id": "T1195.001",
+      "behaviour": "Poisoned GitHub repositories with malicious Python loader"
+     },
+     {
+      "attack_id": "T1102",
+      "behaviour": "Loader queried Ethereum smart contract to fetch payload address"
+     },
+     {
+      "attack_id": "T1505.003",
+      "behaviour": "Webshell on IIS server running PowerShell modules"
+     },
+     {
+      "attack_id": "T1059.001",
+      "behaviour": "Ran 41 PowerShell modules to test credentials"
+     },
+     {
+      "attack_id": "T1189",
+      "behaviour": "iPhone users hacked by opening a website"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T15:16:38+00:00",
    "source": "The Hacker News",
    "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
@@ -769,13 +765,25 @@
     "iocs": [],
     "malware": [],
     "relevant": true,
-    "sectors": [],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "sectors": [
+     "technology",
+     "software supply chain"
+    ],
+    "severity": "high",
+    "summary": "RubyGems.org fixed a critical flaw (GHSA-7h7w-m82c-x2xg, CVSS 9.0) where the gemspec metadata validator ignored the !ruby/regexp YAML tag, letting any holder of a push-capable API key supply attacker-controlled regular expressions that, chained with a Ruby regexp memory corruption bug, achieved RCE on the upload worker in local testing. No direct evidence of exploitation was found in a review of 29,100 gems, though log gaps mean earlier attempts cannot be ruled out; self-hosters should update and Ruby users should upgrade to 4.0.10, 3.4.13 or 3.3.14 for seven separate runtime flaws.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploiting gem upload metadata parsing on the public registry to achieve remote code execution"
+     },
+     {
+      "attack_id": "T1499",
+      "behaviour": "Attacker-supplied regex patterns could crash upload workers or exhaust memory"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T10:43:14+00:00",
    "source": "The Hacker News",
    "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
@@ -975,22 +983,36 @@
    "collected": "2026-11-30T20:16:56.929432+00:00",
    "extraction": {
     "actors": [],
-    "countries": [],
+    "countries": [
+     "United States"
+    ],
     "cves": [],
     "iocs": [],
     "malware": [],
     "relevant": true,
     "sectors": [
-     "defense",
      "education",
-     "finance"
+     "non-profit"
     ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "high",
+    "summary": "College Board confirmed a data breach in which threat actors, reportedly using AI-powered tools, exploited a vulnerability in the professional account signup page to access account registration and CSS Profile financial aid systems, triggering unauthorized password resets and exposing names and email addresses. A third-party vendor storing financial aid data suffered a linked breach. No actor has claimed responsibility, and new registrations and CSS Profile access have been temporarily disabled.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploited vulnerability in professional account signup page to gain system access"
+     },
+     {
+      "attack_id": "T1098",
+      "behaviour": "Initiated unauthorized password resets on user accounts"
+     },
+     {
+      "attack_id": "T1195",
+      "behaviour": "Linked breach of third-party vendor storing financial aid information"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-28T17:45:59+00:00",
    "source": "BleepingComputer",
    "title": "College Board confirms data breach after unauthorized password changes",
@@ -1002,19 +1024,78 @@
     "actors": [],
     "countries": [],
     "cves": [],
-    "iocs": [],
-    "malware": [],
+    "iocs": [
+     {
+      "type": "other",
+      "value": "Q-Dir_AutoUpdate.exe"
+     },
+     {
+      "type": "other",
+      "value": "C:\\ProgramData\\Microsoft\\DeviceSync\\b2"
+     },
+     {
+      "type": "other",
+      "value": "DeviceSyncUpdate_b2"
+     }
+    ],
+    "malware": [
+     "Python RAT"
+    ],
     "relevant": true,
     "sectors": [
-     "defense",
-     "energy"
+     "information technology"
     ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "high",
+    "summary": "Official distribution and update channels for SoftwareOK's Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers that drop a Python-based RAT alongside legitimate signed executables. The RAT persists via Run keys and scheduled tasks, executes shell and Python commands, transfers files, takes screenshots, and enumerates 1,206 security product processes for its C2.",
+    "techniques": [
+     {
+      "attack_id": "T1195.002",
+      "behaviour": "Compromised official software distribution and update channels to deliver trojanized installers"
+     },
+     {
+      "attack_id": "T1547.001",
+      "behaviour": "Persistence via Registry Run entry DeviceSyncUpdate_b2"
+     },
+     {
+      "attack_id": "T1053.005",
+      "behaviour": "Registers scheduled task for persistence"
+     },
+     {
+      "attack_id": "T1059.006",
+      "behaviour": "Executes Python code"
+     },
+     {
+      "attack_id": "T1059.003",
+      "behaviour": "Executes shell commands"
+     },
+     {
+      "attack_id": "T1113",
+      "behaviour": "Takes screenshots"
+     },
+     {
+      "attack_id": "T1082",
+      "behaviour": "Collects system information"
+     },
+     {
+      "attack_id": "T1518.001",
+      "behaviour": "Enumerates running antivirus and EDR products"
+     },
+     {
+      "attack_id": "T1016",
+      "behaviour": "Gathers network information during reconnaissance"
+     },
+     {
+      "attack_id": "T1105",
+      "behaviour": "Malicious updater downloads archive containing Python malware"
+     },
+     {
+      "attack_id": "T1057",
+      "behaviour": "Checks whether ToDesk and security processes are running"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-28T15:32:49+00:00",
    "source": "BleepingComputer",
    "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
@@ -1546,21 +1627,31 @@
    "collected": "2026-11-30T20:16:42.769573+00:00",
    "extraction": {
     "actors": [],
-    "countries": [],
+    "countries": [
+     "United States",
+     "Japan",
+     "South Korea"
+    ],
     "cves": [],
     "iocs": [],
-    "malware": [],
+    "malware": [
+     "ARTEX"
+    ],
     "relevant": true,
     "sectors": [
-     "education",
-     "finance"
+     "education"
     ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "high",
+    "summary": "College Board, the nonprofit behind the SAT and AP exams, disclosed a breach in which attackers using 'sophisticated AI tools' accessed its account creation and CSS Profile financial aid systems. The attackers obtained basic user information and the ability to reset passwords. A spokesperson said the incident 'has the markings of being facilitated by ARTEX,' an AI-powered intrusion automation platform previously used in incidents in Japan and South Korea.",
+    "techniques": [
+     {
+      "attack_id": "T1098",
+      "behaviour": "Gained ability to reset user account passwords"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T16:45:00+00:00",
    "source": "The Record",
    "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
@@ -1769,11 +1860,17 @@
    "collected": "2026-11-30T20:16:54.717091+00:00",
    "extraction": {
     "actors": [],
-    "countries": [],
+    "countries": [
+     "United States",
+     "Canada",
+     "Brazil",
+     "India",
+     "Australia"
+    ],
     "cves": [
-     "CVE-2022-37026",
-     "CVE-2025-32433",
      "CVE-2026-124286",
+     "CVE-2025-32433",
+     "CVE-2022-37026",
      "CVE-2026-55953",
      "CVE-2026-89422"
     ],
@@ -1782,15 +1879,25 @@
     "relevant": true,
     "sectors": [
      "healthcare",
-     "technology",
-     "telecommunications"
+     "agriculture",
+     "media and entertainment",
+     "high technology"
     ],
-    "severity": "medium",
-    "summary": "",
-    "techniques": []
+    "severity": "high",
+    "summary": "A critical flaw (CVE-2026-124286, CVSS 9.1) in the Erlang/OTP TLS client lets a malicious server complete a TLS 1.2 handshake with no certificate and an unsigned ServerKeyExchange. This enables adversary-in-the-middle impersonation and traffic interception, so users should patch to OTP 29.0.3/28.5.0.9/27.3.4.14 or restrict clients to TLS 1.3.",
+    "techniques": [
+     {
+      "attack_id": "T1557",
+      "behaviour": "Adversary-in-the-middle impersonation of TLS server to intercept and modify traffic"
+     },
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploitation of CVE-2025-32433 in the wild to deliver reverse shells"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T05:46:07+00:00",
    "source": "The Hacker News",
    "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
@@ -2218,23 +2325,23 @@
    "collected": "2026-11-30T20:16:47.063817+00:00",
    "extraction": {
     "actors": [],
-    "countries": [],
+    "countries": [
+     "Japan"
+    ],
     "cves": [],
     "iocs": [],
     "malware": [],
     "relevant": true,
     "sectors": [
-     "education",
-     "finance",
-     "government",
-     "transportation"
+     "energy",
+     "utilities"
     ],
-    "severity": "low",
-    "summary": "",
+    "severity": "medium",
+    "summary": "Japan's largest power generation company JERA disclosed that an unauthorized external party accessed 428 items in its systems, possibly including email addresses and business partner information; no ransomware, extortion or claim of responsibility has been reported. The company has not confirmed whether data affecting electricity supply or power plant operations was accessed, and the breach follows other recent Japanese incidents at Keio, Rakuten Securities and the education ministry.",
     "techniques": []
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T13:30:00+00:00",
    "source": "The Record",
    "title": "Japan’s JERA power company says it was hacked",
@@ -2358,22 +2465,36 @@
    "collected": "2026-11-30T20:16:52.670950+00:00",
    "extraction": {
     "actors": [],
-    "countries": [],
+    "countries": [
+     "United States"
+    ],
     "cves": [],
     "iocs": [],
     "malware": [],
     "relevant": true,
     "sectors": [
-     "finance",
-     "government",
-     "healthcare"
+     "healthcare",
+     "medical devices"
     ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "high",
+    "summary": "Boston Scientific is notifying roughly 177,789 people (some reports say 117,789) that personal, financial and health data was stolen after a voice phishing attack gave hackers access to cloud-based IT business applications between May 7 and May 12. The company separately suffered a disruptive August 2026 intrusion via an external-facing network device that caused a network outage but no data breach.",
+    "techniques": [
+     {
+      "attack_id": "T1566.004",
+      "behaviour": "Voice phishing (vishing) attack to gain access"
+     },
+     {
+      "attack_id": "T1530",
+      "behaviour": "Accessed and downloaded data from cloud-based IT business applications"
+     },
+     {
+      "attack_id": "T1190",
+      "behaviour": "Unauthorized access to an external-facing network device in August incident"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T10:02:45+00:00",
    "source": "SecurityWeek",
    "title": "Boston Scientific Data Breach Exposes 177,000 People",
@@ -2508,34 +2629,128 @@
    "extraction": {
     "actors": [
      {
+      "aliases": [
+       "教父科技"
+      ],
+      "attributed_country": null,
+      "evidence": "The development files point to a Telegram seller using the name Godfather Tech, who appears to be advertising Android remote access trojans",
+      "motivation": "financial",
+      "name": "Godfather Tech"
+     },
+     {
       "aliases": [],
       "attributed_country": null,
-      "evidence": "",
-      "motivation": "unknown",
-      "name": "Play"
+      "evidence": "SQLRCE0 has also been observed distributing modified versions of Flying Eagle.",
+      "motivation": "financial",
+      "name": "SQLRCE0"
      }
     ],
-    "countries": [],
+    "countries": [
+     "China",
+     "United States",
+     "United Kingdom",
+     "Hong Kong",
+     "Taiwan",
+     "India",
+     "Portugal"
+    ],
     "cves": [],
-    "iocs": [],
+    "iocs": [
+     {
+      "type": "domain",
+      "value": "a2.xlopz[.]cn"
+     }
+    ],
     "malware": [
-     "Playcrypt"
+     "Godfather Tech",
+     "Flying Eagle",
+     "Night Dragon",
+     "Octopus Goes Overseas",
+     "Galaxy V6",
+     "Fisher",
+     "Panda V7",
+     "Panda V6",
+     "Mighty Eagle 2.0",
+     "Ink Shadow V2",
+     "China Dragon C2"
     ],
     "relevant": true,
     "sectors": [
      "finance",
-     "government"
+     "cryptocurrency"
     ],
+    "severity": "high",
+    "summary": "CloudSEK disclosed Godfather Tech, a commercial Android banking/crypto RAT kit sold via Telegram and built on the leaked Flying Eagle framework, which impersonates 182 banks in 56 countries and 38 crypto/payment platforms using overlays, OTP interception, liveness video capture and LLM-based SMS analysis to prioritize wealthy victims. The exposed workspace revealed related Flying Eagle-derived tools (Panda V7, Mighty Eagle 2.0, Galaxy V6, etc.) and signs the kit itself is backdoored.",
+    "techniques": [
+     {
+      "attack_id": "T1417",
+      "behaviour": "Logs keystrokes and captures lock screen PIN/pattern"
+     },
+     {
+      "attack_id": "T1636.004",
+      "behaviour": "Accesses SMS messages to intercept OTPs"
+     },
+     {
+      "attack_id": "T1636.003",
+      "behaviour": "Accesses contacts"
+     },
+     {
+      "attack_id": "T1418",
+      "behaviour": "Sends list of installed apps to operator panel"
+     },
+     {
+      "attack_id": "T1429",
+      "behaviour": "Records audio for surveillance"
+     },
+     {
+      "attack_id": "T1512",
+      "behaviour": "Takes photos and records liveness video"
+     },
+     {
+      "attack_id": "T1513",
+      "behaviour": "Live screen streaming"
+     },
+     {
+      "attack_id": "T1628.001",
+      "behaviour": "Hides the app icon"
+     },
+     {
+      "attack_id": "T1655.001",
+      "behaviour": "Disguised as Google Chrome, Google Play, UnionPay, TradingView apps"
+     },
+     {
+      "attack_id": "T1533",
+      "behaviour": "Gathers files and scans stored photos for bank cards and IDs"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-11-30T08:51:11+00:00",
+   "source": "The Hacker News",
+   "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+   "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
+  },
+  "54346e3ca581f1a6": {
+   "collected": "2026-11-30T21:04:25.724189+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
     "severity": "low",
     "summary": "",
     "techniques": []
    },
    "kind": "news",
    "method": "heuristic",
-   "published": "2026-11-30T08:51:11+00:00",
-   "source": "The Hacker News",
-   "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
-   "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
+   "published": "2026-11-30T19:36:32+00:00",
+   "source": "Dark Reading",
+   "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+   "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell"
   },
   "564b5565654ac562": {
    "collected": "2026-11-30T20:17:02.370177+00:00",
@@ -2701,20 +2916,40 @@
    "collected": "2026-11-30T20:16:53.133691+00:00",
    "extraction": {
     "actors": [],
-    "countries": [],
+    "countries": [
+     "Canada"
+    ],
     "cves": [],
     "iocs": [],
     "malware": [],
     "relevant": true,
     "sectors": [
-     "defense"
+     "technology",
+     "internet infrastructure"
     ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "high",
+    "summary": "Canadian domain registrar easyDNS disclosed that attackers gained initial access via an internal monitoring system on November 25, used its management features to run commands on servers, copied customer database tables and read AWS API keys, including customer BYOK keys that were then used without authorization. About 100,000 users were notified; exposed data includes personal and limited billing info, unsalted SHA256 password hashes for 28,941 easyMail mailboxes, and 6,413 legacy SMTP passwords.",
+    "techniques": [
+     {
+      "attack_id": "T1078.004",
+      "behaviour": "Unauthorized login to easyDNS AWS account"
+     },
+     {
+      "attack_id": "T1072",
+      "behaviour": "Abused internal monitoring system management features to run commands on servers"
+     },
+     {
+      "attack_id": "T1552.001",
+      "behaviour": "Read stored customer AWS API keys"
+     },
+     {
+      "attack_id": "T1213",
+      "behaviour": "Copied customer database tables"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T08:53:56+00:00",
    "source": "BleepingComputer",
    "title": "easyDNS data breach exposes customer personal info, AWS keys",
@@ -2855,21 +3090,26 @@
    "collected": "2026-11-30T20:24:17.111119+00:00",
    "extraction": {
     "actors": [],
-    "countries": [],
+    "countries": [
+     "Germany",
+     "Austria",
+     "Czech Republic",
+     "New Zealand"
+    ],
     "cves": [],
     "iocs": [],
     "malware": [],
     "relevant": true,
     "sectors": [
-     "defense",
-     "retail"
+     "retail",
+     "technology"
     ],
-    "severity": "low",
-    "summary": "",
+    "severity": "medium",
+    "summary": "Hackers accessed systems of Bazaarvoice, a third-party product review platform, between October 15 and 22, exposing customer names, email addresses, order numbers and order values of German drugstore chain dm and its subsidiaries. New Zealand retailer Noel Leeming also disclosed impact, including partial IP addresses, while Bazaarvoice has not publicly commented on the scope.",
     "techniques": []
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T20:18:59+00:00",
    "source": "BleepingComputer",
    "title": "German drugstore dm discloses Bazaarvoice customer data breach",
@@ -3292,22 +3532,28 @@
    "collected": "2026-11-30T20:16:42.045567+00:00",
    "extraction": {
     "actors": [],
-    "countries": [],
+    "countries": [
+     "United States"
+    ],
     "cves": [],
     "iocs": [],
     "malware": [],
     "relevant": true,
     "sectors": [
-     "defense",
-     "finance",
-     "government"
+     "education",
+     "non-profit"
     ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "high",
+    "summary": "College Board, the New York-based non-profit administering the SAT and AP exams, disclosed that attackers using sophisticated AI tools accessed some products and user accounts, including account creation and CSS Profile financial aid systems, possibly exposing basic account information and initiating password resets. The organization suspended account creation, disabled affected accounts, reset passwords, added two-factor authentication and notified law enforcement, saying it has no evidence that test scores or content were accessed.",
+    "techniques": [
+     {
+      "attack_id": "T1098",
+      "behaviour": "Initiated password resets on user accounts"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T18:27:07+00:00",
    "source": "SecurityWeek",
    "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
@@ -3558,9 +3804,7 @@
     "iocs": [],
     "malware": [],
     "relevant": true,
-    "sectors": [
-     "transportation"
-    ],
+    "sectors": [],
     "severity": "low",
     "summary": "",
     "techniques": []
@@ -3604,22 +3848,66 @@
   "81aea015568fb652": {
    "collected": "2026-11-30T20:16:54.724535+00:00",
    "extraction": {
-    "actors": [],
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": "Cambodia",
+      "evidence": "identified the actor as Storm-3358, a financially motivated cluster based in Cambodia that has been going after financial-sector organizations",
+      "motivation": "financial",
+      "name": "Storm-3358"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "Our October report on Storm-0940 examined the actor's use of ARTEX",
+      "motivation": "unknown",
+      "name": "Storm-0940"
+     }
+    ],
     "countries": [],
     "cves": [],
     "iocs": [],
-    "malware": [],
+    "malware": [
+     "ARTEX",
+     "Impacket"
+    ],
     "relevant": true,
     "sectors": [
      "finance",
-     "technology"
+     "information technology",
+     "software"
     ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "medium",
+    "summary": "Microsoft describes ARTEX, an open-source autonomous AI penetration testing framework abused by threat actors including Storm-0940 and financially motivated Cambodia-based Storm-3358, which targets financial-sector organizations mostly in Southeast Asia by exploiting anonymous file upload and SSRF flaws, deploying web shells and RATs, password spraying and exfiltrating data. The post is largely a product demonstration of Microsoft Perception, but also references Wiz research on ARTEX activity against IT and software vendors involving OAuth callback tampering, alg:none JWT forgery and cross-tenant probing.",
+    "techniques": [
+     {
+      "attack_id": "T1595",
+      "behaviour": "Scanned internet-facing web apps at machine speed"
+     },
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploited anonymous file upload and SSRF bugs in public web apps"
+     },
+     {
+      "attack_id": "T1105",
+      "behaviour": "Pulled down web shells and RATs with curl and netcat"
+     },
+     {
+      "attack_id": "T1505.003",
+      "behaviour": "Deployed web shells on compromised web servers"
+     },
+     {
+      "attack_id": "T1110.003",
+      "behaviour": "Ran password sprays against accounts"
+     },
+     {
+      "attack_id": "T1606",
+      "behaviour": "Forged JWTs using alg:none"
+     }
+    ]
    },
    "kind": "research",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-29T18:15:41+00:00",
    "source": "Microsoft Security",
    "title": "Defending against ARTEX with Microsoft Perception",
@@ -3686,21 +3974,31 @@
   "8447ac01055b9cd8": {
    "collected": "2026-11-30T20:16:51.308429+00:00",
    "extraction": {
-    "actors": [],
-    "countries": [],
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced",
+      "motivation": "unknown",
+      "name": "The Com"
+     }
+    ],
+    "countries": [
+     "United Kingdom"
+    ],
     "cves": [],
     "iocs": [],
     "malware": [],
     "relevant": true,
     "sectors": [
-     "defense"
+     "individuals"
     ],
-    "severity": "low",
-    "summary": "",
+    "severity": "medium",
+    "summary": "Beau-Jack Mensforth, a leader of the online cybercrime collective \"The Com,\" was sentenced to 14.5 years in the UK for recruiting and training others to blackmail and sexually exploit young girls, including coercing self-harm. Other Com members have been sentenced or arrested, and a Europol-led operation \"Project Compass\" linked 179 suspects to the group and led to 30 arrests.",
     "techniques": []
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T11:24:10+00:00",
    "source": "BleepingComputer",
    "title": "Com group leader gets 14.5 years for blackmailing young girls",
@@ -3740,15 +4038,34 @@
     "iocs": [],
     "malware": [],
     "relevant": true,
-    "sectors": [
-     "defense"
-    ],
-    "severity": "medium",
-    "summary": "",
-    "techniques": []
+    "sectors": [],
+    "severity": "critical",
+    "summary": "Attackers are actively exploiting CVE-2026-125812, a critical unauthenticated flaw in the WP Rocket WordPress caching plugin (versions before 3.24.2) that allows writing and executing remotely downloaded PHP code when 'LazyLoad for CSS background images' or 'Host Fonts Locally' is enabled. Patchstack observed manual exploitation from November 25 escalating to automated campaigns, blocking over 25,000 malicious requests, with payloads hosted on bare IPs, nip.io, trycloudflare.com tunnels and compromised WordPress sites.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploited unauthenticated WP Rocket endpoint flaw on public WordPress sites"
+     },
+     {
+      "attack_id": "T1105",
+      "behaviour": "Downloaded PHP code from external sources onto sites"
+     },
+     {
+      "attack_id": "T1505.003",
+      "behaviour": "Planted PHP files that persist after patching"
+     },
+     {
+      "attack_id": "T1584",
+      "behaviour": "Hosted payloads on likely compromised WordPress sites"
+     },
+     {
+      "attack_id": "T1572",
+      "behaviour": "Used temporary trycloudflare.com tunnels to host payloads"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T16:20:14+00:00",
    "source": "BleepingComputer",
    "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
@@ -3757,32 +4074,105 @@
   "85d0f7013ccf06d4": {
    "collected": "2026-11-30T20:16:46.715731+00:00",
    "extraction": {
-    "actors": [],
-    "countries": [],
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "The Handsome Boy Hacking Club has claimed responsibility for the attack and reportedly published stolen data online.",
+      "motivation": "unknown",
+      "name": "Handsome Boy Hacking Club"
+     },
+     {
+      "aliases": [],
+      "attributed_country": "Iran",
+      "evidence": "Volant Manticore, a new Iranian cyberespionage group linked to Iran's Ministry of Intelligence and Security.",
+      "motivation": "espionage",
+      "name": "Volant Manticore"
+     },
+     {
+      "aliases": [],
+      "attributed_country": "Vietnam",
+      "evidence": "WeaveLotus, a suspected Vietnam-linked cyberespionage campaign targeting military, government, and legislative organizations in Southeast Asia.",
+      "motivation": "espionage",
+      "name": "WeaveLotus"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "a new tool associated with the Hyadina ransomware operation that incorporates 61 Windows drivers to disable endpoint security products",
+      "motivation": "financial",
+      "name": "Hyadina"
+     }
+    ],
+    "countries": [
+     "United States",
+     "United Kingdom",
+     "Switzerland",
+     "Cyprus",
+     "Saudi Arabia",
+     "Thailand",
+     "Philippines",
+     "Indonesia"
+    ],
     "cves": [
-     "CVE-2026-120705",
+     "CVE-2026-76466",
      "CVE-2026-123903",
+     "CVE-2026-120705",
      "CVE-2026-129243",
-     "CVE-2026-134624",
-     "CVE-2026-76466"
+     "CVE-2026-134624"
     ],
     "iocs": [],
-    "malware": [],
+    "malware": [
+     "Hyadina"
+    ],
     "relevant": true,
     "sectors": [
-     "defense",
-     "finance",
+     "military",
      "government",
-     "healthcare",
+     "technology",
+     "sports",
+     "critical infrastructure",
+     "insurance",
      "telecommunications",
-     "transportation"
+     "aviation",
+     "healthcare",
+     "legislative"
     ],
-    "severity": "medium",
-    "summary": "",
-    "techniques": []
+    "severity": "critical",
+    "summary": "Check Point's weekly report covers breaches at the US Air Force, UK DWP, 1Password and FIFA (claimed by Handsome Boy Hacking Club), AI-assisted attacks in Switzerland and Europe, and actively exploited flaws in Cisco Expressway, GeoServer and N-able Mail Assure. It also reports on the new Iranian MOIS-linked group Volant Manticore, the Vietnam-linked WeaveLotus campaign in Southeast Asia, and a Hyadina ransomware tool that abuses 61 drivers to disable EDR.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploited vulnerabilities in public-facing applications"
+     },
+     {
+      "attack_id": "T1078",
+      "behaviour": "Used compromised employee GitHub account and weak credentials"
+     },
+     {
+      "attack_id": "T1566",
+      "behaviour": "Phishing campaigns to harvest corporate credentials"
+     },
+     {
+      "attack_id": "T1562.001",
+      "behaviour": "Used Windows drivers to disable endpoint security products"
+     },
+     {
+      "attack_id": "T1486",
+      "behaviour": "Encrypted virtual machine disks on VMware ESXi servers"
+     },
+     {
+      "attack_id": "T1583.008",
+      "behaviour": "Abused Hugging Face website builder to host phishing pages"
+     },
+     {
+      "attack_id": "T1213.003",
+      "behaviour": "Exfiltrated private source code from code repositories"
+     }
+    ]
    },
    "kind": "research",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T14:54:33+00:00",
    "source": "Check Point Research",
    "title": "30th November – Threat Intelligence Report",
@@ -3870,22 +4260,48 @@
   "8ba2d9ec8f472eba": {
    "collected": "2026-11-30T20:16:44.735164+00:00",
    "extraction": {
-    "actors": [],
-    "countries": [],
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "school subject names replaced with the messages “hacked by Goy'Sepiol” and “Also, don’t trust BilimClass.”",
+      "motivation": "hacktivism",
+      "name": "Goy'Sepiol"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "A pro-Ukrainian hacking group calling itself Black Spark claimed responsibility for the disruption.",
+      "motivation": "hacktivism",
+      "name": "Black Spark"
+     }
+    ],
+    "countries": [
+     "Kazakhstan",
+     "Russia"
+    ],
     "cves": [],
     "iocs": [],
     "malware": [],
     "relevant": true,
     "sectors": [
-     "education",
-     "government"
+     "education"
     ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "medium",
+    "summary": "Hackers breached an internal text translation service of Kazakh education platform BilimClass (used by 2.5 million students) and altered school subject names to display messages such as \"hacked by Goy'Sepiol\" and \"Also, don't trust BilimClass\"; the company found no evidence of data theft and authorities opened a criminal investigation. The article also notes a separate October incident in Russia where pro-Ukrainian group Black Spark defaced a government education assessment platform, with no known link between the two attacks.",
+    "techniques": [
+     {
+      "attack_id": "T1491.002",
+      "behaviour": "Altered school subject names on platform to display hacker messages"
+     },
+     {
+      "attack_id": "T1565.001",
+      "behaviour": "Replaced assessment questions on education platform with political messages"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T15:55:00+00:00",
    "source": "The Record",
    "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
@@ -3916,23 +4332,24 @@
    "collected": "2026-11-30T20:16:56.193703+00:00",
    "extraction": {
     "actors": [],
-    "countries": [],
+    "countries": [
+     "United States"
+    ],
     "cves": [],
     "iocs": [],
     "malware": [],
     "relevant": true,
     "sectors": [
-     "defense",
-     "finance",
      "government",
-     "transportation"
+     "military",
+     "defense"
     ],
-    "severity": "low",
-    "summary": "",
+    "severity": "medium",
+    "summary": "Unidentified hackers breached the US Air Force's Cloud One cloud computing platform in early 2026; a source says no mission-critical or classified systems were impacted and the Pentagon's Cyber Defense Command has mitigated the threat. The incident is under investigation by the White House National Security Council and Homeland Security Council amid separate hacks of an unclassified CIA system and the FBI's national law enforcement database.",
     "techniques": []
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-29T08:30:58+00:00",
    "source": "SecurityWeek",
    "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
@@ -4074,14 +4491,14 @@
     "cves": [],
     "iocs": [],
     "malware": [],
-    "relevant": true,
+    "relevant": false,
     "sectors": [],
     "severity": "low",
-    "summary": "",
+    "summary": "Sponsored NordLayer article describing how AI agents can bypass security controls, e.g., exposing credentials from a file and accessing Confluence via an unapproved personal API token. It promotes NordLayer AI Scout for monitoring AI agent use and contains no threat actor activity.",
     "techniques": []
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T15:01:11+00:00",
    "source": "BleepingComputer",
    "title": "AI agents can cut security corners—and you wouldn’t even notice",
@@ -4292,21 +4709,22 @@
    "collected": "2026-11-30T20:16:53.830732+00:00",
    "extraction": {
     "actors": [],
-    "countries": [],
+    "countries": [
+     "United Kingdom"
+    ],
     "cves": [],
     "iocs": [],
     "malware": [],
     "relevant": true,
     "sectors": [
-     "defense",
      "government"
     ],
-    "severity": "low",
-    "summary": "",
+    "severity": "high",
+    "summary": "The UK Department for Work and Pensions confirmed a deliberate cyberattack involving an attempt to gain unauthorized access to its systems, prompting it to take a range of services offline as a precaution. The source of the attack was not disclosed; DWP reports no evidence of personal data compromise and says pension and benefit payments continue normally while it investigates with the NCSC and Government Cyber Coordination Center.",
     "techniques": []
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T08:22:53+00:00",
    "source": "SecurityWeek",
    "title": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
@@ -4339,21 +4757,49 @@
    "collected": "2026-11-30T20:16:46.702540+00:00",
    "extraction": {
     "actors": [],
-    "countries": [],
+    "countries": [
+     "Russia"
+    ],
     "cves": [],
     "iocs": [],
     "malware": [],
     "relevant": true,
     "sectors": [
-     "finance",
-     "transportation"
+     "postal services",
+     "logistics",
+     "financial services"
     ],
     "severity": "low",
-    "summary": "",
-    "techniques": []
+    "summary": "A Moscow court ordered mandatory outpatient psychiatric treatment for an unemployed Russian programmer found to have deployed malware on Russian Post systems in late 2021, stealing employee credentials, password hashes, internal documents and corporate VPN access instructions affecting the Amur and possibly Arkhangelsk regions. The malware supported keylogging, screenshots, system discovery and remote control; the article also recaps other Russian Post incidents including a 2022 contractor-linked breach, an insider breach of 26 million records, and a 2022 DDoS attack.",
+    "techniques": [
+     {
+      "attack_id": "T1056.001",
+      "behaviour": "Malware recorded keystrokes"
+     },
+     {
+      "attack_id": "T1113",
+      "behaviour": "Malware took screenshots"
+     },
+     {
+      "attack_id": "T1082",
+      "behaviour": "Collected information about infected systems"
+     },
+     {
+      "attack_id": "T1219",
+      "behaviour": "Allowed remote control of compromised computers"
+     },
+     {
+      "attack_id": "T1005",
+      "behaviour": "Stole files, password hashes and internal documents from corporate computers"
+     },
+     {
+      "attack_id": "T1498",
+      "behaviour": "DDoS attack against Russian Post in August 2022"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T15:00:00+00:00",
    "source": "The Record",
    "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
@@ -4700,21 +5146,32 @@
    "collected": "2026-11-30T20:16:52.452781+00:00",
    "extraction": {
     "actors": [],
-    "countries": [],
+    "countries": [
+     "United Kingdom"
+    ],
     "cves": [],
     "iocs": [],
     "malware": [],
     "relevant": true,
     "sectors": [
-     "defense",
-     "education"
+     "gaming",
+     "entertainment"
     ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "high",
+    "summary": "Jagex, developer of RuneScape and Old School RuneScape, disclosed unauthorized access to its systems in which attackers may have accessed player email addresses, authenticator token information, and hashed passwords. Jagex took login servers offline, reset all authentication tokens, and warned players to change passwords and watch for phishing targeting exposed emails.",
+    "techniques": [
+     {
+      "attack_id": "T1566",
+      "behaviour": "Previous phishing campaigns against RuneScape players using fake login pages"
+     },
+     {
+      "attack_id": "T1567.004",
+      "behaviour": "Stolen credentials sent to attackers through a Discord Webhook in prior phishing attacks"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T10:10:14+00:00",
    "source": "BleepingComputer",
    "title": "RuneScape dev discloses breach, warns players to change passwords",
@@ -4779,13 +5236,16 @@
     "iocs": [],
     "malware": [],
     "relevant": true,
-    "sectors": [],
-    "severity": "low",
-    "summary": "",
+    "sectors": [
+     "technology",
+     "cloud services"
+    ],
+    "severity": "medium",
+    "summary": "Swiss cloud storage provider pCloud confirmed that attackers accessed a small number of pCloud Pass user email addresses and fully encrypted copies of password manager vault data, triggering new-device login notifications to users. The company says master passwords were not compromised, the attack was contained and limited to pCloud Pass, and users should watch for phishing impersonating pCloud.",
     "techniques": []
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T18:55:41+00:00",
    "source": "SecurityWeek",
    "title": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
@@ -4827,23 +5287,23 @@
    "collected": "2026-11-30T20:16:48.087942+00:00",
    "extraction": {
     "actors": [],
-    "countries": [],
+    "countries": [
+     "Canada"
+    ],
     "cves": [],
     "iocs": [],
     "malware": [],
     "relevant": true,
     "sectors": [
-     "defense",
-     "finance",
-     "retail",
-     "telecommunications"
+     "insurance",
+     "healthcare"
     ],
-    "severity": "low",
-    "summary": "",
+    "severity": "high",
+    "summary": "Pacific Blue Cross, British Columbia's largest health benefits provider covering about 1.7 million people, is investigating a cyber incident that affected some systems and took its website offline. No actor, malware or attack method has been disclosed; the company warned members about potential phishing impersonation, and the incident follows other attacks on Canadian organizations including Bell and Staples Canada.",
     "techniques": []
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T13:08:08+00:00",
    "source": "BleepingComputer",
    "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
@@ -5048,18 +5508,85 @@
    "collected": "2026-11-30T20:16:43.124828+00:00",
    "extraction": {
     "actors": [],
-    "countries": [],
+    "countries": [
+     "Brazil",
+     "United States"
+    ],
     "cves": [],
-    "iocs": [],
-    "malware": [],
+    "iocs": [
+     {
+      "type": "domain",
+      "value": "aibigdatausa[.]com"
+     },
+     {
+      "type": "domain",
+      "value": "nas-lh[.]com"
+     },
+     {
+      "type": "other",
+      "value": "daemon12138"
+     },
+     {
+      "type": "other",
+      "value": "systemServer7"
+     },
+     {
+      "type": "other",
+      "value": "A95X_F3_AIR_M-9.0.0-202502281521"
+     },
+     {
+      "type": "other",
+      "value": "MAC OUI: c4:2a:fe"
+     },
+     {
+      "type": "other",
+      "value": "MAC OUI: cc:f3:05"
+     },
+     {
+      "type": "other",
+      "value": "MAC OUI: 00:1a:79"
+     },
+     {
+      "type": "other",
+      "value": "MAC OUI: 68:1d:ef"
+     }
+    ],
+    "malware": [
+     "GreedyRat",
+     "daemon12138",
+     "Kimwolf"
+    ],
     "relevant": true,
-    "sectors": [],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "sectors": [
+     "consumer"
+    ],
+    "severity": "high",
+    "summary": "XLab (QiAnXin) reports the GreedyRat botnet has hijacked over 100,000 daily active Android TV boxes for at least four years, monetizing them via hidden bandwidth-sharing SDKs (Pawns.app, Honeygain, Repocket), ad clicks, proxy resale and cloud phone rentals, earning roughly 500,000 RMB monthly. Infections arrive via preinstalled firmware, firmware update channels and a storefront selling infected boxes; the malware supports 24 commands including DDoS and ADB access, and a core C2 domain was taken over on November 9.",
+    "techniques": [
+     {
+      "attack_id": "T1195.002",
+      "behaviour": "Firmware update channel and preinstalled boxes deliver malware"
+     },
+     {
+      "attack_id": "T1496",
+      "behaviour": "Hijacks device bandwidth for bandwidth-sharing platforms"
+     },
+     {
+      "attack_id": "T1036.005",
+      "behaviour": "Runs earning programs under system-sounding process names like systemServer7"
+     },
+     {
+      "attack_id": "T1498",
+      "behaviour": "Control channel supports launching DDoS attacks"
+     },
+     {
+      "attack_id": "T1090",
+      "behaviour": "Resells infected devices as residential proxies"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T16:38:52+00:00",
    "source": "The Hacker News",
    "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
@@ -5095,13 +5622,20 @@
     "iocs": [],
     "malware": [],
     "relevant": true,
-    "sectors": [],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "sectors": [
+     "technology"
+    ],
+    "severity": "medium",
+    "summary": "CertiK disclosed Weight2Shell, a research technique that exploits floating-point subnormal handling differences between hardware (e.g., Apple Silicon vs NVIDIA A100) to create LLM backdoors that activate only in specific inference environments, demonstrated with an Alibaba Qwen model triggering a tool call to launch Calculator via Codex on a Mac. The technique poses an AI supply-chain risk because backdoored weights can stay dormant during review yet activate in deployment, so CertiK recommends auditing models on the exact deployment stack.",
+    "techniques": [
+     {
+      "attack_id": "T1195",
+      "behaviour": "Supply-chain risk via backdoored third-party AI model weights that stay dormant in review environments"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T17:53:41+00:00",
    "source": "The Hacker News",
    "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
@@ -5143,12 +5677,25 @@
     "malware": [],
     "relevant": true,
     "sectors": [],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "high",
+    "summary": "A critical RabbitMQ management plugin flaw (GHSA-cfvg-5q96-8mhm, CVSS 9.1, CVE pending) lets unauthenticated callers abuse the OAuth2 token proxy, which adds the stored client secret, to mint privileged tokens that work over both the management API and AMQP. Fixed in 4.4.1 and 4.3.8; no in-the-wild exploitation has been reported, but patching does not remove administrator accounts already created through the flaw.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploiting unauthenticated OAuth2 token proxy on exposed management port"
+     },
+     {
+      "attack_id": "T1136",
+      "behaviour": "Creating persistent administrator account with minted token"
+     },
+     {
+      "attack_id": "T1550.001",
+      "behaviour": "Using minted access token to log in over AMQP"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T12:23:02+00:00",
    "source": "The Hacker News",
    "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
@@ -5473,19 +6020,36 @@
     "actors": [],
     "countries": [],
     "cves": [],
-    "iocs": [],
+    "iocs": [
+     {
+      "type": "ip",
+      "value": "45.131.244.7"
+     },
+     {
+      "type": "domain",
+      "value": "passqa1.pcloud.com"
+     }
+    ],
     "malware": [],
     "relevant": true,
     "sectors": [
-     "defense",
-     "finance"
+     "technology"
     ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "medium",
+    "summary": "pCloud confirmed a cyberattack on its pCloud Pass password manager in which a small number of user email addresses were exposed and login attempts were made, triggering new-device alerts referencing a device named \"pd\" from IP 45.131.244.7. pCloud says vault data remains encrypted and cloud storage was unaffected, but did not disclose whether encrypted vaults were accessed; the incident follows breaches at mSecure and 1Password this month.",
+    "techniques": [
+     {
+      "attack_id": "T1110",
+      "behaviour": "Login attempts made against exposed pCloud Pass user accounts"
+     },
+     {
+      "attack_id": "T1195.002",
+      "behaviour": "1Password attacker deployed malicious code to backend services via compromised employee GitHub account"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-27T19:26:04+00:00",
    "source": "BleepingComputer",
    "title": "pCloud confirms password manager hack after suspicious login alerts",
@@ -5770,14 +6334,14 @@
      {
       "aliases": [],
       "attributed_country": null,
-      "evidence": "",
-      "motivation": "unknown",
+      "evidence": "The best-known example is the Salt Typhoon campaign that has breached over 200 telcos in more than 80 countries",
+      "motivation": "espionage",
       "name": "Salt Typhoon"
      },
      {
       "aliases": [],
       "attributed_country": null,
-      "evidence": "",
+      "evidence": "another relevant example is UNC3886 focusing on Southeast Asia.",
       "motivation": "unknown",
       "name": "UNC3886"
      }
@@ -5788,19 +6352,14 @@
     "malware": [],
     "relevant": true,
     "sectors": [
-     "energy",
-     "government",
-     "healthcare",
-     "manufacturing",
-     "technology",
      "telecommunications"
     ],
     "severity": "low",
-    "summary": "",
+    "summary": "An explainer on quantum computing's implications for cybersecurity, covering Q-Day risk to RSA/ECC public key cryptography and the harvest-now-decrypt-later (HNDL) threat. Experts cite telecom breaches such as the Salt Typhoon campaign (over 200 telcos in 80+ countries) and UNC3886 activity in Southeast Asia as circumstantial evidence of HNDL-style data collection.",
     "techniques": []
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T12:00:00+00:00",
    "source": "SecurityWeek",
    "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
@@ -5862,21 +6421,36 @@
    "collected": "2026-11-30T20:16:44.401549+00:00",
    "extraction": {
     "actors": [],
-    "countries": [],
+    "countries": [
+     "Canada"
+    ],
     "cves": [],
     "iocs": [],
     "malware": [],
     "relevant": true,
     "sectors": [
-     "finance",
-     "transportation"
+     "technology",
+     "internet infrastructure"
     ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "high",
+    "summary": "Canadian registrar and DNS provider easyDNS suffered a breach after an unauthorized login to its AWS account, exposing customer-stored AWS access keys (used by the easyRoute53 integration), customer contact and limited billing data, and easyMail password hashes stored as unsalted SHA-256; customers reported unauthorized use of their stored keys. easyDNS urged customers to rotate AWS keys and change easyMail passwords, disabled the Route 53 integration, migrated to salted SHA-512-CRYPT, and forced control-panel password resets.",
+    "techniques": [
+     {
+      "attack_id": "T1078.004",
+      "behaviour": "Unauthorized login to easyDNS's AWS account"
+     },
+     {
+      "attack_id": "T1552",
+      "behaviour": "Theft of customer-stored AWS access keys"
+     },
+     {
+      "attack_id": "T1110.002",
+      "behaviour": "Exposed unsalted SHA-256 password hashes at risk of offline cracking"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T16:02:56+00:00",
    "source": "The Hacker News",
    "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
@@ -6806,16 +7380,38 @@
     "iocs": [],
     "malware": [],
     "relevant": true,
-    "sectors": [
-     "defense",
-     "finance"
-    ],
-    "severity": "medium",
-    "summary": "",
-    "techniques": []
+    "sectors": [],
+    "severity": "critical",
+    "summary": "CloudSEK uncovered the AI-automated 'React2Keys' campaign (Nov 9-19) that exploited the React2Shell RCE flaw (CVE-2025-55182) in unpatched Node.js/Next.js servers, stealing over 50,000 credentials from 19,000 hosts at 400 organizations. The attacker found targets via Certificate Transparency logs, harvested cloud, AI, database, GitHub and crypto secrets, validated them with AI services, and planted SSH keys for persistence.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploited React2Shell RCE in public-facing Next.js servers"
+     },
+     {
+      "attack_id": "T1596.003",
+      "behaviour": "Polled Certificate Transparency logs to find new targets"
+     },
+     {
+      "attack_id": "T1552.001",
+      "behaviour": "Harvested credentials and API keys from compromised servers"
+     },
+     {
+      "attack_id": "T1098.004",
+      "behaviour": "Planted SSH key for persistent access"
+     },
+     {
+      "attack_id": "T1078.004",
+      "behaviour": "Used stolen cloud credentials to expand scanning"
+     },
+     {
+      "attack_id": "T1595.002",
+      "behaviour": "Fingerprinted domains for Next.js before exploitation"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T12:39:54+00:00",
    "source": "BleepingComputer",
    "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
@@ -6956,16 +7552,40 @@
     "actors": [],
     "countries": [],
     "cves": [],
-    "iocs": [],
+    "iocs": [
+     {
+      "type": "ip",
+      "value": "45.131.244[.]7"
+     },
+     {
+      "type": "ip",
+      "value": "45.131.247[.]10"
+     },
+     {
+      "type": "other",
+      "value": "pd"
+     }
+    ],
     "malware": [],
     "relevant": true,
-    "sectors": [],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "sectors": [
+     "technology"
+    ],
+    "severity": "high",
+    "summary": "pCloud confirmed a cyber attack on its pCloud Pass password manager that exposed a small number of user email addresses and led to login attempts from a device named \"pd\" connecting via pCloud's own Luxembourg infrastructure, though the company says encrypted vault data was not compromised. The incident follows a November 2026 mSecure breach where an encrypted user database was taken and a 1Password incident where an employee's GitHub account was compromised to deploy malicious backend code.",
+    "techniques": [
+     {
+      "attack_id": "T1078",
+      "behaviour": "Compromised employee GitHub account used to deploy malicious code to 1Password backend"
+     },
+     {
+      "attack_id": "T1530",
+      "behaviour": "Acquired encrypted copy of mSecure cloud database"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-28T08:08:11+00:00",
    "source": "The Hacker News",
    "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
@@ -7004,14 +7624,14 @@
     "cves": [],
     "iocs": [],
     "malware": [],
-    "relevant": true,
+    "relevant": false,
     "sectors": [],
     "severity": "low",
-    "summary": "",
+    "summary": "Sponsored product announcement from Webz.io describing self-service dark web monitoring APIs covering breached accounts, stolen session cookies, exposed machine credentials, and dark web mentions. It contains no specific threat activity, actors, or indicators.",
     "techniques": []
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-29T14:20:29+00:00",
    "source": "BleepingComputer",
    "title": "Webz.io launches self-service dark web APIs with free monthly credits",
@@ -7153,47 +7773,134 @@
     "actors": [
      {
       "aliases": [],
-      "attributed_country": null,
-      "evidence": "",
-      "motivation": "unknown",
-      "name": "Andariel"
+      "attributed_country": "Cambodia",
+      "evidence": "Cambodia-based financially-motivated threat cluster dubbed Storm-3358 using ARTEX to scan systems connected to the public internet",
+      "motivation": "financial",
+      "name": "Storm-3358"
      },
      {
       "aliases": [],
       "attributed_country": null,
-      "evidence": "",
+      "evidence": "such as Storm-0940, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon, have integrated ARTEX into their tradecraft",
+      "motivation": "unknown",
+      "name": "Storm-0940"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "such as Storm-0940, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon, have integrated ARTEX into their tradecraft",
+      "motivation": "unknown",
+      "name": "Onyx Sleet"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "such as Storm-0940, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon, have integrated ARTEX into their tradecraft",
+      "motivation": "unknown",
+      "name": "Pearl Sleet"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "such as Storm-0940, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon, have integrated ARTEX into their tradecraft",
+      "motivation": "unknown",
+      "name": "Crystal Typhoon"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "such as Storm-0940, Onyx Sleet, Pearl Sleet, Crystal Typhoon, and Salt Typhoon, have integrated ARTEX into their tradecraft",
       "motivation": "unknown",
       "name": "Salt Typhoon"
      }
     ],
-    "countries": [],
+    "countries": [
+     "Italy",
+     "Switzerland"
+    ],
     "cves": [
+     "CVE-2023-38646",
      "CVE-2017-9841",
      "CVE-2023-20198",
-     "CVE-2023-38646",
      "CVE-2024-36401"
     ],
     "iocs": [],
     "malware": [
+     "CyberStrikeAI",
+     "ARTEX",
+     "PentAGI",
+     "CAIRN",
+     "AntiFox",
+     "ScopeWeaver",
+     "VShell",
+     "AdaptixC2",
      "Mimikatz",
-     "Cobalt Strike"
+     "Cobalt Strike",
+     "Chisel",
+     "Fscan",
+     "Gophish",
+     "NPS",
+     "ScopeSentry",
+     "RedAmon",
+     "PentestCode"
     ],
     "relevant": true,
     "sectors": [
-     "defense",
      "education",
-     "finance",
      "government",
-     "healthcare",
+     "logistics",
+     "hospitality",
      "manufacturing",
-     "transportation"
+     "agriculture",
+     "cloud"
     ],
-    "severity": "medium",
-    "summary": "",
-    "techniques": []
+    "severity": "high",
+    "summary": "ThreatBook discontinued and removed the open-source AI penetration testing platform CyberStrikeAI after threat actors abused it, alongside ARTEX and other agentic offensive frameworks, to automate intrusions including cloud compromises of AWS/EKS environments and education-sector campaigns in Africa and Latin America. Multiple vendors and agencies report state-sponsored and financially motivated groups (e.g., Storm-3358, Onyx Sleet, Salt Typhoon) using these frameworks for reconnaissance, exploitation of known CVEs, credential theft and persistence.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploiting public-facing applications such as SSRF, anonymous file upload, Metabase, GeoServer"
+     },
+     {
+      "attack_id": "T1505.003",
+      "behaviour": "Initial access via web shells on vulnerable web applications"
+     },
+     {
+      "attack_id": "T1595",
+      "behaviour": "Automated scanning of internet-facing systems"
+     },
+     {
+      "attack_id": "T1611",
+      "behaviour": "Pod escape to underlying nodes"
+     },
+     {
+      "attack_id": "T1610",
+      "behaviour": "Creating a privileged pod in EKS"
+     },
+     {
+      "attack_id": "T1014",
+      "behaviour": "Userland rootkit placed on nodes"
+     },
+     {
+      "attack_id": "T1552",
+      "behaviour": "Extracting credentials and API keys, mining AI assistant session histories for SSO credentials"
+     },
+     {
+      "attack_id": "T1550",
+      "behaviour": "Using a stolen Terraform-runner session for access"
+     },
+     {
+      "attack_id": "T1059",
+      "behaviour": "Reverse shell spawned from Jenkins controller"
+     },
+     {
+      "attack_id": "T1110",
+      "behaviour": "Credential attacks using ARTEX"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T12:04:14+00:00",
    "source": "The Hacker News",
    "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
@@ -7377,15 +8084,30 @@
     "countries": [],
     "cves": [],
     "iocs": [],
-    "malware": [],
+    "malware": [
+     "4HTTP2SHELL"
+    ],
     "relevant": true,
     "sectors": [],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "high",
+    "summary": "A high-severity SQL injection flaw (CVSS 8.8, no CVE yet) in Cacti Core 1.2.31 can be chained with guest access via the public '4HTTP2SHELL' PoC to achieve unauthenticated OS command execution on Cacti servers. In-the-wild exploitation began November 27, one day after the PoC was published, with Previdian observing nearly 1,800 attempts; patches will ship in version 1.2.32.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploiting SQL injection in internet-facing Cacti server"
+     },
+     {
+      "attack_id": "T1078.001",
+      "behaviour": "Abusing enabled default guest account for initial session"
+     },
+     {
+      "attack_id": "T1059",
+      "behaviour": "Changing poller setting to a shell command to execute OS commands"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-30T18:38:45+00:00",
    "source": "SecurityWeek",
    "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
@@ -7417,7 +8139,50 @@
    "url": "https://www.darkreading.com/cybersecurity-operations/attackers-binance-breach-targeted-weakness-missing-controls"
   }
  },
- "briefing": null,
+ "briefing": {
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T21:07:40.688824+00:00",
+  "headline": "AI-assisted intrusions and actively exploited edge, CMS and management flaws dominate",
+  "items": [
+   {
+    "action": "Audit account-creation and password-reset flows for anomalous automated activity and enforce MFA and rate limiting on reset functions.",
+    "detail": "College Board disclosed that attackers using 'sophisticated AI tools' accessed its account creation and CSS Profile financial aid systems, obtaining basic user information and the ability to reset passwords. A spokesperson said the incident 'has the markings of being facilitated by ARTEX,' an AI-powered intrusion automation platform previously used in incidents in Japan and South Korea. This is the only high-severity story today, and related reporting also references Salt Typhoon, Andariel, Cobalt Strike and CVE-2024-36401.",
+    "story_id": "36ca70b15eec0f2f",
+    "title": "College Board breach linked to ARTEX AI intrusion platform"
+   },
+   {
+    "action": "Patch vCenter immediately, restrict management interface exposure, and hunt for unauthorized authentication to vCenter.",
+    "detail": "VMware vCenter has another critical auth bypass rated 9.8, following earlier zero-day exploitation. The story is the most widely reported today, with 11 articles across seven sources. It references CVE-2026-123890, CVE-2026-59309 and CVE-2026-59310, and the coverage also mentions ShinyHunters, Qilin and The Gentlemen.",
+    "story_id": "2cde4a64c5deb9d2",
+    "title": "New critical 9.8 vCenter auth bypass follows zero-day exploitation"
+   },
+   {
+    "action": "Apply the latest Drupal Core and TYPO3 security updates and review sites for unauthorized admin accounts or file changes.",
+    "detail": "Drupal warned of a new highly critical site takeover vulnerability under active exploitation, referencing CVE-2026-132165 and CVE-2026-131914. Separately, Drupal Core CVE-2026-136716 was added to the exploited list on 2026-11-27. TYPO3 CMS CVE-2026-125160 was also added on 2026-11-30, which points to sustained targeting of CMS platforms.",
+    "story_id": "457c08cf27ea6f55",
+    "title": "Actively exploited Drupal site takeover flaw; Drupal Core added to exploited list"
+   },
+   {
+    "action": "Patch or isolate Juniper Session Smart, Xen Orchestra and Danfoss AK-SM 800A systems and remove their exposure to the internet.",
+    "detail": "Attackers are exploiting 10 vulnerabilities across Mitel, Juniper, Vates, and Danfoss products. The exploited list adds the matching products on 2026-11-25: Juniper Session Smart Conductor/Router (CVE-2026-103406), Vates Xen Orchestra (CVE-2026-133469) and Danfoss AK-SM 800A (CVE-2025-41450, CVE-2023-25914, CVE-2023-25915). The Danfoss entries mean industrial controllers are in scope alongside network and virtualization management.",
+    "story_id": "1d57aa7ac03a11fd",
+    "title": "Ten exploited flaws across Mitel, Juniper, Vates, and Danfoss"
+   },
+   {
+    "action": "Update ScreenConnect and hunt for unexpected remote sessions or new connections initiated to technician endpoints.",
+    "detail": "Attackers are exploiting a critical ScreenConnect flaw (CVE-2026-84869) to hijack MSP technician PCs without warning. Compromising remote management tooling gives attackers a path into downstream customer environments.",
+    "story_id": "33d65726f50ee8a4",
+    "title": "ScreenConnect flaw used to hijack MSP technician PCs"
+   },
+   {
+    "action": "Review Check Point management server access logs, restrict administrative access, and patch the referenced CVEs.",
+    "detail": "Hackers compromised 24 Check Point management servers in what is suspected to be an AI-driven attack campaign, with reporting referencing CVE-2021-21972 and CVE-2023-34048. Together with ARTEX and the AI agents exploiting a MONAI Label zero-day (story 14a00d8221c42a6b), this extends today's theme of AI-automated attacks on management infrastructure.",
+    "story_id": "be8229fa86883728",
+    "title": "24 Check Point management servers hit in suspected AI-driven campaign"
+   }
+  ],
+  "overview": "AI-enabled attacks recur across today's reporting: the College Board breach attributed to the ARTEX automation platform, a suspected AI-driven compromise of 24 Check Point management servers, and AI agents exploiting a MONAI Label zero-day. Exploitation of infrastructure and management software is widespread, including a new critical vCenter auth bypass, a ScreenConnect flaw used against MSP technicians, and multiple Drupal flaws. The newly exploited list echoes the news: Juniper, Vates Xen Orchestra and Danfoss (CVE-2025-41450) appear in both, Drupal Core and two OSGeo GeoServer CVEs were also added, and none are flagged for ransomware use."
+ },
  "runs": [
   {
    "at": "2026-11-30T20:16:34.558827+00:00",
@@ -7469,6 +8234,21 @@
     "left_for_next_run": 0
    },
    "usage": null
+  },
+  {
+   "at": "2026-11-30T21:04:15.597063+00:00",
+   "seconds": 205.1,
+   "stats": {
+    "ai": 37,
+    "heuristic": 3,
+    "left_for_next_run": 228
+   },
+   "usage": {
+    "cache_read_input_tokens": 79308,
+    "calls": 37,
+    "input_tokens": 58121,
+    "output_tokens": 16123
+   }
   }
  ]
 }
