@@ -35,7 +35,7 @@ flowchart LR
   J --> P[GitHub Pages HUD]
 ```
 
-A scheduled GitHub Action runs the pipeline every 6 hours, commits the refreshed data, and redeploys the site.
+A GitHub Action runs the pipeline (every 6 hours when the schedule is enabled, or on demand via Run workflow), commits the refreshed data, and redeploys the site.
 
 | Path | What |
 |---|---|
@@ -58,7 +58,7 @@ uv run threat-intel-kit
 python3 -m http.server 8765 --directory site   # open http://localhost:8765
 ```
 
-Settings (environment variables): `TIK_MODEL` (default `claude-opus-5-5`), `TIK_MAX_NEW` (new articles per run, default 40), `TIK_EXTRACT_EFFORT` (default `low`), `TIK_BRIEF_EFFORT` (default `medium`), `TIK_KEEP_DAYS` (default 45).
+Settings (environment variables): `TIK_MODEL` (default `claude-sonnet-5-5`), `TIK_MAX_NEW` (new articles per run, default 40), `TIK_EXTRACT_EFFORT` (default `low`), `TIK_BRIEF_EFFORT` (default `medium`), `TIK_KEEP_DAYS` (default 45).
 
 ## Deploy your own
 
@@ -72,7 +72,7 @@ Settings (environment variables): `TIK_MODEL` (default `claude-opus-5-5`), `TIK_
 
 ## Cost
 
-Each run processes only articles it hasn't seen, capped at 40 per run and 120 Claude calls per day (`TIK_MAX_AI_PER_DAY`). Code pushes never call Claude; only the schedule and manual runs do. With Claude Opus 5.5 at low effort that's typically a few pence per article. Lower `TIK_MAX_NEW` or point `TIK_MODEL` at a smaller model to spend less.
+Each run processes only articles it hasn't seen, capped at 40 per run and 120 Claude calls per day (`TIK_MAX_AI_PER_DAY`). Code pushes never call Claude; only the schedule and manual runs do. With Claude Sonnet 5.5 at low effort that's roughly a penny per article. Lower `TIK_MAX_NEW` or point `TIK_MODEL` at a smaller model to spend less.
 
 ## Security notes
 

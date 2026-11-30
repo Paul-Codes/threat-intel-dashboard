@@ -261,7 +261,8 @@ def main() -> None:
               "running in keyword-only mode (use --no-ai to silence this).")
         use_ai = False
     elif use_ai:
-        print(f"[auth] using {'workload identity federation' if federated and not has_key else 'API key'}")
+        print(f"[auth] using {'workload identity federation' if federated and not has_key else 'API key'}; "
+              f"model {config.MODEL}")
     try:
         run(use_ai=use_ai, refresh_attack=args.refresh_attack)
     except KeyboardInterrupt:

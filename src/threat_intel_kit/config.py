@@ -17,8 +17,9 @@ ATTACK_INDEX_FILE = DATA_DIR / "attack_index.json"
 SITE_DIR = ROOT / "site"
 SITE_DATA_FILE = SITE_DIR / "data" / "dashboard.json"
 
-# Claude settings. Opus 5.5 by default; set TIK_MODEL to change it.
-MODEL = os.environ.get("TIK_MODEL", "claude-opus-5-5")
+# Claude settings. Sonnet 5.5 by default (about half the price of Opus 5.5);
+# set TIK_MODEL to change it.
+MODEL = os.environ.get("TIK_MODEL", "claude-sonnet-5-5")
 EXTRACT_EFFORT = os.environ.get("TIK_EXTRACT_EFFORT", "low")
 BRIEF_EFFORT = os.environ.get("TIK_BRIEF_EFFORT", "medium")
 

@@ -1,9 +1,16 @@
 name: Update threat intel
 
 on:
-  schedule:
-    - cron: "17 */6 * * *"   # every 6 hours
+  # Automatic polling is PAUSED while the dashboard is being developed, to save
+  # Claude credit. Uncomment to re-enable (every 6 hours).
+  # schedule:
+  #   - cron: "17 */6 * * *"
   workflow_dispatch:          # "Run workflow" button
+    inputs:
+      max_new:
+        description: "Max articles for Claude this run (small = cheap test run)"
+        required: false
+        default: "40"
   push:
     branches: [main]
     paths: ["site/**", "src/**", ".github/workflows/update.yml"]
@@ -49,7 +56,7 @@ jobs:
           ANTHROPIC_SERVICE_ACCOUNT_ID: svac_012jhpLWDxzKRAaEo5kuyqmZ
           ANTHROPIC_WORKSPACE_ID: wrkspc_01WedfaL54kFsF2dXkpErz81
           ANTHROPIC_IDENTITY_TOKEN_FILE: ${{ runner.temp }}/gha-oidc-token
-          TIK_MAX_NEW: "40"
+          TIK_MAX_NEW: ${{ inputs.max_new || '40' }}
           TIK_MAX_AI_PER_DAY: "120"
         run: |
           umask 077
