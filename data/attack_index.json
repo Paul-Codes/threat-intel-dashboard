@@ -1,0 +1,11353 @@
+{
+ "built": 1796069342,
+ "groups": [
+  {
+   "aliases": [
+    "Arid Viper",
+    "Big Bang APT",
+    "Desert Falcon",
+    "Grey Karkadann",
+    "Mantis",
+    "TAG-63",
+    "Two-tailed Scorpion"
+   ],
+   "id": "G1028",
+   "name": "APT-C-23"
+  },
+  {
+   "aliases": [
+    "APT-Q-98",
+    "AguilaCiega",
+    "Blind Eagle",
+    "TAG-144"
+   ],
+   "id": "G0099",
+   "name": "APT-C-36"
+  },
+  {
+   "aliases": [
+    "Comment Crew",
+    "Comment Group",
+    "Comment Panda"
+   ],
+   "id": "G0006",
+   "name": "APT1"
+  },
+  {
+   "aliases": [
+    "DNSCALC",
+    "DynCalc",
+    "IXESHE",
+    "Numbered Panda"
+   ],
+   "id": "G0005",
+   "name": "APT12"
+  },
+  {
+   "aliases": [],
+   "id": "G0023",
+   "name": "APT16"
+  },
+  {
+   "aliases": [
+    "Deputy Dog"
+   ],
+   "id": "G0025",
+   "name": "APT17"
+  },
+  {
+   "aliases": [
+    "Dynamite Panda",
+    "TG-0416",
+    "Threat Group-0416"
+   ],
+   "id": "G0026",
+   "name": "APT18"
+  },
+  {
+   "aliases": [
+    "C0d0so0",
+    "Codoso",
+    "Codoso Team",
+    "Sunshop Group"
+   ],
+   "id": "G0073",
+   "name": "APT19"
+  },
+  {
+   "aliases": [
+    "FROZENLAKE",
+    "Fancy Bear",
+    "Forest Blizzard",
+    "Group 74",
+    "GruesomeLarch",
+    "IRON TWILIGHT",
+    "Pawn Storm",
+    "SNAKEMACKEREL",
+    "STRONTIUM",
+    "Sednit",
+    "Sofacy",
+    "Swallowtail",
+    "TG-4127",
+    "Threat Group-4127",
+    "Tsar Team"
+   ],
+   "id": "G0007",
+   "name": "APT28"
+  },
+  {
+   "aliases": [
+    "Blue Kitsune",
+    "Cozy Bear",
+    "CozyDuke",
+    "Dark Halo",
+    "IRON HEMLOCK",
+    "IRON RITUAL",
+    "Midnight Blizzard",
+    "NOBELIUM",
+    "NobleBaron",
+    "SolarStorm",
+    "The Dukes",
+    "UNC2452",
+    "UNC3524",
+    "YTTRIUM"
+   ],
+   "id": "G0016",
+   "name": "APT29"
+  },
+  {
+   "aliases": [
+    "Buckeye",
+    "Gothic Panda",
+    "Pirpi",
+    "TG-0110",
+    "Threat Group-0110",
+    "UPS Team"
+   ],
+   "id": "G0022",
+   "name": "APT3"
+  },
+  {
+   "aliases": [],
+   "id": "G0013",
+   "name": "APT30"
+  },
+  {
+   "aliases": [
+    "APT-C-00",
+    "BISMUTH",
+    "Canvas Cyclone",
+    "OceanLotus",
+    "SeaLotus"
+   ],
+   "id": "G0050",
+   "name": "APT32"
+  },
+  {
+   "aliases": [
+    "Elfin",
+    "HOLMIUM",
+    "Peach Sandstorm"
+   ],
+   "id": "G0064",
+   "name": "APT33"
+  },
+  {
+   "aliases": [
+    "Group123",
+    "InkySquid",
+    "Reaper",
+    "Ricochet Chollima",
+    "ScarCruft",
+    "TEMP.Reaper"
+   ],
+   "id": "G0067",
+   "name": "APT37"
+  },
+  {
+   "aliases": [
+    "BeagleBoyz",
+    "Bluenoroff",
+    "COPERNICIUM",
+    "NICKEL GLADSTONE",
+    "Sapphire Sleet",
+    "Stardust Chollima"
+   ],
+   "id": "G0082",
+   "name": "APT38"
+  },
+  {
+   "aliases": [
+    "Chafer",
+    "ITG07",
+    "Remix Kitten"
+   ],
+   "id": "G0087",
+   "name": "APT39"
+  },
+  {
+   "aliases": [
+    "BARIUM",
+    "Brass Typhoon",
+    "Wicked Panda"
+   ],
+   "id": "G0096",
+   "name": "APT41"
+  },
+  {
+   "aliases": [],
+   "id": "G1044",
+   "name": "APT42"
+  },
+  {
+   "aliases": [
+    "BRONZE FLEETWOOD",
+    "Keyhole Panda",
+    "MANGANESE",
+    "Mulberry Typhoon",
+    "UNC2630"
+   ],
+   "id": "G1023",
+   "name": "APT5"
+  },
+  {
+   "aliases": [
+    "AMERICIUM",
+    "Agonizing Serpens",
+    "BlackShadow",
+    "Pink Sandstorm"
+   ],
+   "id": "G1030",
+   "name": "Agrius"
+  },
+  {
+   "aliases": [
+    "AjaxTM",
+    "Flying Kitten",
+    "Operation Saffron Rose",
+    "Operation Woolen-Goldfish",
+    "Rocket Kitten"
+   ],
+   "id": "G0130",
+   "name": "Ajax Security Team"
+  },
+  {
+   "aliases": [
+    "GOLD SAHARA",
+    "Howling Scorpius",
+    "PUNK SPIDER"
+   ],
+   "id": "G1024",
+   "name": "Akira"
+  },
+  {
+   "aliases": [
+    "Onyx Sleet",
+    "PLUTONIUM",
+    "Silent Chollima"
+   ],
+   "id": "G0138",
+   "name": "Andariel"
+  },
+  {
+   "aliases": [],
+   "id": "G1007",
+   "name": "Aoqin Dragon"
+  },
+  {
+   "aliases": [
+    "Citrine Sleet",
+    "Gleaming Pisces",
+    "UNC1720",
+    "UNC4736"
+   ],
+   "id": "G1049",
+   "name": "AppleJeus"
+  },
+  {
+   "aliases": [],
+   "id": "G0143",
+   "name": "Aquatic Panda"
+  },
+  {
+   "aliases": [
+    "Group 72"
+   ],
+   "id": "G0001",
+   "name": "Axiom"
+  },
+  {
+   "aliases": [
+    "T-APT-17"
+   ],
+   "id": "G1002",
+   "name": "BITTER"
+  },
+  {
+   "aliases": [
+    "REDBALDKNIGHT",
+    "Tick"
+   ],
+   "id": "G0060",
+   "name": "BRONZE BUTLER"
+  },
+  {
+   "aliases": [],
+   "id": "G0135",
+   "name": "BackdoorDiplomacy"
+  },
+  {
+   "aliases": [
+    "Hecamede"
+   ],
+   "id": "G1043",
+   "name": "BlackByte"
+  },
+  {
+   "aliases": [],
+   "id": "G0063",
+   "name": "BlackOasis"
+  },
+  {
+   "aliases": [
+    "Palmerworm"
+   ],
+   "id": "G0098",
+   "name": "BlackTech"
+  },
+  {
+   "aliases": [],
+   "id": "G0108",
+   "name": "Blue Mockingbird"
+  },
+  {
+   "aliases": [
+    "Crimson Sandstorm",
+    "TA456",
+    "Tortoise Shell",
+    "Yellow Liderc"
+   ],
+   "id": "G1012",
+   "name": "CURIUM"
+  },
+  {
+   "aliases": [
+    "Anunak"
+   ],
+   "id": "G0008",
+   "name": "Carbanak"
+  },
+  {
+   "aliases": [],
+   "id": "G0114",
+   "name": "Chimera"
+  },
+  {
+   "aliases": [
+    "BRONZE STARLIGHT",
+    "DEV-0401",
+    "Emperor Dragonfly"
+   ],
+   "id": "G1021",
+   "name": "Cinnamon Tempest"
+  },
+  {
+   "aliases": [
+    "TG-2889",
+    "Threat Group 2889"
+   ],
+   "id": "G0003",
+   "name": "Cleaver"
+  },
+  {
+   "aliases": [
+    "Cobalt Gang",
+    "Cobalt Spider",
+    "GOLD KINGSWOOD"
+   ],
+   "id": "G0080",
+   "name": "Cobalt Group"
+  },
+  {
+   "aliases": [
+    "Confucius APT"
+   ],
+   "id": "G0142",
+   "name": "Confucius"
+  },
+  {
+   "aliases": [
+    "DEV#POPPER",
+    "DeceptiveDevelopment",
+    "Gwisin Gang",
+    "PurpleBravo",
+    "TAG-121",
+    "Tenacious Pungsan"
+   ],
+   "id": "G1052",
+   "name": "Contagious Interview"
+  },
+  {
+   "aliases": [],
+   "id": "G0052",
+   "name": "CopyKittens"
+  },
+  {
+   "aliases": [
+    "BRONZE HIGHLAND",
+    "Evasive Panda"
+   ],
+   "id": "G1034",
+   "name": "Daggerfly"
+  },
+  {
+   "aliases": [],
+   "id": "G0070",
+   "name": "Dark Caracal"
+  },
+  {
+   "aliases": [],
+   "id": "G0079",
+   "name": "DarkHydrus"
+  },
+  {
+   "aliases": [],
+   "id": "G0105",
+   "name": "DarkVishnya"
+  },
+  {
+   "aliases": [
+    "DUBNIUM",
+    "Zigzag Hail"
+   ],
+   "id": "G0012",
+   "name": "Darkhotel"
+  },
+  {
+   "aliases": [
+    "Black Vine",
+    "KungFu Kittens",
+    "PinkPanther",
+    "Shell Crew",
+    "WebMasters"
+   ],
+   "id": "G0009",
+   "name": "Deep Panda"
+  },
+  {
+   "aliases": [],
+   "id": "G0017",
+   "name": "DragonOK"
+  },
+  {
+   "aliases": [
+    "BROMINE",
+    "Berserk Bear",
+    "Crouching Yeti",
+    "DYMALLOY",
+    "Energetic Bear",
+    "Ghost Blizzard",
+    "IRON LIBERTY",
+    "TEMP.Isotope",
+    "TG-4192"
+   ],
+   "id": "G0035",
+   "name": "Dragonfly"
+  },
+  {
+   "aliases": [],
+   "id": "G1011",
+   "name": "EXOTIC LILY"
+  },
+  {
+   "aliases": [
+    "CHROMIUM",
+    "Charcoal Typhoon",
+    "ControlX",
+    "TAG-22"
+   ],
+   "id": "G1006",
+   "name": "Earth Lusca"
+  },
+  {
+   "aliases": [
+    "Beijing Group",
+    "Elderwood Gang",
+    "Sneaky Panda"
+   ],
+   "id": "G0066",
+   "name": "Elderwood"
+  },
+  {
+   "aliases": [
+    "Bleeding Bear",
+    "Cadet Blizzard",
+    "DEV-0586",
+    "Frozenvista",
+    "UAC-0056",
+    "UNC2589"
+   ],
+   "id": "G1003",
+   "name": "Ember Bear"
+  },
+  {
+   "aliases": [],
+   "id": "G0020",
+   "name": "Equation"
+  },
+  {
+   "aliases": [],
+   "id": "G0120",
+   "name": "Evilnum"
+  },
+  {
+   "aliases": [],
+   "id": "G0051",
+   "name": "FIN10"
+  },
+  {
+   "aliases": [
+    "Elephant Beetle"
+   ],
+   "id": "G1016",
+   "name": "FIN13"
+  },
+  {
+   "aliases": [],
+   "id": "G0085",
+   "name": "FIN4"
+  },
+  {
+   "aliases": [],
+   "id": "G0053",
+   "name": "FIN5"
+  },
+  {
+   "aliases": [
+    "Camouflage Tempest",
+    "ITG08",
+    "Magecart Group 6",
+    "Skeleton Spider",
+    "TAAL"
+   ],
+   "id": "G0037",
+   "name": "FIN6"
+  },
+  {
+   "aliases": [
+    "Carbon Spider",
+    "ELBRUS",
+    "GOLD NIAGARA",
+    "ITG14",
+    "Sangria Tempest"
+   ],
+   "id": "G0046",
+   "name": "FIN7"
+  },
+  {
+   "aliases": [
+    "Syssphinx"
+   ],
+   "id": "G0061",
+   "name": "FIN8"
+  },
+  {
+   "aliases": [],
+   "id": "G0137",
+   "name": "Ferocious Kitten"
+  },
+  {
+   "aliases": [
+    "Lemon Sandstorm",
+    "Parisite",
+    "Pioneer Kitten",
+    "RUBIDIUM",
+    "UNC757"
+   ],
+   "id": "G0117",
+   "name": "Fox Kitten"
+  },
+  {
+   "aliases": [
+    "Granite Typhoon"
+   ],
+   "id": "G0093",
+   "name": "GALLIUM"
+  },
+  {
+   "aliases": [],
+   "id": "G0036",
+   "name": "GCMAN"
+  },
+  {
+   "aliases": [
+    "Pinchy Spider"
+   ],
+   "id": "G0115",
+   "name": "GOLD SOUTHFIELD"
+  },
+  {
+   "aliases": [],
+   "id": "G0084",
+   "name": "Gallmaker"
+  },
+  {
+   "aliases": [
+    "ACTINIUM",
+    "Aqua Blizzard",
+    "Armageddon",
+    "DEV-0157",
+    "IRON TILDEN",
+    "NastyShrew",
+    "Primitive Bear",
+    "Shuckworm"
+   ],
+   "id": "G0047",
+   "name": "Gamaredon Group"
+  },
+  {
+   "aliases": [],
+   "id": "G0078",
+   "name": "Gorgon Group"
+  },
+  {
+   "aliases": [],
+   "id": "G0043",
+   "name": "Group5"
+  },
+  {
+   "aliases": [
+    "Operation Exchange Marauder",
+    "Silk Typhoon"
+   ],
+   "id": "G0125",
+   "name": "HAFNIUM"
+  },
+  {
+   "aliases": [
+    "Lyceum",
+    "Siamesekitten",
+    "Spirlin"
+   ],
+   "id": "G1001",
+   "name": "HEXANE"
+  },
+  {
+   "aliases": [],
+   "id": "G0126",
+   "name": "Higaisa"
+  },
+  {
+   "aliases": [
+    "GOLD IONIC"
+   ],
+   "id": "G1032",
+   "name": "INC Ransom"
+  },
+  {
+   "aliases": [
+    "Cloud Atlas",
+    "Inception Framework"
+   ],
+   "id": "G0100",
+   "name": "Inception"
+  },
+  {
+   "aliases": [],
+   "id": "G0136",
+   "name": "IndigoZebra"
+  },
+  {
+   "aliases": [
+    "DEV-0243",
+    "Evil Corp",
+    "Manatee Tempest",
+    "UNC2165"
+   ],
+   "id": "G0119",
+   "name": "Indrik Spider"
+  },
+  {
+   "aliases": [
+    "APT15",
+    "GREF",
+    "Mirage",
+    "NICKEL",
+    "Nylon Typhoon",
+    "Playful Dragon",
+    "RoyalAPT",
+    "Vixen Panda"
+   ],
+   "id": "G0004",
+   "name": "Ke3chang"
+  },
+  {
+   "aliases": [
+    "APT43",
+    "Black Banshee",
+    "Earth Kumiho",
+    "Emerald Sleet",
+    "PatheticSlug",
+    "Springtail",
+    "TA427",
+    "THALLIUM",
+    "Velvet Chollima"
+   ],
+   "id": "G0094",
+   "name": "Kimsuky"
+  },
+  {
+   "aliases": [
+    "DEV-0537",
+    "Strawberry Tempest"
+   ],
+   "id": "G1004",
+   "name": "LAPSUS$"
+  },
+  {
+   "aliases": [
+    "Diamond Sleet",
+    "Guardians of Peace",
+    "HIDDEN COBRA",
+    "Labyrinth Chollima",
+    "NICKEL ACADEMY",
+    "ZINC"
+   ],
+   "id": "G0032",
+   "name": "Lazarus Group"
+  },
+  {
+   "aliases": [],
+   "id": "G0140",
+   "name": "LazyScripter"
+  },
+  {
+   "aliases": [
+    "Raspite"
+   ],
+   "id": "G0077",
+   "name": "Leafminer"
+  },
+  {
+   "aliases": [
+    "APT40",
+    "BRONZE MOHAWK",
+    "Gadolinium",
+    "Gingham Typhoon",
+    "Kryptonite Panda",
+    "MUDCARP",
+    "TEMP.Jumper",
+    "TEMP.Periscope"
+   ],
+   "id": "G0065",
+   "name": "Leviathan"
+  },
+  {
+   "aliases": [
+    "Bilbug",
+    "DRAGONFISH",
+    "RADIUM",
+    "Raspberry Typhoon",
+    "Spring Dragon",
+    "Thrip"
+   ],
+   "id": "G0030",
+   "name": "Lotus Blossom"
+  },
+  {
+   "aliases": [],
+   "id": "G1014",
+   "name": "LuminousMoth"
+  },
+  {
+   "aliases": [
+    "APT-C-43",
+    "El Machete"
+   ],
+   "id": "G0095",
+   "name": "Machete"
+  },
+  {
+   "aliases": [
+    "APT35",
+    "COBALT ILLUSION",
+    "Charming Kitten",
+    "ITG18",
+    "Mint Sandstorm",
+    "Newscaster",
+    "Phosphorus",
+    "TA453"
+   ],
+   "id": "G0059",
+   "name": "Magic Hound"
+  },
+  {
+   "aliases": [],
+   "id": "G1026",
+   "name": "Malteiro"
+  },
+  {
+   "aliases": [],
+   "id": "G1051",
+   "name": "Medusa Group"
+  },
+  {
+   "aliases": [],
+   "id": "G1013",
+   "name": "Metador"
+  },
+  {
+   "aliases": [
+    "Earth Kasha"
+   ],
+   "id": "G1054",
+   "name": "MirrorFace"
+  },
+  {
+   "aliases": [],
+   "id": "G0002",
+   "name": "Moafee"
+  },
+  {
+   "aliases": [],
+   "id": "G0103",
+   "name": "Mofang"
+  },
+  {
+   "aliases": [
+    "Gaza Cybergang",
+    "Operation Molerats"
+   ],
+   "id": "G0021",
+   "name": "Molerats"
+  },
+  {
+   "aliases": [
+    "Storm-1789"
+   ],
+   "id": "G1036",
+   "name": "Moonstone Sleet"
+  },
+  {
+   "aliases": [
+    "DEV-0500",
+    "Marigold Sandstorm"
+   ],
+   "id": "G1009",
+   "name": "Moses Staff"
+  },
+  {
+   "aliases": [],
+   "id": "G1019",
+   "name": "MoustachedBouncer"
+  },
+  {
+   "aliases": [
+    "Earth Vetala",
+    "MERCURY",
+    "Mango Sandstorm",
+    "MuddyKrill",
+    "Seedworm",
+    "Static Kitten",
+    "TA450",
+    "TEMP.Zagros"
+   ],
+   "id": "G0069",
+   "name": "MuddyWater"
+  },
+  {
+   "aliases": [
+    "BRONZE PRESIDENT",
+    "CAMARO DRAGON",
+    "ClumsyToad",
+    "EARTH PRETA",
+    "FIREANT",
+    "HIVE0154",
+    "LUMINOUS MOTH",
+    "Red Lich",
+    "RedDelta",
+    "STATELY TAURUS",
+    "TA416",
+    "TANTALUM",
+    "TEMP.Hex",
+    "TWILL TYPHOON",
+    "UNC6384"
+   ],
+   "id": "G0129",
+   "name": "Mustang Panda"
+  },
+  {
+   "aliases": [
+    "DEV-0206",
+    "GOLD PRELUDE",
+    "TA569",
+    "UNC1543"
+   ],
+   "id": "G1020",
+   "name": "Mustard Tempest"
+  },
+  {
+   "aliases": [],
+   "id": "G0055",
+   "name": "NEODYMIUM"
+  },
+  {
+   "aliases": [
+    "COBALT SMOKEY",
+    "TA455",
+    "UNC1549"
+   ],
+   "id": "G1059",
+   "name": "NIMBUS MANTICORE"
+  },
+  {
+   "aliases": [],
+   "id": "G0019",
+   "name": "Naikon"
+  },
+  {
+   "aliases": [
+    "DustSquad"
+   ],
+   "id": "G0133",
+   "name": "Nomadic Octopus"
+  },
+  {
+   "aliases": [
+    "APT34",
+    "COBALT GYPSY",
+    "Crambus",
+    "EUROPIUM",
+    "Earth Simnavaz",
+    "Evasive Serpens",
+    "Hazel Sandstorm",
+    "Helix Kitten",
+    "IRN2",
+    "ITG13",
+    "TA452"
+   ],
+   "id": "G0049",
+   "name": "OilRig"
+  },
+  {
+   "aliases": [],
+   "id": "G0071",
+   "name": "Orangeworm"
+  },
+  {
+   "aliases": [],
+   "id": "G0068",
+   "name": "PLATINUM"
+  },
+  {
+   "aliases": [
+    "Plaid Rain"
+   ],
+   "id": "G1005",
+   "name": "POLONIUM"
+  },
+  {
+   "aliases": [
+    "StrongPity"
+   ],
+   "id": "G0056",
+   "name": "PROMETHIUM"
+  },
+  {
+   "aliases": [
+    "Chinastrats",
+    "Dropping Elephant",
+    "Hangover Group",
+    "MONSOON",
+    "Operation Hangover"
+   ],
+   "id": "G0040",
+   "name": "Patchwork"
+  },
+  {
+   "aliases": [],
+   "id": "G0011",
+   "name": "PittyTiger"
+  },
+  {
+   "aliases": [],
+   "id": "G1040",
+   "name": "Play"
+  },
+  {
+   "aliases": [],
+   "id": "G0033",
+   "name": "Poseidon Group"
+  },
+  {
+   "aliases": [
+    "APT2",
+    "MSUpdater"
+   ],
+   "id": "G0024",
+   "name": "Putter Panda"
+  },
+  {
+   "aliases": [],
+   "id": "G0048",
+   "name": "RTM"
+  },
+  {
+   "aliases": [],
+   "id": "G0075",
+   "name": "Rancor"
+  },
+  {
+   "aliases": [],
+   "id": "G1039",
+   "name": "RedCurl"
+  },
+  {
+   "aliases": [],
+   "id": "G1042",
+   "name": "RedEcho"
+  },
+  {
+   "aliases": [],
+   "id": "G0106",
+   "name": "Rocke"
+  },
+  {
+   "aliases": [
+    "Lorec53",
+    "Storm-0587",
+    "TA471",
+    "UAC-0056"
+   ],
+   "id": "G1031",
+   "name": "Saint Bear"
+  },
+  {
+   "aliases": [],
+   "id": "G1045",
+   "name": "Salt Typhoon"
+  },
+  {
+   "aliases": [
+    "APT44",
+    "BlackEnergy (Group)",
+    "ELECTRUM",
+    "FROZENBARENTS",
+    "IRIDIUM",
+    "IRON VIKING",
+    "Quedagh",
+    "Seashell Blizzard",
+    "Telebots",
+    "Voodoo Bear"
+   ],
+   "id": "G0034",
+   "name": "Sandworm Team"
+  },
+  {
+   "aliases": [],
+   "id": "G0029",
+   "name": "Scarlet Mimic"
+  },
+  {
+   "aliases": [
+    "Octo Tempest",
+    "Roasted 0ktapus",
+    "Storm-0875",
+    "UNC3944"
+   ],
+   "id": "G1015",
+   "name": "Scattered Spider"
+  },
+  {
+   "aliases": [
+    "Cosmic Wolf",
+    "Marbled Dust",
+    "SILICON",
+    "Teal Kurma"
+   ],
+   "id": "G1041",
+   "name": "Sea Turtle"
+  },
+  {
+   "aliases": [
+    "Bling Libra",
+    "UNC6240"
+   ],
+   "id": "G1057",
+   "name": "ShinyHunters"
+  },
+  {
+   "aliases": [],
+   "id": "G1008",
+   "name": "SideCopy"
+  },
+  {
+   "aliases": [
+    "Rattlesnake",
+    "T-APT-04"
+   ],
+   "id": "G0121",
+   "name": "Sidewinder"
+  },
+  {
+   "aliases": [
+    "Whisper Spider"
+   ],
+   "id": "G0091",
+   "name": "Silence"
+  },
+  {
+   "aliases": [
+    "COBALT DICKENS",
+    "TA407"
+   ],
+   "id": "G0122",
+   "name": "Silent Librarian"
+  },
+  {
+   "aliases": [],
+   "id": "G0083",
+   "name": "SilverTerrier"
+  },
+  {
+   "aliases": [],
+   "id": "G0054",
+   "name": "Sowbug"
+  },
+  {
+   "aliases": [
+    "COLDRIVER",
+    "Callisto Group",
+    "SEABORGIUM",
+    "TA446"
+   ],
+   "id": "G1033",
+   "name": "Star Blizzard"
+  },
+  {
+   "aliases": [],
+   "id": "G0038",
+   "name": "Stealth Falcon"
+  },
+  {
+   "aliases": [],
+   "id": "G1053",
+   "name": "Storm-0501"
+  },
+  {
+   "aliases": [],
+   "id": "G1046",
+   "name": "Storm-1811"
+  },
+  {
+   "aliases": [
+    "ProjectSauron"
+   ],
+   "id": "G0041",
+   "name": "Strider"
+  },
+  {
+   "aliases": [],
+   "id": "G0039",
+   "name": "Suckfly"
+  },
+  {
+   "aliases": [],
+   "id": "G1018",
+   "name": "TA2541"
+  },
+  {
+   "aliases": [],
+   "id": "G0062",
+   "name": "TA459"
+  },
+  {
+   "aliases": [
+    "CHIMBORAZO",
+    "Hive0065",
+    "Spandex Tempest"
+   ],
+   "id": "G0092",
+   "name": "TA505"
+  },
+  {
+   "aliases": [
+    "GOLD CABIN",
+    "Shathak"
+   ],
+   "id": "G0127",
+   "name": "TA551"
+  },
+  {
+   "aliases": [],
+   "id": "G1037",
+   "name": "TA577"
+  },
+  {
+   "aliases": [],
+   "id": "G1038",
+   "name": "TA578"
+  },
+  {
+   "aliases": [
+    "XENOTIME"
+   ],
+   "id": "G0088",
+   "name": "TEMP.Veles"
+  },
+  {
+   "aliases": [
+    "DeadCatx3",
+    "PCPCat",
+    "SHADOW-WATER-058",
+    "ShellForce",
+    "UNC6780"
+   ],
+   "id": "G1056",
+   "name": "TeamPCP"
+  },
+  {
+   "aliases": [],
+   "id": "G0139",
+   "name": "TeamTNT"
+  },
+  {
+   "aliases": [
+    "GOLD SHERWOOD",
+    "Storm-2697"
+   ],
+   "id": "G1058",
+   "name": "The Gentlemen"
+  },
+  {
+   "aliases": [],
+   "id": "G0089",
+   "name": "The White Company"
+  },
+  {
+   "aliases": [
+    "TG-1314"
+   ],
+   "id": "G0028",
+   "name": "Threat Group-1314"
+  },
+  {
+   "aliases": [
+    "APT27",
+    "BRONZE UNION",
+    "Earth Smilodon",
+    "Emissary Panda",
+    "Iron Tiger",
+    "Linen Typhoon",
+    "LuckyMouse",
+    "TG-3390"
+   ],
+   "id": "G0027",
+   "name": "Threat Group-3390"
+  },
+  {
+   "aliases": [],
+   "id": "G0076",
+   "name": "Thrip"
+  },
+  {
+   "aliases": [],
+   "id": "G1022",
+   "name": "ToddyCat"
+  },
+  {
+   "aliases": [
+    "BRONZE HUNTLEY",
+    "CactusPete",
+    "Earth Akhlut",
+    "Karma Panda"
+   ],
+   "id": "G0131",
+   "name": "Tonto Team"
+  },
+  {
+   "aliases": [
+    "APT36",
+    "COPPER FIELDSTONE",
+    "Mythic Leopard",
+    "ProjectM"
+   ],
+   "id": "G0134",
+   "name": "Transparent Tribe"
+  },
+  {
+   "aliases": [
+    "KeyBoy",
+    "Pirate Panda"
+   ],
+   "id": "G0081",
+   "name": "Tropic Trooper"
+  },
+  {
+   "aliases": [
+    "BELUGASTURGEON",
+    "Group 88",
+    "IRON HUNTER",
+    "Krypton",
+    "Secret Blizzard",
+    "Snake",
+    "Venomous Bear",
+    "Waterbug",
+    "WhiteBear"
+   ],
+   "id": "G0010",
+   "name": "Turla"
+  },
+  {
+   "aliases": [],
+   "id": "G1048",
+   "name": "UNC3886"
+  },
+  {
+   "aliases": [
+    "BANISHED KITTEN",
+    "COBALT MYSTIQUE",
+    "Handala Hack",
+    "Homeland Justice",
+    "Karma",
+    "Karmabelow80",
+    "Red Sandstorm"
+   ],
+   "id": "G1055",
+   "name": "VOID MANTICORE"
+  },
+  {
+   "aliases": [],
+   "id": "G1047",
+   "name": "Velvet Ant"
+  },
+  {
+   "aliases": [
+    "Lebanese Cedar"
+   ],
+   "id": "G0123",
+   "name": "Volatile Cedar"
+  },
+  {
+   "aliases": [
+    "BRONZE SILHOUETTE",
+    "DEV-0391",
+    "DazedToad",
+    "Insidious Taurus",
+    "UNC3236",
+    "Vanguard Panda",
+    "Voltzite"
+   ],
+   "id": "G1017",
+   "name": "Volt Typhoon"
+  },
+  {
+   "aliases": [
+    "Ashen Lepus"
+   ],
+   "id": "G0090",
+   "name": "WIRTE"
+  },
+  {
+   "aliases": [
+    "GOLD FEATHER"
+   ],
+   "id": "G1050",
+   "name": "Water Galura"
+  },
+  {
+   "aliases": [],
+   "id": "G0107",
+   "name": "Whitefly"
+  },
+  {
+   "aliases": [],
+   "id": "G0124",
+   "name": "Windigo"
+  },
+  {
+   "aliases": [
+    "Bahamut"
+   ],
+   "id": "G0112",
+   "name": "Windshift"
+  },
+  {
+   "aliases": [
+    "Blackfly"
+   ],
+   "id": "G0044",
+   "name": "Winnti Group"
+  },
+  {
+   "aliases": [
+    "TA473",
+    "UAC-0114"
+   ],
+   "id": "G1035",
+   "name": "Winter Vivern"
+  },
+  {
+   "aliases": [
+    "DEV-0193",
+    "DEV-0237",
+    "FIN12",
+    "GOLD BLACKBURN",
+    "Grim Spider",
+    "ITG23",
+    "Periwinkle Tempest",
+    "Pistachio Tempest",
+    "TEMP.MixMaster",
+    "UNC1878"
+   ],
+   "id": "G0102",
+   "name": "Wizard Spider"
+  },
+  {
+   "aliases": [
+    "APT31",
+    "Violet Typhoon"
+   ],
+   "id": "G0128",
+   "name": "ZIRCONIUM"
+  },
+  {
+   "aliases": [],
+   "id": "G0018",
+   "name": "admin@338"
+  },
+  {
+   "aliases": [
+    "APT10",
+    "BRONZE RIVERSIDE",
+    "CVNX",
+    "Cicada",
+    "HOGFISH",
+    "POTASSIUM",
+    "Red Apollo",
+    "Stone Panda"
+   ],
+   "id": "G0045",
+   "name": "menuPass"
+  }
+ ],
+ "software": [
+  {
+   "aliases": [],
+   "id": "S0066",
+   "kind": "malware",
+   "name": "3PARA RAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0065",
+   "kind": "malware",
+   "name": "4H RAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0677",
+   "kind": "tool",
+   "name": "AADInternals"
+  },
+  {
+   "aliases": [],
+   "id": "S0469",
+   "kind": "malware",
+   "name": "ABK"
+  },
+  {
+   "aliases": [
+    "AZZY",
+    "EVILTOSS",
+    "NETUI",
+    "Sedreco"
+   ],
+   "id": "S0045",
+   "kind": "malware",
+   "name": "ADVSTORESHELL"
+  },
+  {
+   "aliases": [],
+   "id": "S1074",
+   "kind": "malware",
+   "name": "ANDROMEDA"
+  },
+  {
+   "aliases": [],
+   "id": "S9027",
+   "kind": "malware",
+   "name": "ANELLDR"
+  },
+  {
+   "aliases": [
+    "ASPXTool"
+   ],
+   "id": "S0073",
+   "kind": "malware",
+   "name": "ASPXSpy"
+  },
+  {
+   "aliases": [],
+   "id": "S1167",
+   "kind": "malware",
+   "name": "AcidPour"
+  },
+  {
+   "aliases": [],
+   "id": "S1125",
+   "kind": "malware",
+   "name": "AcidRain"
+  },
+  {
+   "aliases": [],
+   "id": "S1028",
+   "kind": "malware",
+   "name": "Action RAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0552",
+   "kind": "tool",
+   "name": "AdFind"
+  },
+  {
+   "aliases": [],
+   "id": "S0331",
+   "kind": "malware",
+   "name": "Agent Tesla"
+  },
+  {
+   "aliases": [],
+   "id": "S0092",
+   "kind": "malware",
+   "name": "Agent.btz"
+  },
+  {
+   "aliases": [],
+   "id": "S1129",
+   "kind": "malware",
+   "name": "Akira"
+  },
+  {
+   "aliases": [],
+   "id": "S1194",
+   "kind": "malware",
+   "name": "Akira _v2"
+  },
+  {
+   "aliases": [],
+   "id": "S1025",
+   "kind": "malware",
+   "name": "Amadey"
+  },
+  {
+   "aliases": [
+    "Anchor_DNS"
+   ],
+   "id": "S0504",
+   "kind": "malware",
+   "name": "Anchor"
+  },
+  {
+   "aliases": [],
+   "id": "S1133",
+   "kind": "malware",
+   "name": "Apostle"
+  },
+  {
+   "aliases": [],
+   "id": "S0584",
+   "kind": "malware",
+   "name": "AppleJeus"
+  },
+  {
+   "aliases": [],
+   "id": "S0622",
+   "kind": "malware",
+   "name": "AppleSeed"
+  },
+  {
+   "aliases": [],
+   "id": "S0456",
+   "kind": "malware",
+   "name": "Aria-body"
+  },
+  {
+   "aliases": [
+    "arp.exe"
+   ],
+   "id": "S0099",
+   "kind": "tool",
+   "name": "Arp"
+  },
+  {
+   "aliases": [],
+   "id": "S9031",
+   "kind": "malware",
+   "name": "AshTag"
+  },
+  {
+   "aliases": [
+    "Guildma"
+   ],
+   "id": "S0373",
+   "kind": "malware",
+   "name": "Astaroth"
+  },
+  {
+   "aliases": [],
+   "id": "S1087",
+   "kind": "tool",
+   "name": "AsyncRAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0438",
+   "kind": "malware",
+   "name": "Attor"
+  },
+  {
+   "aliases": [],
+   "id": "S1029",
+   "kind": "malware",
+   "name": "AuTo Stealer"
+  },
+  {
+   "aliases": [
+    "Roptimizer"
+   ],
+   "id": "S0347",
+   "kind": "malware",
+   "name": "AuditCred"
+  },
+  {
+   "aliases": [],
+   "id": "S0129",
+   "kind": "malware",
+   "name": "AutoIt backdoor"
+  },
+  {
+   "aliases": [],
+   "id": "S0640",
+   "kind": "malware",
+   "name": "Avaddon"
+  },
+  {
+   "aliases": [],
+   "id": "S0473",
+   "kind": "malware",
+   "name": "Avenger"
+  },
+  {
+   "aliases": [],
+   "id": "S1053",
+   "kind": "malware",
+   "name": "AvosLocker"
+  },
+  {
+   "aliases": [],
+   "id": "S0344",
+   "kind": "malware",
+   "name": "Azorult"
+  },
+  {
+   "aliases": [
+    "Lecna"
+   ],
+   "id": "S0031",
+   "kind": "malware",
+   "name": "BACKSPACE"
+  },
+  {
+   "aliases": [],
+   "id": "S9045",
+   "kind": "malware",
+   "name": "BACKUPOSINT v9.0 APEX PREDATOR"
+  },
+  {
+   "aliases": [],
+   "id": "S0245",
+   "kind": "malware",
+   "name": "BADCALL"
+  },
+  {
+   "aliases": [],
+   "id": "S0642",
+   "kind": "malware",
+   "name": "BADFLICK"
+  },
+  {
+   "aliases": [],
+   "id": "S1081",
+   "kind": "malware",
+   "name": "BADHATCH"
+  },
+  {
+   "aliases": [],
+   "id": "S0128",
+   "kind": "malware",
+   "name": "BADNEWS"
+  },
+  {
+   "aliases": [],
+   "id": "S0470",
+   "kind": "malware",
+   "name": "BBK"
+  },
+  {
+   "aliases": [],
+   "id": "S0127",
+   "kind": "malware",
+   "name": "BBSRAT"
+  },
+  {
+   "aliases": [],
+   "id": "S1136",
+   "kind": "malware",
+   "name": "BFG Agonizer"
+  },
+  {
+   "aliases": [],
+   "id": "S0017",
+   "kind": "malware",
+   "name": "BISCUIT"
+  },
+  {
+   "aliases": [],
+   "id": "S0190",
+   "kind": "tool",
+   "name": "BITSAdmin"
+  },
+  {
+   "aliases": [],
+   "id": "S0069",
+   "kind": "malware",
+   "name": "BLACKCOFFEE"
+  },
+  {
+   "aliases": [],
+   "id": "S0520",
+   "kind": "malware",
+   "name": "BLINDINGCAN"
+  },
+  {
+   "aliases": [],
+   "id": "S0657",
+   "kind": "malware",
+   "name": "BLUELIGHT"
+  },
+  {
+   "aliases": [],
+   "id": "S1184",
+   "kind": "malware",
+   "name": "BOLDMOVE"
+  },
+  {
+   "aliases": [],
+   "id": "S0360",
+   "kind": "malware",
+   "name": "BONDUPDATER"
+  },
+  {
+   "aliases": [],
+   "id": "S1226",
+   "kind": "malware",
+   "name": "BOOKWORM"
+  },
+  {
+   "aliases": [],
+   "id": "S0415",
+   "kind": "malware",
+   "name": "BOOSTWRITE"
+  },
+  {
+   "aliases": [],
+   "id": "S0114",
+   "kind": "malware",
+   "name": "BOOTRASH"
+  },
+  {
+   "aliases": [
+    "Backdoor.Linux.BPFDOOR",
+    "Backdoor.Solaris.BPFDOOR.ZAJE",
+    "JustForFun"
+   ],
+   "id": "S1161",
+   "kind": "malware",
+   "name": "BPFDoor"
+  },
+  {
+   "aliases": [],
+   "id": "S9015",
+   "kind": "malware",
+   "name": "BRICKSTORM"
+  },
+  {
+   "aliases": [],
+   "id": "S9011",
+   "kind": "malware",
+   "name": "BRUSHFIRE"
+  },
+  {
+   "aliases": [],
+   "id": "S0014",
+   "kind": "malware",
+   "name": "BS2005"
+  },
+  {
+   "aliases": [
+    "Backdoor.APT.FakeWinHTTPHelper"
+   ],
+   "id": "S0043",
+   "kind": "malware",
+   "name": "BUBBLEWRAP"
+  },
+  {
+   "aliases": [],
+   "id": "S1118",
+   "kind": "malware",
+   "name": "BUSHWALK"
+  },
+  {
+   "aliases": [
+    "Babyk",
+    "Vasa Locker"
+   ],
+   "id": "S0638",
+   "kind": "malware",
+   "name": "Babuk"
+  },
+  {
+   "aliases": [
+    "LATEOP"
+   ],
+   "id": "S0414",
+   "kind": "malware",
+   "name": "BabyShark"
+  },
+  {
+   "aliases": [],
+   "id": "S0475",
+   "kind": "malware",
+   "name": "BackConfig"
+  },
+  {
+   "aliases": [
+    "Havex"
+   ],
+   "id": "S0093",
+   "kind": "malware",
+   "name": "Backdoor.Oldrea"
+  },
+  {
+   "aliases": [
+    "Win32/Diskcoder.D"
+   ],
+   "id": "S0606",
+   "kind": "malware",
+   "name": "Bad Rabbit"
+  },
+  {
+   "aliases": [],
+   "id": "S0337",
+   "kind": "malware",
+   "name": "BadPatch"
+  },
+  {
+   "aliases": [],
+   "id": "S0234",
+   "kind": "malware",
+   "name": "Bandook"
+  },
+  {
+   "aliases": [
+    "Trojan Manuscript"
+   ],
+   "id": "S0239",
+   "kind": "malware",
+   "name": "Bankshot"
+  },
+  {
+   "aliases": [
+    "Bazaloader",
+    "KEGTAP",
+    "Team9"
+   ],
+   "id": "S0534",
+   "kind": "malware",
+   "name": "Bazar"
+  },
+  {
+   "aliases": [],
+   "id": "S1246",
+   "kind": "malware",
+   "name": "BeaverTail"
+  },
+  {
+   "aliases": [],
+   "id": "S0574",
+   "kind": "malware",
+   "name": "BendyBear"
+  },
+  {
+   "aliases": [],
+   "id": "S0268",
+   "kind": "malware",
+   "name": "Bisonal"
+  },
+  {
+   "aliases": [
+    "FriedEx",
+    "wp_encrypt"
+   ],
+   "id": "S0570",
+   "kind": "malware",
+   "name": "BitPaymer"
+  },
+  {
+   "aliases": [],
+   "id": "S1070",
+   "kind": "malware",
+   "name": "Black Basta"
+  },
+  {
+   "aliases": [],
+   "id": "S1181",
+   "kind": "malware",
+   "name": "BlackByte 2.0 Ransomware"
+  },
+  {
+   "aliases": [],
+   "id": "S1180",
+   "kind": "malware",
+   "name": "BlackByte Ransomware"
+  },
+  {
+   "aliases": [
+    "ALPHV",
+    "Noberus"
+   ],
+   "id": "S1068",
+   "kind": "malware",
+   "name": "BlackCat"
+  },
+  {
+   "aliases": [
+    "Black Energy"
+   ],
+   "id": "S0089",
+   "kind": "malware",
+   "name": "BlackEnergy"
+  },
+  {
+   "aliases": [],
+   "id": "S0564",
+   "kind": "malware",
+   "name": "BlackMould"
+  },
+  {
+   "aliases": [],
+   "id": "S0521",
+   "kind": "tool",
+   "name": "BloodHound"
+  },
+  {
+   "aliases": [],
+   "id": "S0486",
+   "kind": "malware",
+   "name": "Bonadan"
+  },
+  {
+   "aliases": [],
+   "id": "S0635",
+   "kind": "malware",
+   "name": "BoomBox"
+  },
+  {
+   "aliases": [],
+   "id": "S0651",
+   "kind": "malware",
+   "name": "BoxCaon"
+  },
+  {
+   "aliases": [],
+   "id": "S0252",
+   "kind": "malware",
+   "name": "Brave Prince"
+  },
+  {
+   "aliases": [],
+   "id": "S0204",
+   "kind": "malware",
+   "name": "Briba"
+  },
+  {
+   "aliases": [
+    "BRc4"
+   ],
+   "id": "S1063",
+   "kind": "tool",
+   "name": "Brute Ratel C4"
+  },
+  {
+   "aliases": [],
+   "id": "S1039",
+   "kind": "malware",
+   "name": "Bumblebee"
+  },
+  {
+   "aliases": [
+    "OSX.Bundlore"
+   ],
+   "id": "S0482",
+   "kind": "malware",
+   "name": "Bundlore"
+  },
+  {
+   "aliases": [],
+   "id": "S0025",
+   "kind": "malware",
+   "name": "CALENDAR"
+  },
+  {
+   "aliases": [],
+   "id": "S1237",
+   "kind": "malware",
+   "name": "CANONSTAGER"
+  },
+  {
+   "aliases": [],
+   "id": "S0465",
+   "kind": "tool",
+   "name": "CARROTBALL"
+  },
+  {
+   "aliases": [],
+   "id": "S0462",
+   "kind": "malware",
+   "name": "CARROTBAT"
+  },
+  {
+   "aliases": [],
+   "id": "S1224",
+   "kind": "malware",
+   "name": "CASTLETAP"
+  },
+  {
+   "aliases": [],
+   "id": "S0222",
+   "kind": "malware",
+   "name": "CCBkdr"
+  },
+  {
+   "aliases": [],
+   "id": "S1149",
+   "kind": "malware",
+   "name": "CHIMNEYSWEEP"
+  },
+  {
+   "aliases": [
+    "Backdoor.SofacyX",
+    "SPLM",
+    "X-Agent",
+    "Xagent",
+    "webhp"
+   ],
+   "id": "S0023",
+   "kind": "malware",
+   "name": "CHOPSTICK"
+  },
+  {
+   "aliases": [],
+   "id": "S1236",
+   "kind": "malware",
+   "name": "CLAIMLOADER"
+  },
+  {
+   "aliases": [],
+   "id": "S1105",
+   "kind": "malware",
+   "name": "COATHANGER"
+  },
+  {
+   "aliases": [],
+   "id": "S0212",
+   "kind": "malware",
+   "name": "CORALDECK"
+  },
+  {
+   "aliases": [
+    "SOURFACE",
+    "Sofacy"
+   ],
+   "id": "S0137",
+   "kind": "malware",
+   "name": "CORESHELL"
+  },
+  {
+   "aliases": [],
+   "id": "S9057",
+   "kind": "malware",
+   "name": "CRASHPAD"
+  },
+  {
+   "aliases": [],
+   "id": "S0527",
+   "kind": "tool",
+   "name": "CSPY Downloader"
+  },
+  {
+   "aliases": [],
+   "id": "S0119",
+   "kind": "tool",
+   "name": "Cachedump"
+  },
+  {
+   "aliases": [],
+   "id": "S0693",
+   "kind": "malware",
+   "name": "CaddyWiper"
+  },
+  {
+   "aliases": [],
+   "id": "S0454",
+   "kind": "malware",
+   "name": "Cadelspy"
+  },
+  {
+   "aliases": [],
+   "id": "S0274",
+   "kind": "malware",
+   "name": "Calisto"
+  },
+  {
+   "aliases": [],
+   "id": "S0077",
+   "kind": "malware",
+   "name": "CallMe"
+  },
+  {
+   "aliases": [
+    "VMDetectLoader"
+   ],
+   "id": "S9016",
+   "kind": "malware",
+   "name": "Caminho"
+  },
+  {
+   "aliases": [],
+   "id": "S9042",
+   "kind": "malware",
+   "name": "CanisterWorm"
+  },
+  {
+   "aliases": [],
+   "id": "S0351",
+   "kind": "malware",
+   "name": "Cannon"
+  },
+  {
+   "aliases": [
+    "Anunak"
+   ],
+   "id": "S0030",
+   "kind": "malware",
+   "name": "Carbanak"
+  },
+  {
+   "aliases": [],
+   "id": "S0484",
+   "kind": "malware",
+   "name": "Carberp"
+  },
+  {
+   "aliases": [],
+   "id": "S0335",
+   "kind": "malware",
+   "name": "Carbon"
+  },
+  {
+   "aliases": [],
+   "id": "S0348",
+   "kind": "malware",
+   "name": "Cardinal RAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0261",
+   "kind": "malware",
+   "name": "Catchamas"
+  },
+  {
+   "aliases": [],
+   "id": "S0572",
+   "kind": "malware",
+   "name": "Caterpillar WebShell"
+  },
+  {
+   "aliases": [
+    "HAYMAKER",
+    "Scorpion"
+   ],
+   "id": "S0144",
+   "kind": "malware",
+   "name": "ChChes"
+  },
+  {
+   "aliases": [],
+   "id": "S0631",
+   "kind": "malware",
+   "name": "Chaes"
+  },
+  {
+   "aliases": [],
+   "id": "S0220",
+   "kind": "malware",
+   "name": "Chaos"
+  },
+  {
+   "aliases": [],
+   "id": "S0674",
+   "kind": "malware",
+   "name": "CharmPower"
+  },
+  {
+   "aliases": [],
+   "id": "S1096",
+   "kind": "malware",
+   "name": "Cheerscrypt"
+  },
+  {
+   "aliases": [],
+   "id": "S0107",
+   "kind": "malware",
+   "name": "Cherry Picker"
+  },
+  {
+   "aliases": [],
+   "id": "S0020",
+   "kind": "malware",
+   "name": "China Chopper"
+  },
+  {
+   "aliases": [],
+   "id": "S1041",
+   "kind": "malware",
+   "name": "Chinoxy"
+  },
+  {
+   "aliases": [],
+   "id": "S0667",
+   "kind": "malware",
+   "name": "Chrommme"
+  },
+  {
+   "aliases": [],
+   "id": "S0660",
+   "kind": "malware",
+   "name": "Clambling"
+  },
+  {
+   "aliases": [],
+   "id": "S0611",
+   "kind": "malware",
+   "name": "Clop"
+  },
+  {
+   "aliases": [
+    "CloudLook",
+    "MiniDionis"
+   ],
+   "id": "S0054",
+   "kind": "malware",
+   "name": "CloudDuke"
+  },
+  {
+   "aliases": [],
+   "id": "S0154",
+   "kind": "malware",
+   "name": "Cobalt Strike"
+  },
+  {
+   "aliases": [],
+   "id": "S0338",
+   "kind": "malware",
+   "name": "Cobian RAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0369",
+   "kind": "malware",
+   "name": "CoinTicker"
+  },
+  {
+   "aliases": [],
+   "id": "S0126",
+   "kind": "malware",
+   "name": "ComRAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0244",
+   "kind": "malware",
+   "name": "Comnie"
+  },
+  {
+   "aliases": [
+    "Downadup",
+    "Kido"
+   ],
+   "id": "S0608",
+   "kind": "malware",
+   "name": "Conficker"
+  },
+  {
+   "aliases": [
+    "ScreenConnect"
+   ],
+   "id": "S0591",
+   "kind": "tool",
+   "name": "ConnectWise"
+  },
+  {
+   "aliases": [],
+   "id": "S0575",
+   "kind": "malware",
+   "name": "Conti"
+  },
+  {
+   "aliases": [],
+   "id": "S0492",
+   "kind": "malware",
+   "name": "CookieMiner"
+  },
+  {
+   "aliases": [],
+   "id": "S1235",
+   "kind": "malware",
+   "name": "CorKLOG"
+  },
+  {
+   "aliases": [
+    "BotgenStudios",
+    "NemesisGemina",
+    "TinyBaron"
+   ],
+   "id": "S0050",
+   "kind": "malware",
+   "name": "CosmicDuke"
+  },
+  {
+   "aliases": [],
+   "id": "S0614",
+   "kind": "malware",
+   "name": "CostaBricks"
+  },
+  {
+   "aliases": [],
+   "id": "S1155",
+   "kind": "tool",
+   "name": "Covenant"
+  },
+  {
+   "aliases": [
+    "Cozer",
+    "CozyBear",
+    "CozyDuke",
+    "EuroAPT"
+   ],
+   "id": "S0046",
+   "kind": "malware",
+   "name": "CozyCar"
+  },
+  {
+   "aliases": [],
+   "id": "S0488",
+   "kind": "tool",
+   "name": "CrackMapExec"
+  },
+  {
+   "aliases": [],
+   "id": "S1023",
+   "kind": "malware",
+   "name": "CreepyDrive"
+  },
+  {
+   "aliases": [],
+   "id": "S1024",
+   "kind": "malware",
+   "name": "CreepySnail"
+  },
+  {
+   "aliases": [
+    "MSIL/Crimson"
+   ],
+   "id": "S0115",
+   "kind": "malware",
+   "name": "Crimson"
+  },
+  {
+   "aliases": [],
+   "id": "S9004",
+   "kind": "malware",
+   "name": "Crocodilus"
+  },
+  {
+   "aliases": [],
+   "id": "S0235",
+   "kind": "malware",
+   "name": "CrossRAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0538",
+   "kind": "malware",
+   "name": "Crutch"
+  },
+  {
+   "aliases": [],
+   "id": "S0498",
+   "kind": "malware",
+   "name": "Cryptoistic"
+  },
+  {
+   "aliases": [],
+   "id": "S0625",
+   "kind": "malware",
+   "name": "Cuba"
+  },
+  {
+   "aliases": [],
+   "id": "S1153",
+   "kind": "malware",
+   "name": "Cuckoo Stealer"
+  },
+  {
+   "aliases": [],
+   "id": "S0687",
+   "kind": "malware",
+   "name": "Cyclops Blink"
+  },
+  {
+   "aliases": [],
+   "id": "S9017",
+   "kind": "tool",
+   "name": "DCRAT"
+  },
+  {
+   "aliases": [],
+   "id": "S9065",
+   "kind": "malware",
+   "name": "DCSYNCER.SLICK"
+  },
+  {
+   "aliases": [],
+   "id": "S1033",
+   "kind": "malware",
+   "name": "DCSrv"
+  },
+  {
+   "aliases": [],
+   "id": "S0255",
+   "kind": "malware",
+   "name": "DDKONG"
+  },
+  {
+   "aliases": [
+    "DEADEYE.APPEND",
+    "DEADEYE.EMBED"
+   ],
+   "id": "S1052",
+   "kind": "malware",
+   "name": "DEADEYE"
+  },
+  {
+   "aliases": [],
+   "id": "S1134",
+   "kind": "malware",
+   "name": "DEADWOOD"
+  },
+  {
+   "aliases": [],
+   "id": "S0616",
+   "kind": "malware",
+   "name": "DEATHRANSOM"
+  },
+  {
+   "aliases": [],
+   "id": "S9063",
+   "kind": "malware",
+   "name": "DEEPROOT"
+  },
+  {
+   "aliases": [],
+   "id": "S0213",
+   "kind": "malware",
+   "name": "DOGCALL"
+  },
+  {
+   "aliases": [],
+   "id": "S9021",
+   "kind": "malware",
+   "name": "DOWNIISSA"
+  },
+  {
+   "aliases": [],
+   "id": "S0694",
+   "kind": "malware",
+   "name": "DRATzarus"
+  },
+  {
+   "aliases": [],
+   "id": "S9013",
+   "kind": "malware",
+   "name": "DRYHOOK"
+  },
+  {
+   "aliases": [],
+   "id": "S1158",
+   "kind": "malware",
+   "name": "DUSTPAN"
+  },
+  {
+   "aliases": [],
+   "id": "S1159",
+   "kind": "malware",
+   "name": "DUSTTRAP"
+  },
+  {
+   "aliases": [],
+   "id": "S0497",
+   "kind": "malware",
+   "name": "Dacls"
+  },
+  {
+   "aliases": [],
+   "id": "S1014",
+   "kind": "malware",
+   "name": "DanBot"
+  },
+  {
+   "aliases": [
+    "DarkKomet",
+    "FYNLOS",
+    "Fynloski",
+    "Krademok"
+   ],
+   "id": "S0334",
+   "kind": "malware",
+   "name": "DarkComet"
+  },
+  {
+   "aliases": [],
+   "id": "S1111",
+   "kind": "malware",
+   "name": "DarkGate"
+  },
+  {
+   "aliases": [],
+   "id": "S1066",
+   "kind": "malware",
+   "name": "DarkTortilla"
+  },
+  {
+   "aliases": [],
+   "id": "S0673",
+   "kind": "malware",
+   "name": "DarkWatchman"
+  },
+  {
+   "aliases": [
+    "Muirim",
+    "Nioupale"
+   ],
+   "id": "S0187",
+   "kind": "malware",
+   "name": "Daserf"
+  },
+  {
+   "aliases": [],
+   "id": "S0243",
+   "kind": "malware",
+   "name": "DealersChoice"
+  },
+  {
+   "aliases": [],
+   "id": "S0354",
+   "kind": "malware",
+   "name": "Denis"
+  },
+  {
+   "aliases": [
+    "PHOTO"
+   ],
+   "id": "S0021",
+   "kind": "malware",
+   "name": "Derusbi"
+  },
+  {
+   "aliases": [],
+   "id": "S0659",
+   "kind": "malware",
+   "name": "Diavol"
+  },
+  {
+   "aliases": [],
+   "id": "S0200",
+   "kind": "malware",
+   "name": "Dipsind"
+  },
+  {
+   "aliases": [],
+   "id": "S1088",
+   "kind": "malware",
+   "name": "Disco"
+  },
+  {
+   "aliases": [],
+   "id": "S9002",
+   "kind": "tool",
+   "name": "Diskpart"
+  },
+  {
+   "aliases": [],
+   "id": "S1021",
+   "kind": "malware",
+   "name": "DnsSystem"
+  },
+  {
+   "aliases": [
+    "Retefe"
+   ],
+   "id": "S0281",
+   "kind": "malware",
+   "name": "Dok"
+  },
+  {
+   "aliases": [],
+   "id": "S0600",
+   "kind": "malware",
+   "name": "Doki"
+  },
+  {
+   "aliases": [],
+   "id": "S0695",
+   "kind": "tool",
+   "name": "Donut"
+  },
+  {
+   "aliases": [],
+   "id": "S0186",
+   "kind": "malware",
+   "name": "DownPaper"
+  },
+  {
+   "aliases": [
+    "Delphacy"
+   ],
+   "id": "S0134",
+   "kind": "malware",
+   "name": "Downdelph"
+  },
+  {
+   "aliases": [
+    "Bugat v5"
+   ],
+   "id": "S0384",
+   "kind": "malware",
+   "name": "Dridex"
+  },
+  {
+   "aliases": [],
+   "id": "S0547",
+   "kind": "malware",
+   "name": "DropBook"
+  },
+  {
+   "aliases": [],
+   "id": "S0502",
+   "kind": "malware",
+   "name": "Drovorub"
+  },
+  {
+   "aliases": [],
+   "id": "S0567",
+   "kind": "malware",
+   "name": "Dtrack"
+  },
+  {
+   "aliases": [],
+   "id": "S0038",
+   "kind": "malware",
+   "name": "Duqu"
+  },
+  {
+   "aliases": [
+    "NeD Worm"
+   ],
+   "id": "S0062",
+   "kind": "malware",
+   "name": "DustySky"
+  },
+  {
+   "aliases": [],
+   "id": "S9038",
+   "kind": "malware",
+   "name": "DynoWiper"
+  },
+  {
+   "aliases": [
+    "Dyreza",
+    "Dyzap"
+   ],
+   "id": "S0024",
+   "kind": "malware",
+   "name": "Dyre"
+  },
+  {
+   "aliases": [],
+   "id": "S0593",
+   "kind": "malware",
+   "name": "ECCENTRICBANDWAGON"
+  },
+  {
+   "aliases": [
+    "SNAKEHOSE"
+   ],
+   "id": "S0605",
+   "kind": "malware",
+   "name": "EKANS"
+  },
+  {
+   "aliases": [],
+   "id": "S0064",
+   "kind": "malware",
+   "name": "ELMER"
+  },
+  {
+   "aliases": [],
+   "id": "S0568",
+   "kind": "malware",
+   "name": "EVILNUM"
+  },
+  {
+   "aliases": [],
+   "id": "S0377",
+   "kind": "malware",
+   "name": "Ebury"
+  },
+  {
+   "aliases": [
+    "DESLoader",
+    "HEAVYHAND",
+    "SigLoader"
+   ],
+   "id": "S0624",
+   "kind": "malware",
+   "name": "Ecipekac"
+  },
+  {
+   "aliases": [],
+   "id": "S0554",
+   "kind": "malware",
+   "name": "Egregor"
+  },
+  {
+   "aliases": [
+    "BKDR_ESILE",
+    "Page"
+   ],
+   "id": "S0081",
+   "kind": "malware",
+   "name": "Elise"
+  },
+  {
+   "aliases": [],
+   "id": "S1247",
+   "kind": "malware",
+   "name": "Embargo"
+  },
+  {
+   "aliases": [],
+   "id": "S0082",
+   "kind": "malware",
+   "name": "Emissary"
+  },
+  {
+   "aliases": [
+    "Geodo"
+   ],
+   "id": "S0367",
+   "kind": "malware",
+   "name": "Emotet"
+  },
+  {
+   "aliases": [
+    "EmPyre",
+    "PowerShell Empire"
+   ],
+   "id": "S0363",
+   "kind": "tool",
+   "name": "Empire"
+  },
+  {
+   "aliases": [],
+   "id": "S0634",
+   "kind": "malware",
+   "name": "EnvyScout"
+  },
+  {
+   "aliases": [
+    "TadjMakhal",
+    "Tavdig",
+    "Wipbot",
+    "WorldCupSec"
+   ],
+   "id": "S0091",
+   "kind": "malware",
+   "name": "Epic"
+  },
+  {
+   "aliases": [],
+   "id": "S0396",
+   "kind": "malware",
+   "name": "EvilBunny"
+  },
+  {
+   "aliases": [],
+   "id": "S0152",
+   "kind": "malware",
+   "name": "EvilGrab"
+  },
+  {
+   "aliases": [],
+   "id": "S0401",
+   "kind": "malware",
+   "name": "Exaramel for Linux"
+  },
+  {
+   "aliases": [],
+   "id": "S0343",
+   "kind": "malware",
+   "name": "Exaramel for Windows"
+  },
+  {
+   "aliases": [],
+   "id": "S1179",
+   "kind": "malware",
+   "name": "Exbyte"
+  },
+  {
+   "aliases": [],
+   "id": "S0361",
+   "kind": "tool",
+   "name": "Expand"
+  },
+  {
+   "aliases": [],
+   "id": "S0569",
+   "kind": "malware",
+   "name": "Explosive"
+  },
+  {
+   "aliases": [],
+   "id": "S0181",
+   "kind": "malware",
+   "name": "FALLCHILL"
+  },
+  {
+   "aliases": [
+    "GreyEnergy mini"
+   ],
+   "id": "S0267",
+   "kind": "malware",
+   "name": "FELIXROOT"
+  },
+  {
+   "aliases": [],
+   "id": "S0618",
+   "kind": "malware",
+   "name": "FIVEHANDS"
+  },
+  {
+   "aliases": [],
+   "id": "S0036",
+   "kind": "malware",
+   "name": "FLASHFLOOD"
+  },
+  {
+   "aliases": [],
+   "id": "S0173",
+   "kind": "malware",
+   "name": "FLIPSIDE"
+  },
+  {
+   "aliases": [],
+   "id": "S1120",
+   "kind": "malware",
+   "name": "FRAMESTING"
+  },
+  {
+   "aliases": [],
+   "id": "S1144",
+   "kind": "tool",
+   "name": "FRP"
+  },
+  {
+   "aliases": [
+    "DILLJUICE stage2"
+   ],
+   "id": "S0628",
+   "kind": "malware",
+   "name": "FYAnti"
+  },
+  {
+   "aliases": [],
+   "id": "S0076",
+   "kind": "malware",
+   "name": "FakeM"
+  },
+  {
+   "aliases": [],
+   "id": "S0512",
+   "kind": "malware",
+   "name": "FatDuke"
+  },
+  {
+   "aliases": [],
+   "id": "S0171",
+   "kind": "malware",
+   "name": "Felismus"
+  },
+  {
+   "aliases": [],
+   "id": "S0679",
+   "kind": "malware",
+   "name": "Ferocious"
+  },
+  {
+   "aliases": [],
+   "id": "S0120",
+   "kind": "tool",
+   "name": "Fgdump"
+  },
+  {
+   "aliases": [
+    "FinSpy"
+   ],
+   "id": "S0182",
+   "kind": "malware",
+   "name": "FinFisher"
+  },
+  {
+   "aliases": [],
+   "id": "S0355",
+   "kind": "malware",
+   "name": "Final1stspy"
+  },
+  {
+   "aliases": [],
+   "id": "S0696",
+   "kind": "malware",
+   "name": "Flagpro"
+  },
+  {
+   "aliases": [
+    "Flamer",
+    "sKyWIper"
+   ],
+   "id": "S0143",
+   "kind": "malware",
+   "name": "Flame"
+  },
+  {
+   "aliases": [],
+   "id": "S0381",
+   "kind": "malware",
+   "name": "FlawedAmmyy"
+  },
+  {
+   "aliases": [],
+   "id": "S0383",
+   "kind": "malware",
+   "name": "FlawedGrace"
+  },
+  {
+   "aliases": [],
+   "id": "S0661",
+   "kind": "malware",
+   "name": "FoggyWeb"
+  },
+  {
+   "aliases": [],
+   "id": "S9033",
+   "kind": "malware",
+   "name": "Fooder"
+  },
+  {
+   "aliases": [],
+   "id": "S0193",
+   "kind": "tool",
+   "name": "Forfiles"
+  },
+  {
+   "aliases": [
+    "Trinity"
+   ],
+   "id": "S0503",
+   "kind": "malware",
+   "name": "FrameworkPOS"
+  },
+  {
+   "aliases": [],
+   "id": "S0277",
+   "kind": "malware",
+   "name": "FruitFly"
+  },
+  {
+   "aliases": [],
+   "id": "S1044",
+   "kind": "malware",
+   "name": "FunnyDream"
+  },
+  {
+   "aliases": [],
+   "id": "S0410",
+   "kind": "malware",
+   "name": "Fysbis"
+  },
+  {
+   "aliases": [],
+   "id": "S1117",
+   "kind": "malware",
+   "name": "GLASSTOKEN"
+  },
+  {
+   "aliases": [
+    "Trojan.GTALK"
+   ],
+   "id": "S0026",
+   "kind": "malware",
+   "name": "GLOOXMAIL"
+  },
+  {
+   "aliases": [],
+   "id": "S0417",
+   "kind": "malware",
+   "name": "GRIFFON"
+  },
+  {
+   "aliases": [
+    "WhiteBear"
+   ],
+   "id": "S0168",
+   "kind": "malware",
+   "name": "Gazer"
+  },
+  {
+   "aliases": [
+    "Gelsemine",
+    "Gelsenicine",
+    "Gelsevirine"
+   ],
+   "id": "S0666",
+   "kind": "malware",
+   "name": "Gelsemium"
+  },
+  {
+   "aliases": [],
+   "id": "S0049",
+   "kind": "malware",
+   "name": "GeminiDuke"
+  },
+  {
+   "aliases": [],
+   "id": "S0460",
+   "kind": "malware",
+   "name": "Get2"
+  },
+  {
+   "aliases": [],
+   "id": "S9010",
+   "kind": "malware",
+   "name": "GlassWorm"
+  },
+  {
+   "aliases": [],
+   "id": "S1197",
+   "kind": "malware",
+   "name": "GoBear"
+  },
+  {
+   "aliases": [],
+   "id": "S0249",
+   "kind": "malware",
+   "name": "Gold Dragon"
+  },
+  {
+   "aliases": [],
+   "id": "S0597",
+   "kind": "malware",
+   "name": "GoldFinder"
+  },
+  {
+   "aliases": [
+    "SUNSHUTTLE"
+   ],
+   "id": "S0588",
+   "kind": "malware",
+   "name": "GoldMax"
+  },
+  {
+   "aliases": [],
+   "id": "S0493",
+   "kind": "malware",
+   "name": "GoldenSpy"
+  },
+  {
+   "aliases": [],
+   "id": "S1198",
+   "kind": "malware",
+   "name": "Gomir"
+  },
+  {
+   "aliases": [],
+   "id": "S0477",
+   "kind": "malware",
+   "name": "Goopy"
+  },
+  {
+   "aliases": [],
+   "id": "S1138",
+   "kind": "malware",
+   "name": "Gootloader"
+  },
+  {
+   "aliases": [],
+   "id": "S0531",
+   "kind": "malware",
+   "name": "Grandoreiro"
+  },
+  {
+   "aliases": [],
+   "id": "S0237",
+   "kind": "malware",
+   "name": "GravityRAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0690",
+   "kind": "malware",
+   "name": "Green Lambert"
+  },
+  {
+   "aliases": [],
+   "id": "S0342",
+   "kind": "malware",
+   "name": "GreyEnergy"
+  },
+  {
+   "aliases": [],
+   "id": "S0632",
+   "kind": "malware",
+   "name": "GrimAgent"
+  },
+  {
+   "aliases": [],
+   "id": "S0561",
+   "kind": "malware",
+   "name": "GuLoader"
+  },
+  {
+   "aliases": [],
+   "id": "S0132",
+   "kind": "malware",
+   "name": "H1N1"
+  },
+  {
+   "aliases": [],
+   "id": "S0151",
+   "kind": "malware",
+   "name": "HALFBAKED"
+  },
+  {
+   "aliases": [
+    "HammerDuke",
+    "NetDuke"
+   ],
+   "id": "S0037",
+   "kind": "malware",
+   "name": "HAMMERTOSS"
+  },
+  {
+   "aliases": [],
+   "id": "S0214",
+   "kind": "malware",
+   "name": "HAPPYWORK"
+  },
+  {
+   "aliases": [],
+   "id": "S0246",
+   "kind": "malware",
+   "name": "HARDRAIN"
+  },
+  {
+   "aliases": [],
+   "id": "S0391",
+   "kind": "malware",
+   "name": "HAWKBALL"
+  },
+  {
+   "aliases": [
+    "Custom HDoor"
+   ],
+   "id": "S0061",
+   "kind": "malware",
+   "name": "HDoor"
+  },
+  {
+   "aliases": [],
+   "id": "S0617",
+   "kind": "malware",
+   "name": "HELLOKITTY"
+  },
+  {
+   "aliases": [],
+   "id": "S0135",
+   "kind": "malware",
+   "name": "HIDEDRV"
+  },
+  {
+   "aliases": [],
+   "id": "S1230",
+   "kind": "malware",
+   "name": "HIUPAN"
+  },
+  {
+   "aliases": [],
+   "id": "S0232",
+   "kind": "malware",
+   "name": "HOMEFRY"
+  },
+  {
+   "aliases": [],
+   "id": "S0376",
+   "kind": "malware",
+   "name": "HOPLIGHT"
+  },
+  {
+   "aliases": [
+    "HUC Packet Transmit Tool"
+   ],
+   "id": "S0040",
+   "kind": "tool",
+   "name": "HTRAN"
+  },
+  {
+   "aliases": [
+    "HttpDump",
+    "Token Control"
+   ],
+   "id": "S0070",
+   "kind": "malware",
+   "name": "HTTPBrowser"
+  },
+  {
+   "aliases": [],
+   "id": "S9007",
+   "kind": "malware",
+   "name": "HTTPTroy"
+  },
+  {
+   "aliases": [],
+   "id": "S1097",
+   "kind": "malware",
+   "name": "HUI Loader"
+  },
+  {
+   "aliases": [],
+   "id": "S0047",
+   "kind": "malware",
+   "name": "Hacking Team UEFI Rootkit"
+  },
+  {
+   "aliases": [
+    "Chanitor"
+   ],
+   "id": "S0499",
+   "kind": "malware",
+   "name": "Hancitor"
+  },
+  {
+   "aliases": [],
+   "id": "S1211",
+   "kind": "malware",
+   "name": "Hannotog"
+  },
+  {
+   "aliases": [],
+   "id": "S0224",
+   "kind": "tool",
+   "name": "Havij"
+  },
+  {
+   "aliases": [],
+   "id": "S1229",
+   "kind": "malware",
+   "name": "Havoc"
+  },
+  {
+   "aliases": [],
+   "id": "S9018",
+   "kind": "malware",
+   "name": "HeartCrypt"
+  },
+  {
+   "aliases": [],
+   "id": "S0170",
+   "kind": "malware",
+   "name": "Helminth"
+  },
+  {
+   "aliases": [
+    "DriveSlayer",
+    "Trojan.Killdisk"
+   ],
+   "id": "S0697",
+   "kind": "malware",
+   "name": "HermeticWiper"
+  },
+  {
+   "aliases": [],
+   "id": "S0698",
+   "kind": "malware",
+   "name": "HermeticWizard"
+  },
+  {
+   "aliases": [],
+   "id": "S1249",
+   "kind": "malware",
+   "name": "HexEval Loader"
+  },
+  {
+   "aliases": [],
+   "id": "S1027",
+   "kind": "malware",
+   "name": "Heyoka Backdoor"
+  },
+  {
+   "aliases": [],
+   "id": "S0087",
+   "kind": "malware",
+   "name": "Hi-Zor"
+  },
+  {
+   "aliases": [
+    "NOOPDOOR"
+   ],
+   "id": "S9023",
+   "kind": "malware",
+   "name": "HiddenFace"
+  },
+  {
+   "aliases": [],
+   "id": "S0394",
+   "kind": "malware",
+   "name": "HiddenWasp"
+  },
+  {
+   "aliases": [],
+   "id": "S0009",
+   "kind": "malware",
+   "name": "Hikit"
+  },
+  {
+   "aliases": [],
+   "id": "S0601",
+   "kind": "malware",
+   "name": "Hildegard"
+  },
+  {
+   "aliases": [],
+   "id": "S0431",
+   "kind": "malware",
+   "name": "HotCroissant"
+  },
+  {
+   "aliases": [
+    "9002 RAT",
+    "Aurora",
+    "HidraQ",
+    "HomeUnix",
+    "Homux",
+    "HydraQ",
+    "McRat",
+    "MdmBot",
+    "Roarur"
+   ],
+   "id": "S0203",
+   "kind": "malware",
+   "name": "Hydraq"
+  },
+  {
+   "aliases": [],
+   "id": "S0398",
+   "kind": "malware",
+   "name": "HyperBro"
+  },
+  {
+   "aliases": [],
+   "id": "S0537",
+   "kind": "malware",
+   "name": "HyperStack"
+  },
+  {
+   "aliases": [],
+   "id": "S1152",
+   "kind": "malware",
+   "name": "IMAPLoader"
+  },
+  {
+   "aliases": [],
+   "id": "S1139",
+   "kind": "malware",
+   "name": "INC Ransomware"
+  },
+  {
+   "aliases": [],
+   "id": "S9046",
+   "kind": "malware",
+   "name": "IOControl"
+  },
+  {
+   "aliases": [],
+   "id": "S1132",
+   "kind": "malware",
+   "name": "IPsec Helper"
+  },
+  {
+   "aliases": [],
+   "id": "S0189",
+   "kind": "malware",
+   "name": "ISMInjector"
+  },
+  {
+   "aliases": [],
+   "id": "S1022",
+   "kind": "malware",
+   "name": "IceApple"
+  },
+  {
+   "aliases": [],
+   "id": "S0483",
+   "kind": "malware",
+   "name": "IcedID"
+  },
+  {
+   "aliases": [],
+   "id": "S0434",
+   "kind": "tool",
+   "name": "Imminent Monitor"
+  },
+  {
+   "aliases": [],
+   "id": "S0357",
+   "kind": "tool",
+   "name": "Impacket"
+  },
+  {
+   "aliases": [
+    "CRASHOVERRIDE",
+    "Win32/Industroyer"
+   ],
+   "id": "S0604",
+   "kind": "malware",
+   "name": "Industroyer"
+  },
+  {
+   "aliases": [],
+   "id": "S1072",
+   "kind": "malware",
+   "name": "Industroyer2"
+  },
+  {
+   "aliases": [],
+   "id": "S0259",
+   "kind": "malware",
+   "name": "InnaputRAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0260",
+   "kind": "malware",
+   "name": "InvisiMole"
+  },
+  {
+   "aliases": [],
+   "id": "S1245",
+   "kind": "malware",
+   "name": "InvisibleFerret"
+  },
+  {
+   "aliases": [],
+   "id": "S0231",
+   "kind": "tool",
+   "name": "Invoke-PSImage"
+  },
+  {
+   "aliases": [],
+   "id": "S0581",
+   "kind": "tool",
+   "name": "IronNetInjector"
+  },
+  {
+   "aliases": [],
+   "id": "S9029",
+   "kind": "malware",
+   "name": "IronWind"
+  },
+  {
+   "aliases": [],
+   "id": "S0015",
+   "kind": "malware",
+   "name": "Ixeshe"
+  },
+  {
+   "aliases": [],
+   "id": "S1203",
+   "kind": "malware",
+   "name": "J-magic"
+  },
+  {
+   "aliases": [],
+   "id": "S0389",
+   "kind": "malware",
+   "name": "JCry"
+  },
+  {
+   "aliases": [
+    "GAMEFISH",
+    "JKEYSKW",
+    "Sednit",
+    "Seduploader",
+    "SofacyCarberp",
+    "Trojan.Sofacy"
+   ],
+   "id": "S0044",
+   "kind": "malware",
+   "name": "JHUHUGIT"
+  },
+  {
+   "aliases": [],
+   "id": "S0201",
+   "kind": "malware",
+   "name": "JPIN"
+  },
+  {
+   "aliases": [],
+   "id": "S0648",
+   "kind": "malware",
+   "name": "JSS Loader"
+  },
+  {
+   "aliases": [],
+   "id": "S0163",
+   "kind": "malware",
+   "name": "Janicab"
+  },
+  {
+   "aliases": [],
+   "id": "S0528",
+   "kind": "malware",
+   "name": "Javali"
+  },
+  {
+   "aliases": [],
+   "id": "S1206",
+   "kind": "malware",
+   "name": "JumbledPath"
+  },
+  {
+   "aliases": [],
+   "id": "S0215",
+   "kind": "malware",
+   "name": "KARAE"
+  },
+  {
+   "aliases": [],
+   "id": "S0271",
+   "kind": "malware",
+   "name": "KEYMARBLE"
+  },
+  {
+   "aliases": [
+    "KEYPLUG.LINUX"
+   ],
+   "id": "S1051",
+   "kind": "malware",
+   "name": "KEYPLUG"
+  },
+  {
+   "aliases": [],
+   "id": "S0526",
+   "kind": "malware",
+   "name": "KGH_SPY"
+  },
+  {
+   "aliases": [],
+   "id": "S0669",
+   "kind": "malware",
+   "name": "KOCTOPUS"
+  },
+  {
+   "aliases": [],
+   "id": "S0156",
+   "kind": "malware",
+   "name": "KOMPROGO"
+  },
+  {
+   "aliases": [],
+   "id": "S0356",
+   "kind": "malware",
+   "name": "KONNI"
+  },
+  {
+   "aliases": [],
+   "id": "S1075",
+   "kind": "malware",
+   "name": "KOPILUWAK"
+  },
+  {
+   "aliases": [],
+   "id": "S9044",
+   "kind": "malware",
+   "name": "Kali365"
+  },
+  {
+   "aliases": [
+    "KnuckleTouch"
+   ],
+   "id": "S1190",
+   "kind": "malware",
+   "name": "Kapeka"
+  },
+  {
+   "aliases": [],
+   "id": "S0088",
+   "kind": "malware",
+   "name": "Kasidet"
+  },
+  {
+   "aliases": [],
+   "id": "S0265",
+   "kind": "malware",
+   "name": "Kazuar"
+  },
+  {
+   "aliases": [],
+   "id": "S0585",
+   "kind": "malware",
+   "name": "Kerrdown"
+  },
+  {
+   "aliases": [],
+   "id": "S0487",
+   "kind": "malware",
+   "name": "Kessel"
+  },
+  {
+   "aliases": [],
+   "id": "S1020",
+   "kind": "malware",
+   "name": "Kevin"
+  },
+  {
+   "aliases": [],
+   "id": "S0387",
+   "kind": "malware",
+   "name": "KeyBoy"
+  },
+  {
+   "aliases": [
+    "OSX/Keydnap"
+   ],
+   "id": "S0276",
+   "kind": "malware",
+   "name": "Keydnap"
+  },
+  {
+   "aliases": [
+    "Win32/KillDisk.NBB",
+    "Win32/KillDisk.NBC",
+    "Win32/KillDisk.NBD",
+    "Win32/KillDisk.NBH",
+    "Win32/KillDisk.NBI"
+   ],
+   "id": "S0607",
+   "kind": "malware",
+   "name": "KillDisk"
+  },
+  {
+   "aliases": [],
+   "id": "S0599",
+   "kind": "malware",
+   "name": "Kinsing"
+  },
+  {
+   "aliases": [],
+   "id": "S0437",
+   "kind": "malware",
+   "name": "Kivars"
+  },
+  {
+   "aliases": [],
+   "id": "S0250",
+   "kind": "tool",
+   "name": "Koadic"
+  },
+  {
+   "aliases": [],
+   "id": "S0641",
+   "kind": "malware",
+   "name": "Kobalos"
+  },
+  {
+   "aliases": [],
+   "id": "S0162",
+   "kind": "malware",
+   "name": "Komplex"
+  },
+  {
+   "aliases": [],
+   "id": "S0236",
+   "kind": "malware",
+   "name": "Kwampirs"
+  },
+  {
+   "aliases": [
+    "PROMPTSTEAL"
+   ],
+   "id": "S9035",
+   "kind": "malware",
+   "name": "LAMEHUG"
+  },
+  {
+   "aliases": [],
+   "id": "S9061",
+   "kind": "malware",
+   "name": "LIGHTRAIL"
+  },
+  {
+   "aliases": [],
+   "id": "S1119",
+   "kind": "malware",
+   "name": "LIGHTWIRE"
+  },
+  {
+   "aliases": [],
+   "id": "S1121",
+   "kind": "malware",
+   "name": "LITTLELAMB.WOOLTEA"
+  },
+  {
+   "aliases": [],
+   "id": "S9020",
+   "kind": "malware",
+   "name": "LODEINFO"
+  },
+  {
+   "aliases": [],
+   "id": "S0042",
+   "kind": "malware",
+   "name": "LOWBALL"
+  },
+  {
+   "aliases": [],
+   "id": "S9036",
+   "kind": "malware",
+   "name": "LP-Notes"
+  },
+  {
+   "aliases": [],
+   "id": "S0349",
+   "kind": "tool",
+   "name": "LaZagne"
+  },
+  {
+   "aliases": [
+    "IceNova",
+    "Unidentified 111"
+   ],
+   "id": "S1160",
+   "kind": "malware",
+   "name": "Latrodectus"
+  },
+  {
+   "aliases": [],
+   "id": "S9039",
+   "kind": "malware",
+   "name": "LazyWiper"
+  },
+  {
+   "aliases": [],
+   "id": "S0395",
+   "kind": "malware",
+   "name": "LightNeuron"
+  },
+  {
+   "aliases": [],
+   "id": "S1185",
+   "kind": "malware",
+   "name": "LightSpy"
+  },
+  {
+   "aliases": [],
+   "id": "S1186",
+   "kind": "malware",
+   "name": "Line Dancer"
+  },
+  {
+   "aliases": [],
+   "id": "S1188",
+   "kind": "malware",
+   "name": "Line Runner"
+  },
+  {
+   "aliases": [],
+   "id": "S0211",
+   "kind": "malware",
+   "name": "Linfo"
+  },
+  {
+   "aliases": [],
+   "id": "S0362",
+   "kind": "malware",
+   "name": "Linux Rabbit"
+  },
+  {
+   "aliases": [],
+   "id": "S0513",
+   "kind": "malware",
+   "name": "LiteDuke"
+  },
+  {
+   "aliases": [],
+   "id": "S0680",
+   "kind": "malware",
+   "name": "LitePower"
+  },
+  {
+   "aliases": [
+    "DiceLoader",
+    "Icebot",
+    "Tirion"
+   ],
+   "id": "S0681",
+   "kind": "malware",
+   "name": "Lizar"
+  },
+  {
+   "aliases": [],
+   "id": "S1101",
+   "kind": "malware",
+   "name": "LoFiSe"
+  },
+  {
+   "aliases": [],
+   "id": "S0397",
+   "kind": "malware",
+   "name": "LoJax"
+  },
+  {
+   "aliases": [],
+   "id": "S1199",
+   "kind": "malware",
+   "name": "LockBit 2.0"
+  },
+  {
+   "aliases": [
+    "LockBit Black"
+   ],
+   "id": "S1202",
+   "kind": "malware",
+   "name": "LockBit 3.0"
+  },
+  {
+   "aliases": [],
+   "id": "S0372",
+   "kind": "malware",
+   "name": "LockerGoga"
+  },
+  {
+   "aliases": [],
+   "id": "S0447",
+   "kind": "malware",
+   "name": "Lokibot"
+  },
+  {
+   "aliases": [],
+   "id": "S0582",
+   "kind": "malware",
+   "name": "LookBack"
+  },
+  {
+   "aliases": [],
+   "id": "S0451",
+   "kind": "malware",
+   "name": "LoudMiner"
+  },
+  {
+   "aliases": [],
+   "id": "S0121",
+   "kind": "tool",
+   "name": "Lslsass"
+  },
+  {
+   "aliases": [],
+   "id": "S0532",
+   "kind": "malware",
+   "name": "Lucifer"
+  },
+  {
+   "aliases": [
+    "LummaStealer"
+   ],
+   "id": "S1213",
+   "kind": "malware",
+   "name": "Lumma Stealer"
+  },
+  {
+   "aliases": [],
+   "id": "S1143",
+   "kind": "malware",
+   "name": "LunarLoader"
+  },
+  {
+   "aliases": [],
+   "id": "S1142",
+   "kind": "malware",
+   "name": "LunarMail"
+  },
+  {
+   "aliases": [],
+   "id": "S1141",
+   "kind": "malware",
+   "name": "LunarWeb"
+  },
+  {
+   "aliases": [
+    "Enfal"
+   ],
+   "id": "S0010",
+   "kind": "malware",
+   "name": "Lurid"
+  },
+  {
+   "aliases": [],
+   "id": "S0500",
+   "kind": "tool",
+   "name": "MCMD"
+  },
+  {
+   "aliases": [],
+   "id": "S1220",
+   "kind": "malware",
+   "name": "MEDUSA"
+  },
+  {
+   "aliases": [],
+   "id": "S0443",
+   "kind": "malware",
+   "name": "MESSAGETAP"
+  },
+  {
+   "aliases": [],
+   "id": "S1221",
+   "kind": "malware",
+   "name": "MOPSLED"
+  },
+  {
+   "aliases": [],
+   "id": "S0233",
+   "kind": "malware",
+   "name": "MURKYTOP"
+  },
+  {
+   "aliases": [
+    "DazzleSpy",
+    "OSX.CDDS"
+   ],
+   "id": "S1016",
+   "kind": "malware",
+   "name": "MacMa"
+  },
+  {
+   "aliases": [],
+   "id": "S0282",
+   "kind": "malware",
+   "name": "MacSpy"
+  },
+  {
+   "aliases": [
+    "Pyark"
+   ],
+   "id": "S0409",
+   "kind": "malware",
+   "name": "Machete"
+  },
+  {
+   "aliases": [],
+   "id": "S1060",
+   "kind": "malware",
+   "name": "Mafalda"
+  },
+  {
+   "aliases": [],
+   "id": "S1182",
+   "kind": "malware",
+   "name": "MagicRAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0413",
+   "kind": "tool",
+   "name": "MailSniper"
+  },
+  {
+   "aliases": [],
+   "id": "S1169",
+   "kind": "malware",
+   "name": "Mango"
+  },
+  {
+   "aliases": [],
+   "id": "S1156",
+   "kind": "malware",
+   "name": "Manjusaka"
+  },
+  {
+   "aliases": [],
+   "id": "S0652",
+   "kind": "malware",
+   "name": "MarkiRAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0167",
+   "kind": "malware",
+   "name": "Matryoshka"
+  },
+  {
+   "aliases": [],
+   "id": "S0449",
+   "kind": "malware",
+   "name": "Maze"
+  },
+  {
+   "aliases": [],
+   "id": "S0459",
+   "kind": "malware",
+   "name": "MechaFlounder"
+  },
+  {
+   "aliases": [],
+   "id": "S1244",
+   "kind": "malware",
+   "name": "Medusa Ransomware"
+  },
+  {
+   "aliases": [],
+   "id": "S0576",
+   "kind": "malware",
+   "name": "MegaCortex"
+  },
+  {
+   "aliases": [],
+   "id": "S1191",
+   "kind": "malware",
+   "name": "Megazord"
+  },
+  {
+   "aliases": [],
+   "id": "S0530",
+   "kind": "malware",
+   "name": "Melcoz"
+  },
+  {
+   "aliases": [
+    "Casbaneiro"
+   ],
+   "id": "S0455",
+   "kind": "malware",
+   "name": "Metamorfo"
+  },
+  {
+   "aliases": [],
+   "id": "S0688",
+   "kind": "malware",
+   "name": "Meteor"
+  },
+  {
+   "aliases": [],
+   "id": "S1146",
+   "kind": "malware",
+   "name": "MgBot"
+  },
+  {
+   "aliases": [],
+   "id": "S0339",
+   "kind": "malware",
+   "name": "Micropsia"
+  },
+  {
+   "aliases": [
+    "James"
+   ],
+   "id": "S1015",
+   "kind": "malware",
+   "name": "Milan"
+  },
+  {
+   "aliases": [],
+   "id": "S0179",
+   "kind": "tool",
+   "name": "MimiPenguin"
+  },
+  {
+   "aliases": [],
+   "id": "S0002",
+   "kind": "tool",
+   "name": "Mimikatz"
+  },
+  {
+   "aliases": [],
+   "id": "S0133",
+   "kind": "malware",
+   "name": "Miner-C"
+  },
+  {
+   "aliases": [],
+   "id": "S9043",
+   "kind": "malware",
+   "name": "Mini Shai-Hulud"
+  },
+  {
+   "aliases": [],
+   "id": "S9059",
+   "kind": "malware",
+   "name": "MiniBike"
+  },
+  {
+   "aliases": [],
+   "id": "S9062",
+   "kind": "malware",
+   "name": "MiniBrowse"
+  },
+  {
+   "aliases": [],
+   "id": "S9060",
+   "kind": "malware",
+   "name": "MiniBus"
+  },
+  {
+   "aliases": [],
+   "id": "S0051",
+   "kind": "malware",
+   "name": "MiniDuke"
+  },
+  {
+   "aliases": [],
+   "id": "S9052",
+   "kind": "malware",
+   "name": "MiniFast"
+  },
+  {
+   "aliases": [],
+   "id": "S9053",
+   "kind": "malware",
+   "name": "MiniJunk"
+  },
+  {
+   "aliases": [],
+   "id": "S0280",
+   "kind": "malware",
+   "name": "MirageFox"
+  },
+  {
+   "aliases": [],
+   "id": "S9022",
+   "kind": "malware",
+   "name": "MirrorStealer"
+  },
+  {
+   "aliases": [],
+   "id": "S0084",
+   "kind": "malware",
+   "name": "Mis-Type"
+  },
+  {
+   "aliases": [],
+   "id": "S0083",
+   "kind": "malware",
+   "name": "Misdat"
+  },
+  {
+   "aliases": [],
+   "id": "S1122",
+   "kind": "malware",
+   "name": "Mispadu"
+  },
+  {
+   "aliases": [],
+   "id": "S0080",
+   "kind": "malware",
+   "name": "Mivast"
+  },
+  {
+   "aliases": [],
+   "id": "S0079",
+   "kind": "malware",
+   "name": "MobileOrder"
+  },
+  {
+   "aliases": [],
+   "id": "S0553",
+   "kind": "malware",
+   "name": "MoleNet"
+  },
+  {
+   "aliases": [],
+   "id": "S1137",
+   "kind": "malware",
+   "name": "Moneybird"
+  },
+  {
+   "aliases": [],
+   "id": "S1026",
+   "kind": "malware",
+   "name": "Mongall"
+  },
+  {
+   "aliases": [],
+   "id": "S0149",
+   "kind": "malware",
+   "name": "MoonWind"
+  },
+  {
+   "aliases": [
+    "SKID",
+    "SpicyOmelette",
+    "Terra Loader"
+   ],
+   "id": "S0284",
+   "kind": "malware",
+   "name": "More_eggs"
+  },
+  {
+   "aliases": [],
+   "id": "S1047",
+   "kind": "malware",
+   "name": "Mori"
+  },
+  {
+   "aliases": [],
+   "id": "S0256",
+   "kind": "malware",
+   "name": "Mosquito"
+  },
+  {
+   "aliases": [],
+   "id": "S9032",
+   "kind": "malware",
+   "name": "MuddyViper"
+  },
+  {
+   "aliases": [],
+   "id": "S1135",
+   "kind": "malware",
+   "name": "MultiLayer Wiper"
+  },
+  {
+   "aliases": [],
+   "id": "S0699",
+   "kind": "tool",
+   "name": "Mythic"
+  },
+  {
+   "aliases": [],
+   "id": "S0590",
+   "kind": "tool",
+   "name": "NBTscan"
+  },
+  {
+   "aliases": [],
+   "id": "S0272",
+   "kind": "malware",
+   "name": "NDiskMonitor"
+  },
+  {
+   "aliases": [],
+   "id": "S0034",
+   "kind": "malware",
+   "name": "NETEAGLE"
+  },
+  {
+   "aliases": [],
+   "id": "S0198",
+   "kind": "malware",
+   "name": "NETWIRE"
+  },
+  {
+   "aliases": [],
+   "id": "S1106",
+   "kind": "malware",
+   "name": "NGLite"
+  },
+  {
+   "aliases": [],
+   "id": "S1192",
+   "kind": "malware",
+   "name": "NICECURL"
+  },
+  {
+   "aliases": [],
+   "id": "S1107",
+   "kind": "malware",
+   "name": "NKAbuse"
+  },
+  {
+   "aliases": [],
+   "id": "S0353",
+   "kind": "malware",
+   "name": "NOKKI"
+  },
+  {
+   "aliases": [],
+   "id": "S9025",
+   "kind": "malware",
+   "name": "NOOPLDR"
+  },
+  {
+   "aliases": [],
+   "id": "S1131",
+   "kind": "tool",
+   "name": "NPPSPY"
+  },
+  {
+   "aliases": [],
+   "id": "S0205",
+   "kind": "malware",
+   "name": "Naid"
+  },
+  {
+   "aliases": [],
+   "id": "S0228",
+   "kind": "malware",
+   "name": "NanHaiShu"
+  },
+  {
+   "aliases": [],
+   "id": "S0336",
+   "kind": "malware",
+   "name": "NanoCore"
+  },
+  {
+   "aliases": [],
+   "id": "S0637",
+   "kind": "malware",
+   "name": "NativeZone"
+  },
+  {
+   "aliases": [],
+   "id": "S0247",
+   "kind": "malware",
+   "name": "NavRAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0630",
+   "kind": "malware",
+   "name": "Nebulae"
+  },
+  {
+   "aliases": [],
+   "id": "S1189",
+   "kind": "malware",
+   "name": "Neo-reGeorg"
+  },
+  {
+   "aliases": [],
+   "id": "S0691",
+   "kind": "malware",
+   "name": "Neoichor"
+  },
+  {
+   "aliases": [],
+   "id": "S0210",
+   "kind": "malware",
+   "name": "Nerex"
+  },
+  {
+   "aliases": [
+    "net.exe"
+   ],
+   "id": "S0039",
+   "kind": "tool",
+   "name": "Net"
+  },
+  {
+   "aliases": [
+    "NetC"
+   ],
+   "id": "S0056",
+   "kind": "malware",
+   "name": "Net Crawler"
+  },
+  {
+   "aliases": [],
+   "id": "S0033",
+   "kind": "malware",
+   "name": "NetTraveler"
+  },
+  {
+   "aliases": [],
+   "id": "S0457",
+   "kind": "malware",
+   "name": "Netwalker"
+  },
+  {
+   "aliases": [
+    "Backdoor.Nidiran"
+   ],
+   "id": "S0118",
+   "kind": "malware",
+   "name": "Nidiran"
+  },
+  {
+   "aliases": [],
+   "id": "S1090",
+   "kind": "malware",
+   "name": "NightClub"
+  },
+  {
+   "aliases": [],
+   "id": "S1147",
+   "kind": "malware",
+   "name": "Nightdoor"
+  },
+  {
+   "aliases": [],
+   "id": "S1100",
+   "kind": "malware",
+   "name": "Ninja"
+  },
+  {
+   "aliases": [],
+   "id": "S0359",
+   "kind": "tool",
+   "name": "Nltest"
+  },
+  {
+   "aliases": [
+    "Diskcoder.C",
+    "ExPetr",
+    "GoldenEye",
+    "Nyetya",
+    "Petrwrap"
+   ],
+   "id": "S0368",
+   "kind": "malware",
+   "name": "NotPetya"
+  },
+  {
+   "aliases": [],
+   "id": "S1170",
+   "kind": "malware",
+   "name": "ODAgent"
+  },
+  {
+   "aliases": [
+    "Sasfis"
+   ],
+   "id": "S0138",
+   "kind": "malware",
+   "name": "OLDBAIT"
+  },
+  {
+   "aliases": [],
+   "id": "S0165",
+   "kind": "malware",
+   "name": "OSInfo"
+  },
+  {
+   "aliases": [
+    "Crossrider",
+    "Zshlayer"
+   ],
+   "id": "S0402",
+   "kind": "malware",
+   "name": "OSX/Shlayer"
+  },
+  {
+   "aliases": [
+    "Backdoor.MacOS.OCEANLOTUS.F"
+   ],
+   "id": "S0352",
+   "kind": "malware",
+   "name": "OSX_OCEANLOTUS.D"
+  },
+  {
+   "aliases": [],
+   "id": "S0644",
+   "kind": "malware",
+   "name": "ObliqueRAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0346",
+   "kind": "malware",
+   "name": "OceanSalt"
+  },
+  {
+   "aliases": [],
+   "id": "S0340",
+   "kind": "malware",
+   "name": "Octopus"
+  },
+  {
+   "aliases": [],
+   "id": "S1172",
+   "kind": "malware",
+   "name": "OilBooster"
+  },
+  {
+   "aliases": [],
+   "id": "S1171",
+   "kind": "malware",
+   "name": "OilCheck"
+  },
+  {
+   "aliases": [],
+   "id": "S0439",
+   "kind": "malware",
+   "name": "Okrum"
+  },
+  {
+   "aliases": [],
+   "id": "S0365",
+   "kind": "malware",
+   "name": "Olympic Destroyer"
+  },
+  {
+   "aliases": [],
+   "id": "S0052",
+   "kind": "malware",
+   "name": "OnionDuke"
+  },
+  {
+   "aliases": [],
+   "id": "S0264",
+   "kind": "malware",
+   "name": "OopsIE"
+  },
+  {
+   "aliases": [
+    "AIRBREAK"
+   ],
+   "id": "S0229",
+   "kind": "malware",
+   "name": "Orz"
+  },
+  {
+   "aliases": [],
+   "id": "S0594",
+   "kind": "tool",
+   "name": "Out1"
+  },
+  {
+   "aliases": [],
+   "id": "S1017",
+   "kind": "malware",
+   "name": "OutSteel"
+  },
+  {
+   "aliases": [],
+   "id": "S0072",
+   "kind": "malware",
+   "name": "OwaAuth"
+  },
+  {
+   "aliases": [
+    "Fobushell"
+   ],
+   "id": "S0598",
+   "kind": "malware",
+   "name": "P.A.S. Webshell"
+  },
+  {
+   "aliases": [
+    "Gameover ZeuS",
+    "Peer-to-Peer ZeuS"
+   ],
+   "id": "S0016",
+   "kind": "malware",
+   "name": "P2P ZeuS"
+  },
+  {
+   "aliases": [
+    "GreetCake",
+    "HEAVYPOT"
+   ],
+   "id": "S0626",
+   "kind": "malware",
+   "name": "P8RAT"
+  },
+  {
+   "aliases": [],
+   "id": "S1109",
+   "kind": "malware",
+   "name": "PACEMAKER"
+  },
+  {
+   "aliases": [],
+   "id": "S1233",
+   "kind": "malware",
+   "name": "PAKLOG"
+  },
+  {
+   "aliases": [],
+   "id": "S9014",
+   "kind": "malware",
+   "name": "PHASEJAM"
+  },
+  {
+   "aliases": [],
+   "id": "S0158",
+   "kind": "malware",
+   "name": "PHOREAL"
+  },
+  {
+   "aliases": [],
+   "id": "S9028",
+   "kind": "malware",
+   "name": "PHPsert"
+  },
+  {
+   "aliases": [],
+   "id": "S1123",
+   "kind": "malware",
+   "name": "PITSTOP"
+  },
+  {
+   "aliases": [],
+   "id": "S0254",
+   "kind": "malware",
+   "name": "PLAINTEE"
+  },
+  {
+   "aliases": [],
+   "id": "S0435",
+   "kind": "malware",
+   "name": "PLEAD"
+  },
+  {
+   "aliases": [],
+   "id": "S9066",
+   "kind": "malware",
+   "name": "POLLBLEND"
+  },
+  {
+   "aliases": [],
+   "id": "S0216",
+   "kind": "malware",
+   "name": "POORAIM"
+  },
+  {
+   "aliases": [],
+   "id": "S0150",
+   "kind": "malware",
+   "name": "POSHSPY"
+  },
+  {
+   "aliases": [
+    "DNSMessenger"
+   ],
+   "id": "S0145",
+   "kind": "malware",
+   "name": "POWERSOURCE"
+  },
+  {
+   "aliases": [
+    "Powermud"
+   ],
+   "id": "S0223",
+   "kind": "malware",
+   "name": "POWERSTATS"
+  },
+  {
+   "aliases": [],
+   "id": "S0371",
+   "kind": "malware",
+   "name": "POWERTON"
+  },
+  {
+   "aliases": [],
+   "id": "S0184",
+   "kind": "malware",
+   "name": "POWRUNER"
+  },
+  {
+   "aliases": [],
+   "id": "S0613",
+   "kind": "malware",
+   "name": "PS1"
+  },
+  {
+   "aliases": [],
+   "id": "S1228",
+   "kind": "malware",
+   "name": "PUBLOAD"
+  },
+  {
+   "aliases": [],
+   "id": "S1108",
+   "kind": "malware",
+   "name": "PULSECHECK"
+  },
+  {
+   "aliases": [
+    "ShellTea"
+   ],
+   "id": "S0196",
+   "kind": "malware",
+   "name": "PUNCHBUGGY"
+  },
+  {
+   "aliases": [
+    "PSVC"
+   ],
+   "id": "S0197",
+   "kind": "malware",
+   "name": "PUNCHTRACK"
+  },
+  {
+   "aliases": [],
+   "id": "S1091",
+   "kind": "tool",
+   "name": "Pacu"
+  },
+  {
+   "aliases": [],
+   "id": "S0664",
+   "kind": "malware",
+   "name": "Pandora"
+  },
+  {
+   "aliases": [],
+   "id": "S0208",
+   "kind": "malware",
+   "name": "Pasam"
+  },
+  {
+   "aliases": [],
+   "id": "S0122",
+   "kind": "tool",
+   "name": "Pass-The-Hash Toolkit"
+  },
+  {
+   "aliases": [],
+   "id": "S0556",
+   "kind": "malware",
+   "name": "Pay2Key"
+  },
+  {
+   "aliases": [],
+   "id": "S1050",
+   "kind": "tool",
+   "name": "PcShare"
+  },
+  {
+   "aliases": [],
+   "id": "S1102",
+   "kind": "malware",
+   "name": "Pcexter"
+  },
+  {
+   "aliases": [],
+   "id": "S0683",
+   "kind": "tool",
+   "name": "Peirates"
+  },
+  {
+   "aliases": [
+    "Penquin 2.0",
+    "Penquin_x64"
+   ],
+   "id": "S0587",
+   "kind": "malware",
+   "name": "Penquin"
+  },
+  {
+   "aliases": [],
+   "id": "S0643",
+   "kind": "malware",
+   "name": "Peppy"
+  },
+  {
+   "aliases": [],
+   "id": "S1145",
+   "kind": "malware",
+   "name": "Pikabot"
+  },
+  {
+   "aliases": [],
+   "id": "S0517",
+   "kind": "malware",
+   "name": "Pillowmint"
+  },
+  {
+   "aliases": [],
+   "id": "S0048",
+   "kind": "malware",
+   "name": "PinchDuke"
+  },
+  {
+   "aliases": [],
+   "id": "S0097",
+   "kind": "tool",
+   "name": "Ping"
+  },
+  {
+   "aliases": [],
+   "id": "S1031",
+   "kind": "malware",
+   "name": "PingPull"
+  },
+  {
+   "aliases": [],
+   "id": "S0501",
+   "kind": "malware",
+   "name": "PipeMon"
+  },
+  {
+   "aliases": [],
+   "id": "S0124",
+   "kind": "malware",
+   "name": "Pisloader"
+  },
+  {
+   "aliases": [
+    "Play"
+   ],
+   "id": "S1162",
+   "kind": "malware",
+   "name": "Playcrypt"
+  },
+  {
+   "aliases": [
+    "DestroyRAT",
+    "Kaba",
+    "Korplug",
+    "Sogu",
+    "TVT",
+    "Thoper"
+   ],
+   "id": "S0013",
+   "kind": "malware",
+   "name": "PlugX"
+  },
+  {
+   "aliases": [],
+   "id": "S0428",
+   "kind": "malware",
+   "name": "PoetRAT"
+  },
+  {
+   "aliases": [
+    "Breut",
+    "Darkmoon",
+    "Poison Ivy"
+   ],
+   "id": "S0012",
+   "kind": "malware",
+   "name": "PoisonIvy"
+  },
+  {
+   "aliases": [],
+   "id": "S0518",
+   "kind": "malware",
+   "name": "PolyglotDuke"
+  },
+  {
+   "aliases": [],
+   "id": "S0453",
+   "kind": "malware",
+   "name": "Pony"
+  },
+  {
+   "aliases": [],
+   "id": "S0378",
+   "kind": "tool",
+   "name": "PoshC2"
+  },
+  {
+   "aliases": [],
+   "id": "S1046",
+   "kind": "malware",
+   "name": "PowGoop"
+  },
+  {
+   "aliases": [],
+   "id": "S0177",
+   "kind": "malware",
+   "name": "Power Loader"
+  },
+  {
+   "aliases": [],
+   "id": "S0139",
+   "kind": "malware",
+   "name": "PowerDuke"
+  },
+  {
+   "aliases": [],
+   "id": "S1173",
+   "kind": "malware",
+   "name": "PowerExchange"
+  },
+  {
+   "aliases": [],
+   "id": "S1012",
+   "kind": "malware",
+   "name": "PowerLess"
+  },
+  {
+   "aliases": [],
+   "id": "S0685",
+   "kind": "malware",
+   "name": "PowerPunch"
+  },
+  {
+   "aliases": [],
+   "id": "S0441",
+   "kind": "malware",
+   "name": "PowerShower"
+  },
+  {
+   "aliases": [],
+   "id": "S0194",
+   "kind": "tool",
+   "name": "PowerSploit"
+  },
+  {
+   "aliases": [],
+   "id": "S0393",
+   "kind": "malware",
+   "name": "PowerStallion"
+  },
+  {
+   "aliases": [],
+   "id": "S1058",
+   "kind": "malware",
+   "name": "Prestige"
+  },
+  {
+   "aliases": [],
+   "id": "S0113",
+   "kind": "malware",
+   "name": "Prikormka"
+  },
+  {
+   "aliases": [],
+   "id": "S0654",
+   "kind": "malware",
+   "name": "ProLock"
+  },
+  {
+   "aliases": [],
+   "id": "S0279",
+   "kind": "malware",
+   "name": "Proton"
+  },
+  {
+   "aliases": [],
+   "id": "S0238",
+   "kind": "malware",
+   "name": "Proxysvc"
+  },
+  {
+   "aliases": [],
+   "id": "S0029",
+   "kind": "tool",
+   "name": "PsExec"
+  },
+  {
+   "aliases": [],
+   "id": "S0078",
+   "kind": "malware",
+   "name": "Psylo"
+  },
+  {
+   "aliases": [
+    "Pterodo"
+   ],
+   "id": "S0147",
+   "kind": "malware",
+   "name": "Pteranodon"
+  },
+  {
+   "aliases": [],
+   "id": "S0192",
+   "kind": "tool",
+   "name": "Pupy"
+  },
+  {
+   "aliases": [],
+   "id": "S9019",
+   "kind": "malware",
+   "name": "PureCrypter"
+  },
+  {
+   "aliases": [],
+   "id": "S1032",
+   "kind": "malware",
+   "name": "PyDCrypt"
+  },
+  {
+   "aliases": [
+    "Mespinoza"
+   ],
+   "id": "S0583",
+   "kind": "malware",
+   "name": "Pysa"
+  },
+  {
+   "aliases": [],
+   "id": "S0269",
+   "kind": "malware",
+   "name": "QUADAGENT"
+  },
+  {
+   "aliases": [
+    "Tunnus"
+   ],
+   "id": "S1076",
+   "kind": "malware",
+   "name": "QUIETCANARY"
+  },
+  {
+   "aliases": [],
+   "id": "S1084",
+   "kind": "malware",
+   "name": "QUIETEXIT"
+  },
+  {
+   "aliases": [
+    "Pinkslipbot",
+    "QBot",
+    "QuackBot"
+   ],
+   "id": "S0650",
+   "kind": "malware",
+   "name": "QakBot"
+  },
+  {
+   "aliases": [
+    "Agenda"
+   ],
+   "id": "S1242",
+   "kind": "malware",
+   "name": "Qilin"
+  },
+  {
+   "aliases": [
+    "xRAT"
+   ],
+   "id": "S0262",
+   "kind": "tool",
+   "name": "QuasarRAT"
+  },
+  {
+   "aliases": [],
+   "id": "S1209",
+   "kind": "tool",
+   "name": "Quick Assist"
+  },
+  {
+   "aliases": [],
+   "id": "S0686",
+   "kind": "malware",
+   "name": "QuietSieve"
+  },
+  {
+   "aliases": [],
+   "id": "S1113",
+   "kind": "malware",
+   "name": "RAPIDPULSE"
+  },
+  {
+   "aliases": [],
+   "id": "S0055",
+   "kind": "malware",
+   "name": "RARSTONE"
+  },
+  {
+   "aliases": [],
+   "id": "S0241",
+   "kind": "malware",
+   "name": "RATANKBA"
+  },
+  {
+   "aliases": [],
+   "id": "S0662",
+   "kind": "malware",
+   "name": "RCSession"
+  },
+  {
+   "aliases": [],
+   "id": "S0495",
+   "kind": "malware",
+   "name": "RDAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0416",
+   "kind": "malware",
+   "name": "RDFSNIFFER"
+  },
+  {
+   "aliases": [],
+   "id": "S1219",
+   "kind": "malware",
+   "name": "REPTILE"
+  },
+  {
+   "aliases": [
+    "Sodin",
+    "Sodinokibi"
+   ],
+   "id": "S0496",
+   "kind": "malware",
+   "name": "REvil"
+  },
+  {
+   "aliases": [],
+   "id": "S0258",
+   "kind": "malware",
+   "name": "RGDoor"
+  },
+  {
+   "aliases": [],
+   "id": "S1222",
+   "kind": "malware",
+   "name": "RIFLESPINE"
+  },
+  {
+   "aliases": [],
+   "id": "S0003",
+   "kind": "malware",
+   "name": "RIPTIDE"
+  },
+  {
+   "aliases": [],
+   "id": "S1150",
+   "kind": "malware",
+   "name": "ROADSWEEP"
+  },
+  {
+   "aliases": [],
+   "id": "S0684",
+   "kind": "tool",
+   "name": "ROADTools"
+  },
+  {
+   "aliases": [],
+   "id": "S9026",
+   "kind": "malware",
+   "name": "ROAMINGHOUSE"
+  },
+  {
+   "aliases": [],
+   "id": "S0112",
+   "kind": "malware",
+   "name": "ROCKBOOT"
+  },
+  {
+   "aliases": [],
+   "id": "S0240",
+   "kind": "malware",
+   "name": "ROKRAT"
+  },
+  {
+   "aliases": [
+    "Redaman"
+   ],
+   "id": "S0148",
+   "kind": "malware",
+   "name": "RTM"
+  },
+  {
+   "aliases": [],
+   "id": "S1148",
+   "kind": "malware",
+   "name": "Raccoon Stealer"
+  },
+  {
+   "aliases": [],
+   "id": "S0481",
+   "kind": "malware",
+   "name": "Ragnar Locker"
+  },
+  {
+   "aliases": [],
+   "id": "S0565",
+   "kind": "malware",
+   "name": "Raindrop"
+  },
+  {
+   "aliases": [],
+   "id": "S0629",
+   "kind": "malware",
+   "name": "RainyDay"
+  },
+  {
+   "aliases": [],
+   "id": "S0458",
+   "kind": "malware",
+   "name": "Ramsay"
+  },
+  {
+   "aliases": [],
+   "id": "S1212",
+   "kind": "malware",
+   "name": "RansomHub"
+  },
+  {
+   "aliases": [],
+   "id": "S1130",
+   "kind": "malware",
+   "name": "Raspberry Robin"
+  },
+  {
+   "aliases": [],
+   "id": "S0364",
+   "kind": "tool",
+   "name": "RawDisk"
+  },
+  {
+   "aliases": [
+    "DRIFTWOOD",
+    "DUEBREW",
+    "FIENDCRY"
+   ],
+   "id": "S0169",
+   "kind": "malware",
+   "name": "RawPOS"
+  },
+  {
+   "aliases": [],
+   "id": "S1040",
+   "kind": "tool",
+   "name": "Rclone"
+  },
+  {
+   "aliases": [],
+   "id": "S0172",
+   "kind": "malware",
+   "name": "Reaver"
+  },
+  {
+   "aliases": [
+    "BUGJUICE"
+   ],
+   "id": "S0153",
+   "kind": "malware",
+   "name": "RedLeaves"
+  },
+  {
+   "aliases": [],
+   "id": "S1240",
+   "kind": "malware",
+   "name": "RedLine Stealer"
+  },
+  {
+   "aliases": [
+    "reg.exe"
+   ],
+   "id": "S0075",
+   "kind": "tool",
+   "name": "Reg"
+  },
+  {
+   "aliases": [],
+   "id": "S0511",
+   "kind": "malware",
+   "name": "RegDuke"
+  },
+  {
+   "aliases": [],
+   "id": "S0019",
+   "kind": "malware",
+   "name": "Regin"
+  },
+  {
+   "aliases": [],
+   "id": "S0332",
+   "kind": "tool",
+   "name": "Remcos"
+  },
+  {
+   "aliases": [],
+   "id": "S0375",
+   "kind": "malware",
+   "name": "Remexi"
+  },
+  {
+   "aliases": [],
+   "id": "S0166",
+   "kind": "malware",
+   "name": "RemoteCMD"
+  },
+  {
+   "aliases": [],
+   "id": "S0592",
+   "kind": "tool",
+   "name": "RemoteUtilities"
+  },
+  {
+   "aliases": [
+    "Backdoor.Remsec",
+    "ProjectSauron"
+   ],
+   "id": "S0125",
+   "kind": "malware",
+   "name": "Remsec"
+  },
+  {
+   "aliases": [],
+   "id": "S0174",
+   "kind": "tool",
+   "name": "Responder"
+  },
+  {
+   "aliases": [],
+   "id": "S0379",
+   "kind": "malware",
+   "name": "Revenge RAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0433",
+   "kind": "malware",
+   "name": "Rifdoor"
+  },
+  {
+   "aliases": [],
+   "id": "S0448",
+   "kind": "malware",
+   "name": "Rising Sun"
+  },
+  {
+   "aliases": [],
+   "id": "S0400",
+   "kind": "malware",
+   "name": "RobbinHood"
+  },
+  {
+   "aliases": [],
+   "id": "S0270",
+   "kind": "malware",
+   "name": "RogueRobin"
+  },
+  {
+   "aliases": [],
+   "id": "S1078",
+   "kind": "malware",
+   "name": "RotaJakiro"
+  },
+  {
+   "aliases": [],
+   "id": "S0090",
+   "kind": "malware",
+   "name": "Rover"
+  },
+  {
+   "aliases": [],
+   "id": "S1073",
+   "kind": "malware",
+   "name": "Royal"
+  },
+  {
+   "aliases": [],
+   "id": "S1071",
+   "kind": "tool",
+   "name": "Rubeus"
+  },
+  {
+   "aliases": [],
+   "id": "S0358",
+   "kind": "tool",
+   "name": "Ruler"
+  },
+  {
+   "aliases": [],
+   "id": "S0253",
+   "kind": "malware",
+   "name": "RunningRAT"
+  },
+  {
+   "aliases": [
+    "Archer RAT / RUSTRIC"
+   ],
+   "id": "S9037",
+   "kind": "malware",
+   "name": "RustyWater"
+  },
+  {
+   "aliases": [],
+   "id": "S0446",
+   "kind": "malware",
+   "name": "Ryuk"
+  },
+  {
+   "aliases": [],
+   "id": "S0085",
+   "kind": "malware",
+   "name": "S-Type"
+  },
+  {
+   "aliases": [],
+   "id": "S0461",
+   "kind": "malware",
+   "name": "SDBbot"
+  },
+  {
+   "aliases": [],
+   "id": "S0195",
+   "kind": "tool",
+   "name": "SDelete"
+  },
+  {
+   "aliases": [],
+   "id": "S0185",
+   "kind": "malware",
+   "name": "SEASHARPEE"
+  },
+  {
+   "aliases": [],
+   "id": "S0450",
+   "kind": "malware",
+   "name": "SHARPSTATS"
+  },
+  {
+   "aliases": [],
+   "id": "S0028",
+   "kind": "malware",
+   "name": "SHIPSHAPE"
+  },
+  {
+   "aliases": [
+    "Backdoor.APT.CookieCutter",
+    "Pirpi"
+   ],
+   "id": "S0063",
+   "kind": "malware",
+   "name": "SHOTPUT"
+  },
+  {
+   "aliases": [],
+   "id": "S0217",
+   "kind": "malware",
+   "name": "SHUTTERSPEED"
+  },
+  {
+   "aliases": [],
+   "id": "S9058",
+   "kind": "malware",
+   "name": "SIGHTGRAB"
+  },
+  {
+   "aliases": [],
+   "id": "S0692",
+   "kind": "tool",
+   "name": "SILENTTRINITY"
+  },
+  {
+   "aliases": [],
+   "id": "S1110",
+   "kind": "malware",
+   "name": "SLIGHTPULSE"
+  },
+  {
+   "aliases": [
+    "JackOfHearts",
+    "QueenOfClubs"
+   ],
+   "id": "S0533",
+   "kind": "malware",
+   "name": "SLOTHFULMEDIA"
+  },
+  {
+   "aliases": [],
+   "id": "S0218",
+   "kind": "malware",
+   "name": "SLOWDRIFT"
+  },
+  {
+   "aliases": [],
+   "id": "S1104",
+   "kind": "malware",
+   "name": "SLOWPULSE"
+  },
+  {
+   "aliases": [],
+   "id": "S0649",
+   "kind": "malware",
+   "name": "SMOKEDHAM"
+  },
+  {
+   "aliases": [],
+   "id": "S0159",
+   "kind": "malware",
+   "name": "SNUGRIDE"
+  },
+  {
+   "aliases": [],
+   "id": "S0157",
+   "kind": "malware",
+   "name": "SOUNDBITE"
+  },
+  {
+   "aliases": [],
+   "id": "S0035",
+   "kind": "malware",
+   "name": "SPACESHIP"
+  },
+  {
+   "aliases": [],
+   "id": "S9024",
+   "kind": "malware",
+   "name": "SPAWNCHIMERA"
+  },
+  {
+   "aliases": [],
+   "id": "S0390",
+   "kind": "malware",
+   "name": "SQLRat"
+  },
+  {
+   "aliases": [
+    "CANOPY"
+   ],
+   "id": "S1037",
+   "kind": "malware",
+   "name": "STARWHALE"
+  },
+  {
+   "aliases": [],
+   "id": "S1238",
+   "kind": "malware",
+   "name": "STATICPLUGIN"
+  },
+  {
+   "aliases": [],
+   "id": "S1112",
+   "kind": "malware",
+   "name": "STEADYPULSE"
+  },
+  {
+   "aliases": [],
+   "id": "S1042",
+   "kind": "malware",
+   "name": "SUGARDUMP"
+  },
+  {
+   "aliases": [],
+   "id": "S1049",
+   "kind": "malware",
+   "name": "SUGARUSH"
+  },
+  {
+   "aliases": [
+    "Solorigate"
+   ],
+   "id": "S0559",
+   "kind": "malware",
+   "name": "SUNBURST"
+  },
+  {
+   "aliases": [],
+   "id": "S0562",
+   "kind": "malware",
+   "name": "SUNSPOT"
+  },
+  {
+   "aliases": [],
+   "id": "S0578",
+   "kind": "malware",
+   "name": "SUPERNOVA"
+  },
+  {
+   "aliases": [],
+   "id": "S1064",
+   "kind": "malware",
+   "name": "SVCReady"
+  },
+  {
+   "aliases": [],
+   "id": "S0519",
+   "kind": "malware",
+   "name": "SYNful Knock"
+  },
+  {
+   "aliases": [],
+   "id": "S0464",
+   "kind": "malware",
+   "name": "SYSCON"
+  },
+  {
+   "aliases": [],
+   "id": "S1210",
+   "kind": "malware",
+   "name": "Sagerunex"
+  },
+  {
+   "aliases": [],
+   "id": "S1018",
+   "kind": "malware",
+   "name": "Saint Bot"
+  },
+  {
+   "aliases": [
+    "Sakurel",
+    "VIPER"
+   ],
+   "id": "S0074",
+   "kind": "malware",
+   "name": "Sakula"
+  },
+  {
+   "aliases": [
+    "Samas"
+   ],
+   "id": "S0370",
+   "kind": "malware",
+   "name": "SamSam"
+  },
+  {
+   "aliases": [],
+   "id": "S9030",
+   "kind": "malware",
+   "name": "SameCoin"
+  },
+  {
+   "aliases": [
+    "SC5k"
+   ],
+   "id": "S1168",
+   "kind": "malware",
+   "name": "SampleCheck5000"
+  },
+  {
+   "aliases": [],
+   "id": "S1099",
+   "kind": "malware",
+   "name": "Samurai"
+  },
+  {
+   "aliases": [],
+   "id": "S1085",
+   "kind": "malware",
+   "name": "Sardonic"
+  },
+  {
+   "aliases": [
+    "SeaDaddy",
+    "SeaDesk"
+   ],
+   "id": "S0053",
+   "kind": "malware",
+   "name": "SeaDuke"
+  },
+  {
+   "aliases": [],
+   "id": "S0345",
+   "kind": "malware",
+   "name": "Seasalt"
+  },
+  {
+   "aliases": [],
+   "id": "S0382",
+   "kind": "malware",
+   "name": "ServHelper"
+  },
+  {
+   "aliases": [],
+   "id": "S0639",
+   "kind": "malware",
+   "name": "Seth-Locker"
+  },
+  {
+   "aliases": [
+    "POISONPLUG.SHADOW"
+   ],
+   "id": "S0596",
+   "kind": "malware",
+   "name": "ShadowPad"
+  },
+  {
+   "aliases": [],
+   "id": "S9008",
+   "kind": "malware",
+   "name": "Shai-Hulud"
+  },
+  {
+   "aliases": [
+    "Disttrack"
+   ],
+   "id": "S0140",
+   "kind": "malware",
+   "name": "Shamoon"
+  },
+  {
+   "aliases": [],
+   "id": "S1019",
+   "kind": "malware",
+   "name": "Shark"
+  },
+  {
+   "aliases": [],
+   "id": "S1089",
+   "kind": "malware",
+   "name": "SharpDisco"
+  },
+  {
+   "aliases": [],
+   "id": "S0546",
+   "kind": "malware",
+   "name": "SharpStage"
+  },
+  {
+   "aliases": [],
+   "id": "S0444",
+   "kind": "malware",
+   "name": "ShimRat"
+  },
+  {
+   "aliases": [],
+   "id": "S0445",
+   "kind": "tool",
+   "name": "ShimRatReporter"
+  },
+  {
+   "aliases": [],
+   "id": "S1178",
+   "kind": "malware",
+   "name": "ShrinkLocker"
+  },
+  {
+   "aliases": [],
+   "id": "S0589",
+   "kind": "malware",
+   "name": "Sibot"
+  },
+  {
+   "aliases": [],
+   "id": "S0610",
+   "kind": "malware",
+   "name": "SideTwist"
+  },
+  {
+   "aliases": [],
+   "id": "S0623",
+   "kind": "malware",
+   "name": "Siloscape"
+  },
+  {
+   "aliases": [],
+   "id": "S0007",
+   "kind": "malware",
+   "name": "Skeleton Key"
+  },
+  {
+   "aliases": [],
+   "id": "S0468",
+   "kind": "malware",
+   "name": "Skidmap"
+  },
+  {
+   "aliases": [],
+   "id": "S0633",
+   "kind": "tool",
+   "name": "Sliver"
+  },
+  {
+   "aliases": [
+    "GRAMDOOR"
+   ],
+   "id": "S1035",
+   "kind": "malware",
+   "name": "Small Sieve"
+  },
+  {
+   "aliases": [
+    "Dofoil"
+   ],
+   "id": "S0226",
+   "kind": "malware",
+   "name": "Smoke Loader"
+  },
+  {
+   "aliases": [],
+   "id": "S1163",
+   "kind": "malware",
+   "name": "SnappyTCP"
+  },
+  {
+   "aliases": [],
+   "id": "S1086",
+   "kind": "malware",
+   "name": "Snip3"
+  },
+  {
+   "aliases": [
+    "FakeUpdates"
+   ],
+   "id": "S1124",
+   "kind": "malware",
+   "name": "SocGholish"
+  },
+  {
+   "aliases": [],
+   "id": "S0273",
+   "kind": "malware",
+   "name": "Socksbot"
+  },
+  {
+   "aliases": [
+    "DARKTOWN",
+    "DelfsCake",
+    "dfls"
+   ],
+   "id": "S0627",
+   "kind": "malware",
+   "name": "SodaMaster"
+  },
+  {
+   "aliases": [],
+   "id": "S1166",
+   "kind": "malware",
+   "name": "Solar"
+  },
+  {
+   "aliases": [],
+   "id": "S0615",
+   "kind": "malware",
+   "name": "SombRAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0516",
+   "kind": "malware",
+   "name": "SoreFang"
+  },
+  {
+   "aliases": [],
+   "id": "S0543",
+   "kind": "malware",
+   "name": "Spark"
+  },
+  {
+   "aliases": [],
+   "id": "S0374",
+   "kind": "malware",
+   "name": "SpeakUp"
+  },
+  {
+   "aliases": [],
+   "id": "S1140",
+   "kind": "malware",
+   "name": "Spica"
+  },
+  {
+   "aliases": [],
+   "id": "S0646",
+   "kind": "malware",
+   "name": "SpicyOmelette"
+  },
+  {
+   "aliases": [],
+   "id": "S1234",
+   "kind": "malware",
+   "name": "SplatCloak"
+  },
+  {
+   "aliases": [],
+   "id": "S1232",
+   "kind": "malware",
+   "name": "SplatDropper"
+  },
+  {
+   "aliases": [],
+   "id": "S1030",
+   "kind": "malware",
+   "name": "Squirrelwaffle"
+  },
+  {
+   "aliases": [],
+   "id": "S0058",
+   "kind": "malware",
+   "name": "SslMM"
+  },
+  {
+   "aliases": [],
+   "id": "S1227",
+   "kind": "malware",
+   "name": "StarProxy"
+  },
+  {
+   "aliases": [],
+   "id": "S0188",
+   "kind": "malware",
+   "name": "Starloader"
+  },
+  {
+   "aliases": [],
+   "id": "S1200",
+   "kind": "malware",
+   "name": "StealBit"
+  },
+  {
+   "aliases": [
+    "DROPSHOT"
+   ],
+   "id": "S0380",
+   "kind": "malware",
+   "name": "StoneDrill"
+  },
+  {
+   "aliases": [],
+   "id": "S0142",
+   "kind": "malware",
+   "name": "StreamEx"
+  },
+  {
+   "aliases": [],
+   "id": "S1183",
+   "kind": "malware",
+   "name": "StrelaStealer"
+  },
+  {
+   "aliases": [],
+   "id": "S1034",
+   "kind": "malware",
+   "name": "StrifeWater"
+  },
+  {
+   "aliases": [],
+   "id": "S0491",
+   "kind": "malware",
+   "name": "StrongPity"
+  },
+  {
+   "aliases": [
+    "W32.Stuxnet"
+   ],
+   "id": "S0603",
+   "kind": "malware",
+   "name": "Stuxnet"
+  },
+  {
+   "aliases": [],
+   "id": "S0018",
+   "kind": "malware",
+   "name": "Sykipot"
+  },
+  {
+   "aliases": [],
+   "id": "S0242",
+   "kind": "malware",
+   "name": "SynAck"
+  },
+  {
+   "aliases": [],
+   "id": "S0060",
+   "kind": "malware",
+   "name": "Sys10"
+  },
+  {
+   "aliases": [
+    "FOCUSFJORD",
+    "HyperSSL",
+    "Soldier"
+   ],
+   "id": "S0663",
+   "kind": "malware",
+   "name": "SysUpdate"
+  },
+  {
+   "aliases": [
+    "Coroxy"
+   ],
+   "id": "S9001",
+   "kind": "malware",
+   "name": "SystemBC"
+  },
+  {
+   "aliases": [],
+   "id": "S0096",
+   "kind": "tool",
+   "name": "Systeminfo"
+  },
+  {
+   "aliases": [],
+   "id": "S0098",
+   "kind": "malware",
+   "name": "T9000"
+  },
+  {
+   "aliases": [],
+   "id": "S0586",
+   "kind": "malware",
+   "name": "TAINTEDSCRIBE"
+  },
+  {
+   "aliases": [],
+   "id": "S1193",
+   "kind": "malware",
+   "name": "TAMECAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0164",
+   "kind": "malware",
+   "name": "TDTESS"
+  },
+  {
+   "aliases": [],
+   "id": "S0560",
+   "kind": "malware",
+   "name": "TEARDROP"
+  },
+  {
+   "aliases": [
+    "DNSMessenger"
+   ],
+   "id": "S0146",
+   "kind": "malware",
+   "name": "TEXTMATE"
+  },
+  {
+   "aliases": [],
+   "id": "S1223",
+   "kind": "malware",
+   "name": "THINCRUST"
+  },
+  {
+   "aliases": [],
+   "id": "S0131",
+   "kind": "malware",
+   "name": "TINYTYPHON"
+  },
+  {
+   "aliases": [],
+   "id": "S1239",
+   "kind": "malware",
+   "name": "TONESHELL"
+  },
+  {
+   "aliases": [],
+   "id": "S9012",
+   "kind": "malware",
+   "name": "TRAILBLAZE"
+  },
+  {
+   "aliases": [],
+   "id": "S1201",
+   "kind": "malware",
+   "name": "TRANSLATEXT"
+  },
+  {
+   "aliases": [],
+   "id": "S9064",
+   "kind": "malware",
+   "name": "TRUSTTRAP"
+  },
+  {
+   "aliases": [],
+   "id": "S0436",
+   "kind": "malware",
+   "name": "TSCookie"
+  },
+  {
+   "aliases": [],
+   "id": "S0199",
+   "kind": "malware",
+   "name": "TURNEDUP"
+  },
+  {
+   "aliases": [],
+   "id": "S9067",
+   "kind": "malware",
+   "name": "TWOSTROKE"
+  },
+  {
+   "aliases": [],
+   "id": "S0263",
+   "kind": "malware",
+   "name": "TYPEFRAME"
+  },
+  {
+   "aliases": [],
+   "id": "S0011",
+   "kind": "malware",
+   "name": "Taidoor"
+  },
+  {
+   "aliases": [],
+   "id": "S0467",
+   "kind": "malware",
+   "name": "TajMahal"
+  },
+  {
+   "aliases": [],
+   "id": "S1011",
+   "kind": "malware",
+   "name": "Tarrask"
+  },
+  {
+   "aliases": [],
+   "id": "S0057",
+   "kind": "tool",
+   "name": "Tasklist"
+  },
+  {
+   "aliases": [
+    "SANDCLOCK"
+   ],
+   "id": "S9041",
+   "kind": "malware",
+   "name": "TeamPCP Cloud Stealer"
+  },
+  {
+   "aliases": [],
+   "id": "S9051",
+   "kind": "malware",
+   "name": "The Gentlemen Ransomware"
+  },
+  {
+   "aliases": [
+    "EvilQuest",
+    "MacRansom.K"
+   ],
+   "id": "S0595",
+   "kind": "malware",
+   "name": "ThiefQuest"
+  },
+  {
+   "aliases": [],
+   "id": "S0665",
+   "kind": "malware",
+   "name": "ThreatNeedle"
+  },
+  {
+   "aliases": [],
+   "id": "S0668",
+   "kind": "malware",
+   "name": "TinyTurla"
+  },
+  {
+   "aliases": [],
+   "id": "S0004",
+   "kind": "malware",
+   "name": "TinyZBot"
+  },
+  {
+   "aliases": [],
+   "id": "S0671",
+   "kind": "malware",
+   "name": "Tomiris"
+  },
+  {
+   "aliases": [],
+   "id": "S0183",
+   "kind": "tool",
+   "name": "Tor"
+  },
+  {
+   "aliases": [],
+   "id": "S0678",
+   "kind": "malware",
+   "name": "Torisma"
+  },
+  {
+   "aliases": [],
+   "id": "S0682",
+   "kind": "malware",
+   "name": "TrailBlazer"
+  },
+  {
+   "aliases": [
+    "TSPY_TRICKLOAD",
+    "Totbrick"
+   ],
+   "id": "S0266",
+   "kind": "malware",
+   "name": "TrickBot"
+  },
+  {
+   "aliases": [
+    "Karagany",
+    "xFrost"
+   ],
+   "id": "S0094",
+   "kind": "malware",
+   "name": "Trojan.Karagany"
+  },
+  {
+   "aliases": [],
+   "id": "S0001",
+   "kind": "malware",
+   "name": "Trojan.Mebromi"
+  },
+  {
+   "aliases": [],
+   "id": "S1196",
+   "kind": "malware",
+   "name": "Troll Stealer"
+  },
+  {
+   "aliases": [
+    "Trufflehog"
+   ],
+   "id": "S9009",
+   "kind": "tool",
+   "name": "TruffleHog"
+  },
+  {
+   "aliases": [],
+   "id": "S0178",
+   "kind": "malware",
+   "name": "Truvasys"
+  },
+  {
+   "aliases": [
+    "DinDoor"
+   ],
+   "id": "S9034",
+   "kind": "malware",
+   "name": "Tsundere Botnet"
+  },
+  {
+   "aliases": [],
+   "id": "S0647",
+   "kind": "malware",
+   "name": "Turian"
+  },
+  {
+   "aliases": [],
+   "id": "S0116",
+   "kind": "tool",
+   "name": "UACMe"
+  },
+  {
+   "aliases": [],
+   "id": "S0333",
+   "kind": "malware",
+   "name": "UBoatRAT"
+  },
+  {
+   "aliases": [
+    "ANEL"
+   ],
+   "id": "S0275",
+   "kind": "malware",
+   "name": "UPPERCUT"
+  },
+  {
+   "aliases": [],
+   "id": "S1164",
+   "kind": "malware",
+   "name": "UPSTYLE"
+  },
+  {
+   "aliases": [
+    "USB Stealer",
+    "Win32/USBStealer"
+   ],
+   "id": "S0136",
+   "kind": "malware",
+   "name": "USBStealer"
+  },
+  {
+   "aliases": [],
+   "id": "S0452",
+   "kind": "malware",
+   "name": "USBferry"
+  },
+  {
+   "aliases": [],
+   "id": "S0221",
+   "kind": "malware",
+   "name": "Umbreon"
+  },
+  {
+   "aliases": [],
+   "id": "S0130",
+   "kind": "malware",
+   "name": "Unknown Logger"
+  },
+  {
+   "aliases": [
+    "Snake"
+   ],
+   "id": "S0022",
+   "kind": "malware",
+   "name": "Uroburos"
+  },
+  {
+   "aliases": [
+    "Dreambot",
+    "Gozi-ISFB",
+    "PE_URSNIF"
+   ],
+   "id": "S0386",
+   "kind": "malware",
+   "name": "Ursnif"
+  },
+  {
+   "aliases": [],
+   "id": "S0442",
+   "kind": "malware",
+   "name": "VBShower"
+  },
+  {
+   "aliases": [],
+   "id": "S0257",
+   "kind": "malware",
+   "name": "VERMIN"
+  },
+  {
+   "aliases": [],
+   "id": "S1218",
+   "kind": "malware",
+   "name": "VIRTUALPIE"
+  },
+  {
+   "aliases": [],
+   "id": "S1217",
+   "kind": "malware",
+   "name": "VIRTUALPITA"
+  },
+  {
+   "aliases": [],
+   "id": "S1010",
+   "kind": "malware",
+   "name": "VPNFilter"
+  },
+  {
+   "aliases": [],
+   "id": "S0476",
+   "kind": "malware",
+   "name": "Valak"
+  },
+  {
+   "aliases": [],
+   "id": "S0636",
+   "kind": "malware",
+   "name": "VaporRage"
+  },
+  {
+   "aliases": [],
+   "id": "S0207",
+   "kind": "malware",
+   "name": "Vasport"
+  },
+  {
+   "aliases": [],
+   "id": "S1154",
+   "kind": "malware",
+   "name": "VersaMem"
+  },
+  {
+   "aliases": [],
+   "id": "S9050",
+   "kind": "malware",
+   "name": "Vidar"
+  },
+  {
+   "aliases": [],
+   "id": "S0180",
+   "kind": "malware",
+   "name": "Volgmer"
+  },
+  {
+   "aliases": [],
+   "id": "S1116",
+   "kind": "malware",
+   "name": "WARPWIRE"
+  },
+  {
+   "aliases": [],
+   "id": "S0109",
+   "kind": "malware",
+   "name": "WEBC2"
+  },
+  {
+   "aliases": [],
+   "id": "S0155",
+   "kind": "malware",
+   "name": "WINDSHIELD"
+  },
+  {
+   "aliases": [],
+   "id": "S0219",
+   "kind": "malware",
+   "name": "WINERACK"
+  },
+  {
+   "aliases": [
+    "GIFTEDVISITOR"
+   ],
+   "id": "S1115",
+   "kind": "malware",
+   "name": "WIREFIRE"
+  },
+  {
+   "aliases": [
+    "WCry",
+    "WanaCry",
+    "WanaCrypt",
+    "WanaCrypt0r"
+   ],
+   "id": "S0366",
+   "kind": "malware",
+   "name": "WannaCry"
+  },
+  {
+   "aliases": [
+    "Ave Maria",
+    "Warzone"
+   ],
+   "id": "S0670",
+   "kind": "malware",
+   "name": "WarzoneRAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0612",
+   "kind": "malware",
+   "name": "WastedLocker"
+  },
+  {
+   "aliases": [],
+   "id": "S0579",
+   "kind": "malware",
+   "name": "Waterbear"
+  },
+  {
+   "aliases": [],
+   "id": "S0515",
+   "kind": "malware",
+   "name": "WellMail"
+  },
+  {
+   "aliases": [],
+   "id": "S0514",
+   "kind": "malware",
+   "name": "WellMess"
+  },
+  {
+   "aliases": [],
+   "id": "S0645",
+   "kind": "tool",
+   "name": "Wevtutil"
+  },
+  {
+   "aliases": [],
+   "id": "S0689",
+   "kind": "malware",
+   "name": "WhisperGate"
+  },
+  {
+   "aliases": [],
+   "id": "S0206",
+   "kind": "malware",
+   "name": "Wiarp"
+  },
+  {
+   "aliases": [],
+   "id": "S0059",
+   "kind": "malware",
+   "name": "WinMM"
+  },
+  {
+   "aliases": [],
+   "id": "S0466",
+   "kind": "malware",
+   "name": "WindTail"
+  },
+  {
+   "aliases": [
+    "WCE"
+   ],
+   "id": "S0005",
+   "kind": "tool",
+   "name": "Windows Credential Editor"
+  },
+  {
+   "aliases": [],
+   "id": "S0191",
+   "kind": "tool",
+   "name": "Winexe"
+  },
+  {
+   "aliases": [],
+   "id": "S0176",
+   "kind": "malware",
+   "name": "Wingbird"
+  },
+  {
+   "aliases": [],
+   "id": "S0430",
+   "kind": "malware",
+   "name": "Winnti for Linux"
+  },
+  {
+   "aliases": [],
+   "id": "S0141",
+   "kind": "malware",
+   "name": "Winnti for Windows"
+  },
+  {
+   "aliases": [],
+   "id": "S0041",
+   "kind": "malware",
+   "name": "Wiper"
+  },
+  {
+   "aliases": [],
+   "id": "S1065",
+   "kind": "malware",
+   "name": "Woody RAT"
+  },
+  {
+   "aliases": [
+    "OSX.Sofacy"
+   ],
+   "id": "S0161",
+   "kind": "malware",
+   "name": "XAgentOSX"
+  },
+  {
+   "aliases": [
+    "OSX.DubRobber"
+   ],
+   "id": "S0658",
+   "kind": "malware",
+   "name": "XCSSET"
+  },
+  {
+   "aliases": [
+    "Formbook"
+   ],
+   "id": "S1207",
+   "kind": "malware",
+   "name": "XLoader"
+  },
+  {
+   "aliases": [],
+   "id": "S1248",
+   "kind": "malware",
+   "name": "XORIndex Loader"
+  },
+  {
+   "aliases": [
+    "Trojan.Shunnael",
+    "X-Tunnel",
+    "XAPS"
+   ],
+   "id": "S0117",
+   "kind": "malware",
+   "name": "XTunnel"
+  },
+  {
+   "aliases": [],
+   "id": "S0341",
+   "kind": "malware",
+   "name": "Xbash"
+  },
+  {
+   "aliases": [],
+   "id": "S0388",
+   "kind": "malware",
+   "name": "YAHOYAH"
+  },
+  {
+   "aliases": [],
+   "id": "S1114",
+   "kind": "malware",
+   "name": "ZIPLINE"
+  },
+  {
+   "aliases": [],
+   "id": "S0086",
+   "kind": "malware",
+   "name": "ZLib"
+  },
+  {
+   "aliases": [
+    "Zekapab"
+   ],
+   "id": "S0251",
+   "kind": "malware",
+   "name": "Zebrocy"
+  },
+  {
+   "aliases": [
+    "ZEROCLEAR"
+   ],
+   "id": "S1151",
+   "kind": "malware",
+   "name": "ZeroCleare"
+  },
+  {
+   "aliases": [],
+   "id": "S0230",
+   "kind": "malware",
+   "name": "ZeroT"
+  },
+  {
+   "aliases": [],
+   "id": "S0027",
+   "kind": "malware",
+   "name": "Zeroaccess"
+  },
+  {
+   "aliases": [],
+   "id": "S0330",
+   "kind": "malware",
+   "name": "Zeus Panda"
+  },
+  {
+   "aliases": [
+    "Gresim",
+    "ZoxPNG",
+    "ZoxRPC"
+   ],
+   "id": "S0672",
+   "kind": "malware",
+   "name": "Zox"
+  },
+  {
+   "aliases": [
+    "Sensocode"
+   ],
+   "id": "S0412",
+   "kind": "malware",
+   "name": "ZxShell"
+  },
+  {
+   "aliases": [],
+   "id": "S1013",
+   "kind": "malware",
+   "name": "ZxxZ"
+  },
+  {
+   "aliases": [],
+   "id": "S0202",
+   "kind": "malware",
+   "name": "adbupd"
+  },
+  {
+   "aliases": [
+    "at.exe"
+   ],
+   "id": "S0110",
+   "kind": "tool",
+   "name": "at"
+  },
+  {
+   "aliases": [
+    "attrib.exe"
+   ],
+   "id": "S1176",
+   "kind": "tool",
+   "name": "attrib"
+  },
+  {
+   "aliases": [],
+   "id": "S0471",
+   "kind": "malware",
+   "name": "build_downer"
+  },
+  {
+   "aliases": [],
+   "id": "S1043",
+   "kind": "malware",
+   "name": "ccf32"
+  },
+  {
+   "aliases": [],
+   "id": "S1204",
+   "kind": "malware",
+   "name": "cd00r"
+  },
+  {
+   "aliases": [
+    "certutil.exe"
+   ],
+   "id": "S0160",
+   "kind": "tool",
+   "name": "certutil"
+  },
+  {
+   "aliases": [],
+   "id": "S1205",
+   "kind": "tool",
+   "name": "cipher.exe"
+  },
+  {
+   "aliases": [
+    "cmd.exe"
+   ],
+   "id": "S0106",
+   "kind": "tool",
+   "name": "cmd"
+  },
+  {
+   "aliases": [],
+   "id": "S0472",
+   "kind": "malware",
+   "name": "down_new"
+  },
+  {
+   "aliases": [
+    "dsquery.exe"
+   ],
+   "id": "S0105",
+   "kind": "tool",
+   "name": "dsquery"
+  },
+  {
+   "aliases": [
+    "esentutl.exe"
+   ],
+   "id": "S0404",
+   "kind": "tool",
+   "name": "esentutl"
+  },
+  {
+   "aliases": [],
+   "id": "S9003",
+   "kind": "tool",
+   "name": "evilginx2"
+  },
+  {
+   "aliases": [
+    "ftp.exe"
+   ],
+   "id": "S0095",
+   "kind": "tool",
+   "name": "ftp"
+  },
+  {
+   "aliases": [
+    "Moudoor",
+    "Mydoor"
+   ],
+   "id": "S0032",
+   "kind": "malware",
+   "name": "gh0st RAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0008",
+   "kind": "tool",
+   "name": "gsecdump"
+  },
+  {
+   "aliases": [],
+   "id": "S0071",
+   "kind": "malware",
+   "name": "hcdLoader"
+  },
+  {
+   "aliases": [],
+   "id": "S0068",
+   "kind": "malware",
+   "name": "httpclient"
+  },
+  {
+   "aliases": [
+    "OSX/MacDownloader"
+   ],
+   "id": "S0278",
+   "kind": "malware",
+   "name": "iKitten"
+  },
+  {
+   "aliases": [],
+   "id": "S0101",
+   "kind": "tool",
+   "name": "ifconfig"
+  },
+  {
+   "aliases": [],
+   "id": "S0100",
+   "kind": "tool",
+   "name": "ipconfig"
+  },
+  {
+   "aliases": [
+    "Adwind",
+    "AlienSpy",
+    "Frutas",
+    "JSocket",
+    "Sockrat",
+    "Trojan.Maljava",
+    "Unrecom",
+    "jBiFrost",
+    "jFrutas"
+   ],
+   "id": "S0283",
+   "kind": "malware",
+   "name": "jRAT"
+  },
+  {
+   "aliases": [],
+   "id": "S1048",
+   "kind": "malware",
+   "name": "macOS.OSAMiner"
+  },
+  {
+   "aliases": [],
+   "id": "S0175",
+   "kind": "tool",
+   "name": "meek"
+  },
+  {
+   "aliases": [],
+   "id": "S1059",
+   "kind": "malware",
+   "name": "metaMain"
+  },
+  {
+   "aliases": [],
+   "id": "S0102",
+   "kind": "tool",
+   "name": "nbtstat"
+  },
+  {
+   "aliases": [
+    "netsh.exe"
+   ],
+   "id": "S0108",
+   "kind": "tool",
+   "name": "netsh"
+  },
+  {
+   "aliases": [],
+   "id": "S0104",
+   "kind": "tool",
+   "name": "netstat"
+  },
+  {
+   "aliases": [],
+   "id": "S0508",
+   "kind": "tool",
+   "name": "ngrok"
+  },
+  {
+   "aliases": [
+    "Bladabindi",
+    "LV",
+    "Njw0rm"
+   ],
+   "id": "S0385",
+   "kind": "malware",
+   "name": "njRAT"
+  },
+  {
+   "aliases": [],
+   "id": "S0067",
+   "kind": "malware",
+   "name": "pngdowner"
+  },
+  {
+   "aliases": [],
+   "id": "S0006",
+   "kind": "tool",
+   "name": "pwdump"
+  },
+  {
+   "aliases": [],
+   "id": "S1187",
+   "kind": "malware",
+   "name": "reGeorg"
+  },
+  {
+   "aliases": [],
+   "id": "S0103",
+   "kind": "tool",
+   "name": "route"
+  },
+  {
+   "aliases": [
+    "schtasks.exe"
+   ],
+   "id": "S0111",
+   "kind": "tool",
+   "name": "schtasks"
+  },
+  {
+   "aliases": [],
+   "id": "S0227",
+   "kind": "tool",
+   "name": "spwebmember"
+  },
+  {
+   "aliases": [],
+   "id": "S0225",
+   "kind": "tool",
+   "name": "sqlmap"
+  },
+  {
+   "aliases": [],
+   "id": "S0653",
+   "kind": "malware",
+   "name": "xCaon"
+  },
+  {
+   "aliases": [],
+   "id": "S0123",
+   "kind": "tool",
+   "name": "xCmd"
+  },
+  {
+   "aliases": [],
+   "id": "S0248",
+   "kind": "malware",
+   "name": "yty"
+  },
+  {
+   "aliases": [],
+   "id": "S0350",
+   "kind": "malware",
+   "name": "zwShell"
+  }
+ ],
+ "techniques": {
+  "T1001": {
+   "name": "Data Obfuscation",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1001.001": {
+   "name": "Junk Data",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1001.002": {
+   "name": "Steganography",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1001.003": {
+   "name": "Protocol or Service Impersonation",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1003": {
+   "name": "OS Credential Dumping",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1003.001": {
+   "name": "LSASS Memory",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1003.002": {
+   "name": "Security Account Manager",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1003.003": {
+   "name": "NTDS",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1003.004": {
+   "name": "LSA Secrets",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1003.005": {
+   "name": "Cached Domain Credentials",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1003.006": {
+   "name": "DCSync",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1003.007": {
+   "name": "Proc Filesystem",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1003.008": {
+   "name": "/etc/passwd and /etc/shadow",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1005": {
+   "name": "Data from Local System",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1006": {
+   "name": "Direct Volume Access",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1007": {
+   "name": "System Service Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1008": {
+   "name": "Fallback Channels",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1010": {
+   "name": "Application Window Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1011": {
+   "name": "Exfiltration Over Other Network Medium",
+   "tactics": [
+    "exfiltration"
+   ]
+  },
+  "T1011.001": {
+   "name": "Exfiltration Over Bluetooth",
+   "tactics": [
+    "exfiltration"
+   ]
+  },
+  "T1012": {
+   "name": "Query Registry",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1014": {
+   "name": "Rootkit",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1016": {
+   "name": "System Network Configuration Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1016.001": {
+   "name": "Internet Connection Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1016.002": {
+   "name": "Wi-Fi Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1018": {
+   "name": "Remote System Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1020": {
+   "name": "Automated Exfiltration",
+   "tactics": [
+    "exfiltration"
+   ]
+  },
+  "T1020.001": {
+   "name": "Traffic Duplication",
+   "tactics": [
+    "exfiltration"
+   ]
+  },
+  "T1021": {
+   "name": "Remote Services",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1021.001": {
+   "name": "Remote Desktop Protocol",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1021.002": {
+   "name": "SMB/Windows Admin Shares",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1021.003": {
+   "name": "Distributed Component Object Model",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1021.004": {
+   "name": "SSH",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1021.005": {
+   "name": "VNC",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1021.006": {
+   "name": "Windows Remote Management",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1021.007": {
+   "name": "Cloud Services",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1021.008": {
+   "name": "Direct Cloud VM Connections",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1025": {
+   "name": "Data from Removable Media",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1027": {
+   "name": "Obfuscated Files or Information",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1027.001": {
+   "name": "Binary Padding",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1027.002": {
+   "name": "Software Packing",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1027.003": {
+   "name": "Steganography",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1027.004": {
+   "name": "Compile After Delivery",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1027.005": {
+   "name": "Indicator Removal from Tools",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1027.006": {
+   "name": "HTML Smuggling",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1027.007": {
+   "name": "Dynamic API Resolution",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1027.008": {
+   "name": "Stripped Payloads",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1027.009": {
+   "name": "Embedded Payloads",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1027.010": {
+   "name": "Command Obfuscation",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1027.011": {
+   "name": "Fileless Storage",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1027.012": {
+   "name": "LNK Icon Smuggling",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1027.013": {
+   "name": "Encrypted/Encoded File",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1027.014": {
+   "name": "Polymorphic Code",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1027.015": {
+   "name": "Compression",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1027.016": {
+   "name": "Junk Code Insertion",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1027.017": {
+   "name": "SVG Smuggling",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1027.018": {
+   "name": "Invisible Unicode",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1029": {
+   "name": "Scheduled Transfer",
+   "tactics": [
+    "exfiltration"
+   ]
+  },
+  "T1030": {
+   "name": "Data Transfer Size Limits",
+   "tactics": [
+    "exfiltration"
+   ]
+  },
+  "T1033": {
+   "name": "System Owner/User Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1036": {
+   "name": "Masquerading",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1036.001": {
+   "name": "Invalid Code Signature",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1036.002": {
+   "name": "Right-to-Left Override",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1036.003": {
+   "name": "Rename Legitimate Utilities",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1036.004": {
+   "name": "Masquerade Task or Service",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1036.005": {
+   "name": "Match Legitimate Resource Name or Location",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1036.006": {
+   "name": "Space after Filename",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1036.007": {
+   "name": "Double File Extension",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1036.008": {
+   "name": "Masquerade File Type",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1036.009": {
+   "name": "Break Process Trees",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1036.010": {
+   "name": "Masquerade Account Name",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1036.011": {
+   "name": "Overwrite Process Arguments",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1036.012": {
+   "name": "Browser Fingerprint",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1037": {
+   "name": "Boot or Logon Initialization Scripts",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1037.001": {
+   "name": "Logon Script (Windows)",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1037.002": {
+   "name": "Login Hook",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1037.003": {
+   "name": "Network Logon Script",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1037.004": {
+   "name": "RC Scripts",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1037.005": {
+   "name": "Startup Items",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1039": {
+   "name": "Data from Network Shared Drive",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1040": {
+   "name": "Network Sniffing",
+   "tactics": [
+    "credential-access",
+    "discovery"
+   ]
+  },
+  "T1041": {
+   "name": "Exfiltration Over C2 Channel",
+   "tactics": [
+    "exfiltration"
+   ]
+  },
+  "T1046": {
+   "name": "Network Service Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1047": {
+   "name": "Windows Management Instrumentation",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1048": {
+   "name": "Exfiltration Over Alternative Protocol",
+   "tactics": [
+    "exfiltration"
+   ]
+  },
+  "T1048.001": {
+   "name": "Exfiltration Over Symmetric Encrypted Non-C2 Protocol",
+   "tactics": [
+    "exfiltration"
+   ]
+  },
+  "T1048.002": {
+   "name": "Exfiltration Over Asymmetric Encrypted Non-C2 Protocol",
+   "tactics": [
+    "exfiltration"
+   ]
+  },
+  "T1048.003": {
+   "name": "Exfiltration Over Unencrypted Non-C2 Protocol",
+   "tactics": [
+    "exfiltration"
+   ]
+  },
+  "T1049": {
+   "name": "System Network Connections Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1052": {
+   "name": "Exfiltration Over Physical Medium",
+   "tactics": [
+    "exfiltration"
+   ]
+  },
+  "T1052.001": {
+   "name": "Exfiltration over USB",
+   "tactics": [
+    "exfiltration"
+   ]
+  },
+  "T1053": {
+   "name": "Scheduled Task/Job",
+   "tactics": [
+    "execution",
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1053.002": {
+   "name": "At",
+   "tactics": [
+    "execution",
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1053.003": {
+   "name": "Cron",
+   "tactics": [
+    "execution",
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1053.005": {
+   "name": "Scheduled Task",
+   "tactics": [
+    "execution",
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1053.006": {
+   "name": "Systemd Timers",
+   "tactics": [
+    "execution",
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1053.007": {
+   "name": "Container Orchestration Job",
+   "tactics": [
+    "execution",
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1055": {
+   "name": "Process Injection",
+   "tactics": [
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1055.001": {
+   "name": "Dynamic-link Library Injection",
+   "tactics": [
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1055.002": {
+   "name": "Portable Executable Injection",
+   "tactics": [
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1055.003": {
+   "name": "Thread Execution Hijacking",
+   "tactics": [
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1055.004": {
+   "name": "Asynchronous Procedure Call",
+   "tactics": [
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1055.005": {
+   "name": "Thread Local Storage",
+   "tactics": [
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1055.008": {
+   "name": "Ptrace System Calls",
+   "tactics": [
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1055.009": {
+   "name": "Proc Memory",
+   "tactics": [
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1055.011": {
+   "name": "Extra Window Memory Injection",
+   "tactics": [
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1055.012": {
+   "name": "Process Hollowing",
+   "tactics": [
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1055.013": {
+   "name": "Process Doppelg\u00e4nging",
+   "tactics": [
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1055.014": {
+   "name": "VDSO Hijacking",
+   "tactics": [
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1055.015": {
+   "name": "ListPlanting",
+   "tactics": [
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1056": {
+   "name": "Input Capture",
+   "tactics": [
+    "collection",
+    "credential-access"
+   ]
+  },
+  "T1056.001": {
+   "name": "Keylogging",
+   "tactics": [
+    "collection",
+    "credential-access"
+   ]
+  },
+  "T1056.002": {
+   "name": "GUI Input Capture",
+   "tactics": [
+    "collection",
+    "credential-access"
+   ]
+  },
+  "T1056.003": {
+   "name": "Web Portal Capture",
+   "tactics": [
+    "collection",
+    "credential-access"
+   ]
+  },
+  "T1056.004": {
+   "name": "Credential API Hooking",
+   "tactics": [
+    "collection",
+    "credential-access"
+   ]
+  },
+  "T1057": {
+   "name": "Process Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1059": {
+   "name": "Command and Scripting Interpreter",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1059.001": {
+   "name": "PowerShell",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1059.002": {
+   "name": "AppleScript",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1059.003": {
+   "name": "Windows Command Shell",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1059.004": {
+   "name": "Unix Shell",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1059.005": {
+   "name": "Visual Basic",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1059.006": {
+   "name": "Python",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1059.007": {
+   "name": "JavaScript",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1059.008": {
+   "name": "Network Device CLI",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1059.009": {
+   "name": "Cloud API",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1059.010": {
+   "name": "AutoHotKey & AutoIT",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1059.011": {
+   "name": "Lua",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1059.012": {
+   "name": "Hypervisor CLI",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1059.013": {
+   "name": "Container CLI/API",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1068": {
+   "name": "Exploitation for Privilege Escalation",
+   "tactics": [
+    "privilege-escalation"
+   ]
+  },
+  "T1069": {
+   "name": "Permission Groups Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1069.001": {
+   "name": "Local Groups",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1069.002": {
+   "name": "Domain Groups",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1069.003": {
+   "name": "Cloud Groups",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1070": {
+   "name": "Indicator Removal",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1070.003": {
+   "name": "Clear Command History",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1070.004": {
+   "name": "File Deletion",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1070.005": {
+   "name": "Network Share Connection Removal",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1070.006": {
+   "name": "Timestomp",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1070.007": {
+   "name": "Clear Network Connection History and Configurations",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1070.008": {
+   "name": "Clear Mailbox Data",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1070.009": {
+   "name": "Clear Persistence",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1070.010": {
+   "name": "Relocate Malware",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1071": {
+   "name": "Application Layer Protocol",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1071.001": {
+   "name": "Web Protocols",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1071.002": {
+   "name": "File Transfer Protocols",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1071.003": {
+   "name": "Mail Protocols",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1071.004": {
+   "name": "DNS",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1071.005": {
+   "name": "Publish/Subscribe Protocols",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1072": {
+   "name": "Software Deployment Tools",
+   "tactics": [
+    "execution",
+    "lateral-movement"
+   ]
+  },
+  "T1074": {
+   "name": "Data Staged",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1074.001": {
+   "name": "Local Data Staging",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1074.002": {
+   "name": "Remote Data Staging",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1078": {
+   "name": "Valid Accounts",
+   "tactics": [
+    "initial-access",
+    "persistence",
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1078.001": {
+   "name": "Default Accounts",
+   "tactics": [
+    "initial-access",
+    "persistence",
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1078.002": {
+   "name": "Domain Accounts",
+   "tactics": [
+    "initial-access",
+    "persistence",
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1078.003": {
+   "name": "Local Accounts",
+   "tactics": [
+    "initial-access",
+    "persistence",
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1078.004": {
+   "name": "Cloud Accounts",
+   "tactics": [
+    "initial-access",
+    "persistence",
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1080": {
+   "name": "Taint Shared Content",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1082": {
+   "name": "System Information Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1083": {
+   "name": "File and Directory Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1087": {
+   "name": "Account Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1087.001": {
+   "name": "Local Account",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1087.002": {
+   "name": "Domain Account",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1087.003": {
+   "name": "Email Account",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1087.004": {
+   "name": "Cloud Account",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1090": {
+   "name": "Proxy",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1090.001": {
+   "name": "Internal Proxy",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1090.002": {
+   "name": "External Proxy",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1090.003": {
+   "name": "Multi-hop Proxy",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1090.004": {
+   "name": "Domain Fronting",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1091": {
+   "name": "Replication Through Removable Media",
+   "tactics": [
+    "initial-access",
+    "lateral-movement"
+   ]
+  },
+  "T1092": {
+   "name": "Communication Through Removable Media",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1095": {
+   "name": "Non-Application Layer Protocol",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1098": {
+   "name": "Account Manipulation",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1098.001": {
+   "name": "Additional Cloud Credentials",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1098.002": {
+   "name": "Additional Email Delegate Permissions",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1098.003": {
+   "name": "Additional Cloud Roles",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1098.004": {
+   "name": "SSH Authorized Keys",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1098.005": {
+   "name": "Device Registration",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1098.006": {
+   "name": "Additional Container Cluster Roles",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1098.007": {
+   "name": "Additional Local or Domain Groups",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1102": {
+   "name": "Web Service",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1102.001": {
+   "name": "Dead Drop Resolver",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1102.002": {
+   "name": "Bidirectional Communication",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1102.003": {
+   "name": "One-Way Communication",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1104": {
+   "name": "Multi-Stage Channels",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1105": {
+   "name": "Ingress Tool Transfer",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1106": {
+   "name": "Native API",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1110": {
+   "name": "Brute Force",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1110.001": {
+   "name": "Password Guessing",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1110.002": {
+   "name": "Password Cracking",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1110.003": {
+   "name": "Password Spraying",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1110.004": {
+   "name": "Credential Stuffing",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1111": {
+   "name": "Multi-Factor Authentication Interception",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1112": {
+   "name": "Modify Registry",
+   "tactics": [
+    "defense-impairment",
+    "persistence"
+   ]
+  },
+  "T1113": {
+   "name": "Screen Capture",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1114": {
+   "name": "Email Collection",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1114.001": {
+   "name": "Local Email Collection",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1114.002": {
+   "name": "Remote Email Collection",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1114.003": {
+   "name": "Email Forwarding Rule",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1115": {
+   "name": "Clipboard Data",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1119": {
+   "name": "Automated Collection",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1120": {
+   "name": "Peripheral Device Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1123": {
+   "name": "Audio Capture",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1124": {
+   "name": "System Time Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1125": {
+   "name": "Video Capture",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1127": {
+   "name": "Trusted Developer Utilities Proxy Execution",
+   "tactics": [
+    "execution",
+    "stealth"
+   ]
+  },
+  "T1127.001": {
+   "name": "MSBuild",
+   "tactics": [
+    "execution",
+    "stealth"
+   ]
+  },
+  "T1127.002": {
+   "name": "ClickOnce",
+   "tactics": [
+    "execution",
+    "stealth"
+   ]
+  },
+  "T1127.003": {
+   "name": "JamPlus",
+   "tactics": [
+    "execution",
+    "stealth"
+   ]
+  },
+  "T1129": {
+   "name": "Shared Modules",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1132": {
+   "name": "Data Encoding",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1132.001": {
+   "name": "Standard Encoding",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1132.002": {
+   "name": "Non-Standard Encoding",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1133": {
+   "name": "External Remote Services",
+   "tactics": [
+    "initial-access",
+    "persistence"
+   ]
+  },
+  "T1134": {
+   "name": "Access Token Manipulation",
+   "tactics": [
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1134.001": {
+   "name": "Token Impersonation/Theft",
+   "tactics": [
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1134.002": {
+   "name": "Create Process with Token",
+   "tactics": [
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1134.003": {
+   "name": "Make and Impersonate Token",
+   "tactics": [
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1134.004": {
+   "name": "Parent PID Spoofing",
+   "tactics": [
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1134.005": {
+   "name": "SID-History Injection",
+   "tactics": [
+    "privilege-escalation",
+    "stealth"
+   ]
+  },
+  "T1135": {
+   "name": "Network Share Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1136": {
+   "name": "Create Account",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1136.001": {
+   "name": "Local Account",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1136.002": {
+   "name": "Domain Account",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1136.003": {
+   "name": "Cloud Account",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1137": {
+   "name": "Office Application Startup",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1137.001": {
+   "name": "Office Template Macros",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1137.002": {
+   "name": "Office Test",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1137.003": {
+   "name": "Outlook Forms",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1137.004": {
+   "name": "Outlook Home Page",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1137.005": {
+   "name": "Outlook Rules",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1137.006": {
+   "name": "Add-ins",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1140": {
+   "name": "Deobfuscate/Decode Files or Information",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1176": {
+   "name": "Software Extensions",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1176.001": {
+   "name": "Browser Extensions",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1176.002": {
+   "name": "IDE Extensions",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1185": {
+   "name": "Browser Session Hijacking",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1187": {
+   "name": "Forced Authentication",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1189": {
+   "name": "Drive-by Compromise",
+   "tactics": [
+    "initial-access"
+   ]
+  },
+  "T1190": {
+   "name": "Exploit Public-Facing Application",
+   "tactics": [
+    "initial-access"
+   ]
+  },
+  "T1195": {
+   "name": "Supply Chain Compromise",
+   "tactics": [
+    "initial-access"
+   ]
+  },
+  "T1195.001": {
+   "name": "Compromise Software Dependencies and Development Tools",
+   "tactics": [
+    "initial-access"
+   ]
+  },
+  "T1195.002": {
+   "name": "Compromise Software Supply Chain",
+   "tactics": [
+    "initial-access"
+   ]
+  },
+  "T1195.003": {
+   "name": "Compromise Hardware Supply Chain",
+   "tactics": [
+    "initial-access"
+   ]
+  },
+  "T1197": {
+   "name": "BITS Jobs",
+   "tactics": [
+    "execution",
+    "persistence",
+    "stealth"
+   ]
+  },
+  "T1199": {
+   "name": "Trusted Relationship",
+   "tactics": [
+    "initial-access"
+   ]
+  },
+  "T1200": {
+   "name": "Hardware Additions",
+   "tactics": [
+    "initial-access"
+   ]
+  },
+  "T1201": {
+   "name": "Password Policy Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1202": {
+   "name": "Indirect Command Execution",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1203": {
+   "name": "Exploitation for Client Execution",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1204": {
+   "name": "User Execution",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1204.001": {
+   "name": "Malicious Link",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1204.002": {
+   "name": "Malicious File",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1204.003": {
+   "name": "Malicious Image",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1204.004": {
+   "name": "Malicious Copy and Paste",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1204.005": {
+   "name": "Malicious Library",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1205": {
+   "name": "Traffic Signaling",
+   "tactics": [
+    "command-and-control",
+    "persistence",
+    "stealth"
+   ]
+  },
+  "T1205.001": {
+   "name": "Port Knocking",
+   "tactics": [
+    "command-and-control",
+    "persistence",
+    "stealth"
+   ]
+  },
+  "T1205.002": {
+   "name": "Socket Filters",
+   "tactics": [
+    "command-and-control",
+    "persistence",
+    "stealth"
+   ]
+  },
+  "T1207": {
+   "name": "Rogue Domain Controller",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1210": {
+   "name": "Exploitation of Remote Services",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1211": {
+   "name": "Exploitation for Stealth",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1212": {
+   "name": "Exploitation for Credential Access",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1213": {
+   "name": "Data from Information Repositories",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1213.001": {
+   "name": "Confluence",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1213.002": {
+   "name": "Sharepoint",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1213.003": {
+   "name": "Code Repositories",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1213.004": {
+   "name": "Customer Relationship Management Software",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1213.005": {
+   "name": "Messaging Applications",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1213.006": {
+   "name": "Databases",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1216": {
+   "name": "System Script Proxy Execution",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1216.001": {
+   "name": "PubPrn",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1216.002": {
+   "name": "SyncAppvPublishingServer",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1217": {
+   "name": "Browser Information Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1218": {
+   "name": "System Binary Proxy Execution",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1218.001": {
+   "name": "Compiled HTML File",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1218.002": {
+   "name": "Control Panel",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1218.003": {
+   "name": "CMSTP",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1218.004": {
+   "name": "InstallUtil",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1218.005": {
+   "name": "Mshta",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1218.007": {
+   "name": "Msiexec",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1218.008": {
+   "name": "Odbcconf",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1218.009": {
+   "name": "Regsvcs/Regasm",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1218.010": {
+   "name": "Regsvr32",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1218.011": {
+   "name": "Rundll32",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1218.012": {
+   "name": "Verclsid",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1218.013": {
+   "name": "Mavinject",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1218.014": {
+   "name": "MMC",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1218.015": {
+   "name": "Electron Applications",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1219": {
+   "name": "Remote Access Tools",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1219.001": {
+   "name": "IDE Tunneling",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1219.002": {
+   "name": "Remote Desktop Software",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1219.003": {
+   "name": "Remote Access Hardware",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1220": {
+   "name": "XSL Script Processing",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1221": {
+   "name": "Template Injection",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1222": {
+   "name": "File and Directory Permissions Modification",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1222.001": {
+   "name": "Windows Permissions",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1222.002": {
+   "name": "Linux and Mac Permissions",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1480": {
+   "name": "Execution Guardrails",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1480.001": {
+   "name": "Environmental Keying",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1480.002": {
+   "name": "Mutual Exclusion",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1482": {
+   "name": "Domain Trust Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1484": {
+   "name": "Domain or Tenant Policy Modification",
+   "tactics": [
+    "defense-impairment",
+    "privilege-escalation"
+   ]
+  },
+  "T1484.001": {
+   "name": "Group Policy Modification",
+   "tactics": [
+    "defense-impairment",
+    "privilege-escalation"
+   ]
+  },
+  "T1484.002": {
+   "name": "Trust Modification",
+   "tactics": [
+    "defense-impairment",
+    "privilege-escalation"
+   ]
+  },
+  "T1485": {
+   "name": "Data Destruction",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1485.001": {
+   "name": "Lifecycle-Triggered Deletion",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1486": {
+   "name": "Data Encrypted for Impact",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1489": {
+   "name": "Service Stop",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1490": {
+   "name": "Inhibit System Recovery",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1491": {
+   "name": "Defacement",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1491.001": {
+   "name": "Internal Defacement",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1491.002": {
+   "name": "External Defacement",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1495": {
+   "name": "Firmware Corruption",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1496": {
+   "name": "Resource Hijacking",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1496.001": {
+   "name": "Compute Hijacking",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1496.002": {
+   "name": "Bandwidth Hijacking",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1496.003": {
+   "name": "SMS Pumping",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1496.004": {
+   "name": "Cloud Service Hijacking",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1497": {
+   "name": "Virtualization/Sandbox Evasion",
+   "tactics": [
+    "discovery",
+    "stealth"
+   ]
+  },
+  "T1497.001": {
+   "name": "System Checks",
+   "tactics": [
+    "discovery",
+    "stealth"
+   ]
+  },
+  "T1497.002": {
+   "name": "User Activity Based Checks",
+   "tactics": [
+    "discovery",
+    "stealth"
+   ]
+  },
+  "T1497.003": {
+   "name": "Time Based Checks",
+   "tactics": [
+    "discovery",
+    "stealth"
+   ]
+  },
+  "T1498": {
+   "name": "Network Denial of Service",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1498.001": {
+   "name": "Direct Network Flood",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1498.002": {
+   "name": "Reflection Amplification",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1499": {
+   "name": "Endpoint Denial of Service",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1499.001": {
+   "name": "OS Exhaustion Flood",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1499.002": {
+   "name": "Service Exhaustion Flood",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1499.003": {
+   "name": "Application Exhaustion Flood",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1499.004": {
+   "name": "Application or System Exploitation",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1505": {
+   "name": "Server Software Component",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1505.001": {
+   "name": "SQL Stored Procedures",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1505.002": {
+   "name": "Transport Agent",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1505.003": {
+   "name": "Web Shell",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1505.004": {
+   "name": "IIS Components",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1505.005": {
+   "name": "Terminal Services DLL",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1505.006": {
+   "name": "vSphere Installation Bundles",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1518": {
+   "name": "Software Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1518.001": {
+   "name": "Security Software Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1518.002": {
+   "name": "Backup Software Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1525": {
+   "name": "Implant Internal Image",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1526": {
+   "name": "Cloud Service Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1528": {
+   "name": "Steal Application Access Token",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1529": {
+   "name": "System Shutdown/Reboot",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1530": {
+   "name": "Data from Cloud Storage",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1531": {
+   "name": "Account Access Removal",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1534": {
+   "name": "Internal Spearphishing",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1535": {
+   "name": "Unused/Unsupported Cloud Regions",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1537": {
+   "name": "Transfer Data to Cloud Account",
+   "tactics": [
+    "exfiltration"
+   ]
+  },
+  "T1538": {
+   "name": "Cloud Service Dashboard",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1539": {
+   "name": "Steal Web Session Cookie",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1542": {
+   "name": "Pre-OS Boot",
+   "tactics": [
+    "persistence",
+    "stealth"
+   ]
+  },
+  "T1542.001": {
+   "name": "System Firmware",
+   "tactics": [
+    "persistence",
+    "stealth"
+   ]
+  },
+  "T1542.002": {
+   "name": "Component Firmware",
+   "tactics": [
+    "persistence",
+    "stealth"
+   ]
+  },
+  "T1542.003": {
+   "name": "Bootkit",
+   "tactics": [
+    "persistence",
+    "stealth"
+   ]
+  },
+  "T1542.004": {
+   "name": "ROMMONkit",
+   "tactics": [
+    "persistence",
+    "stealth"
+   ]
+  },
+  "T1542.005": {
+   "name": "TFTP Boot",
+   "tactics": [
+    "persistence",
+    "stealth"
+   ]
+  },
+  "T1543": {
+   "name": "Create or Modify System Process",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1543.001": {
+   "name": "Launch Agent",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1543.002": {
+   "name": "Systemd Service",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1543.003": {
+   "name": "Windows Service",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1543.004": {
+   "name": "Launch Daemon",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1543.005": {
+   "name": "Container Service",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1546": {
+   "name": "Event Triggered Execution",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1546.001": {
+   "name": "Change Default File Association",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1546.002": {
+   "name": "Screensaver",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1546.003": {
+   "name": "Windows Management Instrumentation Event Subscription",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1546.004": {
+   "name": "Unix Shell Configuration Modification",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1546.005": {
+   "name": "Trap",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1546.006": {
+   "name": "LC_LOAD_DYLIB Addition",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1546.007": {
+   "name": "Netsh Helper DLL",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1546.008": {
+   "name": "Accessibility Features",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1546.009": {
+   "name": "AppCert DLLs",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1546.010": {
+   "name": "AppInit DLLs",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1546.011": {
+   "name": "Application Shimming",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1546.012": {
+   "name": "Image File Execution Options Injection",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1546.013": {
+   "name": "PowerShell Profile",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1546.014": {
+   "name": "Emond",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1546.015": {
+   "name": "Component Object Model Hijacking",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1546.016": {
+   "name": "Installer Packages",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1546.017": {
+   "name": "Udev Rules",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1546.018": {
+   "name": "Python Startup Hooks",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1547": {
+   "name": "Boot or Logon Autostart Execution",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1547.001": {
+   "name": "Registry Run Keys / Startup Folder",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1547.002": {
+   "name": "Authentication Package",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1547.003": {
+   "name": "Time Providers",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1547.004": {
+   "name": "Winlogon Helper DLL",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1547.005": {
+   "name": "Security Support Provider",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1547.006": {
+   "name": "Kernel Modules and Extensions",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1547.007": {
+   "name": "Re-opened Applications",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1547.008": {
+   "name": "LSASS Driver",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1547.009": {
+   "name": "Shortcut Modification",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1547.010": {
+   "name": "Port Monitors",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1547.012": {
+   "name": "Print Processors",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1547.013": {
+   "name": "XDG Autostart Entries",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1547.014": {
+   "name": "Active Setup",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1547.015": {
+   "name": "Login Items",
+   "tactics": [
+    "persistence",
+    "privilege-escalation"
+   ]
+  },
+  "T1548": {
+   "name": "Abuse Elevation Control Mechanism",
+   "tactics": [
+    "privilege-escalation"
+   ]
+  },
+  "T1548.001": {
+   "name": "Setuid and Setgid",
+   "tactics": [
+    "privilege-escalation"
+   ]
+  },
+  "T1548.002": {
+   "name": "Bypass User Account Control",
+   "tactics": [
+    "privilege-escalation"
+   ]
+  },
+  "T1548.003": {
+   "name": "Sudo and Sudo Caching",
+   "tactics": [
+    "privilege-escalation"
+   ]
+  },
+  "T1548.004": {
+   "name": "Elevated Execution with Prompt",
+   "tactics": [
+    "privilege-escalation"
+   ]
+  },
+  "T1548.005": {
+   "name": "Temporary Elevated Cloud Access",
+   "tactics": [
+    "privilege-escalation"
+   ]
+  },
+  "T1548.006": {
+   "name": "TCC Manipulation",
+   "tactics": [
+    "privilege-escalation"
+   ]
+  },
+  "T1550": {
+   "name": "Use Alternate Authentication Material",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1550.001": {
+   "name": "Application Access Token",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1550.002": {
+   "name": "Pass the Hash",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1550.003": {
+   "name": "Pass the Ticket",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1550.004": {
+   "name": "Web Session Cookie",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1552": {
+   "name": "Unsecured Credentials",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1552.001": {
+   "name": "Credentials In Files",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1552.002": {
+   "name": "Credentials in Registry",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1552.003": {
+   "name": "Shell History",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1552.004": {
+   "name": "Private Keys",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1552.005": {
+   "name": "Cloud Instance Metadata API",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1552.006": {
+   "name": "Group Policy Preferences",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1552.007": {
+   "name": "Container API",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1552.008": {
+   "name": "Chat Messages",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1553": {
+   "name": "Subvert Trust Controls",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1553.001": {
+   "name": "Gatekeeper Bypass",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1553.002": {
+   "name": "Code Signing",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1553.003": {
+   "name": "SIP and Trust Provider Hijacking",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1553.004": {
+   "name": "Install Root Certificate",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1553.005": {
+   "name": "Mark-of-the-Web Bypass",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1553.006": {
+   "name": "Code Signing Policy Modification",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1554": {
+   "name": "Compromise Host Software Binary",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1555": {
+   "name": "Credentials from Password Stores",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1555.001": {
+   "name": "Keychain",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1555.002": {
+   "name": "Securityd Memory",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1555.003": {
+   "name": "Credentials from Web Browsers",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1555.004": {
+   "name": "Windows Credential Manager",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1555.005": {
+   "name": "Password Managers",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1555.006": {
+   "name": "Cloud Secrets Management Stores",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1556": {
+   "name": "Modify Authentication Process",
+   "tactics": [
+    "credential-access",
+    "defense-impairment",
+    "persistence"
+   ]
+  },
+  "T1556.001": {
+   "name": "Domain Controller Authentication",
+   "tactics": [
+    "credential-access",
+    "defense-impairment",
+    "persistence"
+   ]
+  },
+  "T1556.002": {
+   "name": "Password Filter DLL",
+   "tactics": [
+    "credential-access",
+    "defense-impairment",
+    "persistence"
+   ]
+  },
+  "T1556.003": {
+   "name": "Pluggable Authentication Modules",
+   "tactics": [
+    "credential-access",
+    "defense-impairment",
+    "persistence"
+   ]
+  },
+  "T1556.004": {
+   "name": "Network Device Authentication",
+   "tactics": [
+    "credential-access",
+    "defense-impairment",
+    "persistence"
+   ]
+  },
+  "T1556.005": {
+   "name": "Reversible Encryption",
+   "tactics": [
+    "credential-access",
+    "defense-impairment",
+    "persistence"
+   ]
+  },
+  "T1556.006": {
+   "name": "Multi-Factor Authentication",
+   "tactics": [
+    "credential-access",
+    "defense-impairment",
+    "persistence"
+   ]
+  },
+  "T1556.007": {
+   "name": "Hybrid Identity",
+   "tactics": [
+    "credential-access",
+    "defense-impairment",
+    "persistence"
+   ]
+  },
+  "T1556.008": {
+   "name": "Network Provider DLL",
+   "tactics": [
+    "credential-access",
+    "defense-impairment",
+    "persistence"
+   ]
+  },
+  "T1556.009": {
+   "name": "Conditional Access Policies",
+   "tactics": [
+    "credential-access",
+    "defense-impairment",
+    "persistence"
+   ]
+  },
+  "T1557": {
+   "name": "Adversary-in-the-Middle",
+   "tactics": [
+    "collection",
+    "credential-access"
+   ]
+  },
+  "T1557.001": {
+   "name": "Name Resolution Poisoning and SMB Relay",
+   "tactics": [
+    "collection",
+    "credential-access"
+   ]
+  },
+  "T1557.002": {
+   "name": "ARP Cache Poisoning",
+   "tactics": [
+    "collection",
+    "credential-access"
+   ]
+  },
+  "T1557.003": {
+   "name": "DHCP Spoofing",
+   "tactics": [
+    "collection",
+    "credential-access"
+   ]
+  },
+  "T1557.004": {
+   "name": "Evil Twin",
+   "tactics": [
+    "collection",
+    "credential-access"
+   ]
+  },
+  "T1558": {
+   "name": "Steal or Forge Kerberos Tickets",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1558.001": {
+   "name": "Golden Ticket",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1558.002": {
+   "name": "Silver Ticket",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1558.003": {
+   "name": "Kerberoasting",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1558.004": {
+   "name": "AS-REP Roasting",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1558.005": {
+   "name": "Ccache Files",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1559": {
+   "name": "Inter-Process Communication",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1559.001": {
+   "name": "Component Object Model",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1559.002": {
+   "name": "Dynamic Data Exchange",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1559.003": {
+   "name": "XPC Services",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1560": {
+   "name": "Archive Collected Data",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1560.001": {
+   "name": "Archive via Utility",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1560.002": {
+   "name": "Archive via Library",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1560.003": {
+   "name": "Archive via Custom Method",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1561": {
+   "name": "Disk Wipe",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1561.001": {
+   "name": "Disk Content Wipe",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1561.002": {
+   "name": "Disk Structure Wipe",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1563": {
+   "name": "Remote Service Session Hijacking",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1563.001": {
+   "name": "SSH Hijacking",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1563.002": {
+   "name": "RDP Hijacking",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1564": {
+   "name": "Hide Artifacts",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1564.001": {
+   "name": "Hidden Files and Directories",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1564.002": {
+   "name": "Hidden Users",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1564.003": {
+   "name": "Hidden Window",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1564.004": {
+   "name": "NTFS File Attributes",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1564.005": {
+   "name": "Hidden File System",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1564.006": {
+   "name": "Run Virtual Instance",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1564.007": {
+   "name": "VBA Stomping",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1564.008": {
+   "name": "Email Hiding Rules",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1564.009": {
+   "name": "Resource Forking",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1564.010": {
+   "name": "Process Argument Spoofing",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1564.011": {
+   "name": "Ignore Process Interrupts",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1564.012": {
+   "name": "File/Path Exclusions",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1564.013": {
+   "name": "Bind Mounts",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1564.014": {
+   "name": "Extended Attributes",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1565": {
+   "name": "Data Manipulation",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1565.001": {
+   "name": "Stored Data Manipulation",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1565.002": {
+   "name": "Transmitted Data Manipulation",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1565.003": {
+   "name": "Runtime Data Manipulation",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1566": {
+   "name": "Phishing",
+   "tactics": [
+    "initial-access"
+   ]
+  },
+  "T1566.001": {
+   "name": "Spearphishing Attachment",
+   "tactics": [
+    "initial-access"
+   ]
+  },
+  "T1566.002": {
+   "name": "Spearphishing Link",
+   "tactics": [
+    "initial-access"
+   ]
+  },
+  "T1566.003": {
+   "name": "Spearphishing via Service",
+   "tactics": [
+    "initial-access"
+   ]
+  },
+  "T1566.004": {
+   "name": "Spearphishing Voice",
+   "tactics": [
+    "initial-access"
+   ]
+  },
+  "T1567": {
+   "name": "Exfiltration Over Web Service",
+   "tactics": [
+    "exfiltration"
+   ]
+  },
+  "T1567.001": {
+   "name": "Exfiltration to Code Repository",
+   "tactics": [
+    "exfiltration"
+   ]
+  },
+  "T1567.002": {
+   "name": "Exfiltration to Cloud Storage",
+   "tactics": [
+    "exfiltration"
+   ]
+  },
+  "T1567.003": {
+   "name": "Exfiltration to Text Storage Sites",
+   "tactics": [
+    "exfiltration"
+   ]
+  },
+  "T1567.004": {
+   "name": "Exfiltration Over Webhook",
+   "tactics": [
+    "exfiltration"
+   ]
+  },
+  "T1568": {
+   "name": "Dynamic Resolution",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1568.001": {
+   "name": "Fast Flux DNS",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1568.002": {
+   "name": "Domain Generation Algorithms",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1568.003": {
+   "name": "DNS Calculation",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1569": {
+   "name": "System Services",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1569.001": {
+   "name": "Launchctl",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1569.002": {
+   "name": "Service Execution",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1569.003": {
+   "name": "Systemctl",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1570": {
+   "name": "Lateral Tool Transfer",
+   "tactics": [
+    "lateral-movement"
+   ]
+  },
+  "T1571": {
+   "name": "Non-Standard Port",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1572": {
+   "name": "Protocol Tunneling",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1573": {
+   "name": "Encrypted Channel",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1573.001": {
+   "name": "Symmetric Cryptography",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1573.002": {
+   "name": "Asymmetric Cryptography",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1574": {
+   "name": "Hijack Execution Flow",
+   "tactics": [
+    "execution",
+    "stealth"
+   ]
+  },
+  "T1574.001": {
+   "name": "DLL",
+   "tactics": [
+    "execution",
+    "stealth"
+   ]
+  },
+  "T1574.004": {
+   "name": "Dylib Hijacking",
+   "tactics": [
+    "execution",
+    "stealth"
+   ]
+  },
+  "T1574.005": {
+   "name": "Executable Installer File Permissions Weakness",
+   "tactics": [
+    "execution",
+    "stealth"
+   ]
+  },
+  "T1574.006": {
+   "name": "Dynamic Linker Hijacking",
+   "tactics": [
+    "execution",
+    "stealth"
+   ]
+  },
+  "T1574.007": {
+   "name": "Path Interception by PATH Environment Variable",
+   "tactics": [
+    "execution",
+    "stealth"
+   ]
+  },
+  "T1574.008": {
+   "name": "Path Interception by Search Order Hijacking",
+   "tactics": [
+    "execution",
+    "stealth"
+   ]
+  },
+  "T1574.009": {
+   "name": "Path Interception by Unquoted Path",
+   "tactics": [
+    "execution",
+    "stealth"
+   ]
+  },
+  "T1574.010": {
+   "name": "Services File Permissions Weakness",
+   "tactics": [
+    "execution",
+    "stealth"
+   ]
+  },
+  "T1574.011": {
+   "name": "Services Registry Permissions Weakness",
+   "tactics": [
+    "execution",
+    "stealth"
+   ]
+  },
+  "T1574.012": {
+   "name": "COR_PROFILER",
+   "tactics": [
+    "execution",
+    "stealth"
+   ]
+  },
+  "T1574.013": {
+   "name": "KernelCallbackTable",
+   "tactics": [
+    "execution",
+    "stealth"
+   ]
+  },
+  "T1574.014": {
+   "name": "AppDomainManager",
+   "tactics": [
+    "execution",
+    "stealth"
+   ]
+  },
+  "T1578": {
+   "name": "Modify Cloud Compute Infrastructure",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1578.001": {
+   "name": "Create Snapshot",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1578.002": {
+   "name": "Create Cloud Instance",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1578.003": {
+   "name": "Delete Cloud Instance",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1578.004": {
+   "name": "Revert Cloud Instance",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1578.005": {
+   "name": "Modify Cloud Compute Configurations",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1580": {
+   "name": "Cloud Infrastructure Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1583": {
+   "name": "Acquire Infrastructure",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1583.001": {
+   "name": "Domains",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1583.002": {
+   "name": "DNS Server",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1583.003": {
+   "name": "Virtual Private Server",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1583.004": {
+   "name": "Server",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1583.005": {
+   "name": "Botnet",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1583.006": {
+   "name": "Web Services",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1583.007": {
+   "name": "Serverless",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1583.008": {
+   "name": "Malvertising",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1584": {
+   "name": "Compromise Infrastructure",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1584.001": {
+   "name": "Domains",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1584.002": {
+   "name": "DNS Server",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1584.003": {
+   "name": "Virtual Private Server",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1584.004": {
+   "name": "Server",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1584.005": {
+   "name": "Botnet",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1584.006": {
+   "name": "Web Services",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1584.007": {
+   "name": "Serverless",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1584.008": {
+   "name": "Network Devices",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1585": {
+   "name": "Establish Accounts",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1585.001": {
+   "name": "Social Media Accounts",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1585.002": {
+   "name": "Email Accounts",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1585.003": {
+   "name": "Cloud Accounts",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1586": {
+   "name": "Compromise Accounts",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1586.001": {
+   "name": "Social Media Accounts",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1586.002": {
+   "name": "Email Accounts",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1586.003": {
+   "name": "Cloud Accounts",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1587": {
+   "name": "Develop Capabilities",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1587.001": {
+   "name": "Malware",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1587.002": {
+   "name": "Code Signing Certificates",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1587.003": {
+   "name": "Digital Certificates",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1587.004": {
+   "name": "Exploits",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1588": {
+   "name": "Obtain Capabilities",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1588.001": {
+   "name": "Malware",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1588.002": {
+   "name": "Tool",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1588.003": {
+   "name": "Code Signing Certificates",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1588.004": {
+   "name": "Digital Certificates",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1588.005": {
+   "name": "Exploits",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1588.006": {
+   "name": "Vulnerabilities",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1588.007": {
+   "name": "Artificial Intelligence",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1589": {
+   "name": "Gather Victim Identity Information",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1589.001": {
+   "name": "Credentials",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1589.002": {
+   "name": "Email Addresses",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1589.003": {
+   "name": "Employee Names",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1590": {
+   "name": "Gather Victim Network Information",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1590.001": {
+   "name": "Domain Properties",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1590.002": {
+   "name": "DNS",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1590.003": {
+   "name": "Network Trust Dependencies",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1590.004": {
+   "name": "Network Topology",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1590.005": {
+   "name": "IP Addresses",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1590.006": {
+   "name": "Network Security Appliances",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1591": {
+   "name": "Gather Victim Org Information",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1591.001": {
+   "name": "Determine Physical Locations",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1591.002": {
+   "name": "Business Relationships",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1591.003": {
+   "name": "Identify Business Tempo",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1591.004": {
+   "name": "Identify Roles",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1592": {
+   "name": "Gather Victim Host Information",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1592.001": {
+   "name": "Hardware",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1592.002": {
+   "name": "Software",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1592.003": {
+   "name": "Firmware",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1592.004": {
+   "name": "Client Configurations",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1593": {
+   "name": "Search Open Websites/Domains",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1593.001": {
+   "name": "Social Media",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1593.002": {
+   "name": "Search Engines",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1593.003": {
+   "name": "Code Repositories",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1594": {
+   "name": "Search Victim-Owned Websites",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1595": {
+   "name": "Active Scanning",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1595.001": {
+   "name": "Scanning IP Blocks",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1595.002": {
+   "name": "Vulnerability Scanning",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1595.003": {
+   "name": "Wordlist Scanning",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1596": {
+   "name": "Search Open Technical Databases",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1596.001": {
+   "name": "DNS/Passive DNS",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1596.002": {
+   "name": "WHOIS",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1596.003": {
+   "name": "Digital Certificates",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1596.004": {
+   "name": "CDNs",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1596.005": {
+   "name": "Scan Databases",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1597": {
+   "name": "Search Closed Sources",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1597.001": {
+   "name": "Threat Intel Vendors",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1597.002": {
+   "name": "Purchase Technical Data",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1598": {
+   "name": "Phishing for Information",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1598.001": {
+   "name": "Spearphishing Service",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1598.002": {
+   "name": "Spearphishing Attachment",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1598.003": {
+   "name": "Spearphishing Link",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1598.004": {
+   "name": "Spearphishing Voice",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1599": {
+   "name": "Network Boundary Bridging",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1599.001": {
+   "name": "Network Address Translation Traversal",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1600": {
+   "name": "Weaken Encryption",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1600.001": {
+   "name": "Reduce Key Space",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1600.002": {
+   "name": "Disable Crypto Hardware",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1601": {
+   "name": "Modify System Image",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1601.001": {
+   "name": "Patch System Image",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1601.002": {
+   "name": "Downgrade System Image",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1602": {
+   "name": "Data from Configuration Repository",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1602.001": {
+   "name": "SNMP (MIB Dump)",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1602.002": {
+   "name": "Network Device Configuration Dump",
+   "tactics": [
+    "collection"
+   ]
+  },
+  "T1606": {
+   "name": "Forge Web Credentials",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1606.001": {
+   "name": "Web Cookies",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1606.002": {
+   "name": "SAML Tokens",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1608": {
+   "name": "Stage Capabilities",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1608.001": {
+   "name": "Upload Malware",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1608.002": {
+   "name": "Upload Tool",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1608.003": {
+   "name": "Install Digital Certificate",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1608.004": {
+   "name": "Drive-by Target",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1608.005": {
+   "name": "Link Target",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1608.006": {
+   "name": "SEO Poisoning",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1608.007": {
+   "name": "AI Result Poisoning",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1609": {
+   "name": "Container Administration Command",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1610": {
+   "name": "Deploy Container",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1611": {
+   "name": "Escape to Host",
+   "tactics": [
+    "privilege-escalation"
+   ]
+  },
+  "T1612": {
+   "name": "Build Image on Host",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1613": {
+   "name": "Container and Resource Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1614": {
+   "name": "System Location Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1614.001": {
+   "name": "System Language Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1615": {
+   "name": "Group Policy Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1619": {
+   "name": "Cloud Storage Object Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1620": {
+   "name": "Reflective Code Loading",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1621": {
+   "name": "Multi-Factor Authentication Request Generation",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1622": {
+   "name": "Debugger Evasion",
+   "tactics": [
+    "discovery",
+    "stealth"
+   ]
+  },
+  "T1647": {
+   "name": "Plist File Modification",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1648": {
+   "name": "Serverless Execution",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1649": {
+   "name": "Steal or Forge Authentication Certificates",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1650": {
+   "name": "Acquire Access",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1651": {
+   "name": "Cloud Administration Command",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1652": {
+   "name": "Device Driver Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1653": {
+   "name": "Power Settings",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1654": {
+   "name": "Log Enumeration",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1657": {
+   "name": "Financial Theft",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1659": {
+   "name": "Content Injection",
+   "tactics": [
+    "command-and-control",
+    "initial-access"
+   ]
+  },
+  "T1665": {
+   "name": "Hide Infrastructure",
+   "tactics": [
+    "command-and-control"
+   ]
+  },
+  "T1666": {
+   "name": "Modify Cloud Resource Hierarchy",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1667": {
+   "name": "Email Bombing",
+   "tactics": [
+    "impact"
+   ]
+  },
+  "T1668": {
+   "name": "Exclusive Control",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1669": {
+   "name": "Wi-Fi Networks",
+   "tactics": [
+    "initial-access"
+   ]
+  },
+  "T1671": {
+   "name": "Cloud Application Integration",
+   "tactics": [
+    "persistence"
+   ]
+  },
+  "T1673": {
+   "name": "Virtual Machine Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1674": {
+   "name": "Input Injection",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1675": {
+   "name": "ESXi Administration Command",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1677": {
+   "name": "Poisoned Pipeline Execution",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1678": {
+   "name": "Delay Execution",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1679": {
+   "name": "Selective Exclusion",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1680": {
+   "name": "Local Storage Discovery",
+   "tactics": [
+    "discovery"
+   ]
+  },
+  "T1681": {
+   "name": "Search Threat Vendor Data",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1682": {
+   "name": "Query Public AI Services",
+   "tactics": [
+    "reconnaissance"
+   ]
+  },
+  "T1683": {
+   "name": "Generate Content",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1683.001": {
+   "name": "Written Content",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1683.002": {
+   "name": "Audio-Visual Content",
+   "tactics": [
+    "resource-development"
+   ]
+  },
+  "T1684": {
+   "name": "Social Engineering",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1684.001": {
+   "name": "Impersonation",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1684.002": {
+   "name": "Email Spoofing",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1685": {
+   "name": "Disable or Modify Tools",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1685.001": {
+   "name": "Disable or Modify Windows Event Log",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1685.002": {
+   "name": "Disable or Modify Cloud Log",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1685.003": {
+   "name": "Modify or Spoof Tool UI",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1685.004": {
+   "name": "Disable or Modify Linux Audit System Log",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1685.005": {
+   "name": "Clear Windows Event Logs",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1685.006": {
+   "name": "Clear Linux or Mac System Logs",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1685.007": {
+   "name": "Impair Autonomous Defenses",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1686": {
+   "name": "Disable or Modify System Firewall",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1686.001": {
+   "name": "Cloud Firewall",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1686.002": {
+   "name": "Network Device Firewall",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1686.003": {
+   "name": "Windows Host Firewall",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1687": {
+   "name": "Exploitation for Defense Impairment",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1688": {
+   "name": "Safe Mode Boot",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1689": {
+   "name": "Downgrade Attack",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1690": {
+   "name": "Prevent Command History Logging",
+   "tactics": [
+    "defense-impairment"
+   ]
+  },
+  "T1696": {
+   "name": "Anti-Automation Evasion",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1696.001": {
+   "name": "Automate CAPTCHA Completion",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1696.002": {
+   "name": "Avoid CAPTCHA",
+   "tactics": [
+    "stealth"
+   ]
+  },
+  "T1697": {
+   "name": "Steal Application Specific Passwords",
+   "tactics": [
+    "credential-access"
+   ]
+  },
+  "T1698": {
+   "name": "Indirect Prompt Injection",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1699": {
+   "name": "Direct Prompt Injection",
+   "tactics": [
+    "execution"
+   ]
+  },
+  "T1700": {
+   "name": "AI-Enabled Exfiltration",
+   "tactics": [
+    "exfiltration"
+   ]
+  }
+ }
+}

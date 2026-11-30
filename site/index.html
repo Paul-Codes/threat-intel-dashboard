@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Threat Intel Kit</title>
+  <meta name="description" content="AI-correlated threat intelligence: actors, malware, CVEs and ATT&amp;CK techniques across security news and research feeds.">
+  <!-- Static site: only our own files, three.js from jsDelivr and Google Fonts. -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2l11 9-11 19L5 11z' fill='%23a184ff' stroke='%23ff4fb0' stroke-width='1.5'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>THREAT <span>/</span> INTEL KIT</h1>
+      <nav>
+        <a href="#/" data-view="overview">Overview</a>
+        <a href="#/stories" data-view="stories">Stories</a>
+        <a href="#/entities" data-view="entities">Entities</a>
+        <a href="#/feed" data-view="feed">Feed</a>
+        <a href="#/about" data-view="about">About</a>
+      </nav>
+    </div>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <main id="overview" class="viewwrap">
+    <section class="stage" id="stage" aria-label="Correlation map">
+      <canvas id="core"></canvas>
+      <canvas id="streams"></canvas>
+      <div class="cards" id="cards"></div>
+      <div class="core-label">Threat Core</div>
+    </section>
+
+    <section class="grid">
+      <article class="panel wide">
+        <header><span><b>Briefing</b> / Daily</span><span class="dot"></span></header>
+        <div class="body briefing" id="briefing"></div>
+      </article>
+      <article class="panel">
+        <header><span><b>Actors</b> / 30d</span><span id="actors-n"></span></header>
+        <div class="body" id="p-actors"></div>
+      </article>
+      <article class="panel">
+        <header><span><b>Malware</b> / 30d</span><span id="malware-n"></span></header>
+        <div class="body" id="p-malware"></div>
+      </article>
+      <article class="panel">
+        <header><span><b>Stories</b> / Correlated</span><span id="stories-n"></span></header>
+        <div class="body" id="p-stories"></div>
+      </article>
+      <article class="panel">
+        <header><span><b>KEV</b> / Exploited</span><span id="kev-n"></span></header>
+        <div class="body" id="p-kev"></div>
+      </article>
+      <article class="panel">
+        <header><span><b>ATT&amp;CK</b> / Tactics</span></header>
+        <div class="body" id="p-tactics"></div>
+      </article>
+      <article class="panel">
+        <header><span><b>Sources</b> / Health</span><span id="feeds-n"></span></header>
+        <div class="body" id="p-feeds"></div>
+      </article>
+      <article class="panel wide">
+        <header><span><b>Wire</b> / Latest</span><span class="dot"></span></header>
+        <div class="body terminal" id="p-wire"></div>
+      </article>
+      <article class="panel wide">
+        <header><span><b>Targets</b> / Sectors &amp; countries</span></header>
+        <div class="body" id="p-targets"></div>
+      </article>
+    </section>
+  </main>
+
+  <main id="view" class="view hidden"></main>
+
+  <div class="scrim" id="scrim"></div>
+  <aside class="drawer" id="drawer" aria-live="polite"></aside>
+
+  <footer id="footer">
+    Built from public feeds · entities mapped to MITRE ATT&amp;CK® · every item links to its source ·
+    <a href="https://github.com/Paul-Codes/threat-intel-dashboard" rel="noopener noreferrer">source on GitHub</a>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

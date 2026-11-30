@@ -1,0 +1,22 @@
+[project]
+name = "threat-intel-kit"
+version = "0.1.0"
+description = "AI-correlated threat intelligence dashboard: actors, malware, CVEs and ATT&CK techniques across security feeds."
+authors = [
+    { name = "Paul Coulter" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=2.15.0",
+    "feedparser>=6.0.14",
+    "httpx>=0.29.0",
+    "pydantic>=2.14.4",
+    "trafilatura>=2.4.0",
+]
+
+[project.scripts]
+threat-intel-kit = "threat_intel_kit:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"

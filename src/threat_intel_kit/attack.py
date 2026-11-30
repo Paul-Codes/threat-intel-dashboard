@@ -1,0 +1,108 @@
+"""MITRE ATT&CK reference data.
+
+The full ATT&CK bundle is ~40 MB, so we boil it down to a small index
+(techniques, groups and software with their aliases) and commit that. It is
+refreshed when older than a week.
+
+The index gives us canonical names: "Cozy Bear", "Midnight Blizzard" and
+"NOBELIUM" all resolve to the ATT&CK group "APT29".
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import time
+
+import httpx
+
+from .config import ATTACK_INDEX_FILE, ATTACK_URL, USER_AGENT
+
+MAX_AGE_SECONDS = 7 * 24 * 3600
+
+
+def _external_id(obj: dict) -> str | None:
+    for ref in obj.get("external_references", []):
+        if ref.get("source_name") == "mitre-attack":
+            return ref.get("external_id")
+    return None
+
+
+def build_index() -> dict:
+    resp = httpx.get(ATTACK_URL, headers={"User-Agent": USER_AGENT}, timeout=120, follow_redirects=True)
+    resp.raise_for_status()
+    bundle = resp.json()
+
+    techniques: dict[str, dict] = {}
+    groups: list[dict] = []
+    software: list[dict] = []
+    for obj in bundle["objects"]:
+        if obj.get("revoked") or obj.get("x_mitre_deprecated"):
+            continue
+        kind = obj.get("type")
+        ext_id = _external_id(obj)
+        if kind == "attack-pattern" and ext_id:
+            techniques[ext_id] = {
+                "name": obj["name"],
+                "tactics": sorted(p["phase_name"] for p in obj.get("kill_chain_phases", [])),
+            }
+        elif kind == "intrusion-set" and ext_id:
+            groups.append({"id": ext_id, "name": obj["name"], "aliases": sorted(set(obj.get("aliases", [])) - {obj["name"]})})
+        elif kind in ("malware", "tool") and ext_id:
+            aliases = set(obj.get("x_mitre_aliases", [])) - {obj["name"]}
+            software.append({"id": ext_id, "name": obj["name"], "kind": kind, "aliases": sorted(aliases)})
+
+    return {
+        "built": int(time.time()),
+        "techniques": dict(sorted(techniques.items())),
+        "groups": sorted(groups, key=lambda g: g["name"]),
+        "software": sorted(software, key=lambda s: s["name"]),
+    }
+
+
+def load_index(refresh: bool = False) -> dict:
+    """Return the ATT&CK index, rebuilding it if missing, stale or requested."""
+    if ATTACK_INDEX_FILE.exists() and not refresh:
+        index = json.loads(ATTACK_INDEX_FILE.read_text())
+        if time.time() - index.get("built", 0) < MAX_AGE_SECONDS:
+            return index
+    try:
+        index = build_index()
+    except httpx.HTTPError as exc:
+        if ATTACK_INDEX_FILE.exists():
+            print(f"[attack] refresh failed ({exc}); using cached index")
+            return json.loads(ATTACK_INDEX_FILE.read_text())
+        raise
+    ATTACK_INDEX_FILE.parent.mkdir(parents=True, exist_ok=True)
+    ATTACK_INDEX_FILE.write_text(json.dumps(index, indent=1, sort_keys=True))
+    print(f"[attack] index built: {len(index['techniques'])} techniques, "
+          f"{len(index['groups'])} groups, {len(index['software'])} software")
+    return index
+
+
+def _norm(name: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "", name.lower())
+
+
+class Resolver:
+    """Maps any known name or alias to a canonical ATT&CK entity."""
+
+    def __init__(self, index: dict):
+        self.techniques: dict[str, dict] = index["techniques"]
+        self.groups: dict[str, dict] = {}
+        self.software: dict[str, dict] = {}
+        for g in index["groups"]:
+            for n in [g["name"], *g["aliases"]]:
+                self.groups.setdefault(_norm(n), g)
+        for s in index["software"]:
+            for n in [s["name"], *s["aliases"]]:
+                self.software.setdefault(_norm(n), s)
+
+    def group(self, name: str) -> dict | None:
+        return self.groups.get(_norm(name))
+
+    def software_entry(self, name: str) -> dict | None:
+        return self.software.get(_norm(name))
+
+    def technique(self, attack_id: str) -> dict | None:
+        return self.techniques.get(attack_id.upper())

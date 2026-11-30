@@ -1,0 +1,87 @@
+# Threat Intel Kit
+
+**AI-correlated threat intelligence, as a live HUD.** Threat Intel Kit reads public security news and vendor threat research every few hours, uses Claude to extract threat actors, malware, CVEs and MITRE ATT&CK techniques from each report, and links reports about the same activity into correlated stories.
+
+![Threat Intel Kit dashboard](docs/screenshot.png)
+
+**Live dashboard:** https://paul-codes.github.io/threat-intel-dashboard/
+
+## What it does
+
+- **Collects** ~450 items from 16 sources: The Hacker News, BleepingComputer, Krebs on Security, SecurityWeek, The Record, Dark Reading, CISA advisories, and threat research from Unit 42, Cisco Talos, Microsoft, Securelist, Google Threat Intelligence, Check Point, ESET, Proofpoint and Sekoia. It also pulls the CISA Known Exploited Vulnerabilities (KEV) catalogue.
+- **Extracts** structured intel from each article with Claude (structured outputs): actors with aliases and motivation, malware, CVEs, ATT&CK techniques, targeted sectors and countries, IOCs, severity and a two-line summary.
+- **Normalises** names against MITRE ATT&CK, so *Cozy Bear*, *Midnight Blizzard* and *NOBELIUM* all become **APT29**. Technique IDs that don't exist in ATT&CK are dropped, which guards against AI mistakes.
+- **Correlates** reports that share an actor, malware family or CVE across **independent sources** into stories, scores what's trending, and builds a co-occurrence graph. Roundup posts ("Weekly Recap") are excluded from linking so they don't chain unrelated stories together.
+- **Briefs**: once a day Claude writes an analyst briefing from the top correlated stories, with a concrete defensive action for each.
+- **Publishes** a static site to GitHub Pages. There's no server, no database and nothing to attack.
+
+Without an API key it still works, using a deterministic keyword engine (CVE and ATT&CK ID patterns, plus the ATT&CK group and software catalogue with aliases). Claude adds the depth on top.
+
+## How it works
+
+```mermaid
+flowchart LR
+  A[RSS feeds x16] --> C[collect]
+  K[CISA KEV] --> C
+  M[MITRE ATT&CK] --> N
+  C --> E{Claude extraction<br/>structured output}
+  C -.no API key.-> H[keyword extractor]
+  E --> N[normalise to ATT&CK]
+  H --> N
+  N --> R[correlate: entities,<br/>graph, stories]
+  R --> B[Claude daily briefing]
+  R --> J[site/data/dashboard.json]
+  B --> J
+  J --> P[GitHub Pages HUD]
+```
+
+A scheduled GitHub Action runs the pipeline every 6 hours, commits the refreshed data, and redeploys the site.
+
+| Path | What |
+|---|---|
+| `src/threat_intel_kit/collect.py` | Feeds, article text, CISA KEV |
+| `src/threat_intel_kit/extract_ai.py` | Claude extraction (structured outputs, refusal fallback) |
+| `src/threat_intel_kit/heuristic.py` | No-AI keyword extractor |
+| `src/threat_intel_kit/attack.py` | MITRE ATT&CK index and alias resolver |
+| `src/threat_intel_kit/correlate.py` | Entities, links, stories, scoring |
+| `src/threat_intel_kit/brief.py` | Daily briefing |
+| `site/` | The dashboard: plain HTML/CSS/JS, three.js for the core, no build step |
+
+## Run it locally
+
+Requires [uv](https://docs.astral.sh/uv/).
+
+```bash
+uv run threat-intel-kit --no-ai          # keyword engine, no API key needed
+export ANTHROPIC_API_KEY=sk-ant-...      # optional: enable Claude
+uv run threat-intel-kit
+python3 -m http.server 8765 --directory site   # open http://localhost:8765
+```
+
+Settings (environment variables): `TIK_MODEL` (default `claude-opus-5-5`), `TIK_MAX_NEW` (new articles per run, default 40), `TIK_EXTRACT_EFFORT` (default `low`), `TIK_BRIEF_EFFORT` (default `medium`), `TIK_KEEP_DAYS` (default 45).
+
+## Deploy your own
+
+1. Fork or clone this repo.
+2. **Settings → Secrets and variables → Actions → New repository secret**: `ANTHROPIC_API_KEY`. Skip this to run keyword-only.
+3. **Settings → Pages → Source: GitHub Actions.**
+4. **Actions → Update threat intel → Run workflow.**
+
+## Cost
+
+Each run processes only articles it hasn't seen, capped at 40. With Claude Opus 5.5 at low effort that's typically a few pence per article. Lower `TIK_MAX_NEW` or point `TIK_MODEL` at a smaller model to spend less.
+
+## Security notes
+
+- Article text is untrusted. The extraction prompt tells Claude to treat it as data, and the output is constrained to a JSON schema.
+- The front end inserts every string with `textContent` (never `innerHTML`), only renders `http(s)` links, and ships a strict Content Security Policy.
+- The API key only exists as a GitHub Actions secret. The public site makes no API calls, so visitors can't spend your credit.
+- IOCs are shown as published (usually defanged). Verify before blocking anything.
+
+## Disclaimer
+
+For situational awareness and research. AI extraction can be wrong or incomplete; every item links to its original source, which is the authority. Not affiliated with MITRE, CISA or any listed publisher. ATT&CK® is a registered trademark of The MITRE Corporation.
+
+## Licence
+
+MIT

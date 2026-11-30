@@ -1,0 +1,238 @@
+"""Threat Intel Kit: collect, extract, correlate and publish threat intelligence."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import sys
+import warnings
+from collections import Counter
+from datetime import datetime, timedelta, timezone
+
+warnings.filterwarnings("ignore", category=Warning, module="urllib3")
+
+from . import config  # noqa: E402
+from .attack import Resolver, load_index  # noqa: E402
+from .collect import fetch_all_feeds, fetch_full_text, fetch_kev  # noqa: E402
+from .correlate import correlate  # noqa: E402
+from .heuristic import HeuristicExtractor  # noqa: E402
+
+MAX_ENTITIES = 80
+MAX_ARTICLES = 400
+
+
+def _now() -> datetime:
+    return datetime.now(timezone.utc)
+
+
+def load_store() -> dict:
+    if config.STORE_FILE.exists():
+        return json.loads(config.STORE_FILE.read_text())
+    return {"articles": {}, "briefing": None, "runs": []}
+
+
+def save_store(store: dict) -> None:
+    config.STORE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    config.STORE_FILE.write_text(json.dumps(store, indent=1, sort_keys=True, ensure_ascii=False))
+
+
+def prune(store: dict) -> None:
+    cutoff = (_now() - timedelta(days=config.KEEP_DAYS)).isoformat()
+    store["articles"] = {
+        k: v for k, v in store["articles"].items() if (v.get("published") or v["collected"]) >= cutoff
+    }
+    store["runs"] = store["runs"][-50:]
+
+
+def process_new(store: dict, entries: list[dict], heuristic: HeuristicExtractor, ai) -> dict:
+    """Extract intel from articles we have not seen before."""
+    stats = Counter()
+    new = [e for e in entries if e["id"] not in store["articles"]]
+    # Newest first, so a capped run always covers the latest news.
+    new.sort(key=lambda e: e.get("published") or "", reverse=True)
+    # The cap limits API spend; keyword-only runs are free, so process them all.
+    cap = config.MAX_NEW_ARTICLES_PER_RUN if ai is not None else len(new)
+    for entry in new[:cap]:
+        text = entry["feed_text"]
+        if len(text) < 800:
+            text = fetch_full_text(entry["url"]) or text
+        record = {k: entry[k] for k in ("url", "title", "source", "kind", "published")}
+        record["collected"] = _now().isoformat()
+        extraction, method = None, "heuristic"
+        if ai is not None and len(text) > 200:
+            try:
+                extraction, method = ai.extract(entry, text), "ai"
+            except Exception as exc:  # one bad article must not stop the run
+                stats["ai_failed"] += 1
+                print(f"[ai] {entry['source']}: {entry['title'][:60]!r}: {exc}")
+        if extraction is None:
+            extraction = heuristic.extract(entry["title"], text)
+        record["extraction"] = extraction
+        record["method"] = method
+        store["articles"][entry["id"]] = record
+        stats[method] += 1
+    stats["left_for_next_run"] = max(0, len(new) - cap)
+    return dict(stats)
+
+
+def build_dashboard(store: dict, feed_status: dict, kev: list[dict], resolver: Resolver) -> dict:
+    articles = [{"id": k, **v} for k, v in store["articles"].items()]
+    result = correlate(articles, resolver, kev)
+    entities = result["entities"]
+    now = _now()
+
+    ranked = sorted(entities.values(), key=lambda e: e["score"], reverse=True)
+    top: dict[str, dict] = {}
+    for etype, quota in (("actor", 25), ("malware", 25), ("cve", 20), ("technique", 20)):
+        for e in [x for x in ranked if x["type"] == etype][:quota]:
+            top[e["key"]] = e
+    # Everything a top story points at should be clickable too.
+    for s in result["stories"][:30]:
+        for k in s["entities"]:
+            if k in entities and len(top) < MAX_ENTITIES * 2:
+                top.setdefault(k, entities[k])
+
+    def entity_out(e: dict) -> dict:
+        detail = dict(e["detail"])
+        if "countries" in detail:
+            detail["countries"] = [c for c, _ in detail["countries"].most_common(3)]
+        return {
+            "key": e["key"], "type": e["type"], "name": e["name"], "score": e["score"],
+            "attack_id": e["attack_id"], "aliases": sorted(e["aliases"])[:12],
+            "count_30d": len(e["articles"]), "count_7d": e["count_7d"],
+            "sources": sorted(e["sources"]), "articles": e["articles"][:40],
+            "first_seen": e["first_seen"].isoformat(), "last_seen": e["last_seen"].isoformat(),
+            "detail": detail,
+        }
+
+    article_ids = set()
+    for e in top.values():
+        article_ids.update(e["articles"][:40])
+    for s in result["stories"][:30]:
+        article_ids.update(s["articles"])
+    recent = [a for a, *_ in result["items"]][:150]
+    article_ids.update(a["id"] for a in recent)
+
+    articles_out = []
+    for art, ext, published, norm in result["items"]:
+        if art["id"] not in article_ids:
+            continue
+        articles_out.append({
+            "id": art["id"], "title": art["title"], "url": art["url"], "source": art["source"],
+            "kind": art["kind"], "published": published.isoformat(), "method": art.get("method"),
+            "summary": ext.get("summary", ""), "severity": ext.get("severity", "low"),
+            "entities": [f"{t}:{n}" for t, found in norm.items() for n in found],
+            "sectors": ext.get("sectors", []), "countries": ext.get("countries", []),
+            "iocs": ext.get("iocs", [])[:25],
+        })
+        if len(articles_out) >= MAX_ARTICLES:
+            break
+
+    tech_counts = Counter()
+    tactic_counts = Counter()
+    sector_counts, country_counts = Counter(), Counter()
+    for art, ext, published, norm in result["items"]:
+        for tid, info in norm["technique"].items():
+            tech_counts[tid] += 1
+            for tac in info["tactics"]:
+                tactic_counts[tac] += 1
+        sector_counts.update(ext.get("sectors", []))
+        country_counts.update(ext.get("countries", []))
+
+    day_ago = now - timedelta(days=1)
+    edges = [e for e in result["edges"] if e["a"] in top and e["b"] in top]
+    methods = Counter(a.get("method") for a in store["articles"].values())
+    return {
+        "generated_at": now.isoformat(),
+        "mode": "ai" if methods.get("ai") else "heuristic",
+        "stats": {
+            "feeds_total": len(feed_status),
+            "feeds_ok": sum(1 for f in feed_status.values() if f["ok"]),
+            "articles_30d": len(result["items"]),
+            "articles_24h": sum(1 for _, _, p, _ in result["items"] if p >= day_ago),
+            "actors_7d": sum(1 for e in entities.values() if e["type"] == "actor" and e["count_7d"]),
+            "malware_7d": sum(1 for e in entities.values() if e["type"] == "malware" and e["count_7d"]),
+            "kev_7d": sum(1 for k in kev if k["added"] >= (now - timedelta(days=7)).date().isoformat()),
+            "stories": len(result["stories"]),
+            "ai_articles": methods.get("ai", 0),
+        },
+        "feeds": feed_status,
+        "briefing": store.get("briefing"),
+        "entities": [entity_out(e) for e in sorted(top.values(), key=lambda e: e["score"], reverse=True)],
+        "edges": sorted(edges, key=lambda e: e["w"], reverse=True)[:400],
+        "stories": result["stories"][:30],
+        "articles": articles_out,
+        "kev": kev[:30],
+        "techniques_top": [
+            {"id": t, "name": resolver.technique(t)["name"], "count": n} for t, n in tech_counts.most_common(15)
+        ],
+        "tactics": dict(tactic_counts.most_common()),
+        "sectors": dict(sector_counts.most_common(12)),
+        "countries": dict(country_counts.most_common(12)),
+    }
+
+
+def run(use_ai: bool, refresh_attack: bool = False) -> None:
+    started = _now()
+    resolver = Resolver(load_index(refresh=refresh_attack))
+    heuristic = HeuristicExtractor(resolver)
+    ai = None
+    if use_ai:
+        from .extract_ai import AIExtractor
+        ai = AIExtractor()
+
+    store = load_store()
+    entries, feed_status = fetch_all_feeds()
+    kev = fetch_kev(days=30)
+    print(f"[collect] {len(entries)} feed entries, {len(kev)} KEV entries (30d)")
+
+    stats = process_new(store, entries, heuristic, ai)
+    print(f"[extract] {stats}")
+    prune(store)
+
+    dashboard = build_dashboard(store, feed_status, kev, resolver)
+
+    # One AI briefing per day (cheap, and the picture rarely changes faster).
+    today = started.date().isoformat()
+    if ai is not None and (store.get("briefing") or {}).get("date") != today and dashboard["stories"]:
+        from .brief import write_briefing
+        try:
+            briefing = write_briefing(dashboard["stories"], {e["key"]: e for e in dashboard["entities"]}, kev)
+            briefing["date"] = today
+            briefing["generated_at"] = _now().isoformat()
+            store["briefing"] = briefing
+            dashboard["briefing"] = briefing
+            print("[brief] new briefing written")
+        except Exception as exc:
+            print(f"[brief] failed: {exc}")
+
+    store["runs"].append({
+        "at": started.isoformat(), "seconds": round((_now() - started).total_seconds(), 1),
+        "stats": stats, "usage": ai.usage if ai else None,
+    })
+    dashboard["last_run"] = store["runs"][-1]
+    save_store(store)
+    config.SITE_DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
+    config.SITE_DATA_FILE.write_text(json.dumps(dashboard, ensure_ascii=False, separators=(",", ":")))
+    s = dashboard["stats"]
+    print(f"[publish] {s['articles_30d']} articles, {len(dashboard['entities'])} entities, "
+          f"{s['stories']} stories -> {config.SITE_DATA_FILE.relative_to(config.ROOT)}")
+    if ai:
+        print(f"[usage] {ai.usage}")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(prog="threat-intel-kit", description=__doc__)
+    parser.add_argument("--no-ai", action="store_true",
+                        help="Keyword extraction only (no Claude API calls).")
+    parser.add_argument("--refresh-attack", action="store_true", help="Rebuild the MITRE ATT&CK index.")
+    args = parser.parse_args()
+    use_ai = not args.no_ai
+    if use_ai and not (os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_AUTH_TOKEN")):
+        print("No ANTHROPIC_API_KEY set: running in keyword-only mode (use --no-ai to silence this).")
+        use_ai = False
+    try:
+        run(use_ai=use_ai, refresh_attack=args.refresh_attack)
+    except KeyboardInterrupt:
+        sys.exit(130)
