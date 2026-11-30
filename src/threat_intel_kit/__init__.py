@@ -253,9 +253,15 @@ def main() -> None:
     parser.add_argument("--refresh-attack", action="store_true", help="Rebuild the MITRE ATT&CK index.")
     args = parser.parse_args()
     use_ai = not args.no_ai
-    if use_ai and not (os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_AUTH_TOKEN")):
-        print("No ANTHROPIC_API_KEY set: running in keyword-only mode (use --no-ai to silence this).")
+    federated = os.environ.get("ANTHROPIC_FEDERATION_RULE_ID") and (
+        os.environ.get("ANTHROPIC_IDENTITY_TOKEN_FILE") or os.environ.get("ANTHROPIC_IDENTITY_TOKEN"))
+    has_key = os.environ.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_AUTH_TOKEN")
+    if use_ai and not (federated or has_key):
+        print("No Claude credentials (API key or workload identity federation): "
+              "running in keyword-only mode (use --no-ai to silence this).")
         use_ai = False
+    elif use_ai:
+        print(f"[auth] using {'workload identity federation' if federated and not has_key else 'API key'}")
     try:
         run(use_ai=use_ai, refresh_attack=args.refresh_attack)
     except KeyboardInterrupt:

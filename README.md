@@ -63,7 +63,10 @@ Settings (environment variables): `TIK_MODEL` (default `claude-opus-5-5`), `TIK_
 ## Deploy your own
 
 1. Fork or clone this repo.
-2. **Settings → Secrets and variables → Actions → New repository secret**: `ANTHROPIC_API_KEY`. Skip this to run keyword-only.
+2. Give the workflow Claude access. Either:
+   - **Workload Identity Federation (recommended, no stored key):** in the Claude Console, go to Workload identity → Connect workload → GitHub Actions. Create a rule whose subject is your repo and `main` branch, using GitHub's immutable-ID format, e.g. `repo:OWNER@<owner-id>/REPO@<repo-id>:ref:refs/heads/main`. Add the service account to a dedicated workspace with a spend limit, then put your rule, organisation, service account and workspace IDs in `.github/workflows/update.yml`.
+   - **Or an API key:** add a repository secret `ANTHROPIC_API_KEY` and pass it to the pipeline step instead.
+   - Skip both to run keyword-only.
 3. **Settings → Pages → Source: GitHub Actions.**
 4. **Actions → Update threat intel → Run workflow.**
 
@@ -75,7 +78,8 @@ Each run processes only articles it hasn't seen, capped at 40 per run and 120 Cl
 
 - Article text is untrusted. The extraction prompt tells Claude to treat it as data, and the output is constrained to a JSON schema.
 - The front end inserts every string with `textContent` (never `innerHTML`), only renders `http(s)` links, and ships a strict Content Security Policy.
-- The API key only exists as a GitHub Actions secret. The public site makes no API calls, so visitors can't spend your credit.
+- No API key exists. The workflow authenticates with **Workload Identity Federation**: GitHub's short-lived OIDC token is exchanged for a ~10 minute Claude token. The Anthropic rule only accepts this repository's `main` branch, matched by immutable repository and owner IDs, so forks, pull requests and other branches can't get a token. The token is scoped to a dedicated workspace with its own spend limit.
+- The public site makes no API calls, so visitors can't spend your credit. On top of that, the pipeline caps Claude at 120 calls per day.
 - IOCs are shown as published (usually defanged). Verify before blocking anything.
 
 ## Disclaimer

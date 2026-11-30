@@ -33,15 +33,40 @@ jobs:
           python-version: "3.12"
 
       # Claude only runs on the schedule or a manual run by someone with write
-      # access, and only in this repository (forks never get the secret anyway).
-      # A code push just redeploys the site.
+      # access, and only in this repository. A code push just redeploys the site.
+      #
+      # Auth is Workload Identity Federation: no API key is stored anywhere.
+      # GitHub issues a short-lived OIDC token for this run, and Anthropic
+      # exchanges it for a ~10 minute Claude token. The Anthropic federation
+      # rule only accepts subject
+      #   repo:Paul-Codes@29272003/threat-intel-dashboard@1478412840:ref:refs/heads/main
+      # (this repo, main branch, by immutable IDs). The IDs below are not secrets.
       - name: Collect, extract and correlate
         if: github.event_name != 'push' && github.repository == 'Paul-Codes/threat-intel-dashboard'
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_FEDERATION_RULE_ID: fdrl_01AwZ8LgysKY2RDDwrzaDQ6T
+          ANTHROPIC_ORGANIZATION_ID: 74dcd7a0-b415-48b9-84fc-4e514006c437
+          ANTHROPIC_SERVICE_ACCOUNT_ID: svac_012jhpLWDxzKRAaEo5kuyqmZ
+          ANTHROPIC_WORKSPACE_ID: wrkspc_01WedfaL54kFsF2dXkpErz81
+          ANTHROPIC_IDENTITY_TOKEN_FILE: ${{ runner.temp }}/gha-oidc-token
           TIK_MAX_NEW: "40"
           TIK_MAX_AI_PER_DAY: "120"
-        run: uv run --frozen threat-intel-kit
+        run: |
+          umask 077
+          # GitHub OIDC tokens last ~5 minutes and are single-use, and the SDK
+          # re-reads this file on every token exchange, so keep it fresh in the
+          # background for the length of the run.
+          fetch_token() {
+            curl -sSf -H "Authorization: Bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+              "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=https://api.anthropic.com" \
+              | jq -r .value > "$ANTHROPIC_IDENTITY_TOKEN_FILE.tmp" \
+              && mv "$ANTHROPIC_IDENTITY_TOKEN_FILE.tmp" "$ANTHROPIC_IDENTITY_TOKEN_FILE"
+          }
+          fetch_token
+          ( while sleep 120; do fetch_token || true; done ) &
+          refresher=$!
+          trap 'kill $refresher 2>/dev/null; rm -f "$ANTHROPIC_IDENTITY_TOKEN_FILE"' EXIT
+          uv run --frozen threat-intel-kit
 
       - name: Commit refreshed data
         if: github.event_name != 'push' && github.repository == 'Paul-Codes/threat-intel-dashboard'
