@@ -8,22 +8,22 @@ on:
     branches: [main]
     paths: ["site/**", "src/**", ".github/workflows/update.yml"]
 
-permissions:
-  contents: write   # commit refreshed data back to the repo
-  pages: write      # publish the site
-  id-token: write   # required by GitHub Pages deployment
+permissions: {}               # each job asks only for what it needs
 
 concurrency:
   group: update-and-deploy
   cancel-in-progress: false
 
 jobs:
+  # Collect feeds, extract with Claude, correlate, commit data, package the site.
+  # Deliberately NOT tied to a deployment environment: the GitHub OIDC subject
+  # must stay "repo:...:ref:refs/heads/main" for the Anthropic federation rule.
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    permissions:
+      contents: write   # commit refreshed data back to the repo
+      id-token: write   # GitHub OIDC token, exchanged for a short-lived Claude token
     steps:
       - uses: actions/checkout@v7
 
@@ -82,9 +82,21 @@ jobs:
             git push
           fi
 
-      - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
+
+  # Publish the packaged site to GitHub Pages.
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write      # publish the site
+      id-token: write   # required by GitHub Pages deployment
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v6
       - id: deploy
         uses: actions/deploy-pages@v5
