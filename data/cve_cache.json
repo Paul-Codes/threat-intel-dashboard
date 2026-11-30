@@ -9,7 +9,7 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-11-30T21:30:44.125040+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986699+00:00",
    "pocs": [
     {
      "created": "2020-05-18T20:55:05Z",
@@ -128,7 +128,7 @@
    "epss_history": {
     "2026-11-30": 0.14184
    },
-   "last_tracked": "2026-11-30T21:30:44.125055+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986703+00:00",
    "pocs": [
     {
      "created": "2020-08-12T10:05:36Z",
@@ -170,7 +170,7 @@
    "epss_history": {
     "2026-11-30": 0.99389
    },
-   "last_tracked": "2026-11-30T21:30:44.125059+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986706+00:00",
    "pocs": [
     {
      "created": "2020-09-08T08:58:37Z",
@@ -289,7 +289,7 @@
    "epss_history": {
     "2026-11-30": 0.99865
    },
-   "last_tracked": "2026-11-30T21:30:44.125062+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986709+00:00",
    "pocs": [
     {
      "created": "2022-10-04T03:39:27Z",
@@ -408,7 +408,7 @@
    "epss_history": {
     "2026-11-30": 0.45063
    },
-   "last_tracked": "2026-11-30T21:30:44.125065+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986712+00:00",
    "pocs": [
     {
      "created": "2021-05-25T17:14:38Z",
@@ -471,7 +471,7 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-11-30T21:30:44.125067+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986714+00:00",
    "pocs": [
     {
      "created": "2021-05-29T13:07:14Z",
@@ -562,7 +562,7 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-11-30T21:30:44.125070+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986716+00:00",
    "pocs": [
     {
      "created": "2021-12-18T08:18:50Z",
@@ -660,7 +660,7 @@
    "epss_history": {
     "2026-11-30": 0.99996
    },
-   "last_tracked": "2026-11-30T21:30:44.125073+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986719+00:00",
    "pocs": [
     {
      "created": "2021-03-29T21:10:34Z",
@@ -779,7 +779,7 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-11-30T21:30:44.125075+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986721+00:00",
    "pocs": [
     {
      "created": "2021-09-04T15:34:03Z",
@@ -856,7 +856,7 @@
    "epss_history": {
     "2026-11-30": 0.011
    },
-   "last_tracked": "2026-11-30T21:30:44.125078+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986724+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:41.140886+00:00"
   },
@@ -869,7 +869,7 @@
    "epss_history": {
     "2026-11-30": 0.01599
    },
-   "last_tracked": "2026-11-30T21:30:44.125080+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986726+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:41.429406+00:00"
   },
@@ -882,7 +882,7 @@
    "epss_history": {
     "2026-11-30": 0.70922
    },
-   "last_tracked": "2026-11-30T21:30:44.125083+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986728+00:00",
    "pocs": [
     {
      "created": "2023-11-16T16:39:38Z",
@@ -1001,7 +1001,7 @@
    "epss_history": {
     "2026-11-30": 0.02184
    },
-   "last_tracked": "2026-11-30T21:30:44.125086+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986730+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:41.881570+00:00"
   },
@@ -1014,7 +1014,7 @@
    "epss_history": {
     "2026-11-30": 0.0294
    },
-   "last_tracked": "2026-11-30T21:30:44.125088+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986733+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:42.126797+00:00"
   },
@@ -1027,7 +1027,7 @@
    "epss_history": {
     "2026-11-30": 0.99234
    },
-   "last_tracked": "2026-11-30T21:30:44.125091+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986735+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:42.387798+00:00"
   },
@@ -1040,7 +1040,7 @@
    "epss_history": {
     "2026-11-30": 0.82803
    },
-   "last_tracked": "2026-11-30T21:30:44.125093+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986737+00:00",
    "pocs": [
     {
      "created": "2023-10-11T03:18:09Z",
@@ -1159,7 +1159,7 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-11-30T21:30:44.125096+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986739+00:00",
    "pocs": [
     {
      "created": "2023-10-24T17:19:32Z",
@@ -1271,7 +1271,7 @@
    "epss_history": {
     "2026-11-30": 0.0276
    },
-   "last_tracked": "2026-11-30T21:30:44.125099+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986741+00:00",
    "pocs": [
     {
      "created": "2026-10-30T09:39:29Z",
@@ -1306,7 +1306,7 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-11-30T21:30:44.125101+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986743+00:00",
    "pocs": [
     {
      "created": "2024-02-02T22:59:21Z",
@@ -1334,7 +1334,7 @@
    "epss_history": {
     "2026-11-30": 0.00789
    },
-   "last_tracked": "2026-11-30T21:30:44.125104+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986746+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:43.533118+00:00"
   },
@@ -1347,7 +1347,7 @@
    "epss_history": {
     "2026-11-30": 0.99813
    },
-   "last_tracked": "2026-11-30T21:30:44.125106+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986748+00:00",
    "pocs": [
     {
      "created": "2025-01-07T08:13:39Z",
@@ -1466,7 +1466,7 @@
    "epss_history": {
     "2026-11-30": 0.03349
    },
-   "last_tracked": "2026-11-30T21:30:44.125109+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986750+00:00",
    "pocs": [
     {
      "created": "2024-08-02T13:31:59Z",
@@ -1501,7 +1501,7 @@
    "epss_history": {
     "2026-11-30": 0.10427
    },
-   "last_tracked": "2026-11-30T21:30:44.125111+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986752+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:44.241150+00:00"
   },
@@ -1514,7 +1514,7 @@
    "epss_history": {
     "2026-11-30": 0.02264
    },
-   "last_tracked": "2026-11-30T21:30:44.125114+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986754+00:00",
    "pocs": [
     {
      "created": "2025-12-23T13:25:00Z",
@@ -1535,7 +1535,7 @@
    "epss_history": {
     "2026-11-30": 0.00721
    },
-   "last_tracked": "2026-11-30T21:30:44.125117+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986756+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:44.681280+00:00"
   },
@@ -1548,7 +1548,7 @@
    "epss_history": {
     "2026-11-30": 0.00459
    },
-   "last_tracked": "2026-11-30T21:30:44.125119+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986758+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:45.048833+00:00"
   },
@@ -1561,7 +1561,7 @@
    "epss_history": {
     "2026-11-30": 0.26552
    },
-   "last_tracked": "2026-11-30T21:30:44.125122+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986761+00:00",
    "pocs": [
     {
      "created": "2025-04-18T00:35:11Z",
@@ -1680,7 +1680,7 @@
    "epss_history": {
     "2026-11-30": 0.80625
    },
-   "last_tracked": "2026-11-30T21:30:44.125124+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986763+00:00",
    "pocs": [
     {
      "created": "2025-06-17T09:06:20Z",
@@ -1799,7 +1799,7 @@
    "epss_history": {
     "2026-11-30": 0.05092
    },
-   "last_tracked": "2026-11-30T21:30:44.125127+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986765+00:00",
    "pocs": [
     {
      "created": "2026-10-13T04:22:37Z",
@@ -1834,7 +1834,7 @@
    "epss_history": {
     "2026-11-30": 0.01102
    },
-   "last_tracked": "2026-11-30T21:30:44.125129+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986767+00:00",
    "pocs": [
     {
      "created": "2026-11-24T00:10:39Z",
@@ -1855,7 +1855,7 @@
    "epss_history": {
     "2026-11-30": 0.53814
    },
-   "last_tracked": "2026-11-30T21:30:44.125132+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986769+00:00",
    "pocs": [
     {
      "created": "2025-12-04T06:55:04Z",
@@ -1974,7 +1974,7 @@
    "epss_history": {
     "2026-11-30": 0.99922
    },
-   "last_tracked": "2026-11-30T21:30:44.125143+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986771+00:00",
    "pocs": [
     {
      "created": "2025-07-08T14:12:45Z",
@@ -2093,7 +2093,7 @@
    "epss_history": {
     "2026-11-30": 0.00729
    },
-   "last_tracked": "2026-11-30T21:30:44.125146+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986774+00:00",
    "pocs": [
     {
      "created": "2025-11-12T10:10:46Z",
@@ -2121,7 +2121,7 @@
    "epss_history": {
     "2026-11-30": 0.03177
    },
-   "last_tracked": "2026-11-30T21:30:44.125148+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986776+00:00",
    "pocs": [
     {
      "created": "2025-08-13T11:05:46Z",
@@ -2240,7 +2240,7 @@
    "epss_history": {
     "2026-11-30": 0.13394
    },
-   "last_tracked": "2026-11-30T21:30:44.125151+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986778+00:00",
    "pocs": [
     {
      "created": "2026-05-29T11:46:55Z",
@@ -2303,7 +2303,7 @@
    "epss_history": {
     "2026-11-30": 0.03154
    },
-   "last_tracked": "2026-11-30T21:30:44.125154+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986780+00:00",
    "pocs": [
     {
      "created": "2026-10-16T19:14:48Z",
@@ -2338,7 +2338,7 @@
    "epss_history": {
     "2026-11-30": 0.08546
    },
-   "last_tracked": "2026-11-30T21:30:44.125156+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986782+00:00",
    "pocs": [
     {
      "created": "2026-11-14T10:23:16Z",
@@ -2359,7 +2359,7 @@
    "epss_history": {
     "2026-11-30": 0.01535
    },
-   "last_tracked": "2026-11-30T21:30:44.125159+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986784+00:00",
    "pocs": [
     {
      "created": "2026-11-25T20:10:19Z",
@@ -2387,7 +2387,7 @@
    "epss_history": {
     "2026-11-30": 0.00298
    },
-   "last_tracked": "2026-11-30T21:30:44.125162+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986786+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:48.803584+00:00"
   },
@@ -2400,7 +2400,7 @@
    "epss_history": {
     "2026-11-30": 0.00298
    },
-   "last_tracked": "2026-11-30T21:30:44.125164+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986789+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:49.026517+00:00"
   },
@@ -2413,7 +2413,7 @@
    "epss_history": {
     "2026-11-30": 0.00143
    },
-   "last_tracked": "2026-11-30T21:30:44.125167+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986791+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:49.255512+00:00"
   },
@@ -2426,7 +2426,7 @@
    "epss_history": {
     "2026-11-30": 0.00364
    },
-   "last_tracked": "2026-11-30T21:30:44.125169+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986793+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:49.513102+00:00"
   },
@@ -2439,7 +2439,7 @@
    "epss_history": {
     "2026-11-30": 0.00178
    },
-   "last_tracked": "2026-11-30T21:30:44.125172+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986795+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:49.760496+00:00"
   },
@@ -2452,7 +2452,7 @@
    "epss_history": {
     "2026-11-30": 0.00723
    },
-   "last_tracked": "2026-11-30T21:30:44.125174+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986797+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:49.998138+00:00"
   },
@@ -2465,7 +2465,7 @@
    "epss_history": {
     "2026-11-30": 0.00921
    },
-   "last_tracked": "2026-11-30T21:30:44.125177+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986799+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:50.237343+00:00"
   },
@@ -2478,7 +2478,7 @@
    "epss_history": {
     "2026-11-30": 0.0027
    },
-   "last_tracked": "2026-11-30T21:30:44.125179+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986802+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:50.457419+00:00"
   },
@@ -2491,7 +2491,7 @@
    "epss_history": {
     "2026-11-30": 0.45083
    },
-   "last_tracked": "2026-11-30T21:30:44.125182+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986804+00:00",
    "pocs": [
     {
      "created": "2026-10-21T07:55:16Z",
@@ -2610,7 +2610,7 @@
    "epss_history": {
     "2026-11-30": 0.20754
    },
-   "last_tracked": "2026-11-30T21:30:44.125184+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986806+00:00",
    "pocs": [
     {
      "created": "2026-10-23T13:49:52Z",
@@ -2729,7 +2729,7 @@
    "epss_history": {
     "2026-11-30": 0.00194
    },
-   "last_tracked": "2026-11-30T21:30:44.125187+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986808+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:51.954244+00:00"
   },
@@ -2742,7 +2742,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125189+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986810+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:52.213585+00:00"
   },
@@ -2755,7 +2755,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125192+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986812+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:52.443422+00:00"
   },
@@ -2768,7 +2768,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125195+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986815+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:52.667744+00:00"
   },
@@ -2781,7 +2781,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125197+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986817+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:52.896929+00:00"
   },
@@ -2794,7 +2794,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125200+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986819+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:53.127635+00:00"
   },
@@ -2807,7 +2807,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125202+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986821+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:53.355676+00:00"
   },
@@ -2820,7 +2820,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125205+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986823+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:53.579327+00:00"
   },
@@ -2833,7 +2833,7 @@
    "epss_history": {
     "2026-11-30": 0.99987
    },
-   "last_tracked": "2026-11-30T21:30:44.125207+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986825+00:00",
    "pocs": [
     {
      "created": "2026-10-25T04:23:54Z",
@@ -2952,7 +2952,7 @@
    "epss_history": {
     "2026-11-30": 0.10795
    },
-   "last_tracked": "2026-11-30T21:30:44.125210+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986828+00:00",
    "pocs": [
     {
      "created": "2026-11-24T00:39:29Z",
@@ -2973,7 +2973,7 @@
    "epss_history": {
     "2026-11-30": 0.00985
    },
-   "last_tracked": "2026-11-30T21:30:44.125213+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986830+00:00",
    "pocs": [
     {
      "created": "2026-11-24T00:40:13Z",
@@ -2994,7 +2994,7 @@
    "epss_history": {
     "2026-11-30": 0.00209
    },
-   "last_tracked": "2026-11-30T21:30:44.125215+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986832+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:54.500555+00:00"
   },
@@ -3007,7 +3007,7 @@
    "epss_history": {
     "2026-11-30": 0.00427
    },
-   "last_tracked": "2026-11-30T21:30:44.125218+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986834+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:54.720876+00:00"
   },
@@ -3020,7 +3020,7 @@
    "epss_history": {
     "2026-11-30": 0.00138
    },
-   "last_tracked": "2026-11-30T21:30:44.125220+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986836+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:54.942882+00:00"
   },
@@ -3033,7 +3033,7 @@
    "epss_history": {
     "2026-11-30": 0.00859
    },
-   "last_tracked": "2026-11-30T21:30:44.125223+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986838+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:55.196208+00:00"
   },
@@ -3046,7 +3046,7 @@
    "epss_history": {
     "2026-11-30": 0.00264
    },
-   "last_tracked": "2026-11-30T21:30:44.125225+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986840+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:55.452986+00:00"
   },
@@ -3059,7 +3059,7 @@
    "epss_history": {
     "2026-11-30": 0.00202
    },
-   "last_tracked": "2026-11-30T21:30:44.125228+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986842+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:55.671890+00:00"
   },
@@ -3072,7 +3072,7 @@
    "epss_history": {
     "2026-11-30": 0.00974
    },
-   "last_tracked": "2026-11-30T21:30:44.125230+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986845+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:55.901254+00:00"
   },
@@ -3085,7 +3085,7 @@
    "epss_history": {
     "2026-11-30": 0.14872
    },
-   "last_tracked": "2026-11-30T21:30:44.125233+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986847+00:00",
    "pocs": [
     {
      "created": "2026-11-23T22:40:08Z",
@@ -3113,7 +3113,7 @@
    "epss_history": {
     "2026-11-30": 0.00608
    },
-   "last_tracked": "2026-11-30T21:30:44.125243+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986849+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:56.362078+00:00"
   },
@@ -3126,7 +3126,7 @@
    "epss_history": {
     "2026-11-30": 0.00414
    },
-   "last_tracked": "2026-11-30T21:30:44.125246+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986851+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:56.588030+00:00"
   },
@@ -3139,7 +3139,7 @@
    "epss_history": {
     "2026-11-30": 0.00348
    },
-   "last_tracked": "2026-11-30T21:30:44.125248+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986853+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:56.898616+00:00"
   },
@@ -3152,7 +3152,7 @@
    "epss_history": {
     "2026-11-30": 0.00508
    },
-   "last_tracked": "2026-11-30T21:30:44.125251+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986855+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:57.242647+00:00"
   },
@@ -3165,7 +3165,7 @@
    "epss_history": {
     "2026-11-30": 0.0027
    },
-   "last_tracked": "2026-11-30T21:30:44.125253+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986857+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:03.809130+00:00"
   },
@@ -3178,7 +3178,7 @@
    "epss_history": {
     "2026-11-30": 0.00423
    },
-   "last_tracked": "2026-11-30T21:30:44.125256+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986860+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:07.234471+00:00"
   },
@@ -3191,7 +3191,7 @@
    "epss_history": {
     "2026-11-30": 0.0027
    },
-   "last_tracked": "2026-11-30T21:30:44.125258+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986862+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:07.508304+00:00"
   },
@@ -3204,7 +3204,7 @@
    "epss_history": {
     "2026-11-30": 0.00282
    },
-   "last_tracked": "2026-11-30T21:30:44.125261+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986864+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:07.803224+00:00"
   },
@@ -3217,7 +3217,7 @@
    "epss_history": {
     "2026-11-30": 0.00723
    },
-   "last_tracked": "2026-11-30T21:30:44.125263+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986866+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:08.101535+00:00"
   },
@@ -3230,7 +3230,7 @@
    "epss_history": {
     "2026-11-30": 0.00282
    },
-   "last_tracked": "2026-11-30T21:30:44.125266+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986868+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:08.385345+00:00"
   },
@@ -3243,7 +3243,7 @@
    "epss_history": {
     "2026-11-30": 0.00207
    },
-   "last_tracked": "2026-11-30T21:30:44.125268+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986870+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:08.695618+00:00"
   },
@@ -3256,7 +3256,7 @@
    "epss_history": {
     "2026-11-30": 0.00921
    },
-   "last_tracked": "2026-11-30T21:30:44.125271+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986872+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:08.915191+00:00"
   },
@@ -3269,7 +3269,7 @@
    "epss_history": {
     "2026-11-30": 0.00837
    },
-   "last_tracked": "2026-11-30T21:30:44.125273+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986874+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:09.181441+00:00"
   },
@@ -3282,7 +3282,7 @@
    "epss_history": {
     "2026-11-30": 0.00662
    },
-   "last_tracked": "2026-11-30T21:30:44.125276+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986876+00:00",
    "pocs": [
     {
      "created": "2026-11-23T22:40:17Z",
@@ -3303,7 +3303,7 @@
    "epss_history": {
     "2026-11-30": 0.00607
    },
-   "last_tracked": "2026-11-30T21:30:44.125278+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986877+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:09.857081+00:00"
   },
@@ -3316,7 +3316,7 @@
    "epss_history": {
     "2026-11-30": 0.00427
    },
-   "last_tracked": "2026-11-30T21:30:44.125281+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986879+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:10.121480+00:00"
   },
@@ -3329,7 +3329,7 @@
    "epss_history": {
     "2026-11-30": 0.10202
    },
-   "last_tracked": "2026-11-30T21:30:44.125283+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986881+00:00",
    "pocs": [
     {
      "created": "2026-11-14T13:04:29Z",
@@ -3371,7 +3371,7 @@
    "epss_history": {
     "2026-11-30": 0.00417
    },
-   "last_tracked": "2026-11-30T21:30:44.125286+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986882+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:10.650503+00:00"
   },
@@ -3384,7 +3384,7 @@
    "epss_history": {
     "2026-11-30": 0.72539
    },
-   "last_tracked": "2026-11-30T21:30:44.125289+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986884+00:00",
    "pocs": [
     {
      "created": "2026-11-17T23:04:24Z",
@@ -3503,7 +3503,7 @@
    "epss_history": {
     "2026-11-30": 0.86584
    },
-   "last_tracked": "2026-11-30T21:30:44.125291+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986885+00:00",
    "pocs": [
     {
      "created": "2026-10-23T17:05:25Z",
@@ -3608,7 +3608,7 @@
    "epss_history": {
     "2026-11-30": 0.12579
    },
-   "last_tracked": "2026-11-30T21:30:44.125294+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986887+00:00",
    "pocs": [
     {
      "created": "2026-11-18T04:27:26Z",
@@ -3636,7 +3636,7 @@
    "epss_history": {
     "2026-11-30": 0.13801
    },
-   "last_tracked": "2026-11-30T21:30:44.125296+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986889+00:00",
    "pocs": [
     {
      "created": "2026-11-03T19:20:25Z",
@@ -3664,7 +3664,7 @@
    "epss_history": {
     "2026-11-30": 0.00723
    },
-   "last_tracked": "2026-11-30T21:30:44.125299+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986891+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:13.936142+00:00"
   },
@@ -3677,7 +3677,7 @@
    "epss_history": {
     "2026-11-30": 0.43693
    },
-   "last_tracked": "2026-11-30T21:30:44.125301+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986892+00:00",
    "pocs": [
     {
      "created": "2026-11-14T23:44:06Z",
@@ -3740,7 +3740,7 @@
    "epss_history": {
     "2026-11-30": 0.00996
    },
-   "last_tracked": "2026-11-30T21:30:44.125303+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986894+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:14.559169+00:00"
   },
@@ -3753,7 +3753,7 @@
    "epss_history": {
     "2026-11-30": 0.00831
    },
-   "last_tracked": "2026-11-30T21:30:44.125306+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986896+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:14.850727+00:00"
   },
@@ -3766,7 +3766,72 @@
    "epss_history": {
     "2026-11-30": 0.00423
    },
-   "last_tracked": "2026-11-30T21:30:44.125308+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986897+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "Use after free in Windows Function Discovery SSDP Provider allows an unauthorized attacker to execute code over an adjacent network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:19:34.687",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:39:29.986197+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:15.093487+00:00"
   },
@@ -3779,7 +3844,72 @@
    "epss_history": {
     "2026-11-30": 0.00795
    },
-   "last_tracked": "2026-11-30T21:30:44.125311+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986899+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-863"
+    ],
+    "description": "Incorrect authorization in Active Directory Domain Services allows an authorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:19:34.907",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:39:23.355112+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:15.383170+00:00"
   },
@@ -3792,7 +3922,72 @@
    "epss_history": {
     "2026-11-30": 0.00795
    },
-   "last_tracked": "2026-11-30T21:30:44.125313+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986901+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-863"
+    ],
+    "description": "Incorrect authorization in Active Directory Domain Services allows an authorized attacker to elevate privileges over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:19:35.093",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:39:16.734924+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:15.684251+00:00"
   },
@@ -3805,7 +4000,28 @@
    "epss_history": {
     "2026-11-30": 0.00913
    },
-   "last_tracked": "2026-11-30T21:30:44.125316+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986902+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-706"
+    ],
+    "description": "Improper input validation in Microsoft Exchange Server allows an authorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft Exchange Server Subscription Edition RTM",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:19:37.653",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:39:10.088609+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:16.030275+00:00"
   },
@@ -3818,7 +4034,52 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125318+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986904+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-121"
+    ],
+    "description": "Stack-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft 365 Apps for Enterprise",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office 365 for Mac",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Office Online Server",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:19:42.447",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:39:03.445147+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:16.324212+00:00"
   },
@@ -3831,7 +4092,52 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125321+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986905+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-415"
+    ],
+    "description": "Double free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft 365 Apps for Enterprise",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office 365 for Mac",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Office Online Server",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:19:43.037",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:38:56.733970+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:16.612074+00:00"
   },
@@ -3844,7 +4150,52 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125323+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986907+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft 365 Apps for Enterprise",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office 365 for Mac",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Office Online Server",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:19:43.217",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:38:50.103661+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:17.030099+00:00"
   },
@@ -3857,7 +4208,28 @@
    "epss_history": {
     "2026-11-30": 0.00582
    },
-   "last_tracked": "2026-11-30T21:30:44.125326+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986909+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 6.5,
+     "severity": "MEDIUM",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-862"
+    ],
+    "description": "Missing Authorization vulnerability in Drupal Commerce Core allows Forceful Browsing. This issue affects Commerce Core versions: from 0.0.0 to 2.41, from 3.0.0 to 3.3.13.",
+    "products": [
+     {
+      "product": "Commerce Core",
+      "vendor": "Drupal"
+     }
+    ],
+    "published": "2026-10-30T04:18:18.830",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:38:43.476128+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:18.093656+00:00"
   },
@@ -3870,7 +4242,52 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125328+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986910+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft 365 Apps for Enterprise",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office 365 for Mac",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Office Online Server",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:19:44.233",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:38:36.828881+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:18.315272+00:00"
   },
@@ -3883,7 +4300,48 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125331+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986912+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-415"
+    ],
+    "description": "Double free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft 365 Apps for Enterprise",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office 365 for Mac",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2024",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:19:44.377",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:38:30.212879+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:18.562355+00:00"
   },
@@ -3896,7 +4354,52 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125334+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986914+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-121"
+    ],
+    "description": "Stack-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft 365 Apps for Enterprise",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office 365 for Mac",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Office Online Server",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:19:46.510",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:38:23.604510+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:18.781966+00:00"
   },
@@ -3909,7 +4412,52 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125336+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986915+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft 365 Apps for Enterprise",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office 365 for Mac",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Office Online Server",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:19:46.820",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:38:16.901173+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:19.015072+00:00"
   },
@@ -3922,7 +4470,52 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125339+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986917+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft 365 Apps for Enterprise",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office 365 for Mac",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Office Online Server",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:19:49.533",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:38:10.255884+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:19.256209+00:00"
   },
@@ -3935,7 +4528,72 @@
    "epss_history": {
     "2026-11-30": 0.00738
    },
-   "last_tracked": "2026-11-30T21:30:44.125341+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986919+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-347"
+    ],
+    "description": "Improper verification of cryptographic signature in Windows Remote Procedure Call Runtime allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:19:50.377",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:38:03.625648+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:19.475649+00:00"
   },
@@ -3948,7 +4606,28 @@
    "epss_history": {
     "2026-11-30": 0.00175
    },
-   "last_tracked": "2026-11-30T21:30:44.125344+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986920+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 4.6,
+     "severity": "MEDIUM",
+     "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:L/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "CWE- 416: Use After Free vulnerability exists that could cause arbitrary code execution when a local attacker could trick the end user to open a specially crafted malicious SSD file.",
+    "products": [
+     {
+      "product": "EcoStruxure™ Power Build Rapsody",
+      "vendor": "Schneider Electric"
+     }
+    ],
+    "published": "2026-11-11T19:17:30.153",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:37:56.963893+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:19.685782+00:00"
   },
@@ -3961,7 +4640,72 @@
    "epss_history": {
     "2026-11-30": 0.00341
    },
-   "last_tracked": "2026-11-30T21:30:44.125346+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986922+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122"
+    ],
+    "description": "Heap-based buffer overflow in Windows TPM allows an authorized attacker to elevate privileges locally.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:19:52.070",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:37:50.286198+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:19.914531+00:00"
   },
@@ -3974,7 +4718,28 @@
    "epss_history": {
     "2026-11-30": 0.28224
    },
-   "last_tracked": "2026-11-30T21:30:44.125348+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986924+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-362"
+    ],
+    "description": "Concurrent Execution using Shared Resource with Improper Synchronization vulnerability in Apache HTTP Server's mod_http2 in assign_headers() can lead to RCE.\n\nThis issue affects Apache HTTP Server: from 2.4.55 through 2.4.70.\nAffected releases of mod_h2 from GitHub: from 2.0.8 through 2.0.42.",
+    "products": [
+     {
+      "product": "Apache HTTP Server",
+      "vendor": "Apache Software Foundation"
+     }
+    ],
+    "published": "2026-11-11T15:17:15.900",
+    "status": "Modified"
+   },
+   "nvd_fetched": "2026-11-30T21:37:43.652279+00:00",
    "pocs": [
     {
      "created": "2026-11-12T05:05:18Z",
@@ -4093,7 +4858,72 @@
    "epss_history": {
     "2026-11-30": 0.00282
    },
-   "last_tracked": "2026-11-30T21:30:44.125351+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986925+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:20:18.020",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:37:36.976085+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:20.378895+00:00"
   },
@@ -4106,7 +4936,52 @@
    "epss_history": {
     "2026-11-30": 0.00723
    },
-   "last_tracked": "2026-11-30T21:30:44.125353+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986927+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "Use after free in Windows Deployment Services allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2022",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025 (Server Core installation)",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:20:18.687",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:37:30.326435+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:20.619554+00:00"
   },
@@ -4119,7 +4994,72 @@
    "epss_history": {
     "2026-11-30": 0.00723
    },
-   "last_tracked": "2026-11-30T21:30:44.125356+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986929+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-208"
+    ],
+    "description": "Observable timing discrepancy in Windows Schannel allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:20:18.867",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:37:23.713288+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:20.899620+00:00"
   },
@@ -4132,7 +5072,52 @@
    "epss_history": {
     "2026-11-30": 0.0027
    },
-   "last_tracked": "2026-11-30T21:30:44.125358+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986931+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:C/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-415"
+    ],
+    "description": "Double free in Windows Remote Desktop Services allows an authorized attacker to elevate privileges locally.",
+    "products": [
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2022",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025 (Server Core installation)",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:20:19.687",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:37:17.070969+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:21.145182+00:00"
   },
@@ -4145,7 +5130,72 @@
    "epss_history": {
     "2026-11-30": 0.00996
    },
-   "last_tracked": "2026-11-30T21:30:44.125361+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986932+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-787"
+    ],
+    "description": "Out-of-bounds write in Windows LDAP - Lightweight Directory Access Protocol allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:20:19.857",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:37:10.434847+00:00",
    "pocs": [
     {
      "created": "2026-11-12T04:42:45Z",
@@ -4173,7 +5223,48 @@
    "epss_history": {
     "2026-11-30": 0.00276
    },
-   "last_tracked": "2026-11-30T21:30:44.125364+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986934+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-908"
+    ],
+    "description": "Use of uninitialized resource in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+    "products": [
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025 (Server Core installation)",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:20:20.277",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:37:03.826627+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:21.797370+00:00"
   },
@@ -4186,7 +5277,73 @@
    "epss_history": {
     "2026-11-30": 0.00542
    },
-   "last_tracked": "2026-11-30T21:30:44.125366+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986936+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-362",
+     "CWE-416"
+    ],
+    "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Internet Information Services allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:20:20.437",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:36:57.124356+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:22.044551+00:00"
   },
@@ -4199,7 +5356,72 @@
    "epss_history": {
     "2026-11-30": 0.00707
    },
-   "last_tracked": "2026-11-30T21:30:44.125369+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986937+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-415"
+    ],
+    "description": "Double free in Windows Cred SSProvider Protocol allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:20:20.650",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:36:49.143220+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:22.343273+00:00"
   },
@@ -4212,7 +5434,72 @@
    "epss_history": {
     "2026-11-30": 0.00707
    },
-   "last_tracked": "2026-11-30T21:30:44.125371+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986939+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-415"
+    ],
+    "description": "Double free in Windows Message Queuing allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:20:20.860",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:36:42.516139+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:22.595461+00:00"
   },
@@ -4225,7 +5512,72 @@
    "epss_history": {
     "2026-11-30": 0.00707
    },
-   "last_tracked": "2026-11-30T21:30:44.125374+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986941+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-415"
+    ],
+    "description": "Double free in Windows Message Queuing allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:20:21.067",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:36:35.904057+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:22.865061+00:00"
   },
@@ -4238,7 +5590,48 @@
    "epss_history": {
     "2026-11-30": 0.00276
    },
-   "last_tracked": "2026-11-30T21:30:44.125376+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986942+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:H/UI:N/S:C/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-190"
+    ],
+    "description": "Integer overflow or wraparound in Windows Graphics Kernel allows an authorized attacker to elevate privileges locally.",
+    "products": [
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025 (Server Core installation)",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:20:21.417",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:36:29.254107+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:23.095700+00:00"
   },
@@ -4251,7 +5644,72 @@
    "epss_history": {
     "2026-11-30": 0.00707
    },
-   "last_tracked": "2026-11-30T21:30:44.125381+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986944+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "Use after free in Windows Message Queuing Queue Manager allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:20:21.573",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:36:22.622843+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:23.353423+00:00"
   },
@@ -4264,7 +5722,72 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125383+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986945+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122"
+    ],
+    "description": "Heap-based buffer overflow in Graphic Fonts allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:20:21.770",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:36:15.979256+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:23.600614+00:00"
   },
@@ -4277,7 +5800,28 @@
    "epss_history": {
     "2026-11-30": 0.02147
    },
-   "last_tracked": "2026-11-30T21:30:44.125409+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986947+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-367"
+    ],
+    "description": "WordPress Core is vulnerable to Remote Code Execution in versions 4.7 through 7.1.3. This is due to predictable, web-accessible staging paths used during full-package core upgrades. This makes it possible for unauthenticated attackers to execute code on the server during the upgrade window.",
+    "products": [
+     {
+      "product": "WordPress",
+      "vendor": "WordPress Foundation"
+     }
+    ],
+    "published": "2026-10-31T06:16:34.550",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:36:09.269498+00:00",
    "pocs": [
     {
      "created": "2026-11-05T16:40:50Z",
@@ -4368,7 +5912,28 @@
    "epss_history": {
     "2026-11-30": 0.00921
    },
-   "last_tracked": "2026-11-30T21:30:44.125411+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986949+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-306"
+    ],
+    "description": "Missing authentication for critical function in Azure OpenAI allows an unauthorized attacker to elevate privileges over a network.",
+    "products": [
+     {
+      "product": "Azure Open AI",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:20:24.280",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:36:02.631119+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:24.037842+00:00"
   },
@@ -4381,7 +5946,48 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125414+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986950+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Office allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft 365 Apps for Enterprise",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office 365 for Mac",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2024",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:20:26.240",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:35:55.987697+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:24.262715+00:00"
   },
@@ -4394,7 +6000,36 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125417+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986952+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft 365 Apps for Enterprise",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2024",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:20:26.403",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:35:49.317348+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:24.490110+00:00"
   },
@@ -4407,7 +6042,36 @@
    "epss_history": {
     "2026-11-30": 0.00831
    },
-   "last_tracked": "2026-11-30T21:30:44.125419+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986954+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.3,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-121"
+    ],
+    "description": "Description\nWhen an HTTP profile and an iRule containing the PSC::ip_address command are configured on a virtual server, undisclosed requests can cause the Traffic Management Microkernel (TMM) to terminate and may lead to remote code execution (RCE).\n\nImpact\nTraffic is disrupted while the TMM process restarts. This vulnerability allows a remote, unauthenticated attacker to cause a denial-of-service (DoS) on the BIG-IP system and may allow the attacker to perform RCE. There is no control plane exposure; this is a data plane issue only.\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+    "products": [
+     {
+      "product": "BIG-IP",
+      "vendor": "F5"
+     },
+     {
+      "product": "BIG-IP Next for Kubernetes",
+      "vendor": "F5"
+     },
+     {
+      "product": "BIG-IP Next CNF",
+      "vendor": "F5"
+     }
+    ],
+    "published": "2026-11-18T16:18:01.957",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:35:42.689085+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:24.711079+00:00"
   },
@@ -4420,7 +6084,32 @@
    "epss_history": {
     "2026-11-30": 0.00831
    },
-   "last_tracked": "2026-11-30T21:30:44.125422+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986955+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.3,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-121"
+    ],
+    "description": "Description:\n\n\nWhen an HTTP profile and an iRule using the \n\nMR::message \n\nroute command are configured on a virtual server, undisclosed requests can cause the Traffic Management Microkernel (TMM) to terminate and may lead to remote code execution (RCE)\n\n\nImpact:\n\n\n\n\n\n\n\n\n\n\nTraffic is disrupted while the TMM process restarts. This vulnerability allows a remote, unauthenticated attacker to cause a denial-of-service (DoS) on the BIG-IP system and may allow the attacker to perform RCE. There is no control plane exposure; this is a data plane issue only.\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+    "products": [
+     {
+      "product": "BIG-IP",
+      "vendor": "F5"
+     },
+     {
+      "product": "BIG-IP Next for Kubernetes",
+      "vendor": "F5"
+     }
+    ],
+    "published": "2026-11-18T16:18:02.110",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:35:36.049268+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:24.931526+00:00"
   },
@@ -4433,17 +6122,59 @@
    "epss_history": {
     "2026-11-30": 0.00544
    },
-   "last_tracked": "2026-11-30T21:30:44.125424+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986957+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.9,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:N/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:N/AU:X/R:U/V:D/RE:M/U:X",
+     "version": "4.0"
+    },
+    "cwes": [],
+    "description": "Sogou Input Method for Windows contains a vulnerability in the configuration retrieval mechanism of its SGTool.exe component. The application retrieves configuration data over unencrypted HTTP connections, allowing an attacker capable of manipulating network traffic to replace legitimate server responses with malicious configurations. An attacker can exploit this vulnerability to instruct SGTool.exe to download attacker-controlled files to arbitrary locations, including paths used by legitimate application components. This can result in arbitrary code execution when the downloaded files are subsequently executed or loaded by the application.",
+    "products": [
+     {
+      "product": "Sogou Input Method",
+      "vendor": "Sogou"
+     }
+    ],
+    "published": "2026-11-04T10:17:26.120",
+    "status": "Deferred"
+   },
+   "nvd_fetched": "2026-11-30T21:35:29.410102+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:25.166639+00:00"
   },
   "CVE-2026-120704": {
-   "last_tracked": "2026-11-30T21:30:44.125427+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986958+00:00",
+   "nvd": {},
+   "nvd_fetched": "2026-11-30T21:35:22.770177+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:25.392019+00:00"
   },
   "CVE-2026-120705": {
-   "last_tracked": "2026-11-30T21:30:44.125429+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986960+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.6,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-91"
+    ],
+    "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and prior to \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2, GeoServer exposes the built-in WFS 2.0 stored query urn:ogc:def:query:OGC-WFS::GetFeatureById through the public GetFeature operation. The stored query substituted the caller's ID parameter into an XML template without escaping, then parsed the result without GeoServer's entity resolver. An unauthenticated caller could inject XML, including an xi:include, into the query. This issue has been patched in \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2.",
+    "products": [
+     {
+      "product": "geoserver",
+      "vendor": "geoserver"
+     }
+    ],
+    "published": "2026-11-30T18:18:29.670",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:35:16.135456+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:25.622440+00:00"
   },
@@ -4456,7 +6187,30 @@
    "epss_history": {
     "2026-11-30": 0.00458
    },
-   "last_tracked": "2026-11-30T21:30:44.125432+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986962+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.2,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [],
+    "description": "Description: \nBIG-IP iControl REST tokens may not expire as expected in all scenarios.   \n\nImpact: \nAn attacker who has obtained a token may be able to extend its expiry lifetime unless the token owner deletes it. There is no data plane exposure; this is a control plane issue only.\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+    "products": [
+     {
+      "product": "BIG-IP",
+      "vendor": "F5"
+     },
+     {
+      "product": "BIG-IQ",
+      "vendor": "F5"
+     }
+    ],
+    "published": "2026-11-18T16:18:03.013",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:35:09.495653+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:25.848247+00:00"
   },
@@ -4469,7 +6223,36 @@
    "epss_history": {
     "2026-11-30": 0.00831
    },
-   "last_tracked": "2026-11-30T21:30:44.125434+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986964+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.3,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-121"
+    ],
+    "description": "Description:\n\nWhen an iRule that processes client traffic using the DNS::scrape command is configured on a virtual server, undisclosed requests can cause the Traffic Management Microkernel (TMM) to terminate and may lead to remote code execution (RCE). \n\n\n\n\n\nImpact:\n\n\n\nTraffic is disrupted while the TMM process restarts. This vulnerability allows a remote, unauthenticated attacker to cause a denial-of-service (DoS) on the BIG-IP system. In addition, the attacker may be able to perform RCE. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+    "products": [
+     {
+      "product": "BIG-IP",
+      "vendor": "F5"
+     },
+     {
+      "product": "BIG-IP Next for Kubernetes",
+      "vendor": "F5"
+     },
+     {
+      "product": "BIG-IP Next CNF",
+      "vendor": "F5"
+     }
+    ],
+    "published": "2026-11-18T16:18:03.150",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:35:02.844384+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:26.076758+00:00"
   },
@@ -4482,7 +6265,52 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125437+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986965+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft 365 Apps for Enterprise",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office 365 for Mac",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Office Online Server",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:20:27.793",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:34:56.173971+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:26.317158+00:00"
   },
@@ -4495,7 +6323,52 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125439+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986967+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft 365 Apps for Enterprise",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office 365 for Mac",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Office Online Server",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:20:27.933",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:34:49.453541+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:26.538780+00:00"
   },
@@ -4508,7 +6381,52 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-11-30T21:30:44.125442+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986968+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft 365 Apps for Enterprise",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office 365 for Mac",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Office Online Server",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:20:28.080",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:34:42.806888+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:26.830220+00:00"
   },
@@ -4521,7 +6439,36 @@
    "epss_history": {
     "2026-11-30": 0.00831
    },
-   "last_tracked": "2026-11-30T21:30:44.125445+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986970+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.3,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-121"
+    ],
+    "description": "Description:\n\nWhen an iRule that processes client traffic using the PEM::subscriber command is configured on a virtual server, undisclosed requests can cause the Traffic Management Microkernel (TMM) to terminate and may lead to remote code execution (RCE). \n\n\n\n\n\nImpact:\n\n\n\nTraffic is disrupted while the TMM process restarts. This vulnerability allows a remote unauthenticated attacker to cause a denial-of-service (DoS) on the BIG-IP system and may perform RCE. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+    "products": [
+     {
+      "product": "BIG-IP",
+      "vendor": "F5"
+     },
+     {
+      "product": "BIG-IP Next for Kubernetes",
+      "vendor": "F5"
+     },
+     {
+      "product": "BIG-IP Next CNF",
+      "vendor": "F5"
+     }
+    ],
+    "published": "2026-11-18T16:18:03.607",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:34:36.172644+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:27.104716+00:00"
   },
@@ -4534,7 +6481,72 @@
    "epss_history": {
     "2026-11-30": 0.1637
    },
-   "last_tracked": "2026-11-30T21:30:44.125447+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986972+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.2,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "Description:\nThis issue affects NGINX Plus and NGINX Open Source configurations that use HTTP/3. A remote, unauthenticated attacker can cause a use-after-free condition in the NGINX worker process, leading to a restart. Exploitation also depends on conditions beyond the attacker’s control. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.\n\nImpact:\nThis vulnerability may allow remote attackers to cause a denial-of-service (DoS) on the NGINX system or to possibly trigger a code execution. There is no control plane exposure; this is a data plane issue only.\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+    "products": [
+     {
+      "product": "NGINX Plus",
+      "vendor": "F5"
+     },
+     {
+      "product": "NGINX Open Source",
+      "vendor": "F5"
+     },
+     {
+      "product": "Industrial Edge Cloud Device (IECD)",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Device Kit - arm64",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Device Kit - x86-64",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Hub",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Management Cloud",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Management Pro V1",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Management Pro V2",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Management Virtual",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Own Device (IEOD)",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Virtual Device (IEVD)",
+      "vendor": "Siemens"
+     }
+    ],
+    "published": "2026-11-18T16:18:03.763",
+    "status": "Modified"
+   },
+   "nvd_fetched": "2026-11-30T21:34:29.505881+00:00",
    "pocs": [
     {
      "created": "2026-11-23T22:43:17Z",
@@ -4555,7 +6567,28 @@
    "epss_history": {
     "2026-11-30": 0.00573
    },
-   "last_tracked": "2026-11-30T21:30:44.125450+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986973+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.7,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:N/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-191"
+    ],
+    "description": "Description:\n\n\nWhen BIG-IP APM is provisioned, and a virtual server is configured with an APM access profile and a per-request policy, and the tmm.access.policytrace database key is enabled, undisclosed requests can cause the Traffic Management Microkernel (TMM) to terminate. The key is disabled by default.\n\n\n\n\n\n\n\n\n\n\n\n\nImpact:\n\n\n\nTraffic is disrupted\nwhile the TMM process restarts. This vulnerability allows a remote unauthenticated attacker to cause a denial-of-service (DoS) on the BIG-IP system . There\nis no control plane exposure; this is a data plane issue only.\n\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+    "products": [
+     {
+      "product": "BIG-IP",
+      "vendor": "F5"
+     }
+    ],
+    "published": "2026-11-18T16:18:03.910",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:34:22.866895+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:27.714714+00:00"
   },
@@ -4568,7 +6601,28 @@
    "epss_history": {
     "2026-11-30": 0.00837
    },
-   "last_tracked": "2026-11-30T21:30:44.125452+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986975+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-476"
+    ],
+    "description": "Null pointer dereference in Microsoft Defender allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft Malware Protection Engine",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:20:36.467",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:34:16.222157+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:28.000950+00:00"
   },
@@ -4581,7 +6635,73 @@
    "epss_history": {
     "2026-11-30": 0.46134
    },
-   "last_tracked": "2026-11-30T21:30:44.125455+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986977+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.2,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-191",
+     "CWE-787"
+    ],
+    "description": "This issue affects NGINX Plus or NGINX Open Source configurations that use HTTP/2. When NGINX processes undisclosed traffic, the flow control window can exceed the allowed threshold, potentially resulting in a heap buffer overflow typically followed by an NGINX worker segmentation fault. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.\n\nImpact: An attacker could leverage this vulnerability to crash the NGINX worker process, corrupt its memory, or potentially execute code remotely. There is no control plane exposure; this is a data plane issue only.\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+    "products": [
+     {
+      "product": "NGINX Plus",
+      "vendor": "F5"
+     },
+     {
+      "product": "NGINX Open Source",
+      "vendor": "F5"
+     },
+     {
+      "product": "Industrial Edge Cloud Device (IECD)",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Device Kit - arm64",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Device Kit - x86-64",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Hub",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Management Cloud",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Management Pro V1",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Management Pro V2",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Management Virtual",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Own Device (IEOD)",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Virtual Device (IEVD)",
+      "vendor": "Siemens"
+     }
+    ],
+    "published": "2026-11-18T16:18:04.047",
+    "status": "Modified"
+   },
+   "nvd_fetched": "2026-11-30T21:34:09.584387+00:00",
    "pocs": [
     {
      "created": "2026-11-18T11:16:51Z",
@@ -4700,7 +6820,33 @@
    "epss_history": {
     "2026-11-30": 0.00232
    },
-   "last_tracked": "2026-11-30T21:30:44.125457+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986978+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-732",
+     "CWE-862"
+    ],
+    "description": "The Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket (/tmp/dynamic_socket) without authenticating connecting processes. An authenticated local user can send a command to the socket and have it executed as root.",
+    "products": [
+     {
+      "product": "Quantum Security Gateway",
+      "vendor": "checkpoint"
+     },
+     {
+      "product": "Quantum Security Management",
+      "vendor": "checkpoint"
+     }
+    ],
+    "published": "2026-11-12T14:17:24.233",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:34:02.942986+00:00",
    "pocs": [
     {
      "created": "2026-11-13T03:22:26Z",
@@ -4735,7 +6881,28 @@
    "epss_history": {
     "2026-11-30": 0.89631
    },
-   "last_tracked": "2026-11-30T21:30:44.125460+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986980+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-394"
+    ],
+    "description": "sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters succeeds. An example of a platform using musl libc without PAM is Alpine Linux.",
+    "products": [
+     {
+      "product": "OpenSSH",
+      "vendor": "OpenBSD"
+     }
+    ],
+    "published": "2026-11-05T16:17:47.110",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:33:56.244921+00:00",
    "pocs": [
     {
      "created": "2026-11-05T22:51:12Z",
@@ -4854,7 +7021,28 @@
    "epss_history": {
     "2026-11-30": 0.0078
    },
-   "last_tracked": "2026-11-30T21:30:44.125462+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986982+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-863"
+    ],
+    "description": "IBM Aspera Faspex 5.0.0 through 5.0.19 could allow an authorized user to craft a specific message to bypass user authorization and gain full administrative privileges.",
+    "products": [
+     {
+      "product": "Aspera Faspex",
+      "vendor": "IBM"
+     }
+    ],
+    "published": "2026-11-07T04:17:28.900",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:33:49.607931+00:00",
    "pocs": [
     {
      "created": "2026-11-10T04:21:04Z",
@@ -4875,7 +7063,72 @@
    "epss_history": {
     "2026-11-30": 0.22445
    },
-   "last_tracked": "2026-11-30T21:30:44.125465+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986983+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.2,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "When NGINX Plus or NGINX Open Source is configured to use HTTP/2 for client connections and proxy client requests to a backend, a specially crafted request can result in use-after-free in the worker process, if this process is running low on worker_connections. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.\n\n\n\n\nImpact:\n\n\n\nThis vulnerability may allow remote attackers to cause a denial-of-service (DoS) on the NGINX system or may allow a code execution. There is no control plane exposure; this is a data plane issue only.\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+    "products": [
+     {
+      "product": "NGINX Open Source",
+      "vendor": "F5"
+     },
+     {
+      "product": "NGINX Plus",
+      "vendor": "F5"
+     },
+     {
+      "product": "Industrial Edge Cloud Device (IECD)",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Device Kit - arm64",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Device Kit - x86-64",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Hub",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Management Cloud",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Management Pro V1",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Management Pro V2",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Management Virtual",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Own Device (IEOD)",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Virtual Device (IEVD)",
+      "vendor": "Siemens"
+     }
+    ],
+    "published": "2026-11-18T16:18:04.207",
+    "status": "Modified"
+   },
+   "nvd_fetched": "2026-11-30T21:33:42.952554+00:00",
    "pocs": [
     {
      "created": "2026-11-18T18:54:12Z",
@@ -4959,7 +7212,72 @@
    "epss_history": {
     "2026-11-30": 0.18333
    },
-   "last_tracked": "2026-11-30T21:30:44.125468+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986985+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.2,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "This issue occurs when NGINX Plus or NGINX Open Source is configured as a proxy, the proxied server name includes variables, and a Server Side Includes (SSI) or mirror directive sends a subrequest to a location that resolves the same server name. Under these conditions, a specially crafted HTTP request may cause a use-after-free condition in a worker process. An attacker may also be able to execute code if Address Space Layout Randomization (ASLR) is disabled or the attacker can bypass ASLR.\n\nImpact: \nAn attacker could leverage this vulnerability to crash the NGINX worker process, corrupt its memory, or perform remote code execution (RCE)\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+    "products": [
+     {
+      "product": "NGINX Plus",
+      "vendor": "F5"
+     },
+     {
+      "product": "NGINX Open Source",
+      "vendor": "F5"
+     },
+     {
+      "product": "Industrial Edge Cloud Device (IECD)",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Device Kit - arm64",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Device Kit - x86-64",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Hub",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Management Cloud",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Management Pro V1",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Management Pro V2",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Management Virtual",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Own Device (IEOD)",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Industrial Edge Virtual Device (IEVD)",
+      "vendor": "Siemens"
+     }
+    ],
+    "published": "2026-11-18T16:18:04.353",
+    "status": "Modified"
+   },
+   "nvd_fetched": "2026-11-30T21:33:36.317604+00:00",
    "pocs": [
     {
      "created": "2026-11-23T22:43:45Z",
@@ -4980,7 +7298,28 @@
    "epss_history": {
     "2026-11-30": 0.00831
    },
-   "last_tracked": "2026-11-30T21:30:44.125470+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986987+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.3,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-121"
+    ],
+    "description": "When BIG-IP APM is provisioned and a per-request policy that includes the Client Information agent and Endpoint Security agents is applied to a virtual server, undisclosed requests can cause the Traffic Management Microkernel (TMM) to terminate and may lead to remote code execution (RCE).\n\nImpact:\n\nTraffic is disrupted while the TMM process restarts. This vulnerability allows a remote, unauthenticated attacker to cause a denial-of-service (DoS) on the BIG-IP system and may allow the attacker to perform RCE. There is no control plane exposure; this is a data plane issue only.\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+    "products": [
+     {
+      "product": "BIG-IP",
+      "vendor": "F5"
+     }
+    ],
+    "published": "2026-11-18T16:18:04.500",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:33:29.661086+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:29.747881+00:00"
   },
@@ -4993,7 +7332,36 @@
    "epss_history": {
     "2026-11-30": 0.05009
    },
-   "last_tracked": "2026-11-30T21:30:44.125473+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986988+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-288"
+    ],
+    "description": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service.\nAffected versions: 9.1.x (fixed in 9.1.1.0200); 9.0.x (fixed in 9.0.2.0200); 8.0 (fixed in 8.0 U3m); 5.x (fixed in 5.2.5).\nTelco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 3.0 are also affected (see KB463116).",
+    "products": [
+     {
+      "product": "VMware vCenter",
+      "vendor": "VMware"
+     },
+     {
+      "product": "Telco Cloud Platform",
+      "vendor": "VMware"
+     },
+     {
+      "product": "Telco Cloud Infrastructure",
+      "vendor": "VMware"
+     }
+    ],
+    "published": "2026-11-19T15:17:25.407",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-11-30T21:33:23.014771+00:00",
    "pocs": [
     {
      "created": "2026-11-23T04:56:14Z",
@@ -5070,7 +7438,40 @@
    "epss_history": {
     "2026-11-30": 0.09228
    },
-   "last_tracked": "2026-11-30T21:30:44.125475+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986990+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-287"
+    ],
+    "description": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. Broadcom has evaluated the severity of this issue to be in the Critical severity range with a maximum CVSSv3 base score of 9.8.\nAffected versions:\nVMware vCenter Server 9.1.x.x: fixed in 9.1.2\nVMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300\nVMware vCenter Server 8.0: fixed in 8.0 U3m\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 3.0: fixed in KB463501\nVMware Telco Cloud Platform 4.x: fixed in KB463501\nVMware Telco Cloud Platform 5.0.x: fixed in KB463501\nVMware Telco Cloud Platform 5.1.x: fixed in KB463501\nVMware Telco Cloud Platform 5.2: fixed in KB463501\nVMware Telco Cloud Infrastructure 3.0: fixed in KB463501",
+    "products": [
+     {
+      "product": "VMware vCenter Server",
+      "vendor": "VMware"
+     },
+     {
+      "product": "VMware Cloud Foundation",
+      "vendor": "VMware"
+     },
+     {
+      "product": "VMware Telco Cloud Platform",
+      "vendor": "VMware"
+     },
+     {
+      "product": "VMware Telco Cloud Infrastructure",
+      "vendor": "VMware"
+     }
+    ],
+    "published": "2026-11-26T11:17:00.283",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:33:16.397274+00:00",
    "pocs": [
     {
      "created": "2026-11-24T12:39:08Z",
@@ -5098,7 +7499,40 @@
    "epss_history": {
     "2026-11-30": 0.01166
    },
-   "last_tracked": "2026-11-30T21:30:44.125478+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986992+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-22"
+    ],
+    "description": "VMware vCenter contains an arbitrary file write vulnerability while processing certain archives. Broadcom has evaluated the severity of this issue to be in the Important severity range with a maximum CVSSv3 base score of 7.5.\nAffected versions:\nVMware vCenter Server 9.1.x.x: fixed in 9.1.2\nVMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300\nVMware vCenter Server 8.0: fixed in 8.0 U3m\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 3.0: fixed in KB463501\nVMware Telco Cloud Platform 4.x: fixed in KB463501\nVMware Telco Cloud Platform 5.0.x: fixed in KB463501\nVMware Telco Cloud Platform 5.1.x: fixed in KB463501\nVMware Telco Cloud Platform 5.2: fixed in KB463501\nVMware Telco Cloud Infrastructure 3.0: fixed in KB463501",
+    "products": [
+     {
+      "product": "VMware vCenter Server",
+      "vendor": "VMware"
+     },
+     {
+      "product": "VMware Cloud Foundation",
+      "vendor": "VMware"
+     },
+     {
+      "product": "VMware Telco Cloud Platform",
+      "vendor": "VMware"
+     },
+     {
+      "product": "VMware Telco Cloud Infrastructure",
+      "vendor": "VMware"
+     }
+    ],
+    "published": "2026-11-26T11:17:00.617",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:33:09.747742+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:30.405392+00:00"
   },
@@ -5111,7 +7545,40 @@
    "epss_history": {
     "2026-11-30": 0.0119
    },
-   "last_tracked": "2026-11-30T21:30:44.125481+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986993+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-400"
+    ],
+    "description": "VMware vCenter contains multiple denial-of-service vulnerabilities in the VMware Directory Service. Broadcom has evaluated the severity of these issues to be in the Important severity range with a maximum CVSSv3 base score of 7.5.\nAffected versions:\nVMware vCenter Server 9.1.x.x: fixed in 9.1.2\nVMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300\nVMware vCenter Server 8.0: fixed in 8.0 U3m\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 3.0: fixed in KB463501\nVMware Telco Cloud Platform 4.x: fixed in KB463501\nVMware Telco Cloud Platform 5.0.x: fixed in KB463501\nVMware Telco Cloud Platform 5.1.x: fixed in KB463501\nVMware Telco Cloud Platform 5.2: fixed in KB463501\nVMware Telco Cloud Infrastructure 3.0: fixed in KB463501",
+    "products": [
+     {
+      "product": "VMware vCenter Server",
+      "vendor": "VMware"
+     },
+     {
+      "product": "VMware Cloud Foundation",
+      "vendor": "VMware"
+     },
+     {
+      "product": "VMware Telco Cloud Platform",
+      "vendor": "VMware"
+     },
+     {
+      "product": "VMware Telco Cloud Infrastructure",
+      "vendor": "VMware"
+     }
+    ],
+    "published": "2026-11-26T11:17:00.747",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:33:03.075936+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:30.644301+00:00"
   },
@@ -5124,7 +7591,40 @@
    "epss_history": {
     "2026-11-30": 0.0119
    },
-   "last_tracked": "2026-11-30T21:30:44.125483+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986995+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-400"
+    ],
+    "description": "VMware vCenter contains multiple denial-of-service vulnerabilities in the VMware Directory Service. Broadcom has evaluated the severity of these issues to be in the Important severity range with a maximum CVSSv3 base score of 7.5.\nAffected versions:\nVMware vCenter Server 9.1.x.x: fixed in 9.1.2\nVMware vCenter Server 9.0.x.x: fixed in 9.0.2.0300\nVMware vCenter Server 8.0: fixed in 8.0 U3m\nVMware Cloud Foundation 5.x: fixed in 5.2.5\nVMware Telco Cloud Platform 3.0: fixed in KB463501\nVMware Telco Cloud Platform 4.x: fixed in KB463501\nVMware Telco Cloud Platform 5.0.x: fixed in KB463501\nVMware Telco Cloud Platform 5.1.x: fixed in KB463501\nVMware Telco Cloud Platform 5.2: fixed in KB463501\nVMware Telco Cloud Infrastructure 3.0: fixed in KB463501",
+    "products": [
+     {
+      "product": "VMware vCenter Server",
+      "vendor": "VMware"
+     },
+     {
+      "product": "VMware Cloud Foundation",
+      "vendor": "VMware"
+     },
+     {
+      "product": "VMware Telco Cloud Platform",
+      "vendor": "VMware"
+     },
+     {
+      "product": "VMware Telco Cloud Infrastructure",
+      "vendor": "VMware"
+     }
+    ],
+    "published": "2026-11-26T11:17:00.873",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-11-30T21:32:56.442733+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:30.859369+00:00"
   },
@@ -5137,7 +7637,7 @@
    "epss_history": {
     "2026-11-30": 0.0119
    },
-   "last_tracked": "2026-11-30T21:30:44.125486+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986997+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -5183,7 +7683,7 @@
    "epss_history": {
     "2026-11-30": 0.00608
    },
-   "last_tracked": "2026-11-30T21:30:44.125488+00:00",
+   "last_tracked": "2026-11-30T21:39:29.986998+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -5241,7 +7741,7 @@
    "epss_history": {
     "2026-11-30": 0.00608
    },
-   "last_tracked": "2026-11-30T21:30:44.125491+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987000+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -5283,7 +7783,7 @@
    "epss_history": {
     "2026-11-30": 0.01042
    },
-   "last_tracked": "2026-11-30T21:30:44.125493+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987001+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -5361,7 +7861,7 @@
    "epss_history": {
     "2026-11-30": 0.00236
    },
-   "last_tracked": "2026-11-30T21:30:44.125496+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987003+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -5403,7 +7903,7 @@
    "epss_history": {
     "2026-11-30": 0.01094
    },
-   "last_tracked": "2026-11-30T21:30:44.125499+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987005+00:00",
    "nvd": {
     "cvss": {
      "score": 8.9,
@@ -5438,7 +7938,7 @@
    "epss_history": {
     "2026-11-30": 0.00368
    },
-   "last_tracked": "2026-11-30T21:30:44.125501+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987006+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -5472,7 +7972,7 @@
    "epss_history": {
     "2026-11-30": 0.00564
    },
-   "last_tracked": "2026-11-30T21:30:44.125504+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987008+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:32.735289+00:00"
   },
@@ -5485,7 +7985,7 @@
    "epss_history": {
     "2026-11-30": 0.00603
    },
-   "last_tracked": "2026-11-30T21:30:44.125506+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987010+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -5519,7 +8019,7 @@
    "epss_history": {
     "2026-11-30": 0.00423
    },
-   "last_tracked": "2026-11-30T21:30:44.125509+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987012+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -5597,7 +8097,7 @@
    "epss_history": {
     "2026-11-30": 0.00547
    },
-   "last_tracked": "2026-11-30T21:30:44.125512+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987013+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -5663,7 +8163,7 @@
    "epss_history": {
     "2026-11-30": 0.0027
    },
-   "last_tracked": "2026-11-30T21:30:44.125514+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987015+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -5741,7 +8241,7 @@
    "epss_history": {
     "2026-11-30": 0.00524
    },
-   "last_tracked": "2026-11-30T21:30:44.125517+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987030+00:00",
    "nvd": {
     "cvss": {
      "score": 6.3,
@@ -5775,7 +8275,7 @@
    "epss_history": {
     "2026-11-30": 0.00573
    },
-   "last_tracked": "2026-11-30T21:30:44.125520+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987032+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -5809,7 +8309,7 @@
    "epss_history": {
     "2026-11-30": 0.00282
    },
-   "last_tracked": "2026-11-30T21:30:44.125522+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987034+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -5851,7 +8351,7 @@
    "epss_history": {
     "2026-11-30": 0.00667
    },
-   "last_tracked": "2026-11-30T21:30:44.125525+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987036+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -5889,7 +8389,7 @@
    "epss_history": {
     "2026-11-30": 0.068
    },
-   "last_tracked": "2026-11-30T21:30:44.125528+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987037+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -5959,7 +8459,7 @@
    "epss_history": {
     "2026-11-30": 0.00475
    },
-   "last_tracked": "2026-11-30T21:30:44.125530+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987039+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -6050,7 +8550,7 @@
    "epss_history": {
     "2026-11-30": 0.01307
    },
-   "last_tracked": "2026-11-30T21:30:44.125533+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987040+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -6106,7 +8606,7 @@
    "epss_history": {
     "2026-11-30": 0.00327
    },
-   "last_tracked": "2026-11-30T21:30:44.125535+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987042+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -6140,7 +8640,7 @@
    "epss_history": {
     "2026-11-30": 0.00573
    },
-   "last_tracked": "2026-11-30T21:30:44.125538+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987044+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -6174,7 +8674,7 @@
    "epss_history": {
     "2026-11-30": 0.00427
    },
-   "last_tracked": "2026-11-30T21:30:44.125541+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987046+00:00",
    "nvd": {
     "cvss": {
      "score": 9.4,
@@ -6212,7 +8712,7 @@
    "epss_history": {
     "2026-11-30": 0.316
    },
-   "last_tracked": "2026-11-30T21:30:44.125543+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987047+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -6290,7 +8790,7 @@
    "epss_history": {
     "2026-11-30": 0.00573
    },
-   "last_tracked": "2026-11-30T21:30:44.125546+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987049+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -6324,7 +8824,7 @@
    "epss_history": {
     "2026-11-30": 0.2398
    },
-   "last_tracked": "2026-11-30T21:30:44.125548+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987051+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -6359,14 +8859,14 @@
    "pocs_fetched": "2026-11-30T21:29:36.928208+00:00"
   },
   "CVE-2026-129242": {
-   "last_tracked": "2026-11-30T21:30:44.125551+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987052+00:00",
    "nvd": {},
    "nvd_fetched": "2026-11-30T21:25:52.492489+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:37.160527+00:00"
   },
   "CVE-2026-129243": {
-   "last_tracked": "2026-11-30T21:30:44.125553+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987054+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -6392,7 +8892,7 @@
    "pocs_fetched": "2026-11-30T21:29:37.378990+00:00"
   },
   "CVE-2026-129244": {
-   "last_tracked": "2026-11-30T21:30:44.125556+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987056+00:00",
    "nvd": {},
    "nvd_fetched": "2026-11-30T21:25:38.495006+00:00",
    "pocs": [
@@ -6407,7 +8907,7 @@
    "pocs_fetched": "2026-11-30T21:29:37.668210+00:00"
   },
   "CVE-2026-129245": {
-   "last_tracked": "2026-11-30T21:30:44.125559+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987057+00:00",
    "nvd": {},
    "nvd_fetched": "2026-11-30T21:25:31.583057+00:00",
    "pocs": [
@@ -6430,7 +8930,7 @@
    "epss_history": {
     "2026-11-30": 0.44302
    },
-   "last_tracked": "2026-11-30T21:30:44.125561+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987059+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -6494,7 +8994,7 @@
    "epss_history": {
     "2026-11-30": 0.24159
    },
-   "last_tracked": "2026-11-30T21:30:44.125564+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987061+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -6557,7 +9057,7 @@
    "epss_history": {
     "2026-11-30": 0.21169
    },
-   "last_tracked": "2026-11-30T21:30:44.125566+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987062+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -6606,7 +9106,7 @@
    "epss_history": {
     "2026-11-30": 0.08638
    },
-   "last_tracked": "2026-11-30T21:30:44.125569+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987064+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -6649,7 +9149,7 @@
    "epss_history": {
     "2026-11-30": 0.11073
    },
-   "last_tracked": "2026-11-30T21:30:44.125572+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987066+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -6720,7 +9220,7 @@
    "epss_history": {
     "2026-11-30": 0.03162
    },
-   "last_tracked": "2026-11-30T21:30:44.125574+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987067+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -6762,7 +9262,7 @@
    "epss_history": {
     "2026-11-30": 0.0197
    },
-   "last_tracked": "2026-11-30T21:30:44.125577+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987069+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -6804,7 +9304,7 @@
    "epss_history": {
     "2026-11-30": 0.04764
    },
-   "last_tracked": "2026-11-30T21:30:44.125579+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987071+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -6881,7 +9381,7 @@
    "epss_history": {
     "2026-11-30": 0.0123
    },
-   "last_tracked": "2026-11-30T21:30:44.125582+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987072+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -6915,7 +9415,7 @@
    "epss_history": {
     "2026-11-30": 0.00486
    },
-   "last_tracked": "2026-11-30T21:30:44.125585+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987074+00:00",
    "nvd": {
     "cvss": {
      "score": 9.0,
@@ -6949,7 +9449,7 @@
    "epss_history": {
     "2026-11-30": 0.00523
    },
-   "last_tracked": "2026-11-30T21:30:44.125587+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987076+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -6983,7 +9483,7 @@
    "epss_history": {
     "2026-11-30": 0.00413
    },
-   "last_tracked": "2026-11-30T21:30:44.125590+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987078+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7017,7 +9517,7 @@
    "epss_history": {
     "2026-11-30": 0.00438
    },
-   "last_tracked": "2026-11-30T21:30:44.125592+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987079+00:00",
    "nvd": {
     "cvss": {
      "score": 9.6,
@@ -7051,7 +9551,7 @@
    "epss_history": {
     "2026-11-30": 0.00462
    },
-   "last_tracked": "2026-11-30T21:30:44.125595+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987081+00:00",
    "nvd": {
     "cvss": {
      "score": 9.6,
@@ -7085,7 +9585,7 @@
    "epss_history": {
     "2026-11-30": 0.00459
    },
-   "last_tracked": "2026-11-30T21:30:44.125597+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987083+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7119,7 +9619,7 @@
    "epss_history": {
     "2026-11-30": 0.04238
    },
-   "last_tracked": "2026-11-30T21:30:44.125600+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987084+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -7189,7 +9689,7 @@
    "epss_history": {
     "2026-11-30": 0.13979
    },
-   "last_tracked": "2026-11-30T21:30:44.125602+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987086+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -7273,7 +9773,7 @@
    "epss_history": {
     "2026-11-30": 0.01055
    },
-   "last_tracked": "2026-11-30T21:30:44.125605+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987088+00:00",
    "nvd": {
     "cvss": {
      "score": 7.1,
@@ -7307,7 +9807,7 @@
    "epss_history": {
     "2026-11-30": 0.0058
    },
-   "last_tracked": "2026-11-30T21:30:44.125608+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987089+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -7341,7 +9841,7 @@
    "epss_history": {
     "2026-11-30": 0.01976
    },
-   "last_tracked": "2026-11-30T21:30:44.125610+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987091+00:00",
    "nvd": {
     "cvss": {
      "score": 7.4,
@@ -7425,7 +9925,7 @@
    "epss_history": {
     "2026-11-30": 0.00903
    },
-   "last_tracked": "2026-11-30T21:30:44.125613+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987092+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -7459,7 +9959,7 @@
    "epss_history": {
     "2026-11-30": 0.01551
    },
-   "last_tracked": "2026-11-30T21:30:44.125615+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987094+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -7493,7 +9993,7 @@
    "epss_history": {
     "2026-11-30": 0.01128
    },
-   "last_tracked": "2026-11-30T21:30:44.125618+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987096+00:00",
    "nvd": {
     "cvss": {
      "score": 5.9,
@@ -7527,7 +10027,7 @@
    "epss_history": {
     "2026-11-30": 0.12422
    },
-   "last_tracked": "2026-11-30T21:30:44.125620+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987097+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -7583,7 +10083,7 @@
    "epss_history": {
     "2026-11-30": 0.00973
    },
-   "last_tracked": "2026-11-30T21:30:44.125623+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987099+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -7617,7 +10117,7 @@
    "epss_history": {
     "2026-11-30": 0.33324
    },
-   "last_tracked": "2026-11-30T21:30:44.125625+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987101+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -7664,7 +10164,7 @@
    "epss_history": {
     "2026-11-30": 0.00474
    },
-   "last_tracked": "2026-11-30T21:30:44.125628+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987102+00:00",
    "nvd": {
     "cvss": {
      "score": 8.9,
@@ -7698,7 +10198,7 @@
    "epss_history": {
     "2026-11-30": 0.6275
    },
-   "last_tracked": "2026-11-30T21:30:44.125631+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987104+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -7761,7 +10261,7 @@
    "epss_history": {
     "2026-11-30": 0.0186
    },
-   "last_tracked": "2026-11-30T21:30:44.125633+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987106+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -7803,7 +10303,7 @@
    "epss_history": {
     "2026-11-30": 0.02126
    },
-   "last_tracked": "2026-11-30T21:30:44.125636+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987107+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -7859,7 +10359,7 @@
    "epss_history": {
     "2026-11-30": 0.02672
    },
-   "last_tracked": "2026-11-30T21:30:44.125638+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987109+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -7921,7 +10421,7 @@
    "epss_history": {
     "2026-11-30": 0.05483
    },
-   "last_tracked": "2026-11-30T21:30:44.125641+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987110+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -7963,7 +10463,7 @@
    "epss_history": {
     "2026-11-30": 0.00142
    },
-   "last_tracked": "2026-11-30T21:30:44.125644+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987112+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:48.775272+00:00"
   },
@@ -7976,7 +10476,7 @@
    "epss_history": {
     "2026-11-30": 0.06795
    },
-   "last_tracked": "2026-11-30T21:30:44.125646+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987114+00:00",
    "pocs": [
     {
      "created": "2026-07-15T15:37:11Z",
@@ -8032,7 +10532,7 @@
    "epss_history": {
     "2026-11-30": 0.11791
    },
-   "last_tracked": "2026-11-30T21:30:44.125660+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987115+00:00",
    "pocs": [
     {
      "created": "2026-07-15T02:31:47Z",
@@ -8053,7 +10553,7 @@
    "epss_history": {
     "2026-11-30": 0.79552
    },
-   "last_tracked": "2026-11-30T21:30:44.125663+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987117+00:00",
    "pocs": [
     {
      "created": "2026-07-28T16:19:31Z",
@@ -8095,7 +10595,7 @@
    "epss_history": {
     "2026-11-30": 0.0054
    },
-   "last_tracked": "2026-11-30T21:30:44.125666+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987119+00:00",
    "pocs": [
     {
      "created": "2026-11-08T04:18:42Z",
@@ -8123,7 +10623,7 @@
    "epss_history": {
     "2026-11-30": 0.01301
    },
-   "last_tracked": "2026-11-30T21:30:44.125668+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987121+00:00",
    "pocs": [
     {
      "created": "2026-11-24T00:39:40Z",
@@ -8144,7 +10644,7 @@
    "epss_history": {
     "2026-11-30": 0.0048
    },
-   "last_tracked": "2026-11-30T21:30:44.125671+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987122+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:50.489773+00:00"
   },
@@ -8157,7 +10657,7 @@
    "epss_history": {
     "2026-11-30": 0.00199
    },
-   "last_tracked": "2026-11-30T21:30:44.125674+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987124+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:50.766744+00:00"
   },
@@ -8170,7 +10670,7 @@
    "epss_history": {
     "2026-11-30": 0.2063
    },
-   "last_tracked": "2026-11-30T21:30:44.125677+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987126+00:00",
    "pocs": [
     {
      "created": "2026-05-19T13:19:42Z",
@@ -8198,7 +10698,7 @@
    "epss_history": {
     "2026-11-30": 0.78335
    },
-   "last_tracked": "2026-11-30T21:30:44.125679+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987128+00:00",
    "pocs": [
     {
      "created": "2026-06-01T04:22:29Z",
@@ -8240,7 +10740,7 @@
    "epss_history": {
     "2026-11-30": 0.0247
    },
-   "last_tracked": "2026-11-30T21:30:44.125682+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987129+00:00",
    "pocs": [
     {
      "created": "2026-10-02T18:29:26Z",
@@ -8351,7 +10851,7 @@
    "pocs_fetched": "2026-11-30T21:29:51.666204+00:00"
   },
   "CVE-2026-45110": {
-   "last_tracked": "2026-11-30T21:30:44.125684+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987131+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:51.971853+00:00"
   },
@@ -8364,7 +10864,7 @@
    "epss_history": {
     "2026-11-30": 0.02704
    },
-   "last_tracked": "2026-11-30T21:30:44.125687+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987133+00:00",
    "pocs": [
     {
      "created": "2026-05-27T01:25:03Z",
@@ -8385,7 +10885,7 @@
    "epss_history": {
     "2026-11-30": 0.00197
    },
-   "last_tracked": "2026-11-30T21:30:44.125690+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987134+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:52.848293+00:00"
   },
@@ -8398,7 +10898,7 @@
    "epss_history": {
     "2026-11-30": 0.00778
    },
-   "last_tracked": "2026-11-30T21:30:44.125692+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987136+00:00",
    "pocs": [
     {
      "created": "2026-07-23T18:54:34Z",
@@ -8510,7 +11010,7 @@
    "epss_history": {
     "2026-11-30": 0.00284
    },
-   "last_tracked": "2026-11-30T21:30:44.125695+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987138+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:53.305406+00:00"
   },
@@ -8523,7 +11023,7 @@
    "epss_history": {
     "2026-11-30": 0.00519
    },
-   "last_tracked": "2026-11-30T21:30:44.125698+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987139+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:53.527369+00:00"
   },
@@ -8536,7 +11036,7 @@
    "epss_history": {
     "2026-11-30": 0.00386
    },
-   "last_tracked": "2026-11-30T21:30:44.125700+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987141+00:00",
    "pocs": [
     {
      "created": "2026-11-05T21:05:48Z",
@@ -8564,7 +11064,7 @@
    "epss_history": {
     "2026-11-30": 0.00185
    },
-   "last_tracked": "2026-11-30T21:30:44.125703+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987143+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:54.037693+00:00"
   },
@@ -8577,7 +11077,7 @@
    "epss_history": {
     "2026-11-30": 0.02284
    },
-   "last_tracked": "2026-11-30T21:30:44.125706+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987144+00:00",
    "pocs": [
     {
      "created": "2026-11-17T02:40:40Z",
@@ -8598,7 +11098,7 @@
    "epss_history": {
     "2026-11-30": 0.88458
    },
-   "last_tracked": "2026-11-30T21:30:44.125708+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987146+00:00",
    "pocs": [
     {
      "created": "2026-10-01T01:29:10Z",
@@ -8647,7 +11147,7 @@
    "epss_history": {
     "2026-11-30": 0.00405
    },
-   "last_tracked": "2026-11-30T21:30:44.125711+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987148+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:54.732840+00:00"
   },
@@ -8660,7 +11160,7 @@
    "epss_history": {
     "2026-11-30": 0.02274
    },
-   "last_tracked": "2026-11-30T21:30:44.125714+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987149+00:00",
    "pocs": [
     {
      "created": "2026-09-26T15:23:41Z",
@@ -8681,7 +11181,7 @@
    "epss_history": {
     "2026-11-30": 0.09939
    },
-   "last_tracked": "2026-11-30T21:30:44.125717+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987151+00:00",
    "pocs": [
     {
      "created": "2026-08-07T08:38:01Z",
@@ -8737,7 +11237,7 @@
    "epss_history": {
     "2026-11-30": 0.00168
    },
-   "last_tracked": "2026-11-30T21:30:44.125719+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987153+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:55.447345+00:00"
   },
@@ -8750,7 +11250,7 @@
    "epss_history": {
     "2026-11-30": 0.02697
    },
-   "last_tracked": "2026-11-30T21:30:44.125768+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987154+00:00",
    "pocs": [
     {
      "created": "2026-11-05T10:57:17Z",
@@ -8792,7 +11292,7 @@
    "epss_history": {
     "2026-11-30": 0.29775
    },
-   "last_tracked": "2026-11-30T21:30:44.125777+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987156+00:00",
    "pocs": [
     {
      "created": "2026-08-16T08:11:26Z",
@@ -8827,7 +11327,7 @@
    "epss_history": {
     "2026-11-30": 0.01001
    },
-   "last_tracked": "2026-11-30T21:30:44.125781+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987158+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:56.125665+00:00"
   },
@@ -8840,7 +11340,7 @@
    "epss_history": {
     "2026-11-30": 0.00947
    },
-   "last_tracked": "2026-11-30T21:30:44.125785+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987159+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:56.352266+00:00"
   },
@@ -8853,7 +11353,7 @@
    "epss_history": {
     "2026-11-30": 0.01317
    },
-   "last_tracked": "2026-11-30T21:30:44.125790+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987161+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:56.822929+00:00"
   },
@@ -8866,7 +11366,7 @@
    "epss_history": {
     "2026-11-30": 0.00442
    },
-   "last_tracked": "2026-11-30T21:30:44.125812+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987163+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:57.041898+00:00"
   },
@@ -8879,7 +11379,7 @@
    "epss_history": {
     "2026-11-30": 0.00151
    },
-   "last_tracked": "2026-11-30T21:30:44.125825+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987165+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:57.306176+00:00"
   },
@@ -8892,7 +11392,7 @@
    "epss_history": {
     "2026-11-30": 0.00161
    },
-   "last_tracked": "2026-11-30T21:30:44.125829+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987166+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:57.557228+00:00"
   },
@@ -8905,7 +11405,7 @@
    "epss_history": {
     "2026-11-30": 0.00644
    },
-   "last_tracked": "2026-11-30T21:30:44.125832+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987168+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:57.776586+00:00"
   },
@@ -8918,7 +11418,7 @@
    "epss_history": {
     "2026-11-30": 0.06551
    },
-   "last_tracked": "2026-11-30T21:30:44.125834+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987170+00:00",
    "pocs": [
     {
      "created": "2026-11-17T04:33:12Z",
@@ -8967,7 +11467,7 @@
    "epss_history": {
     "2026-11-30": 0.37584
    },
-   "last_tracked": "2026-11-30T21:30:44.125837+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987172+00:00",
    "pocs": [
     {
      "created": "2026-09-21T04:05:26Z",
@@ -9030,7 +11530,7 @@
    "epss_history": {
     "2026-11-30": 0.15701
    },
-   "last_tracked": "2026-11-30T21:30:44.125840+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987173+00:00",
    "pocs": [
     {
      "created": "2026-05-21T10:42:30Z",
@@ -9128,7 +11628,7 @@
    "epss_history": {
     "2026-11-30": 0.01097
    },
-   "last_tracked": "2026-11-30T21:30:44.125842+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987175+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:58.746670+00:00"
   },
@@ -9141,7 +11641,7 @@
    "epss_history": {
     "2026-11-30": 0.01459
    },
-   "last_tracked": "2026-11-30T21:30:44.125845+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987177+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:58.993734+00:00"
   },
@@ -9154,7 +11654,7 @@
    "epss_history": {
     "2026-11-30": 0.8484
    },
-   "last_tracked": "2026-11-30T21:30:44.125883+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987179+00:00",
    "pocs": [
     {
      "created": "2026-10-30T13:11:26Z",
@@ -9273,7 +11773,7 @@
    "epss_history": {
     "2026-11-30": 0.00313
    },
-   "last_tracked": "2026-11-30T21:30:44.125889+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987180+00:00",
    "pocs": [
     {
      "created": "2026-11-20T13:58:25Z",
@@ -9308,7 +11808,7 @@
    "epss_history": {
     "2026-11-30": 0.01114
    },
-   "last_tracked": "2026-11-30T21:30:44.125892+00:00",
+   "last_tracked": "2026-11-30T21:39:29.987182+00:00",
    "pocs": [
     {
      "created": "2026-11-27T16:31:46Z",
