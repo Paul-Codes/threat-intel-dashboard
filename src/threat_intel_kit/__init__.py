@@ -45,26 +45,50 @@ def prune(store: dict) -> None:
     store["runs"] = store["runs"][-50:]
 
 
+def ai_calls_today(store: dict) -> int:
+    today = _now().date().isoformat()
+    return sum((r.get("usage") or {}).get("calls", 0) for r in store["runs"] if r["at"].startswith(today))
+
+
 def process_new(store: dict, entries: list[dict], heuristic: HeuristicExtractor, ai) -> dict:
-    """Extract intel from articles we have not seen before."""
+    """Extract intel from new articles; with AI on, also upgrade keyword-only ones."""
     stats = Counter()
+    # Feeds still list posts older than our retention window; skip those, or
+    # they would be re-processed (and pruned again) on every run.
+    cutoff = (_now() - timedelta(days=config.KEEP_DAYS)).isoformat()
+    entries = [e for e in entries if (e.get("published") or "9999") >= cutoff]
     new = [e for e in entries if e["id"] not in store["articles"]]
+    # Articles first seen in keyword-only mode get re-read by Claude when budget allows.
+    if ai is not None:
+        by_id = {e["id"]: e for e in entries}
+        new += [by_id[k] for k, v in store["articles"].items()
+                if v.get("method") == "heuristic" and not v.get("ai_failed") and k in by_id]
     # Newest first, so a capped run always covers the latest news.
     new.sort(key=lambda e: e.get("published") or "", reverse=True)
-    # The cap limits API spend; keyword-only runs are free, so process them all.
-    cap = config.MAX_NEW_ARTICLES_PER_RUN if ai is not None else len(new)
+    if ai is None:
+        cap = len(new)  # keyword-only runs are free, so process them all
+    else:
+        budget_left = max(0, config.MAX_AI_CALLS_PER_DAY - ai_calls_today(store))
+        cap = min(config.MAX_NEW_ARTICLES_PER_RUN, budget_left)
+        if budget_left == 0:
+            print(f"[budget] daily cap of {config.MAX_AI_CALLS_PER_DAY} Claude calls reached; keyword-only this run")
+            ai = None
+            cap = len([e for e in new if e["id"] not in store["articles"]])
+            new = [e for e in new if e["id"] not in store["articles"]]
     for entry in new[:cap]:
         text = entry["feed_text"]
         if len(text) < 800:
             text = fetch_full_text(entry["url"]) or text
+        previous = store["articles"].get(entry["id"], {})
         record = {k: entry[k] for k in ("url", "title", "source", "kind", "published")}
-        record["collected"] = _now().isoformat()
+        record["collected"] = previous.get("collected") or _now().isoformat()
         extraction, method = None, "heuristic"
         if ai is not None and len(text) > 200:
             try:
                 extraction, method = ai.extract(entry, text), "ai"
             except Exception as exc:  # one bad article must not stop the run
                 stats["ai_failed"] += 1
+                record["ai_failed"] = True  # don't retry it on every run
                 print(f"[ai] {entry['source']}: {entry['title'][:60]!r}: {exc}")
         if extraction is None:
             extraction = heuristic.extract(entry["title"], text)

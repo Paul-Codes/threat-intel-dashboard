@@ -24,6 +24,8 @@ BRIEF_EFFORT = os.environ.get("TIK_BRIEF_EFFORT", "medium")
 
 # How much work one run may do (keeps cost predictable).
 MAX_NEW_ARTICLES_PER_RUN = int(os.environ.get("TIK_MAX_NEW", "40"))
+# Hard ceiling on Claude extraction calls per UTC day, across all runs.
+MAX_AI_CALLS_PER_DAY = int(os.environ.get("TIK_MAX_AI_PER_DAY", "120"))
 KEEP_DAYS = int(os.environ.get("TIK_KEEP_DAYS", "45"))
 ARTICLE_TEXT_LIMIT = 12_000         # characters of article body sent to Claude
 

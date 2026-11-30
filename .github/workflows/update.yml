@@ -31,12 +31,19 @@ jobs:
         with:
           python-version: "3.12"
 
+      # Claude only runs on the schedule or a manual run by someone with write
+      # access, and only in this repository (forks never get the secret anyway).
+      # A code push just redeploys the site.
       - name: Collect, extract and correlate
+        if: github.event_name != 'push' && github.repository == 'Paul-Codes/threat-intel-dashboard'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          TIK_MAX_NEW: "40"
+          TIK_MAX_AI_PER_DAY: "120"
         run: uv run --frozen threat-intel-kit
 
       - name: Commit refreshed data
+        if: github.event_name != 'push' && github.repository == 'Paul-Codes/threat-intel-dashboard'
         run: |
           git config user.name "threat-intel-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

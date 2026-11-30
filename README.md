@@ -69,7 +69,7 @@ Settings (environment variables): `TIK_MODEL` (default `claude-opus-5-5`), `TIK_
 
 ## Cost
 
-Each run processes only articles it hasn't seen, capped at 40. With Claude Opus 5.5 at low effort that's typically a few pence per article. Lower `TIK_MAX_NEW` or point `TIK_MODEL` at a smaller model to spend less.
+Each run processes only articles it hasn't seen, capped at 40 per run and 120 Claude calls per day (`TIK_MAX_AI_PER_DAY`). Code pushes never call Claude; only the schedule and manual runs do. With Claude Opus 5.5 at low effort that's typically a few pence per article. Lower `TIK_MAX_NEW` or point `TIK_MODEL` at a smaller model to spend less.
 
 ## Security notes
 
