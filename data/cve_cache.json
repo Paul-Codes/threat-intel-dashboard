@@ -9,7 +9,7 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-12-01T07:12:39.018453+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187334+00:00",
    "pocs": [
     {
      "created": "2020-05-18T20:55:05Z",
@@ -128,7 +128,7 @@
    "epss_history": {
     "2026-11-30": 0.14184
    },
-   "last_tracked": "2026-12-01T07:12:39.018455+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187336+00:00",
    "pocs": [
     {
      "created": "2020-08-12T10:05:36Z",
@@ -170,7 +170,7 @@
    "epss_history": {
     "2026-11-30": 0.99389
    },
-   "last_tracked": "2026-12-01T07:12:39.018456+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187337+00:00",
    "pocs": [
     {
      "created": "2020-09-08T08:58:37Z",
@@ -289,7 +289,7 @@
    "epss_history": {
     "2026-11-30": 0.99865
    },
-   "last_tracked": "2026-12-01T07:12:39.018457+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187339+00:00",
    "pocs": [
     {
      "created": "2022-10-04T03:39:27Z",
@@ -408,7 +408,7 @@
    "epss_history": {
     "2026-11-30": 0.45063
    },
-   "last_tracked": "2026-12-01T07:12:39.018458+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187339+00:00",
    "pocs": [
     {
      "created": "2021-05-25T17:14:38Z",
@@ -471,7 +471,7 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-12-01T07:12:39.018459+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187340+00:00",
    "pocs": [
     {
      "created": "2021-05-29T13:07:14Z",
@@ -562,7 +562,7 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-12-01T07:12:39.018460+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187341+00:00",
    "pocs": [
     {
      "created": "2021-12-18T08:18:50Z",
@@ -660,7 +660,72 @@
    "epss_history": {
     "2026-11-30": 0.99996
    },
-   "last_tracked": "2026-12-01T07:12:39.018461+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187342+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.1,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-918"
+    ],
+    "description": "Microsoft Exchange Server Remote Code Execution Vulnerability",
+    "products": [
+     {
+      "product": "Microsoft Exchange Server 2013 Cumulative Update 21",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Exchange Server 2013 Cumulative Update 22",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Exchange Server 2013 Cumulative Update 23",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Exchange Server 2016 Cumulative Update 10",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Exchange Server 2016 Cumulative Update 11",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Exchange Server 2016 Cumulative Update 12",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Exchange Server 2016 Cumulative Update 13",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Exchange Server 2016 Cumulative Update 14",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Exchange Server 2016 Cumulative Update 15",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Exchange Server 2016 Cumulative Update 16",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Exchange Server 2016 Cumulative Update 17",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Exchange Server 2016 Cumulative Update 18",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2021-03-03T00:15:12.103",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:26:59.187067+00:00",
    "pocs": [
     {
      "created": "2021-03-29T21:10:34Z",
@@ -779,7 +844,44 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-12-01T07:12:39.018461+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187343+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.1,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-918"
+    ],
+    "description": "Microsoft Exchange Server Remote Code Execution Vulnerability",
+    "products": [
+     {
+      "product": "Microsoft Exchange Server 2013 Cumulative Update 23",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Exchange Server 2016 Cumulative Update 19",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Exchange Server 2016 Cumulative Update 20",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Exchange Server 2019 Cumulative Update 8",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Exchange Server 2019 Cumulative Update 9",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2021-07-14T18:15:11.163",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:26:52.503432+00:00",
    "pocs": [
     {
      "created": "2021-09-04T15:34:03Z",
@@ -856,7 +958,28 @@
    "epss_history": {
     "2026-11-30": 0.011
    },
-   "last_tracked": "2026-12-01T07:12:39.018462+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187344+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-89"
+    ],
+    "description": "SQL injection in osTicket before 1.14.8 and 1.15.4 login and password reset process allows attackers to access the osTicket administration profile functionality.",
+    "products": [
+     {
+      "product": "n/a",
+      "vendor": "n/a"
+     }
+    ],
+    "published": "2022-05-04T17:15:08.087",
+    "status": "Modified"
+   },
+   "nvd_fetched": "2026-12-01T07:26:45.723024+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:41.140886+00:00"
   },
@@ -869,7 +992,26 @@
    "epss_history": {
     "2026-11-30": 0.01599
    },
-   "last_tracked": "2026-12-01T07:12:39.018463+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187344+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [],
+    "description": "In Erlang/OTP before 23.3.4.15, 24.x before 24.3.4.2, and 25.x before 25.0.2, there is a Client Authentication Bypass in certain client-certification situations for SSL, TLS, and DTLS.",
+    "products": [
+     {
+      "product": "n/a",
+      "vendor": "n/a"
+     }
+    ],
+    "published": "2022-09-21T14:15:11.223",
+    "status": "Modified"
+   },
+   "nvd_fetched": "2026-12-01T07:26:39.002409+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:41.429406+00:00"
   },
@@ -882,7 +1024,28 @@
    "epss_history": {
     "2026-11-30": 0.70922
    },
-   "last_tracked": "2026-12-01T07:12:39.018464+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187345+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 10.0,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-420"
+    ],
+    "description": "Cisco is providing an update for the ongoing investigation into observed exploitation of the web UI feature in Cisco IOS XE Software. We are updating the list of fixed releases and adding the Software Checker. Our investigation has determined that the actors exploited two previously unknown issues. The attacker first exploited CVE-2023-20198 to gain initial access and issued a privilege 15 command to create a local user and password combination. This allowed the user to log in with normal user access. The attacker then exploited another component of the web UI feature, leveraging the new local user to elevate privilege to root and write the implant to the file system. Cisco has assigned CVE-2023-20273 to this issue. CVE-2023-20198 has been assigned a CVSS Score of 10.0. CVE-2023-20273 has been assigned a CVSS Score of 7.2. Both of these CVEs are being tracked by CSCwh87343.",
+    "products": [
+     {
+      "product": "Cisco IOS XE Software",
+      "vendor": "Cisco"
+     }
+    ],
+    "published": "2023-10-16T16:15:10.023",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:26:25.716008+00:00",
    "pocs": [
     {
      "created": "2023-11-16T16:39:38Z",
@@ -1001,7 +1164,28 @@
    "epss_history": {
     "2026-11-30": 0.02184
    },
-   "last_tracked": "2026-12-01T07:12:39.018465+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187346+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-22"
+    ],
+    "description": "Due to improper restriction, authenticated attackers could retrieve and read system files of the underlying server through the XML interface. The information that can be read can lead to a full system compromise.",
+    "products": [
+     {
+      "product": "AK-SM800A",
+      "vendor": "Danfoss"
+     }
+    ],
+    "published": "2023-08-21T21:15:08.970",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:26:19.121572+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:41.881570+00:00"
   },
@@ -1014,7 +1198,28 @@
    "epss_history": {
     "2026-11-30": 0.0294
    },
-   "last_tracked": "2026-12-01T07:12:39.018466+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187347+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-20"
+    ],
+    "description": "Due to improper input validation, an authenticated remote attacker could execute arbitrary commands on the target system.",
+    "products": [
+     {
+      "product": "AK-SM800A",
+      "vendor": "Danfoss"
+     }
+    ],
+    "published": "2023-08-21T21:15:09.170",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:26:12.532458+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:42.126797+00:00"
   },
@@ -1027,7 +1232,40 @@
    "epss_history": {
     "2026-11-30": 0.99234
    },
-   "last_tracked": "2026-12-01T07:12:39.018466+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187348+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-787"
+    ],
+    "description": "vCenter Server contains an out-of-bounds write vulnerability in the implementation of the DCERPC protocol. A malicious actor with network access to vCenter Server may trigger an out-of-bounds write potentially leading to remote code execution.",
+    "products": [
+     {
+      "product": "VMware vCenter Server",
+      "vendor": "VMware"
+     },
+     {
+      "product": "VMware Cloud Foundation (VMware vCenter Server)",
+      "vendor": "VMware"
+     },
+     {
+      "product": "vcenter_server",
+      "vendor": "vmware"
+     },
+     {
+      "product": "cloud_foundation",
+      "vendor": "vmware"
+     }
+    ],
+    "published": "2023-10-25T18:17:27.897",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:26:05.940088+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:42.387798+00:00"
   },
@@ -1040,7 +1278,26 @@
    "epss_history": {
     "2026-11-30": 0.82803
    },
-   "last_tracked": "2026-12-01T07:12:39.018467+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187349+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [],
+    "description": "Metabase open source before 0.46.6.1 and Metabase Enterprise before 1.46.6.1 allow attackers to execute arbitrary commands on the server, at the server's privilege level. Authentication is not required for exploitation. The other fixed versions are 0.45.4.1, 1.45.4.1, 0.44.7.1, 1.44.7.1, 0.43.7.2, and 1.43.7.2.",
+    "products": [
+     {
+      "product": "n/a",
+      "vendor": "n/a"
+     }
+    ],
+    "published": "2023-07-21T15:15:10.003",
+    "status": "Modified"
+   },
+   "nvd_fetched": "2026-12-01T07:25:59.220782+00:00",
    "pocs": [
     {
      "created": "2023-10-11T03:18:09Z",
@@ -1159,7 +1416,32 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-12-01T07:12:39.018468+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187349+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-119"
+    ],
+    "description": "Sensitive information disclosure in NetScaler ADC and NetScaler Gateway when configured as a Gateway (VPN virtual server, ICA Proxy, CVPN, RDP Proxy) or AAA  virtual server.",
+    "products": [
+     {
+      "product": "NetScaler ADC",
+      "vendor": "Citrix"
+     },
+     {
+      "product": "NetScaler Gateway",
+      "vendor": "Citrix"
+     }
+    ],
+    "published": "2023-10-10T14:15:10.977",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:26:32.385472+00:00",
    "pocs": [
     {
      "created": "2023-10-24T17:19:32Z",
@@ -1271,7 +1553,32 @@
    "epss_history": {
     "2026-11-30": 0.0276
    },
-   "last_tracked": "2026-12-01T07:12:39.018469+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187350+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-116"
+    ],
+    "description": "Improper encoding or escaping of output vulnerability in the system plugin daemon in Synology BeeStation OS (BSM) before 1.1-65374 and Synology DiskStation Manager (DSM) before 7.2-64570-4, 7.2.1-69057-6 and 7.2.2-72806-1 allows remote attackers to execute arbitrary code via unspecified vectors.",
+    "products": [
+     {
+      "product": "DiskStation Manager (DSM)",
+      "vendor": "Synology"
+     },
+     {
+      "product": "BeeStation OS (BSM)",
+      "vendor": "Synology"
+     }
+    ],
+    "published": "2025-03-19T02:15:27.120",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:25:52.650836+00:00",
    "pocs": [
     {
      "created": "2026-10-30T09:39:29Z",
@@ -1306,7 +1613,40 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-12-01T07:12:39.018469+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187351+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:N",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-918"
+    ],
+    "description": "A server-side request forgery vulnerability in the SAML component of Ivanti Connect Secure (9.x, 22.x) and Ivanti Policy Secure (9.x, 22.x) and Ivanti Neurons for ZTA allows an attacker to access certain restricted resources without authentication.",
+    "products": [
+     {
+      "product": "ICS",
+      "vendor": "Ivanti"
+     },
+     {
+      "product": "IPS",
+      "vendor": "Ivanti"
+     },
+     {
+      "product": "connect_secure",
+      "vendor": "ivanti"
+     },
+     {
+      "product": "policy_secure",
+      "vendor": "ivanti"
+     }
+    ],
+    "published": "2024-01-31T18:15:47.437",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:25:45.994075+00:00",
    "pocs": [
     {
      "created": "2024-02-02T22:59:21Z",
@@ -1334,7 +1674,44 @@
    "epss_history": {
     "2026-11-30": 0.00789
    },
-   "last_tracked": "2026-12-01T07:12:39.018470+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187352+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 5.5,
+     "severity": "MEDIUM",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-287"
+    ],
+    "description": "The issue was addressed with improved checks. This issue is fixed in Safari 17.5, iOS 16.7.8 and iPadOS 16.7.8, iOS 17.5 and iPadOS 17.5, macOS Sonoma 14.5, tvOS 17.5, watchOS 10.5. An attacker with arbitrary read and write capability may be able to bypass Pointer Authentication.",
+    "products": [
+     {
+      "product": "Safari",
+      "vendor": "Apple"
+     },
+     {
+      "product": "iOS and iPadOS",
+      "vendor": "Apple"
+     },
+     {
+      "product": "macOS",
+      "vendor": "Apple"
+     },
+     {
+      "product": "tvOS",
+      "vendor": "Apple"
+     },
+     {
+      "product": "watchOS",
+      "vendor": "Apple"
+     }
+    ],
+    "published": "2024-05-14T15:13:06.953",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:25:39.391162+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:43.533118+00:00"
   },
@@ -1347,7 +1724,29 @@
    "epss_history": {
     "2026-11-30": 0.99813
    },
-   "last_tracked": "2026-12-01T07:12:39.018471+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187353+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-94",
+     "CWE-95"
+    ],
+    "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to versions 2.22.6, 2.23.6, 2.24.4, and 2.25.2, multiple OGC request parameters allow Remote Code Execution (RCE) by unauthenticated users through specially crafted input against a default GeoServer installation due to unsafely evaluating property names as XPath expressions.\n\nThe GeoTools library API that GeoServer calls evaluates property/attribute names for feature types in a way that unsafely passes them to the commons-jxpath library which can execute arbitrary code when evaluating XPath expressions. This XPath evaluation is intended to be used only by complex feature types (i.e., Application Schema data stores) but is incorrectly being applied to simple feature types as well which makes this vulnerability apply to **ALL** GeoServer instances. No public PoC is provided but this vulnerability has been confirmed to be exploitable through WFS GetFeature, WFS GetPropertyValue, WMS GetMap, WMS GetFeatureInfo, WMS GetLegendGraphic and WPS Execute requests. This vulnerability can lead to executing arbitrary code.\n\nVersions 2.22.6, 2.23.6, 2.24.4, and 2.25.2 contain a patch for the issue. A wor",
+    "products": [
+     {
+      "product": "geoserver",
+      "vendor": "geoserver"
+     }
+    ],
+    "published": "2024-07-01T16:15:04.120",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:25:32.760849+00:00",
    "pocs": [
     {
      "created": "2025-01-07T08:13:39Z",
@@ -1466,7 +1865,41 @@
    "epss_history": {
     "2026-11-30": 0.03349
    },
-   "last_tracked": "2026-12-01T07:12:39.018472+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187353+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-287",
+     "CWE-305"
+    ],
+    "description": "VMware ESXi contains an authentication bypass vulnerability. A malicious actor with sufficient Active Directory (AD) permissions can gain full access to an ESXi host that was previously  configured to use AD for user management https://blogs.vmware.com/vsphere/2012/09/joining-vsphere-hosts-to-active-directory.html  by re-creating the configured AD group ('ESXi Admins' by default) after it was deleted from AD.",
+    "products": [
+     {
+      "product": "VMware ESXi",
+      "vendor": "n/a"
+     },
+     {
+      "product": "VMware Cloud Foundation",
+      "vendor": "n/a"
+     },
+     {
+      "product": "esxi",
+      "vendor": "vmware"
+     },
+     {
+      "product": "cloud_foundation",
+      "vendor": "vmware"
+     }
+    ],
+    "published": "2024-06-25T15:15:12.377",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:25:26.125416+00:00",
    "pocs": [
     {
      "created": "2024-08-02T13:31:59Z",
@@ -1501,7 +1934,41 @@
    "epss_history": {
     "2026-11-30": 0.10427
    },
-   "last_tracked": "2026-12-01T07:12:39.018473+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187354+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122",
+     "CWE-787"
+    ],
+    "description": "The vCenter Server contains a heap-overflow vulnerability in the implementation of the DCERPC protocol. A malicious actor with network access to vCenter Server may trigger this vulnerability by sending a specially crafted network packet potentially leading to remote code execution.",
+    "products": [
+     {
+      "product": "VMware vCenter Server",
+      "vendor": "n/a"
+     },
+     {
+      "product": "VMware Cloud Foundation",
+      "vendor": "n/a"
+     },
+     {
+      "product": "vmware_vcenter_server",
+      "vendor": "broadcom"
+     },
+     {
+      "product": "vmware_cloud_foundation",
+      "vendor": "broadcom"
+     }
+    ],
+    "published": "2024-09-17T18:15:03.920",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:25:19.471880+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:44.241150+00:00"
   },
@@ -1514,7 +1981,28 @@
    "epss_history": {
     "2026-11-30": 0.02264
    },
-   "last_tracked": "2026-12-01T07:12:39.018473+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187355+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.3,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:Red",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-787"
+    ],
+    "description": "An Out-of-bounds Write vulnerability in the WatchGuard Fireware OS iked process may allow a remote unauthenticated attacker to execute arbitrary code. This vulnerability affects both the mobile user VPN with IKEv2 and the branch office VPN using IKEv2 when configured with a dynamic gateway peer.\n\nIf the Firebox was previously configured with the mobile user VPN with IKEv2 or a branch office VPN using IKEv2 to a dynamic gateway peer, and both of those configurations have since been deleted, that Firebox may still be vulnerable if a branch office VPN to a static gateway peer is still configured.",
+    "products": [
+     {
+      "product": "Fireware OS",
+      "vendor": "WatchGuard"
+     }
+    ],
+    "published": "2025-12-19T01:16:05.530",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:24:52.984389+00:00",
    "pocs": [
     {
      "created": "2025-12-23T13:25:00Z",
@@ -1535,7 +2023,44 @@
    "epss_history": {
     "2026-11-30": 0.00721
    },
-   "last_tracked": "2026-12-01T07:12:39.018474+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187356+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-367"
+    ],
+    "description": "VMware ESXi, and Workstation contain a TOCTOU (Time-of-Check Time-of-Use) vulnerability that leads to an out-of-bounds write. A malicious actor with local administrative privileges on a virtual machine may exploit this issue to execute code as the virtual machine's VMX process running on the host.",
+    "products": [
+     {
+      "product": "ESXi",
+      "vendor": "VMware"
+     },
+     {
+      "product": "Workstation",
+      "vendor": "VMware"
+     },
+     {
+      "product": "VMware Cloud Foundation",
+      "vendor": "VMware"
+     },
+     {
+      "product": "Telco Cloud Platform",
+      "vendor": "VMware"
+     },
+     {
+      "product": "Telco Cloud Infrastructure",
+      "vendor": "VMware"
+     }
+    ],
+    "published": "2025-03-04T12:15:33.687",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:24:46.366490+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:44.681280+00:00"
   },
@@ -1548,7 +2073,41 @@
    "epss_history": {
     "2026-11-30": 0.00459
    },
-   "last_tracked": "2026-12-01T07:12:39.018475+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187357+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:H/UI:N/S:C/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-123",
+     "CWE-787"
+    ],
+    "description": "VMware ESXi contains an arbitrary write vulnerability. A malicious actor with privileges within the VMX process may trigger an arbitrary kernel write leading to an escape of the sandbox.",
+    "products": [
+     {
+      "product": "VMware ESXi",
+      "vendor": "n/a"
+     },
+     {
+      "product": "VMware Cloud Foundation",
+      "vendor": "n/a"
+     },
+     {
+      "product": "VMware Telco Cloud Platform",
+      "vendor": "n/a"
+     },
+     {
+      "product": "VMware Telco Cloud Infrastructure",
+      "vendor": "n/a"
+     }
+    ],
+    "published": "2025-03-04T12:15:33.840",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:24:39.806181+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:45.048833+00:00"
   },
@@ -1561,7 +2120,28 @@
    "epss_history": {
     "2026-11-30": 0.26552
    },
-   "last_tracked": "2026-12-01T07:12:39.018476+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187357+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 10.0,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-306"
+    ],
+    "description": "Erlang/OTP is a set of libraries for the Erlang programming language. Prior to versions OTP-27.3.3, OTP-26.2.5.11, and OTP-25.3.2.20, a SSH server may allow an attacker to perform unauthenticated remote code execution (RCE). By exploiting a flaw in SSH protocol message handling, a malicious actor could gain unauthorized access to affected systems and execute arbitrary commands without valid credentials. This issue is patched in versions OTP-27.3.3, OTP-26.2.5.11, and OTP-25.3.2.20. A temporary workaround involves disabling the SSH server or to prevent access via firewall rules.",
+    "products": [
+     {
+      "product": "otp",
+      "vendor": "erlang"
+     }
+    ],
+    "published": "2025-04-16T22:15:14.373",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:24:33.229000+00:00",
    "pocs": [
     {
      "created": "2025-04-18T00:35:11Z",
@@ -1680,7 +2260,29 @@
    "epss_history": {
     "2026-11-30": 0.80625
    },
-   "last_tracked": "2026-12-01T07:12:39.018477+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187358+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-306",
+     "CWE-94"
+    ],
+    "description": "Langflow versions prior to 1.3.0 are susceptible to code injection in \nthe /api/v1/validate/code endpoint. A remote and unauthenticated attacker can send crafted HTTP requests to execute arbitrary\ncode.",
+    "products": [
+     {
+      "product": "langflow",
+      "vendor": "langflow-ai"
+     }
+    ],
+    "published": "2025-04-07T15:15:44.897",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:25:12.873315+00:00",
    "pocs": [
     {
      "created": "2025-06-17T09:06:20Z",
@@ -1799,7 +2401,28 @@
    "epss_history": {
     "2026-11-30": 0.05092
    },
-   "last_tracked": "2026-12-01T07:12:39.018478+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187359+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-305"
+    ],
+    "description": "Improper Authentication vulnerability in Danfoss AKSM8xxA Series.This issue affects Danfoss AK-SM 8xxA Series prior to version 4.2",
+    "products": [
+     {
+      "product": "AK-SM 8xxA Series",
+      "vendor": "Danfoss"
+     }
+    ],
+    "published": "2025-05-08T10:15:18.380",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:24:26.559762+00:00",
    "pocs": [
     {
      "created": "2026-10-13T04:22:37Z",
@@ -1834,7 +2457,28 @@
    "epss_history": {
     "2026-11-30": 0.01102
    },
-   "last_tracked": "2026-12-01T07:12:39.018479+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187360+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 6.5,
+     "severity": "MEDIUM",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-943"
+    ],
+    "description": "SAP NetWeaver Enterprise Portal allows an unauthenticated attacker to inject JNDI environment properties or pass a URL used during JNDI lookup operations, enabling access to an unintended JNDI provider.�This could further lead to disclosure or modification of information about the server. There is no impact on availability.",
+    "products": [
+     {
+      "product": "SAP NetWeaver Enterprise Portal",
+      "vendor": "SAP_SE"
+     }
+    ],
+    "published": "2025-11-11T01:15:36.893",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:24:19.950240+00:00",
    "pocs": [
     {
      "created": "2026-11-24T00:10:39Z",
@@ -1855,7 +2499,36 @@
    "epss_history": {
     "2026-11-30": 0.53814
    },
-   "last_tracked": "2026-12-01T07:12:39.018479+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187361+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 10.0,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-502"
+    ],
+    "description": "A pre-authentication remote code execution vulnerability exists in React Server Components versions 19.0.0, 19.1.0, 19.1.1, and 19.2.0 including the following packages: react-server-dom-parcel, react-server-dom-turbopack, and react-server-dom-webpack. The vulnerable code unsafely deserializes payloads from HTTP requests to Server Function endpoints.",
+    "products": [
+     {
+      "product": "react-server-dom-webpack",
+      "vendor": "Meta"
+     },
+     {
+      "product": "react-server-dom-turbopack",
+      "vendor": "Meta"
+     },
+     {
+      "product": "react-server-dom-parcel",
+      "vendor": "Meta"
+     }
+    ],
+    "published": "2025-12-03T16:15:56.463",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:24:13.326609+00:00",
    "pocs": [
     {
      "created": "2025-12-04T06:55:04Z",
@@ -1974,7 +2647,33 @@
    "epss_history": {
     "2026-11-30": 0.99922
    },
-   "last_tracked": "2026-12-01T07:12:39.018480+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187361+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.3,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-125",
+     "CWE-908"
+    ],
+    "description": "Insufficient input validation leading to memory overread when the NetScaler is configured as a Gateway (VPN virtual server, ICA Proxy, CVPN, RDP Proxy) OR AAA virtual server",
+    "products": [
+     {
+      "product": "ADC",
+      "vendor": "NetScaler"
+     },
+     {
+      "product": "Gateway",
+      "vendor": "NetScaler"
+     }
+    ],
+    "published": "2025-06-17T13:15:21.523",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:25:06.240107+00:00",
    "pocs": [
     {
      "created": "2025-07-08T14:12:45Z",
@@ -2093,7 +2792,40 @@
    "epss_history": {
     "2026-11-30": 0.00729
    },
-   "last_tracked": "2026-12-01T07:12:39.018481+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187362+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-59"
+    ],
+    "description": "Improper link resolution before file access ('link following') in Host Process for Windows Tasks allows an authorized attacker to elevate privileges locally.",
+    "products": [
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025 (Server Core installation)",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2025-11-11T18:15:39.073",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:24:06.692839+00:00",
    "pocs": [
     {
      "created": "2025-11-12T10:10:46Z",
@@ -2121,7 +2853,28 @@
    "epss_history": {
     "2026-11-30": 0.03177
    },
-   "last_tracked": "2026-12-01T07:12:39.018482+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187363+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.4,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:A/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-35"
+    ],
+    "description": "A path traversal vulnerability affecting the Windows version of WinRAR allows the attackers to execute arbitrary code by crafting malicious archive files. This vulnerability was exploited in the wild and was discovered by Anton Cherepanov, Peter Košinár, and Peter Strýček\n     from ESET.",
+    "products": [
+     {
+      "product": "WinRAR",
+      "vendor": "win.rar GmbH"
+     }
+    ],
+    "published": "2025-08-08T12:15:29.343",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:24:59.555233+00:00",
    "pocs": [
     {
      "created": "2025-08-13T11:05:46Z",
@@ -2240,7 +2993,40 @@
    "epss_history": {
     "2026-11-30": 0.13394
    },
-   "last_tracked": "2026-12-01T07:12:39.018483+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187364+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:H/SI:H/SA:N/E:A/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:N/R:A/V:D/RE:M/U:Red",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-565"
+    ],
+    "description": "Authentication bypass vulnerabilities in the GlobalProtect portal and gateway of Palo Alto Networks PAN-OS® software allows the attacker to bypass security restrictions and establish an unauthorized VPN connection.\n\nPanorama and Cloud NGFW are not impacted by these issues.",
+    "products": [
+     {
+      "product": "Cloud NGFW",
+      "vendor": "Palo Alto Networks"
+     },
+     {
+      "product": "PAN-OS",
+      "vendor": "Palo Alto Networks"
+     },
+     {
+      "product": "Prisma Access",
+      "vendor": "Palo Alto Networks"
+     },
+     {
+      "product": "RUGGEDCOM APE1808",
+      "vendor": "Siemens"
+     }
+    ],
+    "published": "2026-05-13T19:17:01.040",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:24:00.124179+00:00",
    "pocs": [
     {
      "created": "2026-05-29T11:46:55Z",
@@ -2303,7 +3089,7 @@
    "epss_history": {
     "2026-11-30": 0.03154
    },
-   "last_tracked": "2026-12-01T07:12:39.018483+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187365+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -2359,7 +3145,7 @@
    "epss_history": {
     "2026-11-30": 0.08546
    },
-   "last_tracked": "2026-12-01T07:12:39.018484+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187366+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -2403,7 +3189,7 @@
    "epss_history": {
     "2026-11-30": 0.01535
    },
-   "last_tracked": "2026-12-01T07:12:39.018485+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187366+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -2452,7 +3238,7 @@
    "epss_history": {
     "2026-11-30": 0.00298
    },
-   "last_tracked": "2026-12-01T07:12:39.018486+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187367+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -2530,7 +3316,7 @@
    "epss_history": {
     "2026-11-30": 0.00298
    },
-   "last_tracked": "2026-12-01T07:12:39.018487+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187368+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -2608,7 +3394,7 @@
    "epss_history": {
     "2026-11-30": 0.00143
    },
-   "last_tracked": "2026-12-01T07:12:39.018487+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187369+00:00",
    "nvd": {
     "cvss": {
      "score": 2.3,
@@ -2654,7 +3440,52 @@
    "epss_history": {
     "2026-11-30": 0.00364
    },
-   "last_tracked": "2026-12-01T07:12:39.018488+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187370+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-426"
+    ],
+    "description": "Untrusted search path in .NET Framework allows an authorized attacker to bypass a security feature locally.",
+    "products": [
+     {
+      "product": "Microsoft .NET Framework 3.5 AND 4.6.2/4.7/4.7.1/4.7.2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft .NET Framework 3.5 AND 4.7.2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft .NET Framework 3.5 AND 4.8",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft .NET Framework 3.5 AND 4.8.1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft .NET Framework 4.6.2/4.7/4.7.1/4.7.2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft .NET Framework 4.8",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft .NET Framework 4.8.1",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-10-13T19:18:04.963",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-12-01T07:20:28.443587+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:49.513102+00:00"
   },
@@ -2667,7 +3498,7 @@
    "epss_history": {
     "2026-11-30": 0.00178
    },
-   "last_tracked": "2026-12-01T07:12:39.018489+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187370+00:00",
    "nvd": {
     "cvss": {
      "score": 8.6,
@@ -2701,7 +3532,7 @@
    "epss_history": {
     "2026-11-30": 0.00723
    },
-   "last_tracked": "2026-12-01T07:12:39.018490+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187371+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -2779,7 +3610,7 @@
    "epss_history": {
     "2026-11-30": 0.00921
    },
-   "last_tracked": "2026-12-01T07:12:39.018491+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187372+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -2813,7 +3644,7 @@
    "epss_history": {
     "2026-11-30": 0.0027
    },
-   "last_tracked": "2026-12-01T07:12:39.018491+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187373+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -2891,7 +3722,7 @@
    "epss_history": {
     "2026-11-30": 0.45083
    },
-   "last_tracked": "2026-12-01T07:12:39.018492+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187374+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -3078,7 +3909,7 @@
    "epss_history": {
     "2026-11-30": 0.20754
    },
-   "last_tracked": "2026-12-01T07:12:39.018493+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187375+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -3265,7 +4096,7 @@
    "epss_history": {
     "2026-11-30": 0.00194
    },
-   "last_tracked": "2026-12-01T07:12:39.018494+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187376+00:00",
    "nvd": {
     "cvss": {
      "score": 7.0,
@@ -3299,7 +4130,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018494+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187376+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -3341,7 +4172,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018495+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187377+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -3395,7 +4226,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018496+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187378+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -3449,7 +4280,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018497+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187379+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -3503,7 +4334,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018498+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187379+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -3557,7 +4388,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018498+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187380+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -3611,7 +4442,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018499+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187381+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -3653,7 +4484,7 @@
    "epss_history": {
     "2026-11-30": 0.99987
    },
-   "last_tracked": "2026-12-01T07:12:39.018500+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187382+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -3838,7 +4669,7 @@
    "epss_history": {
     "2026-11-30": 0.10795
    },
-   "last_tracked": "2026-12-01T07:12:39.018501+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187383+00:00",
    "nvd": {
     "cvss": {
      "score": 8.6,
@@ -3900,7 +4731,7 @@
    "epss_history": {
     "2026-11-30": 0.00985
    },
-   "last_tracked": "2026-12-01T07:12:39.018502+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187384+00:00",
    "nvd": {
     "cvss": {
      "score": 4.3,
@@ -3955,7 +4786,7 @@
    "epss_history": {
     "2026-11-30": 0.00427
    },
-   "last_tracked": "2026-12-01T07:12:39.018502+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187384+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -3993,7 +4824,7 @@
    "epss_history": {
     "2026-11-30": 0.00138
    },
-   "last_tracked": "2026-12-01T07:12:39.018503+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187385+00:00",
    "nvd": {
     "cvss": {
      "score": 5.1,
@@ -4031,7 +4862,7 @@
    "epss_history": {
     "2026-11-30": 0.00859
    },
-   "last_tracked": "2026-12-01T07:12:39.018504+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187386+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -4069,7 +4900,7 @@
    "epss_history": {
     "2026-11-30": 0.00264
    },
-   "last_tracked": "2026-12-01T07:12:39.018505+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187387+00:00",
    "nvd": {
     "cvss": {
      "score": 7.0,
@@ -4147,7 +4978,7 @@
    "epss_history": {
     "2026-11-30": 0.00202
    },
-   "last_tracked": "2026-12-01T07:12:39.018505+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187388+00:00",
    "nvd": {
     "cvss": {
      "score": 7.0,
@@ -4226,7 +5057,7 @@
    "epss_history": {
     "2026-11-30": 0.00974
    },
-   "last_tracked": "2026-12-01T07:12:39.018506+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187389+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -4288,7 +5119,7 @@
    "epss_history": {
     "2026-11-30": 0.14872
    },
-   "last_tracked": "2026-12-01T07:12:39.018507+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187390+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -4381,7 +5212,7 @@
    "epss_history": {
     "2026-11-30": 0.00608
    },
-   "last_tracked": "2026-12-01T07:12:39.018508+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187390+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -4460,7 +5291,7 @@
    "epss_history": {
     "2026-11-30": 0.00414
    },
-   "last_tracked": "2026-12-01T07:12:39.018508+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187391+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -4538,7 +5369,7 @@
    "epss_history": {
     "2026-11-30": 0.00348
    },
-   "last_tracked": "2026-12-01T07:12:39.018509+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187392+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -4572,7 +5403,7 @@
    "epss_history": {
     "2026-11-30": 0.00508
    },
-   "last_tracked": "2026-12-01T07:12:39.018510+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187393+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -4650,7 +5481,7 @@
    "epss_history": {
     "2026-11-30": 0.0027
    },
-   "last_tracked": "2026-12-01T07:12:39.018511+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187394+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -4720,7 +5551,7 @@
    "epss_history": {
     "2026-11-30": 0.00423
    },
-   "last_tracked": "2026-12-01T07:12:39.018511+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187395+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -4774,7 +5605,7 @@
    "epss_history": {
     "2026-11-30": 0.0027
    },
-   "last_tracked": "2026-12-01T07:12:39.018512+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187395+00:00",
    "nvd": {
     "cvss": {
      "score": 7.0,
@@ -4852,7 +5683,7 @@
    "epss_history": {
     "2026-11-30": 0.00282
    },
-   "last_tracked": "2026-12-01T07:12:39.018513+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187396+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -4930,7 +5761,7 @@
    "epss_history": {
     "2026-11-30": 0.00723
    },
-   "last_tracked": "2026-12-01T07:12:39.018514+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187397+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -5008,7 +5839,7 @@
    "epss_history": {
     "2026-11-30": 0.00282
    },
-   "last_tracked": "2026-12-01T07:12:39.018515+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187398+00:00",
    "nvd": {
     "cvss": {
      "score": 6.4,
@@ -5086,7 +5917,7 @@
    "epss_history": {
     "2026-11-30": 0.00207
    },
-   "last_tracked": "2026-12-01T07:12:39.018516+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187398+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -5156,7 +5987,7 @@
    "epss_history": {
     "2026-11-30": 0.00921
    },
-   "last_tracked": "2026-12-01T07:12:39.018516+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187399+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -5190,7 +6021,7 @@
    "epss_history": {
     "2026-11-30": 0.00837
    },
-   "last_tracked": "2026-12-01T07:12:39.018517+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187400+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -5271,7 +6102,7 @@
    "epss_history": {
     "2026-11-30": 0.10202
    },
-   "last_tracked": "2026-12-01T07:12:39.018518+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187401+00:00",
    "nvd": {
     "cvss": {
      "score": 7.7,
@@ -5334,7 +6165,7 @@
    "epss_history": {
     "2026-11-30": 0.00417
    },
-   "last_tracked": "2026-12-01T07:12:39.018519+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187402+00:00",
    "nvd": {
     "cvss": {
      "score": 9.9,
@@ -5368,7 +6199,7 @@
    "epss_history": {
     "2026-11-30": 0.72539
    },
-   "last_tracked": "2026-12-01T07:12:39.018520+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187402+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -5657,7 +6488,7 @@
    "epss_history": {
     "2026-11-30": 0.12579
    },
-   "last_tracked": "2026-12-01T07:12:39.018520+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187403+00:00",
    "nvd": {
     "cvss": {
      "score": 9.4,
@@ -5707,7 +6538,7 @@
    "epss_history": {
     "2026-11-30": 0.13801
    },
-   "last_tracked": "2026-12-01T07:12:39.018521+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187404+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -5756,7 +6587,7 @@
    "epss_history": {
     "2026-11-30": 0.00723
    },
-   "last_tracked": "2026-12-01T07:12:39.018522+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187405+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -5834,7 +6665,7 @@
    "epss_history": {
     "2026-11-30": 0.43693
    },
-   "last_tracked": "2026-12-01T07:12:39.018523+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187405+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -5920,7 +6751,7 @@
    "epss_history": {
     "2026-11-30": 0.00996
    },
-   "last_tracked": "2026-12-01T07:12:39.018524+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187406+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -5998,7 +6829,7 @@
    "epss_history": {
     "2026-11-30": 0.00831
    },
-   "last_tracked": "2026-12-01T07:12:39.018524+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187407+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -6036,7 +6867,7 @@
    "epss_history": {
     "2026-11-30": 0.00423
    },
-   "last_tracked": "2026-12-01T07:12:39.018525+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187408+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -6114,7 +6945,7 @@
    "epss_history": {
     "2026-11-30": 0.00795
    },
-   "last_tracked": "2026-12-01T07:12:39.018526+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187409+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -6192,7 +7023,7 @@
    "epss_history": {
     "2026-11-30": 0.00795
    },
-   "last_tracked": "2026-12-01T07:12:39.018527+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187409+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -6270,7 +7101,7 @@
    "epss_history": {
     "2026-11-30": 0.00913
    },
-   "last_tracked": "2026-12-01T07:12:39.018527+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187410+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -6304,7 +7135,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018528+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187411+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -6362,7 +7193,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018529+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187412+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -6420,7 +7251,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018530+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187412+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -6478,7 +7309,7 @@
    "epss_history": {
     "2026-11-30": 0.00582
    },
-   "last_tracked": "2026-12-01T07:12:39.018530+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187413+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -6512,7 +7343,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018531+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187414+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -6570,7 +7401,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018532+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187415+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -6624,7 +7455,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018533+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187416+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -6682,7 +7513,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018533+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187416+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -6740,7 +7571,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018534+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187417+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -6798,7 +7629,7 @@
    "epss_history": {
     "2026-11-30": 0.00738
    },
-   "last_tracked": "2026-12-01T07:12:39.018535+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187418+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -6876,7 +7707,7 @@
    "epss_history": {
     "2026-11-30": 0.00175
    },
-   "last_tracked": "2026-12-01T07:12:39.018536+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187419+00:00",
    "nvd": {
     "cvss": {
      "score": 4.6,
@@ -6910,7 +7741,7 @@
    "epss_history": {
     "2026-11-30": 0.00341
    },
-   "last_tracked": "2026-12-01T07:12:39.018537+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187420+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -6988,7 +7819,7 @@
    "epss_history": {
     "2026-11-30": 0.28224
    },
-   "last_tracked": "2026-12-01T07:12:39.018538+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187420+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -7128,7 +7959,7 @@
    "epss_history": {
     "2026-11-30": 0.00282
    },
-   "last_tracked": "2026-12-01T07:12:39.018539+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187421+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -7206,7 +8037,7 @@
    "epss_history": {
     "2026-11-30": 0.00723
    },
-   "last_tracked": "2026-12-01T07:12:39.018540+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187422+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -7264,7 +8095,7 @@
    "epss_history": {
     "2026-11-30": 0.00723
    },
-   "last_tracked": "2026-12-01T07:12:39.018540+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187423+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -7342,7 +8173,7 @@
    "epss_history": {
     "2026-11-30": 0.0027
    },
-   "last_tracked": "2026-12-01T07:12:39.018541+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187424+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -7400,7 +8231,7 @@
    "epss_history": {
     "2026-11-30": 0.00996
    },
-   "last_tracked": "2026-12-01T07:12:39.018542+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187424+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -7493,7 +8324,7 @@
    "epss_history": {
     "2026-11-30": 0.00276
    },
-   "last_tracked": "2026-12-01T07:12:39.018543+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187425+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -7547,7 +8378,7 @@
    "epss_history": {
     "2026-11-30": 0.00542
    },
-   "last_tracked": "2026-12-01T07:12:39.018543+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187426+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -7626,7 +8457,7 @@
    "epss_history": {
     "2026-11-30": 0.00707
    },
-   "last_tracked": "2026-12-01T07:12:39.018544+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187427+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -7704,7 +8535,7 @@
    "epss_history": {
     "2026-11-30": 0.00707
    },
-   "last_tracked": "2026-12-01T07:12:39.018545+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187428+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -7782,7 +8613,7 @@
    "epss_history": {
     "2026-11-30": 0.00707
    },
-   "last_tracked": "2026-12-01T07:12:39.018546+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187429+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -7860,7 +8691,7 @@
    "epss_history": {
     "2026-11-30": 0.00276
    },
-   "last_tracked": "2026-12-01T07:12:39.018547+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187429+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -7914,7 +8745,7 @@
    "epss_history": {
     "2026-11-30": 0.00707
    },
-   "last_tracked": "2026-12-01T07:12:39.018547+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187430+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -7992,7 +8823,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018548+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187431+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -8070,7 +8901,7 @@
    "epss_history": {
     "2026-11-30": 0.02147
    },
-   "last_tracked": "2026-12-01T07:12:39.018549+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187432+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -8182,7 +9013,7 @@
    "epss_history": {
     "2026-11-30": 0.00921
    },
-   "last_tracked": "2026-12-01T07:12:39.018550+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187433+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -8216,7 +9047,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018551+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187433+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -8270,7 +9101,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018551+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187434+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -8392,7 +9223,7 @@
    "epss_history": {
     "2026-11-30": 0.00544
    },
-   "last_tracked": "2026-12-01T07:12:39.018552+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187435+00:00",
    "nvd": {
     "cvss": {
      "score": 8.9,
@@ -8416,14 +9247,14 @@
    "pocs_fetched": "2026-11-30T21:29:25.166639+00:00"
   },
   "CVE-2026-120704": {
-   "last_tracked": "2026-12-01T07:12:39.018553+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187436+00:00",
    "nvd": {},
    "nvd_fetched": "2026-11-30T21:35:22.770177+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:25.392019+00:00"
   },
   "CVE-2026-120705": {
-   "last_tracked": "2026-12-01T07:12:39.018554+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187436+00:00",
    "nvd": {
     "cvss": {
      "score": 8.6,
@@ -8457,7 +9288,7 @@
    "epss_history": {
     "2026-11-30": 0.00458
    },
-   "last_tracked": "2026-12-01T07:12:39.018554+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187437+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -8535,7 +9366,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018555+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187438+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -8593,7 +9424,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018556+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187439+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -8651,7 +9482,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:12:39.018557+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187440+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -8871,7 +9702,7 @@
    "epss_history": {
     "2026-11-30": 0.00837
    },
-   "last_tracked": "2026-12-01T07:12:39.018558+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187440+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -8905,7 +9736,7 @@
    "epss_history": {
     "2026-11-30": 0.46134
    },
-   "last_tracked": "2026-12-01T07:12:39.018558+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187441+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -9090,7 +9921,7 @@
    "epss_history": {
     "2026-11-30": 0.00232
    },
-   "last_tracked": "2026-12-01T07:12:39.018559+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187442+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -9151,7 +9982,7 @@
    "epss_history": {
     "2026-11-30": 0.89631
    },
-   "last_tracked": "2026-12-01T07:12:39.018560+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187443+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -9291,7 +10122,7 @@
    "epss_history": {
     "2026-11-30": 0.0078
    },
-   "last_tracked": "2026-12-01T07:12:39.018560+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187444+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -9333,7 +10164,7 @@
    "epss_history": {
     "2026-11-30": 0.22445
    },
-   "last_tracked": "2026-12-01T07:12:39.018561+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187445+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -9482,7 +10313,7 @@
    "epss_history": {
     "2026-11-30": 0.18333
    },
-   "last_tracked": "2026-12-01T07:12:39.018562+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187446+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -9602,7 +10433,7 @@
    "epss_history": {
     "2026-11-30": 0.05009
    },
-   "last_tracked": "2026-12-01T07:12:39.018563+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187447+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -9708,7 +10539,7 @@
    "epss_history": {
     "2026-11-30": 0.09228
    },
-   "last_tracked": "2026-12-01T07:12:39.018563+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187447+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -9769,7 +10600,7 @@
    "epss_history": {
     "2026-11-30": 0.01166
    },
-   "last_tracked": "2026-12-01T07:12:39.018564+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187448+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -9815,7 +10646,7 @@
    "epss_history": {
     "2026-11-30": 0.0119
    },
-   "last_tracked": "2026-12-01T07:12:39.018565+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187449+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -9861,7 +10692,7 @@
    "epss_history": {
     "2026-11-30": 0.0119
    },
-   "last_tracked": "2026-12-01T07:12:39.018566+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187450+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -9907,7 +10738,7 @@
    "epss_history": {
     "2026-11-30": 0.0119
    },
-   "last_tracked": "2026-12-01T07:12:39.018566+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187451+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -9953,7 +10784,7 @@
    "epss_history": {
     "2026-11-30": 0.00608
    },
-   "last_tracked": "2026-12-01T07:12:39.018567+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187452+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -10011,7 +10842,7 @@
    "epss_history": {
     "2026-11-30": 0.00608
    },
-   "last_tracked": "2026-12-01T07:12:39.018568+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187452+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -10053,7 +10884,7 @@
    "epss_history": {
     "2026-11-30": 0.01042
    },
-   "last_tracked": "2026-12-01T07:12:39.018569+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187453+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -10131,7 +10962,7 @@
    "epss_history": {
     "2026-11-30": 0.00236
    },
-   "last_tracked": "2026-12-01T07:12:39.018569+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187454+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -10173,7 +11004,7 @@
    "epss_history": {
     "2026-11-30": 0.01094
    },
-   "last_tracked": "2026-12-01T07:12:39.018570+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187455+00:00",
    "nvd": {
     "cvss": {
      "score": 8.9,
@@ -10208,7 +11039,7 @@
    "epss_history": {
     "2026-11-30": 0.00368
    },
-   "last_tracked": "2026-12-01T07:12:39.018571+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187456+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -10242,7 +11073,28 @@
    "epss_history": {
     "2026-11-30": 0.00564
    },
-   "last_tracked": "2026-12-01T07:12:39.018572+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187457+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 6.5,
+     "severity": "MEDIUM",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-94"
+    ],
+    "description": "A code injection vulnerability in the binary-parser library prior to version 2.3.0 allows arbitrary JavaScript code execution when untrusted values are used in parser field names or encoding parameters. The library directly interpolates these values into dynamically generated code without sanitization, enabling attackers to execute arbitrary code in the context of the Node.js process.",
+    "products": [
+     {
+      "product": "binary-parser",
+      "vendor": "binary-parser"
+     }
+    ],
+    "published": "2026-01-20T19:15:50.573",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:23:53.521564+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:32.735289+00:00"
   },
@@ -10255,7 +11107,7 @@
    "epss_history": {
     "2026-11-30": 0.00603
    },
-   "last_tracked": "2026-12-01T07:12:39.018572+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187457+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -10289,7 +11141,7 @@
    "epss_history": {
     "2026-11-30": 0.00423
    },
-   "last_tracked": "2026-12-01T07:12:39.018573+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187458+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -10367,7 +11219,7 @@
    "epss_history": {
     "2026-11-30": 0.00547
    },
-   "last_tracked": "2026-12-01T07:12:39.018574+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187459+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -10433,7 +11285,7 @@
    "epss_history": {
     "2026-11-30": 0.0027
    },
-   "last_tracked": "2026-12-01T07:12:39.018575+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187460+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -10511,7 +11363,7 @@
    "epss_history": {
     "2026-11-30": 0.00524
    },
-   "last_tracked": "2026-12-01T07:12:39.018575+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187460+00:00",
    "nvd": {
     "cvss": {
      "score": 6.3,
@@ -10545,7 +11397,7 @@
    "epss_history": {
     "2026-11-30": 0.00573
    },
-   "last_tracked": "2026-12-01T07:12:39.018576+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187461+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -10579,7 +11431,7 @@
    "epss_history": {
     "2026-11-30": 0.00282
    },
-   "last_tracked": "2026-12-01T07:12:39.018577+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187462+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -10621,7 +11473,7 @@
    "epss_history": {
     "2026-11-30": 0.00667
    },
-   "last_tracked": "2026-12-01T07:12:39.018578+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187463+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -10659,7 +11511,7 @@
    "epss_history": {
     "2026-11-30": 0.068
    },
-   "last_tracked": "2026-12-01T07:12:39.018578+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187464+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -10729,7 +11581,7 @@
    "epss_history": {
     "2026-11-30": 0.00475
    },
-   "last_tracked": "2026-12-01T07:12:39.018579+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187464+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -10820,7 +11672,7 @@
    "epss_history": {
     "2026-11-30": 0.01307
    },
-   "last_tracked": "2026-12-01T07:12:39.018580+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187465+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -10876,7 +11728,7 @@
    "epss_history": {
     "2026-11-30": 0.00327
    },
-   "last_tracked": "2026-12-01T07:12:39.018581+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187466+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -11129,14 +11981,14 @@
    "pocs_fetched": "2026-11-30T21:29:36.928208+00:00"
   },
   "CVE-2026-129242": {
-   "last_tracked": "2026-12-01T07:12:39.018582+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187467+00:00",
    "nvd": {},
    "nvd_fetched": "2026-11-30T21:25:52.492489+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:37.160527+00:00"
   },
   "CVE-2026-129243": {
-   "last_tracked": "2026-12-01T07:12:39.018582+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187467+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -11162,7 +12014,7 @@
    "pocs_fetched": "2026-11-30T21:29:37.378990+00:00"
   },
   "CVE-2026-129244": {
-   "last_tracked": "2026-12-01T07:12:39.018583+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187468+00:00",
    "nvd": {},
    "nvd_fetched": "2026-11-30T21:25:38.495006+00:00",
    "pocs": [
@@ -11177,7 +12029,7 @@
    "pocs_fetched": "2026-11-30T21:29:37.668210+00:00"
   },
   "CVE-2026-129245": {
-   "last_tracked": "2026-12-01T07:12:39.018584+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187469+00:00",
    "nvd": {},
    "nvd_fetched": "2026-11-30T21:25:31.583057+00:00",
    "pocs": [
@@ -11200,7 +12052,7 @@
    "epss_history": {
     "2026-11-30": 0.44302
    },
-   "last_tracked": "2026-12-01T07:12:39.018585+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187470+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -11264,7 +12116,7 @@
    "epss_history": {
     "2026-11-30": 0.24159
    },
-   "last_tracked": "2026-12-01T07:12:39.018585+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187470+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -11490,7 +12342,7 @@
    "epss_history": {
     "2026-11-30": 0.03162
    },
-   "last_tracked": "2026-12-01T07:12:39.018586+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187471+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -11532,7 +12384,7 @@
    "epss_history": {
     "2026-11-30": 0.0197
    },
-   "last_tracked": "2026-12-01T07:12:39.018587+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187472+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -11651,7 +12503,7 @@
    "epss_history": {
     "2026-11-30": 0.0123
    },
-   "last_tracked": "2026-12-01T07:12:39.018588+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187473+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -11889,7 +12741,7 @@
    "epss_history": {
     "2026-11-30": 0.04238
    },
-   "last_tracked": "2026-12-01T07:12:39.018588+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187474+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -11959,7 +12811,7 @@
    "epss_history": {
     "2026-11-30": 0.13979
    },
-   "last_tracked": "2026-12-01T07:12:39.018589+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187474+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -12043,7 +12895,7 @@
    "epss_history": {
     "2026-11-30": 0.01055
    },
-   "last_tracked": "2026-12-01T07:12:39.018590+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187475+00:00",
    "nvd": {
     "cvss": {
      "score": 7.1,
@@ -12111,7 +12963,7 @@
    "epss_history": {
     "2026-11-30": 0.01976
    },
-   "last_tracked": "2026-12-01T07:12:39.018591+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187476+00:00",
    "nvd": {
     "cvss": {
      "score": 7.4,
@@ -12195,7 +13047,7 @@
    "epss_history": {
     "2026-11-30": 0.00903
    },
-   "last_tracked": "2026-12-01T07:12:39.018591+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187477+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -12229,7 +13081,7 @@
    "epss_history": {
     "2026-11-30": 0.01551
    },
-   "last_tracked": "2026-12-01T07:12:39.018592+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187478+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -12263,7 +13115,7 @@
    "epss_history": {
     "2026-11-30": 0.01128
    },
-   "last_tracked": "2026-12-01T07:12:39.018593+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187478+00:00",
    "nvd": {
     "cvss": {
      "score": 5.9,
@@ -12297,7 +13149,7 @@
    "epss_history": {
     "2026-11-30": 0.12422
    },
-   "last_tracked": "2026-12-01T07:12:39.018594+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187479+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -12353,7 +13205,7 @@
    "epss_history": {
     "2026-11-30": 0.00973
    },
-   "last_tracked": "2026-12-01T07:12:39.018595+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187480+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -12387,7 +13239,7 @@
    "epss_history": {
     "2026-11-30": 0.33324
    },
-   "last_tracked": "2026-12-01T07:12:39.018595+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187481+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -12434,7 +13286,7 @@
    "epss_history": {
     "2026-11-30": 0.00474
    },
-   "last_tracked": "2026-12-01T07:12:39.018596+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187481+00:00",
    "nvd": {
     "cvss": {
      "score": 8.9,
@@ -12468,7 +13320,7 @@
    "epss_history": {
     "2026-11-30": 0.6275
    },
-   "last_tracked": "2026-12-01T07:12:39.018597+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187482+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -12531,7 +13383,7 @@
    "epss_history": {
     "2026-11-30": 0.0186
    },
-   "last_tracked": "2026-12-01T07:12:39.018598+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187483+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -12573,7 +13425,7 @@
    "epss_history": {
     "2026-11-30": 0.02126
    },
-   "last_tracked": "2026-12-01T07:12:39.018598+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187484+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -12629,7 +13481,7 @@
    "epss_history": {
     "2026-11-30": 0.02672
    },
-   "last_tracked": "2026-12-01T07:12:39.018599+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187485+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -12691,7 +13543,7 @@
    "epss_history": {
     "2026-11-30": 0.05483
    },
-   "last_tracked": "2026-12-01T07:12:39.018600+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187486+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -12746,7 +13598,28 @@
    "epss_history": {
     "2026-11-30": 0.06795
    },
-   "last_tracked": "2026-12-01T07:12:39.018601+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187486+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 10.0,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-918"
+    ],
+    "description": "A Server-side request forgery (SSRF) vulnerability has been identified in the SMA1000 Appliance Work Place interface. A remote unauthenticated attacker could potentially cause the appliance to make requests to unintended location.",
+    "products": [
+     {
+      "product": "SMA1000",
+      "vendor": "SonicWall"
+     }
+    ],
+    "published": "2026-07-14T20:16:56.783",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:23:40.329162+00:00",
    "pocs": [
     {
      "created": "2026-07-15T15:37:11Z",
@@ -12802,7 +13675,28 @@
    "epss_history": {
     "2026-11-30": 0.11791
    },
-   "last_tracked": "2026-12-01T07:12:39.018602+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187487+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.2,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-94"
+    ],
+    "description": "Post-authentication improper control of generation of code ('Code Injection') vulnerability has been identified in the SMA1000 Appliance Management Console (AMC) which in specific conditions could potentially enable a remote authenticated attacker as administrator to execute arbitrary OS commands.",
+    "products": [
+     {
+      "product": "SMA1000",
+      "vendor": "SonicWall"
+     }
+    ],
+    "published": "2026-07-14T20:16:56.903",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:23:33.621134+00:00",
    "pocs": [
     {
      "created": "2026-07-15T02:31:47Z",
@@ -12823,7 +13717,32 @@
    "epss_history": {
     "2026-11-30": 0.79552
    },
-   "last_tracked": "2026-12-01T07:12:39.018603+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187488+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.3,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-287"
+    ],
+    "description": "An authentication bypass vulnerability in the Check Point SmartConsole login process allows an unauthenticated remote attacker to obtain an application login token and use it to authenticate with full administrative privileges. Successful exploitation allows the attacker to modify security policies and security configurations. Remote exploitation requires internet access to the Management Server IP address and a configuration that does not restrict Trusted Clients. Check Point is aware that this vulnerability is being exploited and has affected a very small number of customers.",
+    "products": [
+     {
+      "product": "Quantum Security Management",
+      "vendor": "checkpoint"
+     },
+     {
+      "product": "Multi-Domain Security Management",
+      "vendor": "checkpoint"
+     }
+    ],
+    "published": "2026-07-22T14:17:15.513",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:23:26.972668+00:00",
    "pocs": [
     {
      "created": "2026-07-28T16:19:31Z",
@@ -12865,7 +13784,28 @@
    "epss_history": {
     "2026-11-30": 0.0054
    },
-   "last_tracked": "2026-12-01T07:12:39.018603+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187489+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:L/A:N",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-308"
+    ],
+    "description": "An authentication enforcement vulnerability in SonicOS SSLVPN service may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA).",
+    "products": [
+     {
+      "product": "SonicOS",
+      "vendor": "SonicWall"
+     }
+    ],
+    "published": "2026-11-06T19:17:48.437",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:23:20.375232+00:00",
    "pocs": [
     {
      "created": "2026-11-08T04:18:42Z",
@@ -12893,7 +13833,28 @@
    "epss_history": {
     "2026-11-30": 0.01301
    },
-   "last_tracked": "2026-12-01T07:12:39.018604+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187490+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-611"
+    ],
+    "description": "A vulnerability in the Open Client Interface (OCI) XML Parser of Cisco BroadWorks could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system. \r\n\r This vulnerability exists because XML entries are improperly parsed due to external entity resolution being allowed by default. An attacker could exploit this vulnerability by sending a crafted XML message to the Open Client Interface &ndash; Provisioning (OCI-P) service. A successful exploit could allow the attacker to view sensitive files from the filesystem with the privileges of the Cisco BroadWorks user.",
+    "products": [
+     {
+      "product": "Cisco BroadWorks",
+      "vendor": "Cisco"
+     }
+    ],
+    "published": "2026-08-19T17:18:40.433",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:23:13.797745+00:00",
    "pocs": [
     {
      "created": "2026-11-24T00:39:40Z",
@@ -12914,7 +13875,32 @@
    "epss_history": {
     "2026-11-30": 0.0048
    },
-   "last_tracked": "2026-12-01T07:12:39.018605+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187491+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 3.5,
+     "severity": "LOW",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:L/I:N/A:N",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-918"
+    ],
+    "description": "Incomplete validation of external ad-reply URLs in WhatsApp for Android and WhatsApp Business for Android before 2.26.17.4 could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. This issue may have been abused in conjunction with specific spam messages.",
+    "products": [
+     {
+      "product": "WhatsApp Business for Android",
+      "vendor": "Facebook"
+     },
+     {
+      "product": "WhatsApp for Android",
+      "vendor": "Facebook"
+     }
+    ],
+    "published": "2026-11-20T17:18:25.933",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-12-01T07:23:07.196360+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:50.489773+00:00"
   },
@@ -12927,7 +13913,28 @@
    "epss_history": {
     "2026-11-30": 0.00199
    },
-   "last_tracked": "2026-12-01T07:12:39.018606+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187492+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:C/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-749"
+    ],
+    "description": "Docker Model Runner (DMR) is software used to manage, run, and deploy AI models using Docker. Versions prior to 1.0.16 expose a  POST `/engines/_configure`  endpoint that accepts arbitrary runtime flags without authentication. These flags are passed directly to the underlying inference server (llama.cpp). By injecting the  --log-file  flag, an attacker with network access to the Model Runner API can write or overwrite arbitrary files accessible to the Model Runner process. When bundled with Docker Desktop (where Model Runner is enabled by default since version 4.46.0), it is reachable from any default container at  model-runner.docker.internal  without authentication. In this context, the file overwrite can target the Docker Desktop VM disk (`Docker.raw` ), resulting in the destruction of all containers, images, volumes, and build history. However, in specific configurations and with user interaction, it is possible to convert this vulnerability in a container escape. The issue is fixed in Docker Model Runner 1.0.16. Docker Desktop users should update to 4.61.0 or later, which includes the fixed Model Runner. A workaround is available. For Docker Desktop users, enabling Enhanced Co",
+    "products": [
+     {
+      "product": "model-runner",
+      "vendor": "docker"
+     }
+    ],
+    "published": "2026-02-27T22:16:23.160",
+    "status": "Deferred"
+   },
+   "nvd_fetched": "2026-12-01T07:23:00.548577+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:50.766744+00:00"
   },
@@ -12940,7 +13947,45 @@
    "epss_history": {
     "2026-11-30": 0.2063
    },
-   "last_tracked": "2026-12-01T07:12:39.018606+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187493+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-420",
+     "CWE-94"
+    ],
+    "description": "LiteLLM through 2026-04-08 allows remote attackers to execute arbitrary code via bytecode rewriting at the /guardrails/test_custom_code URI.",
+    "products": [
+     {
+      "product": "LiteLLM",
+      "vendor": "BerriAI"
+     },
+     {
+      "product": "Red Hat Ansible Automation Platform 2.6",
+      "vendor": "Red Hat"
+     },
+     {
+      "product": "Red Hat OpenShift AI 3.3",
+      "vendor": "Red Hat"
+     },
+     {
+      "product": "Lightspeed Core",
+      "vendor": "Red Hat"
+     },
+     {
+      "product": "Red Hat OpenShift AI (RHOAI)",
+      "vendor": "Red Hat"
+     }
+    ],
+    "published": "2026-04-10T14:16:36.307",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:22:53.910301+00:00",
    "pocs": [
     {
      "created": "2026-05-19T13:19:42Z",
@@ -12968,7 +14013,72 @@
    "epss_history": {
     "2026-11-30": 0.78335
    },
-   "last_tracked": "2026-12-01T07:12:39.018607+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187509+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-121"
+    ],
+    "description": "Stack-based buffer overflow in Windows Netlogon allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows Server 2012",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012 R2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012 R2 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2022",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2022, 23H2 Edition (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025 (Server Core installation)",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-05-12T18:17:20.720",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:22:47.251265+00:00",
    "pocs": [
     {
      "created": "2026-06-01T04:22:29Z",
@@ -13010,7 +14120,72 @@
    "epss_history": {
     "2026-11-30": 0.0247
    },
-   "last_tracked": "2026-12-01T07:12:39.018608+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187510+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-123"
+    ],
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxfrm: esp: avoid in-place decrypt on shared skb frags\n\nMSG_SPLICE_PAGES can attach pages from a pipe directly to an skb. TCP\nmarks such skbs with SKBFL_SHARED_FRAG after skb_splice_from_iter(),\nso later paths that may modify packet data can first make a private\ncopy. The IPv4/IPv6 datagram append paths did not set this flag when\nsplicing pages into UDP skbs.\n\nThat leaves an ESP-in-UDP packet made from shared pipe pages looking\nlike an ordinary uncloned nonlinear skb. ESP input then takes the no-COW\nfast path for uncloned skbs without a frag_list and decrypts in place\nover data that is not owned privately by the skb.\n\nMark IPv4/IPv6 datagram splice frags with SKBFL_SHARED_FRAG, matching\nTCP. Also make ESP input fall back to skb_cow_data() when the flag is\npresent, so ESP does not decrypt externally backed frags in place.\nPrivate nonlinear skb frags still use the existing fast path.\n\nThis intentionally does not change ESP output. In esp_output_head(),\nthe path that appends the ESP trailer to existing skb tailroom without\ncalling skb_cow_data() is not reachable for nonlinear skbs:\nskb_tailroom() returns zero when skb",
+    "products": [
+     {
+      "product": "Linux",
+      "vendor": "Linux"
+     },
+     {
+      "product": "NVIDIA for RHEL 10",
+      "vendor": "Red Hat"
+     },
+     {
+      "product": "Red Hat Enterprise Linux 10",
+      "vendor": "Red Hat"
+     },
+     {
+      "product": "Red Hat Enterprise Linux 10.0 Extended Update Support",
+      "vendor": "Red Hat"
+     },
+     {
+      "product": "Red Hat Enterprise Linux 8",
+      "vendor": "Red Hat"
+     },
+     {
+      "product": "Red Hat Enterprise Linux 8.4 Advanced Mission Critical Update Support",
+      "vendor": "Red Hat"
+     },
+     {
+      "product": "Red Hat Enterprise Linux 8.4 Extended Update Support Long-Life Add-On",
+      "vendor": "Red Hat"
+     },
+     {
+      "product": "Red Hat Enterprise Linux 8.6 Advanced Mission Critical Update Support",
+      "vendor": "Red Hat"
+     },
+     {
+      "product": "Red Hat Enterprise Linux 8.6 Telecommunications Update Service",
+      "vendor": "Red Hat"
+     },
+     {
+      "product": "Red Hat Enterprise Linux 8.6 Update Services for SAP Solutions",
+      "vendor": "Red Hat"
+     },
+     {
+      "product": "Red Hat Enterprise Linux 8.8 Telecommunications Update Service",
+      "vendor": "Red Hat"
+     },
+     {
+      "product": "Red Hat Enterprise Linux 8.8 Update Services for SAP Solutions",
+      "vendor": "Red Hat"
+     }
+    ],
+    "published": "2026-05-08T08:16:43.827",
+    "status": "Modified"
+   },
+   "nvd_fetched": "2026-12-01T07:22:40.670314+00:00",
    "pocs": [
     {
      "created": "2026-10-02T18:29:26Z",
@@ -13134,7 +14309,36 @@
    "epss_history": {
     "2026-11-30": 0.02704
    },
-   "last_tracked": "2026-12-01T07:12:39.018608+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187511+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-502"
+    ],
+    "description": "Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft SharePoint Enterprise Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft SharePoint Server 2019",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft SharePoint Server Subscription Edition",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-05-22T23:16:56.273",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:22:34.052098+00:00",
    "pocs": [
     {
      "created": "2026-05-27T01:25:03Z",
@@ -13168,7 +14372,72 @@
    "epss_history": {
     "2026-11-30": 0.00778
    },
-   "last_tracked": "2026-12-01T07:12:39.018609+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187512+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-285"
+    ],
+    "description": "Improper authorization in Active Directory Certificate Services (AD CS) allows an authorized attacker to elevate privileges over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012 R2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012 R2 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2022",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-07-14T18:18:08.057",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:22:27.492996+00:00",
    "pocs": [
     {
      "created": "2026-07-23T18:54:34Z",
@@ -13280,7 +14549,28 @@
    "epss_history": {
     "2026-11-30": 0.00284
    },
-   "last_tracked": "2026-12-01T07:12:39.018610+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187512+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.1,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-757"
+    ],
+    "description": "The Erlang/OTP ssl TLS 1.2 (and earlier) and DTLS client does not verify that the cipher suite selected by the server in ServerHello was among the suites offered by the client in ClientHello. The client-side tls_handshake:hello/5 handler validates the negotiated protocol version and the downgrade sentinel but hands the server-chosen suite directly to ssl_handshake:handle_server_hello_extensions/9, which installs it without a membership check. The TLS 1.3 client path performs this check (per RFC 8446), so it is not affected.\n\nAn on-path attacker between the client and the intended server can respond with a ServerHello selecting an anonymous key exchange suite such as TLS_DH_anon_* or TLS_ECDH_anon_* that the client never offered. Anonymous suites do not require the server to present a certificate, so the entire verify_peer and cacerts configuration is bypassed: the attacker completes the handshake with its own ephemeral parameters, no certificate is validated, no hostname is checked, and ssl:connect returns {ok, Socket}. All subsequent application traffic is readable and modifiable by the attacker.\n\nThis issue affects OTP from OTP 17.0 before OTP 27.3.4.15, OTP 28.5.0.4, and OTP 29.",
+    "products": [
+     {
+      "product": "OTP",
+      "vendor": "Erlang"
+     }
+    ],
+    "published": "2026-07-27T16:17:49.500",
+    "status": "Modified"
+   },
+   "nvd_fetched": "2026-12-01T07:22:20.934187+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:53.305406+00:00"
   },
@@ -13293,7 +14583,72 @@
    "epss_history": {
     "2026-11-30": 0.00519
    },
-   "last_tracked": "2026-12-01T07:12:39.018611+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187513+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.7,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-1390"
+    ],
+    "description": "A vulnerability has been identified in SIMATIC BATCH V9.1 (All versions), SIMATIC Information Server 2020 (All versions), SIMATIC Information Server 2022 (All versions), SIMATIC PCS 7 V9.1 (All versions), SIMATIC Process Historian 2020 (All versions), SIMATIC Process Historian 2022 (All versions), SIMATIC WinCC Runtime Professional V17 (All versions), SIMATIC WinCC Runtime Professional V18 (All versions), SIMATIC WinCC Runtime Professional V19 (All versions), SIMATIC WinCC Runtime Professional V20 (All versions), SIMATIC WinCC Runtime Professional V21 (All versions), SIMATIC WinCC V7.5 (All versions), SIMATIC WinCC V8.0 (All versions), SIMATIC WinCC V8.1 (All versions). Affected systems do not properly secure their remote user authentication with the deprecated NTLM protocol. This could allow unauthenticated remote attackers, who have achieved a machine in the middle position, to relay NTLM authentication and impersonate a legitimate user. The potential impact depends on the services that are accessible, e.g. a SQL server used by WinCC.",
+    "products": [
+     {
+      "product": "SIMATIC BATCH V9.1",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "SIMATIC Information Server 2020",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "SIMATIC Information Server 2022",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "SIMATIC PCS 7 V9.1",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "SIMATIC Process Historian 2020",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "SIMATIC Process Historian 2022",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "SIMATIC WinCC Runtime Professional V17",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "SIMATIC WinCC Runtime Professional V18",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "SIMATIC WinCC Runtime Professional V19",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "SIMATIC WinCC Runtime Professional V20",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "SIMATIC WinCC Runtime Professional V21",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "SIMATIC WinCC V7.5",
+      "vendor": "Siemens"
+     }
+    ],
+    "published": "2026-11-10T12:17:20.160",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-12-01T07:22:14.314777+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:53.527369+00:00"
   },
@@ -13306,7 +14661,28 @@
    "epss_history": {
     "2026-11-30": 0.00386
    },
-   "last_tracked": "2026-12-01T07:12:39.018611+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187514+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-787"
+    ],
+    "description": "In onOutputReceived of FrameDecoder.cpp, there is a possible out-of-bounds write due to a heap buffer overflow. This could lead to remote code execution with no additional execution privileges needed. User interaction is not needed for exploitation.",
+    "products": [
+     {
+      "product": "Android",
+      "vendor": "Google"
+     }
+    ],
+    "published": "2026-11-02T20:17:49.247",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:22:07.671247+00:00",
    "pocs": [
     {
      "created": "2026-11-05T21:05:48Z",
@@ -13334,7 +14710,36 @@
    "epss_history": {
     "2026-11-30": 0.00185
    },
-   "last_tracked": "2026-12-01T07:12:39.018612+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187515+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.5,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-357"
+    ],
+    "description": "A vulnerability has been identified in SIMATIC WinCC V7.5 (All versions), SIMATIC WinCC V8.0 (All versions), SIMATIC WinCC V8.1 (All versions). Affected devices implicitly execute active content when opening files. This could allow an attacker to make the user execute arbitrary code on the device.",
+    "products": [
+     {
+      "product": "SIMATIC WinCC V7.5",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "SIMATIC WinCC V8.0",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "SIMATIC WinCC V8.1",
+      "vendor": "Siemens"
+     }
+    ],
+    "published": "2026-11-10T12:17:20.510",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-12-01T07:22:01.031422+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:54.037693+00:00"
   },
@@ -13347,7 +14752,44 @@
    "epss_history": {
     "2026-11-30": 0.02284
    },
-   "last_tracked": "2026-12-01T07:12:39.018613+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187516+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-303"
+    ],
+    "description": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service. A malicious actor with network access to vCenter may exploit this issue to bypass authentication and gain unauthorized access to the system.",
+    "products": [
+     {
+      "product": "Cloud Foundation",
+      "vendor": "VMware"
+     },
+     {
+      "product": "vSphere Foundation",
+      "vendor": "VMware"
+     },
+     {
+      "product": "vCenter",
+      "vendor": "VMware"
+     },
+     {
+      "product": "Telco Cloud Infrastructure",
+      "vendor": "VMware"
+     },
+     {
+      "product": "Telco Cloud Platform",
+      "vendor": "VMware"
+     }
+    ],
+    "published": "2026-07-30T13:16:53.870",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:21:54.470823+00:00",
    "pocs": [
     {
      "created": "2026-11-17T02:40:40Z",
@@ -13368,7 +14810,44 @@
    "epss_history": {
     "2026-11-30": 0.88458
    },
-   "last_tracked": "2026-12-01T07:12:39.018614+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187517+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-22"
+    ],
+    "description": "VMware vCenter contains a directory traversal vulnerability in the Syslog server. A malicious actor with network access to vCenter may exploit this issue to execute arbitrary code.",
+    "products": [
+     {
+      "product": "Cloud Foundation",
+      "vendor": "VMware"
+     },
+     {
+      "product": "vSphere Foundation",
+      "vendor": "VMware"
+     },
+     {
+      "product": "vCenter",
+      "vendor": "VMware"
+     },
+     {
+      "product": "Telco Cloud Infrastructure",
+      "vendor": "VMware"
+     },
+     {
+      "product": "Telco Cloud Platform",
+      "vendor": "VMware"
+     }
+    ],
+    "published": "2026-07-30T13:16:53.993",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:21:47.810345+00:00",
    "pocs": [
     {
      "created": "2026-10-01T01:29:10Z",
@@ -13417,7 +14896,29 @@
    "epss_history": {
     "2026-11-30": 0.00405
    },
-   "last_tracked": "2026-12-01T07:12:39.018615+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187517+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 6.1,
+     "severity": "MEDIUM",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:L/A:N",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-176",
+     "CWE-697"
+    ],
+    "description": "setuptools is a package that allows users to download, build, install, upgrade, and uninstall Python packages. Prior to 83.0.0, FileList applied MANIFEST.in exclude, global-exclude, recursive-exclude, and prune directives by matching compiled glob patterns against on-disk file names without Unicode normalization, so on macOS APFS or HFS+ an NFD file name could bypass an NFC exclusion rule and be packed into a source distribution. This issue is fixed in version 83.0.0.",
+    "products": [
+     {
+      "product": "setuptools",
+      "vendor": "pypa"
+     }
+    ],
+    "published": "2026-07-08T17:17:27.020",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:21:41.244807+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:54.732840+00:00"
   },
@@ -13430,7 +14931,28 @@
    "epss_history": {
     "2026-11-30": 0.02274
    },
-   "last_tracked": "2026-12-01T07:12:39.018615+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187518+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.3,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-338"
+    ],
+    "description": "Rejetto HFS 3.0.0 through 3.2.0 derives its session-cookie signing key from the non-cryptographic Math.random() generator and discloses outputs of the same generator to unauthenticated clients during login. A remote attacker can collect a small number of login responses, reconstruct the generator's state, recover the signing key, and forge a valid administrator session cookie, leading to full administrative access and remote code execution via the server_code configuration feature.",
+    "products": [
+     {
+      "product": "hfs",
+      "vendor": "rejetto"
+     }
+    ],
+    "published": "2026-07-13T18:16:29.903",
+    "status": "Undergoing Analysis"
+   },
+   "nvd_fetched": "2026-12-01T07:21:34.646796+00:00",
    "pocs": [
     {
      "created": "2026-09-26T15:23:41Z",
@@ -13451,7 +14973,28 @@
    "epss_history": {
     "2026-11-30": 0.09939
    },
-   "last_tracked": "2026-12-01T07:12:39.018616+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187519+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-502"
+    ],
+    "description": "In JetBrains TeamCity before 2026.1.3, 2025.11.7 unauthenticated remote code execution was possible via the agent polling protocol",
+    "products": [
+     {
+      "product": "TeamCity",
+      "vendor": "JetBrains"
+     }
+    ],
+    "published": "2026-07-27T17:16:38.830",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:21:28.000888+00:00",
    "pocs": [
     {
      "created": "2026-08-07T08:38:01Z",
@@ -13507,7 +15050,36 @@
    "epss_history": {
     "2026-11-30": 0.00168
    },
-   "last_tracked": "2026-12-01T07:12:39.018617+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187520+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.3,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:L/AC:H/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-125"
+    ],
+    "description": "A vulnerability has been identified in Parasolid V38.0 (All versions < V38.0.235), Parasolid V38.1 (All versions < V38.1.230), Simcenter Femap (All versions < V2606.0002). The affected applications contains an out of bounds read vulnerability while parsing specially crafted X_T files. This could allow an attacker to execute code in the context of the current process.",
+    "products": [
+     {
+      "product": "Parasolid V38.0",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Parasolid V38.1",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "Simcenter Femap",
+      "vendor": "Siemens"
+     }
+    ],
+    "published": "2026-08-11T13:19:01.560",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-12-01T07:21:21.407742+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:55.447345+00:00"
   },
@@ -13520,7 +15092,28 @@
    "epss_history": {
     "2026-11-30": 0.02697
    },
-   "last_tracked": "2026-12-01T07:12:39.018618+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187521+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-798"
+    ],
+    "description": "A vulnerability in the database service feature of Cisco Expressway Series could allow an unauthenticated, remote attacker with network access to a Cisco Expressway device to execute arbitrary operating system commands as&nbsp;root.\r\n\r\nThis vulnerability is due to the use of persistent cookies. Additionally, there is insufficient validation of client certificates when the TLS Verify Mode is set to Enabled for clustering, which means that client certificates are not validated. An attacker with possession of the cookies could exploit this vulnerability by connecting to the database service and invoking specific remote procedure call (RPC) commands. A successful exploit could allow the attacker to execute arbitrary commands as root on the underlying operating system of an affected device.\r\nNote: Cisco Expressway Series refers to Cisco Expressway Core (Expressway-C) devices and Cisco Expressway Edge (Expressway-E) devices.",
+    "products": [
+     {
+      "product": "Cisco TelePresence Video Communication Server (VCS) Expressway",
+      "vendor": "Cisco"
+     }
+    ],
+    "published": "2026-10-21T17:19:06.813",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:21:14.708384+00:00",
    "pocs": [
     {
      "created": "2026-11-05T10:57:17Z",
@@ -13562,7 +15155,28 @@
    "epss_history": {
     "2026-11-30": 0.29775
    },
-   "last_tracked": "2026-12-01T07:12:39.018619+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187521+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-89"
+    ],
+    "description": "GeoTools is an open source Java library that provides tools for geospatial data. Starting in version 30.5 and prior to versions 33.6, 34.5, and 33.6, an SQL Injection Vulnerability is present when executing OGC Filters with PostGIS DataStore implementation: `jsonArrayContains` function; Requires PostGIS 12 or greater with a String or JSON field. For PostGIS 12 and greater `jsonArrayContains(<column>, <pointer>, <value>)` function writes `<value>` into generated SQL without escaping. Patches are available in versions 33.6, 34.5, and 33.6. No known workaround is available. To limit scope of SQL Injection the PostGIS connection pool should be configured with limited rights.",
+    "products": [
+     {
+      "product": "geotools",
+      "vendor": "geotools"
+     }
+    ],
+    "published": "2026-08-21T21:17:06.143",
+    "status": "Deferred"
+   },
+   "nvd_fetched": "2026-12-01T07:21:08.115946+00:00",
    "pocs": [
     {
      "created": "2026-08-16T08:11:26Z",
@@ -13597,7 +15211,28 @@
    "epss_history": {
     "2026-11-30": 0.01001
    },
-   "last_tracked": "2026-12-01T07:12:39.018619+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187522+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.1,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-89"
+    ],
+    "description": "SQL injection in WHMCS could allow an authenticated client with View & Manage Contacts permission to retrieve other clients' personal, billing, and support information, as well as administrator account records and password hashes.",
+    "products": [
+     {
+      "product": "WHMCS",
+      "vendor": "WebPros"
+     }
+    ],
+    "published": "2026-11-23T22:23:40.777",
+    "status": "Received"
+   },
+   "nvd_fetched": "2026-12-01T07:21:01.530052+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:56.125665+00:00"
   },
@@ -13610,7 +15245,28 @@
    "epss_history": {
     "2026-11-30": 0.00947
    },
-   "last_tracked": "2026-12-01T07:12:39.018620+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187522+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.7,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-89"
+    ],
+    "description": "SQL injection in WHMCS could allow an unauthenticated user to retrieve clients' personal and support information, as well as administrator account records and password hashes.",
+    "products": [
+     {
+      "product": "WHMCS",
+      "vendor": "WebPros"
+     }
+    ],
+    "published": "2026-11-23T22:23:40.920",
+    "status": "Received"
+   },
+   "nvd_fetched": "2026-12-01T07:20:54.903476+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:56.352266+00:00"
   },
@@ -13623,7 +15279,29 @@
    "epss_history": {
     "2026-11-30": 0.01317
    },
-   "last_tracked": "2026-12-01T07:12:39.018621+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187523+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.9,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-269",
+     "CWE-862"
+    ],
+    "description": "A condition in the ScreenConnect client may allow files to be transferred and executed through an active remote session without authorization or Host confirmation in certain circumstances. ScreenConnect servers are not impacted.",
+    "products": [
+     {
+      "product": "ScreenConnect",
+      "vendor": "ConnectWise"
+     }
+    ],
+    "published": "2026-09-08T20:18:51.147",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:20:48.324398+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:56.822929+00:00"
   },
@@ -13636,7 +15314,28 @@
    "epss_history": {
     "2026-11-30": 0.00442
    },
-   "last_tracked": "2026-12-01T07:12:39.018622+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187524+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.7,
+     "severity": "HIGH",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-22"
+    ],
+    "description": "A vulnerability has been identified in .NET Client Library for SIMATIC S7 Webserver API (All versions < V3.3.61). Affected applications do not properly validate filenames received from remote servers during ticket downloads.\r\n\r\nThis could allow an attacker who can manipulate the ticket response to write arbitrary files outside the intended download directory and, when overwriting is enabled, replace existing files accessible to the application.",
+    "products": [
+     {
+      "product": ".NET Client Library for SIMATIC S7 Webserver API",
+      "vendor": "Siemens"
+     }
+    ],
+    "published": "2026-10-13T10:17:20.640",
+    "status": "Deferred"
+   },
+   "nvd_fetched": "2026-12-01T07:20:41.719439+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:57.041898+00:00"
   },
@@ -13649,7 +15348,28 @@
    "epss_history": {
     "2026-11-30": 0.00151
    },
-   "last_tracked": "2026-12-01T07:12:39.018622+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187525+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 6.8,
+     "severity": "MEDIUM",
+     "vector": "CVSS:4.0/AV:L/AC:L/AT:N/PR:L/UI:N/VC:H/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-209"
+    ],
+    "description": "A vulnerability has been identified in .NET Client Library for SIMATIC S7 Webserver API (All versions < V3.3.62). Affected applications do not properly redact PLC restore passwords from HTTP error exception messages.\r\n\r\nThis could allow an attacker with access to logs or other diagnostic output to obtain the plaintext restore password and potentially perform unauthorized operations on the PLC.",
+    "products": [
+     {
+      "product": ".NET Client Library for SIMATIC S7 Webserver API",
+      "vendor": "Siemens"
+     }
+    ],
+    "published": "2026-10-13T10:17:20.780",
+    "status": "Deferred"
+   },
+   "nvd_fetched": "2026-12-01T07:20:35.062183+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:57.306176+00:00"
   },
@@ -13662,7 +15382,7 @@
    "epss_history": {
     "2026-11-30": 0.00161
    },
-   "last_tracked": "2026-12-01T07:12:39.018623+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187526+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -13696,7 +15416,7 @@
    "epss_history": {
     "2026-11-30": 0.00644
    },
-   "last_tracked": "2026-12-01T07:12:39.018624+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187526+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -13730,7 +15450,7 @@
    "epss_history": {
     "2026-11-30": 0.06551
    },
-   "last_tracked": "2026-12-01T07:12:39.018625+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187527+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -13800,7 +15520,7 @@
    "epss_history": {
     "2026-11-30": 0.37584
    },
-   "last_tracked": "2026-12-01T07:12:39.018626+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187528+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -13885,7 +15605,28 @@
    "epss_history": {
     "2026-11-30": 0.15701
    },
-   "last_tracked": "2026-12-01T07:12:39.018626+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187529+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-89"
+    ],
+    "description": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in Drupal Drupal core allows SQL Injection.\n\nThis issue affects Drupal core: from 8.9.0 before 10.4.10, from 10.5.0 before 10.5.10, from 10.6.0 before 10.6.9, from 11.0.0 before 11.1.10, from 11.2.0 before 11.2.12, from 11.3.0 before 11.3.10.",
+    "products": [
+     {
+      "product": "Drupal core",
+      "vendor": "Drupal"
+     }
+    ],
+    "published": "2026-05-20T20:16:41.230",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T07:23:46.946050+00:00",
    "pocs": [
     {
      "created": "2026-05-21T10:42:30Z",
@@ -13983,7 +15724,7 @@
    "epss_history": {
     "2026-11-30": 0.01097
    },
-   "last_tracked": "2026-12-01T07:12:39.018627+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187529+00:00",
    "nvd": {
     "cvss": {
      "score": 9.0,
@@ -14017,7 +15758,7 @@
    "epss_history": {
     "2026-11-30": 0.01459
    },
-   "last_tracked": "2026-12-01T07:12:39.018628+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187530+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -14059,7 +15800,7 @@
    "epss_history": {
     "2026-11-30": 0.8484
    },
-   "last_tracked": "2026-12-01T07:12:39.018629+00:00",
+   "last_tracked": "2026-12-01T07:26:59.187531+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
