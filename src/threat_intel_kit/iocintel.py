@@ -22,6 +22,35 @@ import httpx
 from .config import DATA_DIR, USER_AGENT
 
 ALLOWLIST_FILE = DATA_DIR / "allowlist.json"
+TLD_FILE = DATA_DIR / "tlds.txt"
+TLD_URL = "https://data.iana.org/TLD/tlds-alpha-by-domain.txt"
+# Used only if the IANA list can't be fetched: common file extensions that are not TLDs.
+FILE_EXTENSIONS = {"exe", "dll", "bat", "cmd", "ps1", "vbs", "txt", "doc", "docx", "xls", "xlsx", "msi", "conf",
+                   "cfg", "ini", "log", "dat", "bin", "tmp", "lnk", "hta", "jar", "py", "sh", "iso", "img", "json",
+                   "xml", "html", "htm", "php", "aspx", "jsp", "pdf", "rar", "7z", "gz", "tar", "sys", "scr", "pif"}
+_tlds: set[str] | None = None
+
+
+def valid_tld(host: str) -> bool:
+    """True if the host ends in a real top-level domain (IANA list, refreshed monthly)."""
+    global _tlds
+    if _tlds is None:
+        text = ""
+        if TLD_FILE.exists() and time.time() - TLD_FILE.stat().st_mtime < 30 * 24 * 3600:
+            text = TLD_FILE.read_text()
+        else:
+            try:
+                r = httpx.get(TLD_URL, headers={"User-Agent": USER_AGENT}, timeout=30, follow_redirects=True)
+                r.raise_for_status()
+                text = r.text
+                TLD_FILE.parent.mkdir(parents=True, exist_ok=True)
+                TLD_FILE.write_text(text)
+            except httpx.HTTPError as exc:
+                print(f"[iocs] IANA TLD list unavailable ({exc}); using the file-extension fallback")
+                text = TLD_FILE.read_text() if TLD_FILE.exists() else ""
+        _tlds = {l.strip().lower() for l in text.splitlines() if l.strip() and not l.startswith("#")}
+    tld = host.lower().rstrip(".").rsplit(".", 1)[-1]
+    return tld in _tlds if _tlds else tld not in FILE_EXTENSIONS
 ALLOWLIST_MAX_AGE = 7 * 24 * 3600
 TOP_DOMAINS = 10_000
 MIN_CONFIDENCE = int(os.environ.get("TIK_IOC_MIN_CONFIDENCE", "60"))

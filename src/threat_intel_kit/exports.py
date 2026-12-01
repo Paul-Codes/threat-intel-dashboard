@@ -22,7 +22,7 @@ from datetime import datetime, timedelta, timezone
 
 from .config import FEEDS, SITE_DIR
 from .correlate import attributed_actors
-from .iocintel import Allowlist, enrich
+from .iocintel import Allowlist, enrich, valid_tld
 
 EXPORT_DIR = SITE_DIR / "exports"
 NAMESPACE = uuid.UUID("6f0e3a8c-5f3b-4d61-9b8c-2b8f1b7e4a10")  # stable STIX ids
@@ -89,13 +89,14 @@ def classify(raw_type: str, raw_value: str) -> tuple[str, str, str] | None:
         pass
     if URL_RE.match(v):
         host = re.sub(r"^https?://", "", v, flags=re.IGNORECASE).split("/")[0].split(":")[0].lower()
-        if _noisy(host):
+        if _noisy(host) or not valid_tld(host):
             return None
         return "url", "URL", v
     lv = v.lower()
     if EMAIL_RE.match(lv):
-        return "email", "Email", lv
-    if DOMAIN_RE.match(lv) and not _noisy(lv):
+        return ("email", "Email", lv) if valid_tld(lv.rsplit("@", 1)[-1]) else None
+    # "sync.bat" or "7zr.exe" look like domains but are file names: require a real top-level domain.
+    if DOMAIN_RE.match(lv) and not _noisy(lv) and valid_tld(lv):
         return "domain", "Domain", lv
     return None
 

@@ -165,6 +165,14 @@ def refresh_vendor_index(client: httpx.Client) -> dict:
 
 # ---------------------------------------------------------------- confirm ----
 
+def _log_error(source: str, rec: dict, exc: Exception, stats: dict) -> None:
+    """Print the first few look-up errors with their cause (never the key)."""
+    if stats["errors"] > 5:
+        return
+    code = getattr(getattr(exc, "response", None), "status_code", None)
+    print(f"[iocs] {source} look-up failed for a {rec['kind']} ({'HTTP ' + str(code) if code else type(exc).__name__})")
+
+
 def make_confirmer():
     """Returns confirm(iocs) -> {key: confirmation}, using whichever sources are configured."""
     abuse_key = os.environ.get("ABUSECH_AUTH_KEY", "").strip()
@@ -198,6 +206,7 @@ def make_confirmer():
                         entry["abuse_checked"] = _now().isoformat()
                     except (httpx.HTTPError, ValueError) as exc:
                         stats["errors"] += 1
+                        _log_error("abuse.ch", rec, exc, stats)
                         if getattr(getattr(exc, "response", None), "status_code", None) in (401, 403):
                             print("[iocs] abuse.ch rejected the Auth-Key; skipping abuse.ch this run")
                             budget["abuse"] = 0
@@ -209,6 +218,7 @@ def make_confirmer():
                         time.sleep(PAUSE)
                     except (httpx.HTTPError, ValueError) as exc:
                         stats["errors"] += 1
+                        _log_error("OTX", rec, exc, stats)
                         if getattr(getattr(exc, "response", None), "status_code", None) in (401, 403):
                             print("[iocs] OTX rejected the API key; skipping OTX this run")
                             budget["otx"] = 0
