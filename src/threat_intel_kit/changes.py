@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 
@@ -159,8 +160,12 @@ def build(now: datetime, dashboard: dict, result: dict, cve_view: dict | None, p
     OUT_FILE.write_text(json.dumps({"generated_at": dashboard["generated_at"], "windows": windows},
                                    ensure_ascii=False, separators=(",", ":")))
 
+    # One baseline per day. The 08:00 UK main run (TIK_SNAPSHOT=always) sets it, so each
+    # morning compares 08:00 with 08:00; top-ups and manual runs only fill a missing day.
     SNAP_DIR.mkdir(parents=True, exist_ok=True)
-    (SNAP_DIR / f"{now.date().isoformat()}.json").write_text(json.dumps(cur, separators=(",", ":")))
+    snap_file = SNAP_DIR / f"{now.date().isoformat()}.json"
+    if os.environ.get("TIK_SNAPSHOT", "if-missing") == "always" or not snap_file.exists():
+        snap_file.write_text(json.dumps(cur, separators=(",", ":")))
     for old in sorted(SNAP_DIR.glob("*.json"))[:-KEEP]:
         old.unlink()
     w = windows["1d"]

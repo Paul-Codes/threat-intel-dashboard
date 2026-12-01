@@ -47,7 +47,7 @@ flowchart LR
   J --> P[GitHub Pages HUD]
 ```
 
-A GitHub Action runs the pipeline (every 6 hours when the schedule is enabled, or on demand via Run workflow), commits the refreshed data, and redeploys the site.
+A GitHub Action runs the pipeline on UK time, adjusting for GMT/BST automatically: a main run at 08:00 (the day's Claude budget and the daily briefing, after overnight US news and morning European research) and light top-ups at 13:00 and 18:00. It can also be run on demand via Run workflow. Each run commits the refreshed data and redeploys the site.
 
 | Path | What |
 |---|---|
@@ -90,7 +90,7 @@ Settings (environment variables): `TIK_MODEL` (default `claude-sonnet-5-5`), `TI
 
 ## Cost
 
-Each run processes only articles it hasn't seen, capped at 40 per run and 120 Claude calls per day (`TIK_MAX_AI_PER_DAY`). Code pushes never call Claude; only the schedule and manual runs do. Quality checks are separate (`TIK_MAX_VERIFY_PER_DAY`, default 40 small low-effort requests a day, batched at half price); a batch submitted by one run is applied by the next. With Claude Sonnet 5.5 at low effort that's roughly a penny per article. Lower `TIK_MAX_NEW` or point `TIK_MODEL` at a smaller model to spend less.
+Each run processes only articles it hasn't seen, capped at 120 Claude calls per day (the 08:00 run may use all of them; top-ups and manual runs default to 40) (`TIK_MAX_AI_PER_DAY`). Code pushes never call Claude; only the schedule and manual runs do. Quality checks are separate (`TIK_MAX_VERIFY_PER_DAY`, default 40 small low-effort requests a day, batched at half price); a batch submitted by one run is applied by the next. With Claude Sonnet 5.5 at low effort that's roughly a penny per article. Lower `TIK_MAX_NEW` or point `TIK_MODEL` at a smaller model to spend less.
 
 ## Using the Sentinel exports
 
