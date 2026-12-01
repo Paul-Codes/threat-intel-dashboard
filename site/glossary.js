@@ -30,6 +30,8 @@ export const GLOSSARY = [
     text: "Key dates for a CVE: disclosed, first public exploit, first report of exploitation, added to CISA KEV. A short gap means attackers moved fast." },
   { terms: ["affected products", "affected scope", "product"], title: "Affected products", group: "Vulnerabilities",
     text: "Vendors, products and versions the flaw or attack affects, from NVD and from the reports. Check these against what you run." },
+  { terms: ["vendor advisories", "vendor advisory", "advisory", "advisories", "psirt"], title: "Vendor advisory (PSIRT)", group: "Vulnerabilities",
+    text: "A vendor's own security notice about flaws in its products, usually with fixes. Often published hours before news coverage. PSIRT = product security incident response team." },
   { terms: ["exposure", "exposure query"], title: "Exposure query", group: "Vulnerabilities",
     text: "A KQL query for Microsoft Defender that lists your devices with these CVEs, using Defender's vulnerability management data." },
 

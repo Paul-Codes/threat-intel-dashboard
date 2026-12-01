@@ -27,7 +27,7 @@ def _vkey(v: dict) -> str:
 
 
 def snapshot(now: datetime, dashboard: dict, result: dict, cve_view: dict | None,
-             profiles: list[dict], rw_view: dict | None, previous: dict | None) -> dict:
+             profiles: list[dict], rw_view: dict | None, previous: dict | None, advisories: dict | None = None) -> dict:
     snap = {
         "at": now.isoformat(timespec="seconds"),
         "stats": {k: v for k, v in dashboard["stats"].items() if isinstance(v, (int, float))},
@@ -42,6 +42,10 @@ def snapshot(now: datetime, dashboard: dict, result: dict, cve_view: dict | None
                  for c in (cve_view or {}).get("cves", [])},
         "actors": {a["name"]: [t["id"] for t in a["techniques_seen"]] for a in profiles},
     }
+    if advisories is not None:
+        snap["advisories"] = sorted({f"{a['vendor']}|{a['id']}" for a in advisories["items"]})
+    elif previous and "advisories" in previous:
+        snap["advisories"] = previous["advisories"]
     if rw_view is not None:
         snap["ransomware"] = {"groups": {g["name"]: g["count_30d"] for g in rw_view["groups"]},
                               "victims": sorted(_vkey(v) for v in rw_view["victims"])}
@@ -65,7 +69,8 @@ def _pick(snaps: list[dict], now: datetime, min_age: timedelta) -> dict | None:
     return old[-1] if old else None
 
 
-def diff(cur: dict, base: dict, dashboard: dict, rw_view: dict | None, tech_names: dict) -> dict:
+def diff(cur: dict, base: dict, dashboard: dict, rw_view: dict | None, tech_names: dict,
+         advisories: dict | None = None) -> dict:
     hours = (datetime.fromisoformat(cur["at"]) - datetime.fromisoformat(base["at"])).total_seconds() / 3600
     arts = {a["id"]: a for a in dashboard["articles"]}
     new_articles = [a for a in cur["articles"] if a not in base["articles"]]
@@ -128,7 +133,12 @@ def diff(cur: dict, base: dict, dashboard: dict, rw_view: dict | None, tech_name
             "victims": fresh[:50],
         }
 
+    adv_new = []
+    if advisories is not None and "advisories" in base:
+        seen = set(base["advisories"])
+        adv_new = [f"{a['vendor']}|{a['id']}" for a in advisories["items"] if f"{a['vendor']}|{a['id']}" not in seen]
     return {
+        "advisories_new": adv_new[:300],
         "baseline_at": base["at"], "hours": round(hours, 1),
         "stats_prev": base.get("stats"),  # headline numbers at the baseline run, for the stats-bar deltas
         "articles_new": len(new_articles), "articles": new_articles[:60],
@@ -142,18 +152,18 @@ def diff(cur: dict, base: dict, dashboard: dict, rw_view: dict | None, tech_name
 
 
 def build(now: datetime, dashboard: dict, result: dict, cve_view: dict | None, profiles: list[dict],
-          rw_view: dict | None, tech_names: dict) -> None:
+          rw_view: dict | None, tech_names: dict, advisories: dict | None = None) -> None:
     snaps = _load_snapshots()
-    cur = snapshot(now, dashboard, result, cve_view, profiles, rw_view, snaps[-1] if snaps else None)
+    cur = snapshot(now, dashboard, result, cve_view, profiles, rw_view, snaps[-1] if snaps else None, advisories)
     windows = {}
     for label, age in (("1d", timedelta(hours=20)), ("7d", timedelta(days=6, hours=12))):
         base = _pick(snaps, now, age)
-        windows[label] = diff(cur, base, dashboard, rw_view, tech_names) if base else None
+        windows[label] = diff(cur, base, dashboard, rw_view, tech_names, advisories) if base else None
     if windows["7d"] is None and snaps:
         # Not a week of history yet: compare with the oldest snapshot we have.
         oldest = snaps[0]
         if windows["1d"] is None or oldest["at"] != windows["1d"]["baseline_at"]:
-            windows["7d"] = diff(cur, oldest, dashboard, rw_view, tech_names)
+            windows["7d"] = diff(cur, oldest, dashboard, rw_view, tech_names, advisories)
         else:
             windows["7d"] = windows["1d"]
     OUT_FILE.parent.mkdir(parents=True, exist_ok=True)

@@ -18,6 +18,7 @@ from .collect import fetch_all_feeds, fetch_full_text, fetch_kev  # noqa: E402
 from . import actors, changes, cve_intel, exports, ransomware, techniques
 from .products import ProductNames
 from . import verify
+from . import advisories as advisories_mod
 from .catalog import write_catalog
 from .ioc_confirm import make_confirmer  # noqa: E402
 from .correlate import ROUNDUP_RE, correlate  # noqa: E402
@@ -129,14 +130,15 @@ def process_new(store: dict, entries: list[dict], heuristic: HeuristicExtractor,
     return dict(stats)
 
 
-def build_cve_intel(result: dict, kev: list[dict], kev_all: list[dict]) -> dict:
+def build_cve_intel(result: dict, kev: list[dict], kev_all: list[dict], extra_cves: list[str] | None = None) -> dict:
     """EPSS / NVD / exploit enrichment for every CVE we track (no Claude calls).
 
     Tracks CVEs mentioned in articles plus KEV additions from the last 30 days;
     `kev_all` (the whole catalogue) flags older KEV entries that are in the news.
     """
     entities = result["entities"]
-    cve_ids = sorted({e["name"] for e in entities.values() if e["type"] == "cve"} | {k["cve"] for k in kev})
+    cve_ids = sorted({e["name"] for e in entities.values() if e["type"] == "cve"} | {k["cve"] for k in kev}
+                     | set(extra_cves or []))  # + important CVEs from vendor advisories
     cache = cve_intel.load_cache()
     estats = cve_intel.enrich(cve_ids, cache)
     exploitdb = cve_intel.fetch_exploitdb()
@@ -156,7 +158,7 @@ def build_cve_intel(result: dict, kev: list[dict], kev_all: list[dict]) -> dict:
 def build_dashboard(store: dict, feed_status: dict, kev: list[dict], resolver: Resolver,
                     kev_all: list[dict] | None = None, with_cve_intel: bool = True,
                     products: ProductNames | None = None, verify_state: dict | None = None,
-                    confirm_iocs: bool = False) -> tuple[dict, dict]:
+                    confirm_iocs: bool = False, advisories: dict | None = None) -> tuple[dict, dict]:
     """Returns (dashboard, extras). extras holds the side files: cves, iocs, actors."""
     articles = [{"id": k, **v} for k, v in store["articles"].items()]
     result = correlate(articles, resolver, kev)
@@ -166,7 +168,8 @@ def build_dashboard(store: dict, feed_status: dict, kev: list[dict], resolver: R
     entities = result["entities"]
     now = _now()
 
-    cve_view = build_cve_intel(result, kev, kev_all or kev) if with_cve_intel else None
+    cve_view = (build_cve_intel(result, kev, kev_all or kev, (advisories or {}).get("important_cves"))
+                if with_cve_intel else None)
     ioc_export = exports.write_exports(result["items"], entities,
                                        confirmer=make_confirmer() if confirm_iocs else None,
                                        verdicts=verify_state.get("iocs"))
@@ -348,8 +351,13 @@ def run(use_ai: bool, refresh_attack: bool = False) -> None:
         print(f"[verify] victims backfilled for {filled} earlier report(s)")
     if downgraded:
         print(f"[verify] {downgraded} actor link(s) downgraded to mentions after Claude checks")
+    try:
+        advisories = advisories_mod.collect()
+    except Exception as exc:  # advisories are a bonus; never fail the run for them
+        print(f"[advisories] failed: {exc}")
+        advisories = None
     dashboard, extras = build_dashboard(store, feed_status, kev, resolver, kev_all=kev_all, products=products,
-                                        verify_state=vstate, confirm_iocs=True)
+                                        verify_state=vstate, confirm_iocs=True, advisories=advisories)
     if ai is not None and not vstate["pending"]:
         try:
             reqs, meta = verify.plan_requests(vstate, extras["result"]["stories"], extras["result"]["items"],
@@ -385,7 +393,7 @@ def run(use_ai: bool, refresh_attack: bool = False) -> None:
     save_store(store)
     config.SITE_DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
     changes.build(started, dashboard, extras["result"], extras["cves"], extras["actors"], extras["ransomware"],
-                  {tid: t["name"] for tid, t in resolver.techniques.items()})
+                  {tid: t["name"] for tid, t in resolver.techniques.items()}, advisories)
     config.SITE_DATA_FILE.write_text(json.dumps(dashboard, ensure_ascii=False, separators=(",", ":")))
     def side_file(name: str, payload: dict) -> None:
         (config.SITE_DATA_FILE.parent / name).write_text(
@@ -395,6 +403,8 @@ def run(use_ai: bool, refresh_attack: bool = False) -> None:
     side_file("actors.json", {"actors": extras["actors"]})
     side_file("techniques.json", extras["techniques"])
     ransomware.write(extras["ransomware"], dashboard["generated_at"])
+    if advisories is not None:
+        advisories_mod.write(advisories, dashboard["generated_at"])
     write_catalog(kev_all, resolver.index, products.cache, dashboard, store)
     if extras["cves"] is not None:
         side_file("cves.json", extras["cves"])

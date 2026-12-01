@@ -3,17 +3,17 @@
 // is only ever inserted with textContent (never innerHTML), and links are
 // restricted to http(s).
 // The ?v= query keeps these modules in step with app.js after a deploy (Pages caches for 10 minutes).
-import { startStreams } from "./streams.js?v=20261201x";
-import { initTips } from "./tips.js?v=20261201x";
-import { GLOSSARY } from "./glossary.js?v=20261201x";
-import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261201x";
-import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261201x";
+import { startStreams } from "./streams.js?v=20261201z";
+import { initTips } from "./tips.js?v=20261201z";
+import { GLOSSARY } from "./glossary.js?v=20261201z";
+import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261201z";
+import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261201z";
 
 const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", technique: "#6fd6ff" };
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-const state = { data: null, ents: {}, arts: {}, stories: {}, related: {}, cves: {}, cveList: [], iocs: [], iocsByArticle: {}, actors: {}, actorList: [], techs: {}, techView: null, iocByKey: {}, rw: null, rwGroups: {}, rwByEntity: {}, changes: null, isNew: new Set(), profile: null, relOnly: false, rel: new Map(), catalog: null, me: null, teams: [], team: null, settings: null };
+const state = { data: null, ents: {}, arts: {}, stories: {}, related: {}, cves: {}, cveList: [], iocs: [], iocsByArticle: {}, actors: {}, actorList: [], techs: {}, techView: null, iocByKey: {}, rw: null, rwGroups: {}, rwByEntity: {}, changes: null, isNew: new Set(), profile: null, relOnly: false, rel: new Map(), catalog: null, adv: [], advByCve: {}, me: null, teams: [], team: null, settings: null };
 const $ = (id) => document.getElementById(id);
 
 // ---------- tiny DOM helpers ----------
@@ -81,6 +81,7 @@ async function load() {
     cves: getJson("data/cves.json"), iocs: getJson("data/iocs.json"), actors: getJson("data/actors.json"),
     techniques: getJson("data/techniques.json"), ransomware: getJson("data/ransomware.json"),
     changes: getJson("data/changes.json"), catalog: getJson("data/catalog.json"),
+    advisories: getJson("data/advisories.json"),
   };
   const res = await fetch("data/dashboard.json", { cache: "no-cache" });
   if (!res.ok) throw new Error(`data/dashboard.json: HTTP ${res.status}`);
@@ -95,7 +96,7 @@ async function load() {
   }
   for (const k in state.related) state.related[k].sort((x, y) => y.w - x.w);
   // Wrapped in an object so the caller can draw before these arrive.
-  return { rest: Promise.all(Object.values(pending)).then(([cv, io, ac, te, rw, ch, ca]) => ({ cv, io, ac, te, rw, ch, ca })) };
+  return { rest: Promise.all(Object.values(pending)).then(([cv, io, ac, te, rw, ch, ca, ad]) => ({ cv, io, ac, te, rw, ch, ca, ad })) };
 }
 
 // The victim list (~130 KB compressed) loads only when a page needs it, or in the background after first paint.
@@ -112,7 +113,14 @@ function ensureVictims() {
 }
 const needsVictims = (h) => /^#\/(ransomware|search|t\/|e\/ransomware)/.test(h) || h.startsWith("#/e/ransomware");
 
-function applyExtras({ cv, io, ac, te, rw, ch, ca }) {
+function applyExtras({ cv, io, ac, te, rw, ch, ca, ad }) {
+  if (ad) {
+    state.adv = ad.items || [];
+    for (const a of state.adv) {
+      a.key = `adv:${a.vendor}|${a.id}`;
+      for (const c of a.cves) (state.advByCve[c] ||= []).push(a);
+    }
+  }
   if (cv) {
     state.cveList = cv.cves || [];
     for (const c of state.cveList) state.cves[c.id] = c;
@@ -165,13 +173,14 @@ function applyExtras({ cv, io, ac, te, rw, ch, ca }) {
 // ---------- search ----------
 // Built in the browser from data already loaded: no server, no third-party code.
 const KIND_LABEL = { actor: "Actors", malware: "Malware & tools", cve: "CVEs", technique: "ATT&CK techniques",
-  story: "Stories", report: "Reports", group: "Ransomware groups", victim: "Ransomware victims", ioc: "Indicators" };
+  story: "Stories", report: "Reports", group: "Ransomware groups", victim: "Ransomware victims", ioc: "Indicators",
+  advisory: "Vendor advisories" };
 const KIND_ONE = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique", story: "Story",
-  report: "Report", group: "Group", victim: "Victim", ioc: "IOC" };
+  report: "Report", group: "Group", victim: "Victim", ioc: "IOC", advisory: "Advisory" };
 const KIND_ALIASES = { actor: "actor", actors: "actor", apt: "actor", malware: "malware", tool: "malware", cve: "cve",
   ttp: "technique", technique: "technique", tech: "technique", attack: "technique", story: "story", stories: "story",
   report: "report", article: "report", news: "report", group: "group", ransomware: "group", gang: "group",
-  victim: "victim", victims: "victim", ioc: "ioc", indicator: "ioc" };
+  victim: "victim", victims: "victim", ioc: "ioc", indicator: "ioc", advisory: "advisory", psirt: "advisory", patch: "advisory" };
 const refangText = (t) => String(t || "").replace(/\[\.\]|\(\.\)|\{\.\}/g, ".").replace(/hxxp/gi, "http").replace(/\[:\]/g, ":");
 const normText = (t) => refangText(t).toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "");
 const tokens = (t) => normText(t).split(/[^a-z0-9.@_-]+/).flatMap((w) => [w, ...(/[.@_-]/.test(w) ? w.split(/[.@_-]+/) : [])]).filter((w) => w.length > 0);
@@ -245,6 +254,11 @@ function buildSearchIndex() {
         [[v.t, 5], [v.w, 5], [v.g, 2], [`${v.s} ${v.c}`, 1], [v.x, 1]], rwKey(v.g), v.d, `v:${v.g}|${v.t}`);
     }
   }
+  for (const a of state.adv) {
+    add("advisory", `${a.vendor}: ${advLabel(a)}`, `${a.cves.slice(0, 4).join(", ")}${a.cves.length > 4 ? " …" : ""} · ${fmtDate(a.published)}`,
+      [[a.vendor, 4], [a.product || "", 4], [a.cves.join(" "), 6], [a.title || a.id, 3], [a.impact || "", 1]],
+      () => window.open(a.url, "_blank", "noopener"), a.published, a.key);
+  }
   for (const i of state.iocs) {
     add("ioc", i.display, `${i.subtype} · confidence ${i.confidence ?? "–"} · ${i.role_label || "role unknown"}`,
       [[i.value, 6], [[...i.actors, ...i.malware].join(" "), 2], [i.role_label || "", 1]],
@@ -259,7 +273,7 @@ function parseQuery(raw) {
   let rest = String(raw || "").replace(/"([^"]+)"/g, (_, p) => { phrases.push(normText(p)); return " "; });
   let rel = false;
   rest = rest.replace(/(^|\s)(rel|relevant):(?=\S|\s|$)/gi, (m, sp) => { rel = true; return sp; });
-  rest = rest.replace(/(^|\s)([a-z]+):(?=\S|$)/gi, (m, sp, k) => {
+  rest = rest.replace(/(^|\s)([a-z]+):(?=\S|\s|$)/gi, (m, sp, k) => {  // "cve:x" and "cve: x" both work
     const kk = KIND_ALIASES[k.toLowerCase()];
     if (kk && !kind) { kind = kk; return sp; }
     return m;
@@ -583,6 +597,12 @@ function computeRelevance() {
     if (rel.has(e.key) || e.type === "technique") continue;
     const hits = e.articles.filter((id) => (rel.get(`a:${id}`) || {}).level === "high").length;
     if (hits) rel.set(e.key, { level: "medium", score: 2, reasons: [`In ${hits} report(s) highly relevant to you`] });
+  }
+  for (const a of state.adv) {
+    const reasons = productReasons(p, a.vendor, a.product || "", null, ` (${a.vendor} advisory)`);
+    for (const c of a.cves) { const v = cveV.get(c); if (v) reasons.push({ level: v.level, w: 3, text: `${c}: ${v.reasons[0]}` }); }
+    const v = verdict(reasons.slice(0, 8));
+    if (v) rel.set(a.key, v);
   }
   for (const i of state.iocs) {
     const vs = i.articles.map((id) => rel.get(`a:${id}`)).filter(Boolean);
@@ -1231,6 +1251,7 @@ function cveBadges(c) {
   else if (c.exploited_reported) out.push(el("span", { class: "badge itw", title: "Reported exploited in the news" }, "ITW"));
   if (c.kev && c.kev.ransomware) out.push(el("span", { class: "badge rw", title: "Known ransomware use" }, "RANSOMWARE"));
   if (c.poc_count) out.push(el("span", { class: "badge poc", title: "Public exploit / proof of concept" }, `POC ${c.poc_count}`));
+  if (state.advByCve[c.id]) out.push(el("span", { class: "badge adv", title: `Vendor advisory: ${state.advByCve[c.id].map((a) => a.vendor).join(", ")}` }, "ADVISORY"));
   if (c.unverified) out.push(el("span", { class: "badge unv", title: "Neither NVD nor CISA KEV has a record of this CVE ID. It may be a typo in a report, or too new for NVD." }, "NOT IN NVD"));
   return out;
 }
@@ -1337,7 +1358,7 @@ function resumeAnims() {
 }
 function startCoreOnce() {
   if (core || state.lite) return;
-  import("./core.js?v=20261201x").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
+  import("./core.js?v=20261201z").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
 }
 // Lite mode hides the 3D map: default on small screens and with reduced motion; remembered per browser.
 function initLite() {
@@ -1598,6 +1619,16 @@ function renderPanels() {
       el("div", { class: "t mono" }, k.ransomware ? el("span", { class: "sev critical" }, "ransomware") : null, k.cve, relBadge(`cve:${k.cve}`),
         state.cves[k.cve] && state.cves[k.cve].epss != null ? el("span", { class: "dim" }, `  EPSS ${pct(state.cves[k.cve].epss)}`) : null),
       el("div", { class: "s" }, `${k.vendor} ${k.product} · added ${k.added}`)))));
+
+  const advWeek = state.adv.filter((a) => Date.now() - Date.parse(a.published) < 7 * 864e5);
+  $("adv-n").textContent = advWeek.length ? String(advWeek.length) : "";
+  panelFilter("p-adv", "Filter vendor/product", (q) => {
+    const items = relView(advWeek.filter((a) => matchesAll(q, a.vendor, a.product, a.title, a.id, a.cves)), (a) => a.key)
+      .sort((x, y) => (relRank(y.key) - relRank(x.key)) || ((SEV_RANK[advSeverity(y)] || 0) - (SEV_RANK[advSeverity(x)] || 0)) || y.published.localeCompare(x.published));
+    const rows = advRows(items);
+    $("p-adv").replaceChildren(...(rows.length ? rows.slice(0, q ? 40 : 12).map(advRowEl)
+      : [el("div", { class: "dim" }, state.adv.length ? "No vendor advisories in the last 7 days." : "Vendor advisories appear after the next pipeline run.")]));
+  });
 
   const tv = state.techView;
   if (tv && tv.techniques.length) {
@@ -2103,6 +2134,13 @@ function viewNew() {
       el("div", { class: "kv new-kv" }, stat("New reports", w.articles_new), stat("New stories", w.stories_new.length),
         stat("New entities", w.entities_new.length), stat("CVE changes", cveChanges), stat("Ransomware victims", rwNew)),
       relevantNew(w),
+      (() => {
+        const keys = new Set(w.advisories_new || []);
+        const items = state.adv.filter((a) => keys.has(a.key));
+        if (!items.length) return null;
+        const rows = advRows(items.sort((x, y) => ((SEV_RANK[advSeverity(y)] || 0) - (SEV_RANK[advSeverity(x)] || 0)) || y.published.localeCompare(x.published)));
+        return el("section", { class: "new-sec" }, el("h3", {}, `New vendor advisories (${items.length})`), ...rows.slice(0, 30).map(advRowEl));
+      })(),
       section("New stories", w.stories_new, (xs) => xs.map((x) => el("div", { class: "list-row", onclick: () => (location.hash = `#/s/${x.id}`) },
         el("div", { class: "t" }, x.title), el("div", { class: "s" }, x.sources.join(", "))))),
       section("Stories with new sources", w.stories_grown, (xs) => xs.map((x) => el("div", { class: "list-row", onclick: () => (location.hash = `#/s/${x.id}`) },
@@ -2133,6 +2171,59 @@ function viewNew() {
   sel.addEventListener("change", draw);
   draw();
   return [el("h2", {}, "What's new"), el("div", { class: "toolbar" }, sel), out];
+}
+
+// ---------- vendor advisories ----------
+// Cisco and Chrome titles are shown (their terms allow it). For Microsoft, Fortinet, Palo Alto
+// and Ivanti only facts are kept, so these labels are composed here from those facts.
+const SEV_RANK = { critical: 4, high: 3, medium: 2, low: 1, informational: 0 };
+function advLabel(a) {
+  if (a.title) return a.title;
+  const bits = [a.product, a.impact].filter(Boolean);
+  const n = a.cves.length;
+  return [a.id !== a.cves[0] ? a.id : null, bits.join(" · ") || null,
+    n > 1 || a.id !== a.cves[0] ? `${n} CVE${n === 1 ? "" : "s"}` : a.cves[0]].filter(Boolean).join(" · ") || a.id;
+}
+function advSeverity(a) {
+  if (a.severity) return a.severity;
+  const sevs = a.cves.map((c) => (state.cves[c] && state.cves[c].cvss && state.cves[c].cvss.severity || "").toLowerCase()).filter(Boolean);
+  return sevs.sort((x, y) => (SEV_RANK[y] || 0) - (SEV_RANK[x] || 0))[0] || null;
+}
+// Microsoft's monthly release has hundreds of CVEs: show it as one row per release day.
+function advRows(items) {
+  const rows = [], ms = new Map();
+  for (const a of items) {
+    if (a.vendor !== "Microsoft") { rows.push({ kind: "one", a, when: a.published }); continue; }
+    const day = a.published.slice(0, 10);
+    if (!ms.has(day)) { const g = { kind: "ms", day, items: [], when: a.published }; ms.set(day, g); rows.push(g); }
+    ms.get(day).items.push(a);
+  }
+  return rows;
+}
+function advRowEl(r) {
+  if (r.kind === "ms") {
+    const rce = r.items.filter((a) => a.impact === "Remote code execution").length;
+    const rel = r.items.find((a) => relOf(a.key));
+    return el("a", { class: "list-row adv-row", href: "https://msrc.microsoft.com/update-guide/", target: "_blank", rel: "noopener noreferrer",
+      title: "Microsoft Security Update Guide (opens Microsoft's site)" },
+      el("div", { class: "t" }, el("span", { class: "adv-vendor" }, "Microsoft"),
+        ` ${r.items.length} CVE${r.items.length === 1 ? "" : "s"} released`, rce ? el("span", { class: "dim" }, ` · ${rce} remote code execution`) : null,
+        rel ? relBadge(rel.key) : null),
+      el("div", { class: "s" }, `${fmtDate(r.when)} · details on Microsoft's site ↗`));
+  }
+  const a = r.a, sev = advSeverity(a);
+  return el("a", { class: "list-row adv-row", href: a.url, target: "_blank", rel: "noopener noreferrer", title: `${a.vendor} advisory (opens the vendor's site)` },
+    el("div", { class: "t" }, sev ? el("span", { class: `sev ${sev === "informational" ? "low" : sev}` }, sev) : null,
+      el("span", { class: "adv-vendor" }, a.vendor), " ", advLabel(a), ...marks(a.key)),
+    el("div", { class: "s" }, `${fmtDate(a.published)}${a.cves.length ? " · " + a.cves.slice(0, 3).join(", ") + (a.cves.length > 3 ? ` +${a.cves.length - 3}` : "") : ""} ↗`));
+}
+function advSection(cveId) {
+  const list = state.advByCve[cveId] || [];
+  if (!list.length) return null;
+  return el("section", {}, el("h4", {}, `Vendor advisories (${list.length})`),
+    ...list.map((a) => el("a", { class: "list-row", href: a.url, target: "_blank", rel: "noopener noreferrer", style: { display: "block" } },
+      el("div", { class: "t" }, el("span", { class: "adv-vendor" }, a.vendor), " ", advLabel(a)),
+      el("div", { class: "s" }, `Published ${fmtDate(a.published)} · open the vendor's advisory ↗`))));
 }
 
 // ---------- indicators ----------
@@ -2453,6 +2544,7 @@ function openCve(id) {
         el("a", { href: `https://www.cve.org/CVERecord?id=${c.id}`, target: "_blank", rel: "noopener noreferrer" }, "CVE.org ↗"), "  ·  ",
         el("a", { href: `https://www.first.org/epss/`, target: "_blank", rel: "noopener noreferrer" }, "About EPSS ↗"))),
     relSection(`cve:${c.id}`),
+    advSection(c.id),
     el("section", {},
       el("div", { class: "kv" },
         el("div", {}, el("div", { class: "k" }, "EPSS"), el("div", { class: "v" }, pct(c.epss)),
@@ -2714,7 +2806,7 @@ function viewAbout() {
         el("a", { href: "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/", target: "_blank", rel: "noopener noreferrer" }, "Open Government Licence v3.0"),
         ". Includes information from CERT-EU (© European Union), reused under ",
         el("a", { href: "https://creativecommons.org/licenses/by/4.0/", target: "_blank", rel: "noopener noreferrer" }, "CC BY 4.0"),
-        "; summaries are adapted from the original advisories."),
+        "; summaries are adapted from the original advisories. Vendor advisories: Cisco PSIRT (Cisco Public Information) and Google Chrome Releases are shown with their titles and links; for Microsoft, Fortinet, Palo Alto Networks and Ivanti only facts (CVE IDs, product, severity, dates) are used, with links to their advisories, and none of their text is reproduced."),
       el("p", {}, el("b", {}, "Indicator confirmation: "),
         "indicators are looked up (never bulk-imported) in abuse.ch ThreatFox, URLhaus and MalwareBazaar, AlienVault OTX, and the ESET and Unit 42 IOC repositories on GitHub. A match raises the confidence score and links to that source; their own indicator lists are not republished here. Thanks to abuse.ch/Spamhaus, LevelBlue OTX, ESET and Palo Alto Networks Unit 42."),
       qualitySection(d),
