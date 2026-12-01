@@ -631,3 +631,20 @@ body { height: auto; min-height: 100%; }
   .tb-brand { order: 0; gap: 8px; }
   .tb-logo { width: 26px; height: 26px; }
 }
+
+/* ---------- explanatory tooltips ---------- */
+.has-tip { cursor: help; text-decoration: underline dotted; text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  text-underline-offset: 3px; }
+a.has-tip, .tb-nav nav a.has-tip { cursor: pointer; text-decoration: none; }  /* links keep their normal look */
+.badge.has-tip, .sev.has-tip, .rel-badge.has-tip, .new-badge.has-tip, .conf.has-tip { text-decoration: none; }
+.tip { position: fixed; z-index: 200; max-width: min(320px, calc(100vw - 16px)); padding: 8px 10px; pointer-events: none;
+  background: var(--panel-solid); color: var(--text); border: 1px solid var(--line-hi); box-shadow: 0 10px 30px rgba(0,0,0,.45);
+  font: 12px/1.45 var(--sans); text-transform: none; letter-spacing: normal; }
+.tip b { display: block; font: 600 12px var(--mono); color: var(--pink); margin-bottom: 3px; }
+.tip .tip-extra { display: block; margin-top: 4px; color: var(--dim); }
+:root[data-theme="light"] .tip { box-shadow: 0 8px 24px rgba(40,20,80,.15); }
+.gloss-group h4 { margin: 14px 0 4px; font: 11px var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--dim); }
+.gloss { display: grid; grid-template-columns: minmax(140px, 220px) 1fr; gap: 4px 14px; margin: 0; }
+.gloss dt { font: 600 12px var(--mono); color: var(--text); }
+.gloss dd { margin: 0; color: var(--dim); font-size: 13px; }
+@media (max-width: 720px) { .gloss { grid-template-columns: 1fr; } .gloss dd { margin-bottom: 6px; } }

@@ -3,9 +3,11 @@
 // is only ever inserted with textContent (never innerHTML), and links are
 // restricted to http(s).
 // The ?v= query keeps these modules in step with app.js after a deploy (Pages caches for 10 minutes).
-import { startStreams } from "./streams.js?v=20261201r";
-import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261201r";
-import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261201r";
+import { startStreams } from "./streams.js?v=20261201u";
+import { initTips } from "./tips.js?v=20261201u";
+import { GLOSSARY } from "./glossary.js?v=20261201u";
+import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261201u";
+import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261201u";
 
 const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", technique: "#6fd6ff" };
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
@@ -1335,7 +1337,7 @@ function resumeAnims() {
 }
 function startCoreOnce() {
   if (core || state.lite) return;
-  import("./core.js?v=20261201r").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
+  import("./core.js?v=20261201u").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
 }
 // Lite mode hides the 3D map: default on small screens and with reduced motion; remembered per browser.
 function initLite() {
@@ -2631,6 +2633,13 @@ function viewCves() {
       : el("div", { class: "dim" }, "CVE intelligence will appear after the next pipeline run.")];
 }
 
+function glossarySection() {
+  const groups = [...new Set(GLOSSARY.map((g) => g.group))];
+  return el("div", { id: "glossary" }, el("h3", { style: { marginTop: "14px" } }, "Glossary"),
+    el("p", { class: "dim" }, "Hover (or tap) any underlined label on the site for these explanations."),
+    ...groups.map((grp) => el("div", { class: "gloss-group" }, el("h4", {}, grp),
+      el("dl", { class: "gloss" }, ...GLOSSARY.filter((g) => g.group === grp).flatMap((g) => [el("dt", {}, g.title), el("dd", {}, g.text)])))));
+}
 function qualitySection(d) {
   const q = d.quality;
   if (!q) return null;
@@ -2664,6 +2673,7 @@ function viewAbout() {
       el("p", {}, el("b", {}, "Indicator confirmation: "),
         "indicators are looked up (never bulk-imported) in abuse.ch ThreatFox, URLhaus and MalwareBazaar, AlienVault OTX, and the ESET and Unit 42 IOC repositories on GitHub. A match raises the confidence score and links to that source; their own indicator lists are not republished here. Thanks to abuse.ch/Spamhaus, LevelBlue OTX, ESET and Palo Alto Networks Unit 42."),
       qualitySection(d),
+      glossarySection(),
       el("p", {}, el("a", { href: "https://github.com/Paul-Codes/threat-intel-dashboard", target: "_blank", rel: "noopener noreferrer" }, "Source code on GitHub ↗")))];
 }
 
@@ -2736,6 +2746,7 @@ async function boot() {
   renderPanels();
   renderBriefing();
   renderSummary();
+  initTips();
   applyExtras(await rest);
   initProfile();
   renderStats();
