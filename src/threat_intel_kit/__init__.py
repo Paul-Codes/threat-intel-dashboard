@@ -17,7 +17,8 @@ from .attack import Resolver, load_index  # noqa: E402
 from .collect import fetch_all_feeds, fetch_full_text, fetch_kev  # noqa: E402
 from . import actors, changes, cve_intel, exports, ransomware, techniques
 from .products import ProductNames
-from . import verify  # noqa: E402
+from . import verify
+from .catalog import write_catalog  # noqa: E402
 from .correlate import ROUNDUP_RE, correlate  # noqa: E402
 from .heuristic import HeuristicExtractor  # noqa: E402
 
@@ -372,6 +373,7 @@ def run(use_ai: bool, refresh_attack: bool = False) -> None:
     side_file("actors.json", {"actors": extras["actors"]})
     side_file("techniques.json", extras["techniques"])
     ransomware.write(extras["ransomware"], dashboard["generated_at"])
+    write_catalog(kev_all, resolver.index, products.cache, dashboard, store)
     if extras["cves"] is not None:
         side_file("cves.json", extras["cves"])
     s = dashboard["stats"]

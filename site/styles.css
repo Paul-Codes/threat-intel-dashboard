@@ -367,3 +367,27 @@ input.lf { width: 100%; margin: 2px 0 8px; background: transparent; border: 1px 
   font: 11.5px var(--mono); padding: 5px 8px; outline: none; }
 input.lf:focus { border-color: var(--pink); }
 @media (max-width: 900px) { .search { order: 3; flex-basis: 100%; max-width: none; border-right: 0; border-top: 1px solid var(--line); } .topbar { flex-wrap: wrap; } }
+
+/* ---------- organisation profile & relevance ---------- */
+.relbtn { align-self: center; margin: 0 10px; background: transparent; border: 1px solid var(--line-hi); color: var(--dim);
+  font: 11px var(--mono); padding: 6px 10px; cursor: pointer; white-space: nowrap; }
+.relbtn.on { border-color: #7dffb3; color: #7dffb3; box-shadow: 0 0 10px rgba(125,255,179,.25); }
+.rel-badge { display: inline-block; margin-left: 6px; padding: 0 5px; font: 9.5px var(--mono); letter-spacing: .08em;
+  border: 1px solid #7dffb3; color: #7dffb3; border-radius: 3px; vertical-align: 1px; cursor: help; }
+.rel-badge.medium { border-style: dashed; color: #b6f5d2; border-color: #b6f5d2; }
+.rel-sec { border-left: 2px solid #7dffb3; padding-left: 10px; }
+.rel-reason { font-size: 12.5px; margin: 2px 0; }
+.rel-reason::before { content: "▸ "; color: #7dffb3; }
+.pf-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; margin-top: 10px; }
+.pf-field { border: 1px solid var(--line); padding: 10px; background: var(--panel); }
+.pf-field.wide { grid-column: 1 / -1; }
+.pf-field > label { display: block; font: 10px var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--dim); margin-bottom: 6px; }
+.pf-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.pf-row input:not([type=checkbox]) { flex: 1; min-width: 160px; background: rgba(255,255,255,0.03); border: 1px solid var(--line);
+  color: var(--text); font: 12px var(--mono); padding: 6px 8px; outline: none; }
+.pf-row input:focus { border-color: var(--pink); }
+.pf-check { font: 11px var(--mono); color: var(--dim); display: flex; align-items: center; gap: 4px; }
+.chips { margin-top: 8px; }
+.chip.edit button { background: none; border: 0; color: inherit; cursor: pointer; margin-left: 4px; padding: 0; font: inherit; }
+.drawer-like section { border: 1px solid var(--line); padding: 10px; }
+@media (max-width: 900px) { .relbtn { order: 4; margin: 6px 16px; } }
