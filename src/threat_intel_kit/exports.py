@@ -21,6 +21,7 @@ from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 
 from .config import SITE_DIR
+from .correlate import attributed_actors
 
 EXPORT_DIR = SITE_DIR / "exports"
 NAMESPACE = uuid.UUID("6f0e3a8c-5f3b-4d61-9b8c-2b8f1b7e4a10")  # stable STIX ids
@@ -122,7 +123,7 @@ def collect_iocs(items: list) -> list[dict]:
             if art["id"] not in rec["articles"]:
                 rec["articles"].append(art["id"])
             rec["sources"].add(art["source"])
-            rec["actors"].update(norm["actor"].keys())
+            rec["actors"].update(attributed_actors(norm))
             rec["malware"].update(norm["malware"].keys())
     out = []
     for rec in found.values():

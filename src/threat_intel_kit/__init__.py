@@ -15,7 +15,9 @@ warnings.filterwarnings("ignore", category=Warning, module="urllib3")
 from . import config  # noqa: E402
 from .attack import Resolver, load_index  # noqa: E402
 from .collect import fetch_all_feeds, fetch_full_text, fetch_kev  # noqa: E402
-from . import actors, changes, cve_intel, exports, ransomware, techniques  # noqa: E402
+from . import actors, changes, cve_intel, exports, ransomware, techniques
+from .products import ProductNames
+from . import verify  # noqa: E402
 from .correlate import ROUNDUP_RE, correlate  # noqa: E402
 from .heuristic import HeuristicExtractor  # noqa: E402
 
@@ -130,7 +132,8 @@ def build_cve_intel(result: dict, kev: list[dict], kev_all: list[dict]) -> dict:
     exploitdb = cve_intel.fetch_exploitdb()
     articles_by_id = {
         art["id"]: {"id": art["id"], "title": art["title"], "published": published.isoformat(),
-                    "extraction": ext, "entity_keys": [f"{t}:{n}" for t, found in norm.items() for n in found]}
+                    "extraction": ext, "entity_keys": [f"{t}:{n}" for t, found in norm.items() for n in found
+                                    if t != "actor" or found[n].get("attributed")]}
         for art, ext, published, norm in result["items"]
     }
     roundups = {art["id"] for art, *_ in result["items"] if ROUNDUP_RE.search(art["title"])}
@@ -141,10 +144,14 @@ def build_cve_intel(result: dict, kev: list[dict], kev_all: list[dict]) -> dict:
 
 
 def build_dashboard(store: dict, feed_status: dict, kev: list[dict], resolver: Resolver,
-                    kev_all: list[dict] | None = None, with_cve_intel: bool = True) -> tuple[dict, dict]:
+                    kev_all: list[dict] | None = None, with_cve_intel: bool = True,
+                    products: ProductNames | None = None, verify_state: dict | None = None) -> tuple[dict, dict]:
     """Returns (dashboard, extras). extras holds the side files: cves, iocs, actors."""
     articles = [{"id": k, **v} for k, v in store["articles"].items()]
     result = correlate(articles, resolver, kev)
+    products = products or ProductNames(kev_all or kev)
+    verify_state = verify_state if verify_state is not None else verify.load_state()
+    result["stories"] = verify.apply_stories(result["stories"], {a["id"]: a["source"] for a in articles}, verify_state)
     entities = result["entities"]
     now = _now()
 
@@ -218,9 +225,18 @@ def build_dashboard(store: dict, feed_status: dict, kev: list[dict], resolver: R
             "entities": [f"{t}:{n}" for t, found in norm.items() for n in found],
             "sectors": ext.get("sectors", []), "countries": ext.get("countries", []),
             "iocs": ext.get("iocs", [])[:25],
+            "affected": products.canonical(ext.get("affected", []))[:12],
+            "platforms": ext.get("platforms", [])[:8], "regions": ext.get("regions", [])[:6],
+            "preconditions": ext.get("preconditions"),
+            "attribution": {n: info.get("attribution") for n, info in norm["actor"].items()},
         })
         if len(articles_out) >= MAX_ARTICLES:
             break
+
+    product_counts: Counter = Counter()
+    for art, ext, published, norm in result["items"]:
+        for a in products.canonical(ext.get("affected", [])):
+            product_counts[(a["vendor"], a["product"])] += 1
 
     tech_counts = Counter()
     tactic_counts = Counter()
@@ -265,6 +281,7 @@ def build_dashboard(store: dict, feed_status: dict, kev: list[dict], resolver: R
         "tactics": dict(tactic_counts.most_common()),
         "sectors": dict(sector_counts.most_common(12)),
         "countries": dict(country_counts.most_common(12)),
+        "products": [{"vendor": v, "product": p, "count": n} for (v, p), n in product_counts.most_common(40)],
     }, {"cves": cve_view, "iocs": ioc_export["iocs"], "actors": profiles, "techniques": tech_view,
          "ransomware": rw_view, "result": result}
 
@@ -289,7 +306,39 @@ def run(use_ai: bool, refresh_attack: bool = False) -> None:
     print(f"[extract] {stats}")
     prune(store)
 
-    dashboard, extras = build_dashboard(store, feed_status, kev, resolver, kev_all=kev_all)
+    products = ProductNames(kev_all)
+    if ai is not None:
+        pairs = [(a.get("vendor", ""), a.get("product", "")) for v in store["articles"].values()
+                 for a in (v.get("extraction") or {}).get("affected", [])]
+        n = products.resolve_unknown(pairs, ai.client)
+        ai.usage["calls"] += products.calls
+        if n:
+            print(f"[products] {n} new product names normalised in {products.calls} call(s)")
+    products.save()
+
+    # Quality checks: apply finished batch results before correlating.
+    vstate = verify.load_state()
+    if ai is not None:
+        try:
+            verify.collect(ai.client, vstate)
+        except Exception as exc:  # checks are a bonus; never fail the run for them
+            print(f"[verify] collecting results failed: {exc}")
+    downgraded = verify.apply_attribution(store, vstate)
+    if downgraded:
+        print(f"[verify] {downgraded} actor link(s) downgraded to mentions after Claude checks")
+    dashboard, extras = build_dashboard(store, feed_status, kev, resolver, kev_all=kev_all, products=products,
+                                        verify_state=vstate)
+    if ai is not None and not vstate["pending"]:
+        try:
+            reqs, meta = verify.plan_requests(vstate, extras["result"]["stories"], extras["result"]["items"],
+                                              {e["id"]: e["feed_text"] for e in entries}, store["articles"])
+            verify.submit(ai.client, vstate, reqs, meta)
+        except Exception as exc:
+            print(f"[verify] submitting checks failed: {exc}")
+    verify.save_state(vstate)
+    dashboard["source_weights"] = config.SOURCE_WEIGHT
+    dashboard["quality"] = verify.quality(
+        vstate, sum(1 for c in ((extras["cves"] or {}).get("cves") or []) if c.get("unverified")))
 
     # One AI briefing per day (cheap, and the picture rarely changes faster).
     today = started.date().isoformat()

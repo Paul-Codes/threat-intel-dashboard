@@ -20,6 +20,8 @@
 - **Ransomware victims** (no AI cost): victims claimed on ransomware leak sites in the last 30 days, from [ransomware.live](https://www.ransomware.live/) (fallback: [RansomLook](https://www.ransomlook.io/)). Victims per day by group, most active groups with trends, sector and country breakdowns, a filterable victim table, and a drawer per group that links to the matching actor or malware in the news. Claims are unverified, and leak-site (.onion) links are never published.
 - **What's new** (no AI cost): each run saves a small daily snapshot (`data/snapshots/`, 14 kept) and compares with the previous day's run and with about a week ago: new reports, new stories and stories picking up sources, actors/malware/CVEs seen for the first time, CVEs added to KEV or flagged for ransomware, EPSS jumps, first public exploits, actors using techniques not seen for them before, and new ransomware victims with surging groups. New items get a NEW badge across the site.
 - **Search** (built in, no server, no third-party code): press `/` anywhere to search reports, stories, actors (names, aliases, MITRE descriptions), malware, CVEs (IDs, vendors, products), ATT&CK techniques, ransomware groups and victims, and indicators (defanged or not). Filter by kind with `actor:`, `malware:`, `cve:`, `ttp:`, `story:`, `report:`, `group:`, `victim:` or `ioc:`, and use "quoted phrases". Enter opens a full results page you can share. Overview panels (actors, malware, stories, KEV, vendors, wire) and long drawer lists (reports, victims) have their own filter boxes.
+- **Affected scope**: Claude also records which vendors, products and versions are affected, the platforms and regions, and preconditions (internet-facing, needs authentication, needs user interaction), in the same call. Product names are normalised against CISA KEV, with one small cached Claude lookup per run for names KEV doesn't know.
+- **Data quality**: actors only count as attributed when a report quotes evidence (passing mentions don't shape profiles); CVE IDs unknown to both NVD and KEV are marked "NOT IN NVD" and ranked lower; sector keywords match whole words; sources are weighted by reliability. Each day Claude double-checks a sample through the Message Batches API at half price: multi-source stories ("same event?"), hedged actor attributions, and 10 keyword-only articles, which gives the keyword engine's precision on the About page.
 - **Briefs**: once a day Claude writes an analyst briefing from the top correlated stories, with a concrete defensive action for each.
 - **Publishes** a static site to GitHub Pages. There's no server, no database and nothing to attack.
 
@@ -72,7 +74,7 @@ python3 -m http.server 8765 --directory site   # open http://localhost:8765
 
 Optional: a free [NVD API key](https://nvd.nist.gov/developers/request-an-api-key) as the `NVD_API_KEY` secret speeds up NVD lookups 10x (without it, about 60 new CVEs are enriched per run).
 
-Settings (environment variables): `TIK_MODEL` (default `claude-sonnet-5-5`), `TIK_MAX_NEW` (new articles per run, default 40), `TIK_EXTRACT_EFFORT` (default `low`), `TIK_BRIEF_EFFORT` (default `medium`), `TIK_KEEP_DAYS` (default 45).
+Settings (environment variables): `TIK_MODEL` (default `claude-sonnet-5-5`), `TIK_MAX_NEW` (Claude calls per run, default 40), `TIK_MAX_AI_PER_DAY` (default 120), `TIK_MAX_VERIFY_PER_DAY` (batched quality checks per day, default 40); all limits are capped at 300, `TIK_EXTRACT_EFFORT` (default `low`), `TIK_BRIEF_EFFORT` (default `medium`), `TIK_KEEP_DAYS` (default 45).
 
 ## Deploy your own
 
@@ -86,7 +88,7 @@ Settings (environment variables): `TIK_MODEL` (default `claude-sonnet-5-5`), `TI
 
 ## Cost
 
-Each run processes only articles it hasn't seen, capped at 40 per run and 120 Claude calls per day (`TIK_MAX_AI_PER_DAY`). Code pushes never call Claude; only the schedule and manual runs do. With Claude Sonnet 5.5 at low effort that's roughly a penny per article. Lower `TIK_MAX_NEW` or point `TIK_MODEL` at a smaller model to spend less.
+Each run processes only articles it hasn't seen, capped at 40 per run and 120 Claude calls per day (`TIK_MAX_AI_PER_DAY`). Code pushes never call Claude; only the schedule and manual runs do. Quality checks are separate (`TIK_MAX_VERIFY_PER_DAY`, default 40 small low-effort requests a day, batched at half price); a batch submitted by one run is applied by the next. With Claude Sonnet 5.5 at low effort that's roughly a penny per article. Lower `TIK_MAX_NEW` or point `TIK_MODEL` at a smaller model to spend less.
 
 ## Using the Sentinel exports
 

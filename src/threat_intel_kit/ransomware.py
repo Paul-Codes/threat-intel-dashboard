@@ -25,6 +25,7 @@ RL_URL = "https://data.ransomware.live/victims.json"
 RANSOMLOOK_URL = "https://www.ransomlook.io/api/recent"
 OUT_FILE = SITE_DIR / "data" / "ransomware.json"
 DAYS = 30
+MIN_REFETCH = timedelta(minutes=30)  # ransomware.live asks for at most one download per 30 minutes
 UNKNOWN = {"", "not found", "unknown", "n/a", "none"}
 
 
@@ -118,12 +119,33 @@ def _link_entities(groups: list[str], result: dict, resolver: Resolver) -> dict[
     return links
 
 
-def build_view(result: dict, resolver: Resolver, cve_records: list[dict]) -> dict | None:  # noqa: C901
+def _recent_copy() -> tuple[list[dict], str, str] | None:
+    """The published data, if it was fetched less than MIN_REFETCH ago."""
     try:
-        victims, source = fetch_victims()
-    except (httpx.HTTPError, ValueError) as exc:
-        print(f"[ransomware] both sources failed ({exc}); keeping previous data")
+        prev = json.loads(OUT_FILE.read_text())
+        fetched = datetime.fromisoformat(prev["fetched_at"])
+    except (OSError, ValueError, KeyError):
         return None
+    age = datetime.now(timezone.utc) - fetched
+    if age >= MIN_REFETCH:
+        return None
+    since = (datetime.now(timezone.utc) - timedelta(days=DAYS)).isoformat()
+    print(f"[ransomware] reusing data fetched {int(age.total_seconds() // 60)} minutes ago "
+          f"(source asks for at most one download per 30 minutes)")
+    return [v for v in prev["victims"] if v["d"] >= since], prev["source"], prev["fetched_at"]
+
+
+def build_view(result: dict, resolver: Resolver, cve_records: list[dict]) -> dict | None:  # noqa: C901
+    recent = _recent_copy()
+    if recent:
+        victims, source, fetched_at = recent
+    else:
+        try:
+            victims, source = fetch_victims()
+        except (httpx.HTTPError, ValueError) as exc:
+            print(f"[ransomware] both sources failed ({exc}); keeping previous data")
+            return None
+        fetched_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
     today = datetime.now(timezone.utc).date()
     per: dict[str, dict] = {}
     for v in victims:
@@ -175,7 +197,7 @@ def build_view(result: dict, resolver: Resolver, cve_records: list[dict]) -> dic
     print(f"[ransomware] {len(victims)} victims in {DAYS}d from {len(groups)} groups ({source}); "
           f"{sum(1 for g in groups if g['entities'])} groups linked to news entities")
     return {
-        "source": source,
+        "source": source, "fetched_at": fetched_at,
         "source_url": "https://www.ransomware.live/" if source == "ransomware.live" else "https://www.ransomlook.io/",
         "days": DAYS, "daily": daily,
         "sectors": Counter(v["s"] for v in victims).most_common(15),

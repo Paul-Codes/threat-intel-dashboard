@@ -39,6 +39,18 @@ def _limit(name: str, default: int) -> int:
 MAX_NEW_ARTICLES_PER_RUN = _limit("TIK_MAX_NEW", 40)
 # Ceiling on Claude extraction calls per UTC day, across all runs.
 MAX_AI_CALLS_PER_DAY = _limit("TIK_MAX_AI_PER_DAY", 120)
+# Source reliability, used to weight entity and story scores. Original research
+# and government advisories count more than news that re-reports it.
+SOURCE_WEIGHT = {
+    "CISA Advisories": 1.3, "CISA KEV": 1.3,
+    "Unit 42": 1.25, "Cisco Talos": 1.25, "Microsoft Security": 1.25, "Securelist": 1.25,
+    "Google Threat Intelligence": 1.25, "Proofpoint Threat Insight": 1.2, "Sekoia": 1.2, "Check Point Research": 1.2, "ESET WeLiveSecurity": 1.2,
+    "The Record": 1.0, "BleepingComputer": 1.0, "SecurityWeek": 1.0, "Krebs on Security": 1.0,
+    "The Hacker News": 0.9, "Dark Reading": 0.9,
+}
+DEFAULT_SOURCE_WEIGHT = 1.0
+# Claude quality checks (story, attribution, spot checks) per UTC day, batched at half price.
+MAX_VERIFY_PER_DAY = _limit("TIK_MAX_VERIFY_PER_DAY", 40)
 KEEP_DAYS = int(os.environ.get("TIK_KEEP_DAYS", "45"))
 ARTICLE_TEXT_LIMIT = 12_000         # characters of article body sent to Claude
 

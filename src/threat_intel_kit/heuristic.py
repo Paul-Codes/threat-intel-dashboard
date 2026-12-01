@@ -56,14 +56,18 @@ SECTORS = {
     "finance": ["bank", "financial", "fintech", "insurance", "cryptocurrency", "crypto exchange"],
     "government": ["government", "ministry", "federal agency", "municipal", "public sector"],
     "defense": ["defense", "defence", "military"],
-    "energy": ["energy", "oil and gas", "utility", "utilities", "power grid", "nuclear"],
-    "telecommunications": ["telecom", "telecommunications", "carrier", "isp "],
+    "energy": ["energy sector", "energy company", "oil and gas", "utility company", "power grid", "nuclear"],
+    "telecommunications": ["telecom", "telecommunications", "telco", "isp"],
     "education": ["university", "universities", "school", "education"],
     "technology": ["software vendor", "saas", "cloud provider", "tech company", "technology sector"],
     "manufacturing": ["manufacturing", "manufacturer", "industrial"],
     "retail": ["retail", "e-commerce", "ecommerce"],
-    "transportation": ["airline", "airport", "shipping", "logistics", "rail"],
+    "transportation": ["airline", "airport", "shipping company", "logistics", "railway"],
 }
+
+
+SECTOR_RES = {s: re.compile(r"\b(?:" + "|".join(re.escape(w.strip()) for w in words) + r")s?\b")
+              for s, words in SECTORS.items()}
 
 
 def _build_name_patterns(resolver: Resolver):
@@ -140,7 +144,7 @@ class HeuristicExtractor:
             "malware": self._find(body, self.sw_loose, self.sw_strict, self.resolver.software_entry),
             "cves": sorted({c.upper() for c in CVE_RE.findall(body)}),
             "techniques": techniques,
-            "sectors": sorted(s for s, words in SECTORS.items() if any(w in lower for w in words)),
+            "sectors": sorted(s for s, rx in SECTOR_RES.items() if rx.search(lower)),
             "countries": [],
             "iocs": [],
         }

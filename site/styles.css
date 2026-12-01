@@ -131,6 +131,7 @@ button { font: inherit; color: inherit; }
 .badge.itw { color: var(--pink); }
 .badge.rw { color: #ff8a3d; }
 .badge.poc { color: var(--amber); }
+.badge.unv { color: var(--faint); border-style: dashed; }
 td .badge { margin-right: 3px; }
 
 .actor-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }

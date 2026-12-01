@@ -269,6 +269,10 @@ def build_cve_view(cve_ids: list[str], cache: dict, exploitdb: dict, kev: list[d
         entry = cache["cves"].get(c, {})
         nvd = entry.get("nvd") or {}
         ent = entities.get(f"cve:{c}")
+        # NVD returned no record (entry["nvd"] == {}) and KEV doesn't list it either:
+        # possibly a typo or hallucinated ID, or simply too new for NVD.
+        nvd_checked = "nvd" in entry and entry.get("nvd") is not None
+        unverified = nvd_checked and not entry["nvd"] and c not in kev_by
         art_ids = ent["articles"] if ent else []
         arts = [articles_by_id[a] for a in art_ids if a in articles_by_id]
 
@@ -318,6 +322,7 @@ def build_cve_view(cve_ids: list[str], cache: dict, exploitdb: dict, kev: list[d
             + min(mentions_30d, 5) * 2 + min(mentions_7d, 5) * 4
             + (8 if (edb or pocs) else 0)
             + (cvss.get("score") or 0) * 0.8
+            - (15 if unverified else 0)  # unknown to NVD and KEV: rank it below confirmed CVEs
         )
         records.append({
             "id": c,
@@ -327,6 +332,7 @@ def build_cve_view(cve_ids: list[str], cache: dict, exploitdb: dict, kev: list[d
             "description": nvd.get("description", ""),
             "cwes": nvd.get("cwes", []),
             "nvd_status": nvd.get("status"),
+            "nvd_checked": nvd_checked, "unverified": unverified,
             "products": nvd.get("products", []),
             "kev": k,
             "exploited_reported": exploited_reported or bool(k),

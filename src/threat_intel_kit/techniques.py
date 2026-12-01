@@ -13,7 +13,7 @@ from datetime import datetime, timezone
 
 from .attack import Resolver
 from .config import SITE_DIR
-from .correlate import ROUNDUP_RE
+from .correlate import ROUNDUP_RE, attributed_actors
 
 LAYER_FILE = SITE_DIR / "exports" / "attack-navigator-layer.json"
 
@@ -31,7 +31,7 @@ def build_techniques(result: dict, resolver: Resolver, index: dict) -> dict:
             st["activity"][29 - age] += 1
             st["articles"].append(art["id"])
             if not roundup:
-                st["actors"].update(norm["actor"].keys())
+                st["actors"].update(attributed_actors(norm))
                 st["malware"].update(norm["malware"].keys())
 
     techniques = []

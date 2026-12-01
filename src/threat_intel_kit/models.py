@@ -16,7 +16,11 @@ class Actor(BaseModel):
     aliases: list[str] = Field(description="Other names for the same actor mentioned in the article, e.g. 'Cozy Bear', 'Midnight Blizzard'.")
     motivation: Literal["espionage", "financial", "hacktivism", "destructive", "unknown"]
     attributed_country: str | None = Field(description="Country the article attributes the actor to, if stated. Null if not stated.")
-    evidence: str = Field(description="Short quote (under 25 words) from the article that links this actor to the activity.")
+    evidence: str = Field(description="Short quote (under 25 words) copied from the article that links this actor to the activity.")
+    attribution: Literal["confirmed", "suspected", "mentioned"] = Field(description=(
+        "confirmed = the article (or a named vendor/agency it cites) attributes the activity to this actor; "
+        "suspected = attribution is hedged ('possibly', 'overlaps with', 'likely'); "
+        "mentioned = the actor is only referenced (history, comparison, a list) and is not behind this activity."))
 
 
 class Technique(BaseModel):
@@ -27,6 +31,18 @@ class Technique(BaseModel):
 class Ioc(BaseModel):
     type: Literal["ip", "domain", "url", "hash", "email", "other"]
     value: str = Field(description="The indicator exactly as written in the article (keep any defanging such as hxxp or [.]).")
+
+
+class Affected(BaseModel):
+    vendor: str = Field(description="Vendor of the affected or targeted product, e.g. 'Microsoft', 'Fortinet'.")
+    product: str = Field(description="Product name without the vendor, e.g. 'Exchange Server', 'FortiOS'.")
+    versions: str = Field(description="Affected versions as stated, e.g. '7.0.0 to 7.0.13'. Empty string if not stated.")
+
+
+class Preconditions(BaseModel):
+    internet_facing: Literal["yes", "no", "unknown"] = Field(description="Is exploitation or the attack aimed at internet-facing systems?")
+    auth_required: Literal["yes", "no", "unknown"] = Field(description="Does exploitation need valid credentials or an authenticated session?")
+    user_interaction: Literal["yes", "no", "unknown"] = Field(description="Does the attack need a user to click, open or run something?")
 
 
 class Extraction(BaseModel):
@@ -42,3 +58,7 @@ class Extraction(BaseModel):
     sectors: list[str] = Field(description="Targeted industry sectors, e.g. 'healthcare', 'government', 'finance'.")
     countries: list[str] = Field(description="Targeted or victim countries (not the attacker's).")
     iocs: list[Ioc] = Field(description="Indicators of compromise listed in the article. Empty if none.")
+    affected: list[Affected] = Field(description="Products or services that are vulnerable, exploited or targeted. Empty if none are named.")
+    platforms: list[str] = Field(description="Affected platforms, from: Windows, macOS, Linux, Android, iOS, network appliance, ICS/OT, web application, Microsoft 365, Azure, AWS, Google Cloud, SaaS, other.")
+    regions: list[str] = Field(description="Targeted regions if stated, e.g. 'Europe', 'Middle East', 'Asia-Pacific'. Empty if not stated.")
+    preconditions: Preconditions

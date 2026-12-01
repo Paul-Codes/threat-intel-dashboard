@@ -163,7 +163,7 @@ let searchDocs = null;
 function buildSearchIndex() {
   const docs = [];
   const add = (kind, title, sub, fields, go, date) => {
-    const f = fields.map(([text, w]) => ({ w, toks: [...new Set(tokens(text))], text: normText(text) }));
+    const f = fields.map(([text, w, exact]) => ({ w, exact: !!exact, toks: [...new Set(tokens(text))], text: normText(text) }));
     docs.push({ kind, title, sub, fields: f, all: f.map((x) => x.text).join(" "), go, date });
   };
   const d = state.data;
@@ -171,7 +171,7 @@ function buildSearchIndex() {
   for (const a of state.actorList) {
     actorNames.add(a.name);
     add("actor", a.name, [a.attack_id, a.attributed_country, a.motivation, `${a.count_30d} reports in 30d`].filter(Boolean).join(" · "),
-      [[a.name, 6], [a.attack_id || "", 6], [a.aliases.join(" "), 5], [a.description, 1], [a.sectors.map((x) => x[0]).join(" "), 1]],
+      [[a.name, 6], [a.attack_id || "", 6], [a.aliases.join(" "), 5], [a.description, 1], [a.sectors.map((x) => x[0]).join(" "), 1, true]],
       `#/e/${encodeURIComponent(a.key)}`, a.last_seen);
   }
   for (const e of d.entities) {
@@ -204,7 +204,8 @@ function buildSearchIndex() {
   }
   for (const a of d.articles) {
     add("report", a.title, `${a.source} · ${fmtDate(a.published)}`,
-      [[a.title, 4], [a.summary || "", 1], [a.source, 1], [(a.entities || []).map((k) => k.split(":").slice(1).join(":")).join(" "), 2]],
+      [[a.title, 4], [a.summary || "", 1], [a.source, 1], [(a.entities || []).map((k) => k.split(":").slice(1).join(":")).join(" "), 2],
+       [(a.affected || []).map((p) => `${p.vendor} ${p.product}`).join(" "), 3]],
       () => openArticle(a.id), a.published);
   }
   if (state.rw) {
@@ -254,6 +255,7 @@ function searchAll(raw, limit = 200) {
         for (const t of f.toks) {
           let m = 0;
           if (t === qt) m = 3;
+          else if (f.exact) m = 0;  // facet words like sectors: whole words only ("hospital" ≠ "hospitality")
           else if (t.startsWith(qt)) m = 2;
           else if (qt.length >= 4 && !/\d/.test(qt) && t.includes(qt)) m = 1;
           else if (qt.length >= 5 && !/\d/.test(qt) && editWithin1(qt, t)) m = 0.8;  // typos, but never in IDs
@@ -531,6 +533,7 @@ function cveBadges(c) {
   else if (c.exploited_reported) out.push(el("span", { class: "badge itw", title: "Reported exploited in the news" }, "ITW"));
   if (c.kev && c.kev.ransomware) out.push(el("span", { class: "badge rw", title: "Known ransomware use" }, "RANSOMWARE"));
   if (c.poc_count) out.push(el("span", { class: "badge poc", title: "Public exploit / proof of concept" }, `POC ${c.poc_count}`));
+  if (c.unverified) out.push(el("span", { class: "badge unv", title: "Neither NVD nor CISA KEV has a record of this CVE ID. It may be a typo in a report, or too new for NVD." }, "NOT IN NVD"));
   return out;
 }
 
@@ -975,7 +978,7 @@ function openActor(name) {
     a.description ? el("section", {}, el("h4", {}, "MITRE ATT&CK description"), el("div", { class: "dim" }, a.description)) : null,
     a.evidence.length ? el("section", {}, el("h4", {}, "In the reports"),
       ...a.evidence.map((e) => el("div", { class: "list-row", onclick: () => openArticle(e.article) },
-        el("div", { class: "dim" }, `“${e.quote}”`),
+        el("div", { class: "dim" }, `“${e.quote}”`, e.level === "suspected" ? el("span", { class: "badge", style: { marginLeft: "6px" } }, "suspected") : null),
         el("div", { class: "s" }, state.arts[e.article] ? state.arts[e.article].source : "")))) : null,
     (a.sectors.length || a.countries.length) ? el("section", {}, el("h4", {}, "Targeting (from reports)"),
       a.sectors.length ? el("div", {}, ...countChips(a.sectors)) : null,
@@ -1360,6 +1363,8 @@ function openStory(id) {
       el("h2", {}, s.title),
       el("div", { class: "dim mono", style: { fontSize: "11.5px" } }, `${arts.length} reports from ${s.sources.length} sources · ${fmtDate(s.first_seen)} – ${fmtDate(s.last_seen)}`)),
     s.summary ? el("section", {}, el("h4", {}, "Summary"), el("div", {}, s.summary)) : null,
+    s.checked ? el("section", {}, el("h4", {}, "Claude check"),
+      el("div", { class: "dim" }, s.checked.same_event ? "✓ Reports confirmed as the same event. " : "Some reports were removed as unrelated. ", s.checked.reason)) : null,
     el("section", {}, el("h4", {}, "Linked by"), el("div", {}, ...s.shared_entities.map(chip))),
     el("section", {}, el("h4", {}, "All entities"), el("div", {}, ...s.entities.map(chip))),
     sentinelSection(`Story: ${s.title}`, {
@@ -1369,6 +1374,18 @@ function openStory(id) {
     el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...reportList(arts)));
 }
 
+const PRE_LABEL = { internet_facing: "Internet-facing", auth_required: "Needs authentication", user_interaction: "Needs user interaction" };
+function scopeSection(a) {
+  const pre = Object.entries(a.preconditions || {}).filter(([, v]) => v === "yes" || v === "no");
+  if (!(a.affected || []).length && !(a.platforms || []).length && !pre.length && !(a.regions || []).length) return null;
+  return el("section", {}, el("h4", {}, "Affected scope"),
+    ...(a.affected || []).map((p) => el("div", { class: "list-row", style: { cursor: "default" } },
+      el("div", { class: "t" }, `${p.vendor} ${p.product}`), p.versions ? el("div", { class: "s" }, `Versions: ${p.versions}`) : null)),
+    (a.platforms || []).length ? el("div", { style: { marginTop: "6px" } }, ...a.platforms.map((x) => el("span", { class: "chip", style: { "--tc": "#6fd6ff" } }, x))) : null,
+    (a.regions || []).length ? el("div", { style: { marginTop: "6px" } }, ...a.regions.map((x) => el("span", { class: "chip", style: { "--tc": "#c9b8ff" } }, x))) : null,
+    pre.length ? el("div", { style: { marginTop: "6px" } }, ...pre.map(([k, v]) =>
+      el("span", { class: `badge ${v === "yes" ? "kev" : ""}`, style: { marginRight: "4px" } }, `${PRE_LABEL[k]}: ${v}`))) : null);
+}
 function openArticle(id) {
   const a = state.arts[id];
   if (!a) return;
@@ -1377,7 +1394,11 @@ function openArticle(id) {
       el("div", { class: "dim mono", style: { fontSize: "11.5px" } }, `${fmtDate(a.published)} · ${a.method === "ai" ? "AI-extracted" : "keyword-extracted"}`),
       el("div", { style: { marginTop: "6px" } }, el("a", { href: a.url, target: "_blank", rel: "noopener noreferrer" }, "Read the original ↗"))),
     a.summary ? el("section", {}, el("h4", {}, "Summary"), el("div", {}, a.summary)) : null,
-    a.entities.length ? el("section", {}, el("h4", {}, "Entities"), el("div", {}, ...a.entities.map(chip))) : null,
+    scopeSection(a),
+    a.entities.length ? el("section", {}, el("h4", {}, "Entities"), el("div", {}, ...a.entities.map(chip)),
+      ...Object.entries(a.attribution || {}).filter(([, lvl]) => lvl && lvl !== "confirmed").map(([n, lvl]) =>
+        el("div", { class: "dim", style: { fontSize: "11.5px", marginTop: "4px" } },
+          `${n}: ${lvl === "suspected" ? "suspected attribution (hedged in the report)" : "mentioned only, not attributed"}`))) : null,
     a.iocs.length ? el("section", {}, el("h4", {}, "Indicators"), ...a.iocs.map((i) => el("div", { class: "ioc" }, `${i.type}  ${i.value}`))) : null);
 }
 
@@ -1489,6 +1510,25 @@ function viewCves() {
       : el("div", { class: "dim" }, "CVE intelligence will appear after the next pipeline run.")];
 }
 
+function qualitySection(d) {
+  const q = d.quality;
+  if (!q) return null;
+  const pctOrDash = (x) => (x == null ? "not measured yet" : `${Math.round(x * 100)}%`);
+  const rows = [
+    ["Keyword engine precision (14 days)", q.keyword_precision == null ? "not measured yet"
+      : `${pctOrDash(q.keyword_precision)} of ${q.keyword_found} finds were right, across ${q.spot_articles_14d} spot-checked reports; ${q.keyword_missed} missed`],
+    ["Stories checked by Claude", `${q.stories_checked} (${q.stories_split} split or removed)`],
+    ["Actor attributions checked", `${q.attribution_checked} (${q.attribution_rejected} downgraded to mentions)`],
+    ["CVE IDs unknown to NVD and KEV", `${q.unverified_cves} (ranked lower and marked "NOT IN NVD")`],
+    ["Check tokens so far", `${q.usage.requests} checks · ${q.usage.input_tokens.toLocaleString()} in / ${q.usage.output_tokens.toLocaleString()} out (batched, half price)`],
+  ];
+  return el("div", {}, el("h3", { style: { marginTop: "14px" } }, "Data quality"),
+    el("p", { class: "dim" }, "Claude double-checks a sample of the pipeline's work each day: whether grouped reports really are one event, whether hedged actor attributions hold up, and how often the free keyword engine is wrong. Actors only count as attributed when a report quotes evidence; passing mentions don't shape actor profiles."),
+    el("table", { class: "ents" }, el("tbody", {}, ...rows.map(([k, v]) => el("tr", { style: { cursor: "default" } }, el("td", { class: "dim" }, k), el("td", {}, v))))),
+    q.pending_batch ? el("p", { class: "dim" }, "A batch of checks is in progress; its results are applied on the next update.") : null,
+    d.source_weights ? el("p", { class: "dim", style: { fontSize: "11.5px" } },
+      "Source weights in scoring: ", Object.entries(d.source_weights).map(([n, w]) => `${n} ×${w}`).join(", "), ".") : null);
+}
 function viewAbout() {
   const d = state.data;
   return [el("h2", {}, "About"),
@@ -1496,6 +1536,7 @@ function viewAbout() {
       el("p", {}, "Threat Intel Kit reads public security news and vendor threat research, extracts threat actors, malware, CVEs and MITRE ATT&CK techniques from each report, and links reports that describe the same activity into correlated stories."),
       el("p", {}, `Engine: ${d.mode === "ai" ? "Claude (structured extraction and a daily briefing)" : "keyword matching against the MITRE ATT&CK catalogue"}. Updated ${ago(d.generated_at)}. Exploited vulnerabilities come from the CISA KEV catalogue.`),
       el("p", {}, "Everything links back to its original source. AI-extracted details can be wrong, so verify before acting."),
+      qualitySection(d),
       el("p", {}, el("a", { href: "https://github.com/Paul-Codes/threat-intel-dashboard", target: "_blank", rel: "noopener noreferrer" }, "Source code on GitHub ↗")))];
 }
 

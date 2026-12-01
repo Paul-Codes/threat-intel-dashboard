@@ -11,7 +11,7 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 
 from .attack import Resolver
-from .correlate import ROUNDUP_RE
+from .correlate import ROUNDUP_RE, attributed_actors
 
 
 def build_profiles(result: dict, resolver: Resolver, cve_records: list[dict]) -> list[dict]:
@@ -28,6 +28,7 @@ def build_profiles(result: dict, resolver: Resolver, cve_records: list[dict]) ->
     for art, ext, published, norm in items:
         roundup = bool(ROUNDUP_RE.search(art["title"]))
         actors_here = list(norm["actor"].keys())
+        linked = set(attributed_actors(norm))
         for name in actors_here:
             p = per.setdefault(name, {
                 "sectors": Counter(), "countries": Counter(), "techniques": Counter(), "malware": Counter(),
@@ -38,21 +39,24 @@ def build_profiles(result: dict, resolver: Resolver, cve_records: list[dict]) ->
             if 0 <= day < 30:
                 p["days"][day] += 1
             info = norm["actor"][name]
+            if name not in linked:
+                continue  # a passing mention: counts as activity, but says nothing about the actor
             if info.get("country"):
                 p["attributed"][info["country"]] += 1
             if info.get("motivation") and info["motivation"] != "unknown":
                 p["motivation"][info["motivation"]] += 1
             if info.get("evidence") and len(p["evidence"]) < 3 and not roundup:
-                p["evidence"].append({"quote": info["evidence"], "article": art["id"]})
+                p["evidence"].append({"quote": info["evidence"], "article": art["id"],
+                                      "level": info.get("attribution")})
             if roundup:
-                # Roundups mention many unrelated things; don't attribute
-                # their targeting or techniques to this actor.
+                # Roundups and passing mentions don't tie this actor to the
+                # article's targeting or techniques.
                 continue
             p["sectors"].update(ext.get("sectors", []))
             p["countries"].update(ext.get("countries", []))
             p["techniques"].update(norm["technique"].keys())
             p["malware"].update(norm["malware"].keys())
-            p["related"].update(a for a in actors_here if a != name)
+            p["related"].update(a for a in linked if a != name)
 
     profiles = []
     for key, ent in entities.items():

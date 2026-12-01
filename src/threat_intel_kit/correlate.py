@@ -8,6 +8,7 @@ from datetime import datetime, timedelta, timezone
 from itertools import combinations
 
 from .attack import Resolver
+from .config import DEFAULT_SOURCE_WEIGHT, SOURCE_WEIGHT
 
 CVE_RE = re.compile(r"^CVE-\d{4}-\d{4,7}$")
 SEVERITY_RANK = {"low": 0, "medium": 1, "high": 2, "critical": 3}
@@ -16,7 +17,7 @@ STORY_LINK_TYPES = ("actor", "malware", "cve")
 ROUNDUP_RE = re.compile(
     r"recap|round-?up|weekly|week in|this week|threat intelligence report|newsletter|"
     r"digest|wrap-?up|patch tuesday|\bbriefing\b|\bnews in brief\b|threat evolution in|"
-    r"\bstatistics\b|\bin review\b|landscape report", re.IGNORECASE)
+    r"\bstatistics\b|\bin review\b|landscape report|threatsday|\bbulletin\b|in other news", re.IGNORECASE)
 
 
 def _parse_time(value: str | None) -> datetime:
@@ -27,6 +28,26 @@ def _parse_time(value: str | None) -> datetime:
         except ValueError:
             pass
     return datetime.now(timezone.utc)
+
+
+RANK = {"mentioned": 0, "suspected": 1, "confirmed": 2}
+
+
+def attribution_level(a: dict) -> str:
+    """How strongly an article ties an actor to the activity.
+
+    An actor only counts as attributed (for targeting, techniques, CVEs, IOCs)
+    with a supporting evidence quote. Keyword matches have no quote, so they
+    are mentions. A Claude attribution check can downgrade a link.
+    """
+    if a.get("verified") is False or not (a.get("evidence") or "").strip():
+        return "mentioned"
+    level = a.get("attribution") or "confirmed"  # extractions made before this field existed
+    return level if level in RANK else "mentioned"
+
+
+def attributed_actors(norm: dict) -> list[str]:
+    return [n for n, info in norm["actor"].items() if info.get("attributed")]
 
 
 def normalise(extraction: dict, resolver: Resolver) -> dict:
@@ -51,8 +72,13 @@ def normalise(extraction: dict, resolver: Resolver) -> dict:
             "motivation": a.get("motivation") or "unknown",
             "country": a.get("attributed_country"),
             "evidence": a.get("evidence") or "",
+            "attribution": "mentioned", "attributed": False,
         })
         info["aliases"].update(x for x in a.get("aliases", []) if x and x != name)
+        level = attribution_level(a)
+        if RANK[level] > RANK[info["attribution"]]:
+            info.update(attribution=level, evidence=a.get("evidence") or info["evidence"])
+        info["attributed"] = info["attribution"] in ("confirmed", "suspected")
     for m in extraction.get("malware", []):
         entry = resolver.software_entry(m) if m else None
         name = entry["name"] if entry else (m or "").strip()
@@ -141,7 +167,8 @@ def correlate(articles: list[dict], resolver: Resolver, kev: list[dict], days: i
             }
 
     for ent in entities.values():
-        n30, n7, nsrc = len(ent["articles"]), ent["count_7d"], len(ent["sources"])
+        n30, n7 = len(ent["articles"]), ent["count_7d"]
+        nsrc = sum(SOURCE_WEIGHT.get(s, DEFAULT_SOURCE_WEIGHT) for s in ent["sources"])
         recency_days = (now - ent["last_seen"]).total_seconds() / 86400
         kev_bonus = 3 if ent["detail"].get("kev") else 0
         ent["score"] = round(n7 * 2 + n30 * 0.5 + nsrc * 1.5 + kev_bonus - min(recency_days, 30) * 0.1, 2)
@@ -192,7 +219,8 @@ def correlate(articles: list[dict], resolver: Resolver, kev: list[dict], days: i
             "entities": [k for k, _ in keys.most_common(15)],
             "first_seen": min(p for _, _, p in members).isoformat(),
             "last_seen": max(p for _, _, p in members).isoformat(),
-            "score": round(len(members) + len(sources) * 1.5 + top_sev * 2, 2),
+            "score": round(len(members) + sum(SOURCE_WEIGHT.get(s, DEFAULT_SOURCE_WEIGHT) for s in sources) * 1.5
+                           + top_sev * 2, 2),
         })
     stories.sort(key=lambda s: (s["score"], s["last_seen"]), reverse=True)
 
