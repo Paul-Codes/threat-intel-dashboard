@@ -471,3 +471,60 @@ body.lite .stage { display: none; }
 }
 .stat .delta { font-size: 11px; margin-left: 5px; vertical-align: 2px; }
 .stat .delta.bad { color: var(--red); } .stat .delta.good { color: var(--ok); } .stat .delta.flat { color: var(--dim); }
+
+/* ---------- accounts ---------- */
+.acct { position: relative; align-self: center; margin-right: 10px; }
+.acct-btn { background: transparent; border: 1px solid var(--line-hi); color: var(--text); font: 11px var(--mono); padding: 6px 10px; cursor: pointer; white-space: nowrap; }
+.acct-btn:hover { border-color: var(--pink); }
+.acct-team { color: var(--dim); }
+.acct-menu { position: absolute; right: 0; top: 110%; min-width: 230px; z-index: 70; background: var(--panel-solid); border: 1px solid var(--line-hi);
+  box-shadow: 0 12px 40px rgba(0,0,0,.5); padding: 6px 0; font: 12px var(--mono); }
+.acct-menu .acct-h { padding: 4px 12px; color: var(--dim); font-size: 11px; }
+.acct-menu button, .acct-menu a { display: block; width: 100%; text-align: left; background: none; border: 0; padding: 6px 12px; color: var(--text); cursor: pointer; }
+.acct-menu button:hover, .acct-menu a:hover { background: rgba(255,79,176,.08); text-decoration: none; }
+.acct-menu button.on::before { content: "● "; color: var(--pink); }
+.acct-menu hr { border: 0; border-top: 1px solid var(--line); margin: 4px 0; }
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 100; background: var(--panel-solid); color: var(--text);
+  border: 1px solid var(--line-hi); padding: 10px 14px; font-size: 13px; max-width: min(520px, 90vw); box-shadow: 0 8px 30px rgba(0,0,0,.5); }
+.toast.error { border-color: var(--red); }
+.team-list .list-row.on { border-left: 2px solid var(--pink); }
+.team-detail { margin-top: 18px; }
+.btn.danger { border-color: var(--red); color: var(--red); }
+.pf-grid.readonly { opacity: .75; }
+@media (max-width: 720px) { .acct { order: 5; margin: 6px 16px; align-self: flex-start; } }
+
+/* ---------- themes and density ---------- */
+:root[data-theme="light"] {
+  --bg: #f6f4fa; --bg-2: #ffffff; --panel: #ffffff; --panel-solid: #ffffff;
+  --line: #ddd5ea; --line-hi: #b8a8d4; --text: #1d1530; --dim: #5a4d73; --faint: #6e6288;
+  --pink: #c4187a; --pink-soft: #a3126a; --violet: #5b3fd1; --violet-soft: #4b33b0;
+  --red: #c4253a; --amber: #9a6100; --ok: #0d7a55;
+  --c-actor: #c4187a; --c-malware: #5b3fd1; --c-cve: #9a6100; --c-technique: #0b6f99;
+}
+:root[data-theme="contrast"] {
+  --bg: #000000; --bg-2: #000000; --panel: #000000; --panel-solid: #000000;
+  --line: #8a8a8a; --line-hi: #ffffff; --text: #ffffff; --dim: #e6e6e6; --faint: #d0d0d0;
+  --pink: #ff7ac8; --pink-soft: #ffb3df; --violet: #c2b0ff; --violet-soft: #ddd1ff;
+  --red: #ff8a95; --amber: #ffd27f; --ok: #8fffd0;
+}
+:root[data-theme="light"] body { background: var(--bg); }
+:root[data-theme="contrast"] body { background: #000; }
+:root[data-theme="light"] .topbar { background: rgba(255,255,255,.92); }
+:root[data-theme="contrast"] .topbar { background: #000; }
+:root[data-theme="light"] .search-pop, :root[data-theme="light"] .drawer { background: #fff; }
+:root[data-theme="light"] .stat .v.hot { text-shadow: none; }
+/* the 3D map is designed for a dark background: keep it dark in every theme */
+:root[data-theme="light"] .stage { background: #0b0814; }
+:root[data-theme="contrast"] a { text-decoration: underline; }
+body.compact .panel .body { padding: 6px 8px; font-size: 12px; }
+body.compact .list-row { padding-top: 3px; padding-bottom: 3px; }
+body.compact .sum-tile { padding: 6px 10px; }
+body.compact .sum-big { font-size: 18px; }
+/* The map keeps its dark palette in every theme, so its cards stay readable. */
+:root[data-theme="light"] .stage {
+  --text: #eadfff; --dim: #9283b0; --faint: #8a7cab; --line: #2c1f42; --line-hi: #5a3a7f;
+  --panel: rgba(17, 12, 28, 0.78); --panel-solid: #120d1e; --pink: #ff4fb0; --pink-soft: #ff8fd0;
+  --violet: #a184ff; --violet-soft: #c9b8ff; --red: #ff5a6e; --amber: #ffc46b; --ok: #7cf2c3;
+  --c-actor: #ff4fb0; --c-malware: #a184ff; --c-cve: #ffc46b; --c-technique: #6fd6ff;
+  color: var(--text);
+}

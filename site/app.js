@@ -3,14 +3,15 @@
 // is only ever inserted with textContent (never innerHTML), and links are
 // restricted to http(s).
 // The ?v= query keeps these modules in step with app.js after a deploy (Pages caches for 10 minutes).
-import { startStreams } from "./streams.js?v=20261201e";
-import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261201e";
+import { startStreams } from "./streams.js?v=20261201f";
+import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261201f";
+import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261201f";
 
 const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", technique: "#6fd6ff" };
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-const state = { data: null, ents: {}, arts: {}, stories: {}, related: {}, cves: {}, cveList: [], iocs: [], iocsByArticle: {}, actors: {}, actorList: [], techs: {}, techView: null, iocByKey: {}, rw: null, rwGroups: {}, rwByEntity: {}, changes: null, isNew: new Set(), profile: null, relOnly: false, rel: new Map(), catalog: null };
+const state = { data: null, ents: {}, arts: {}, stories: {}, related: {}, cves: {}, cveList: [], iocs: [], iocsByArticle: {}, actors: {}, actorList: [], techs: {}, techView: null, iocByKey: {}, rw: null, rwGroups: {}, rwByEntity: {}, changes: null, isNew: new Set(), profile: null, relOnly: false, rel: new Map(), catalog: null, me: null, teams: [], team: null, settings: null };
 const $ = (id) => document.getElementById(id);
 
 // ---------- tiny DOM helpers ----------
@@ -707,25 +708,37 @@ function viewProfile() {
   drawProducts();
 
   const status = el("div", { class: "dim", style: { margin: "8px 0" } });
-  const save = () => { saveProfile(sanitizeProfile(p)); status.textContent = `Saved in this browser at ${new Date().toLocaleTimeString()}.`; renderPanels(); };
+  const team = activeTeam();
+  const editable = canEdit();
+  // Team mode saves to the shared team profile (editors and owners); otherwise to this browser.
+  const persist = async (prof, msg) => {
+    if (team) {
+      try {
+        await rpc("save_team_profile", { p_team: team.id, p_profile: prof });
+        state.profile = prof; computeRelevance(); renderStage(); renderSummary();
+        status.textContent = `${msg || "Saved"} to ${team.name} at ${new Date().toLocaleTimeString()}. Everyone in the team sees it.`;
+      } catch (e) { status.textContent = `Not saved: ${e.message}`; return false; }
+    } else {
+      saveProfile(prof);
+      status.textContent = `${msg || "Saved"} in this browser at ${new Date().toLocaleTimeString()}.`;
+    }
+    renderPanels();
+    return true;
+  };
+  const save = () => persist(sanitizeProfile(p));
   const fileIn = el("input", { type: "file", accept: "application/json,.json", hidden: true });
   fileIn.addEventListener("change", async () => {
     const f = fileIn.files && fileIn.files[0];
     if (!f || f.size > 200000) { status.textContent = "That file is too large or missing."; return; }
-    try {
-      saveProfile(sanitizeProfile(JSON.parse(await f.text())));
-      status.textContent = "Profile imported.";
-      route(false);
-    } catch { status.textContent = "That file isn't a valid profile."; }
+    let parsed;
+    try { parsed = sanitizeProfile(JSON.parse(await f.text())); } catch { status.textContent = "That file isn't a valid profile."; return; }
+    if (await persist(parsed, "Imported")) route(false);
   });
   const relCount = state.rel ? state.rel.size : 0;
   const relArts = state.data.articles.filter((a) => relOf(`a:${a.id}`));
   const relCves = state.cveList.filter((c) => relOf(`cve:${c.id}`)).map((c) => c.id);
-  return [el("h2", {}, "Organisation profile"),
-    el("p", { class: "dim", style: { marginTop: "-6px" } },
-      "Describe what you run and who you are, and the dashboard highlights what's relevant to you. ",
-      el("b", {}, "The profile is stored only in this browser."), " It isn't uploaded, sent to Claude or put in links. Matching runs here as plain code."),
-    el("div", { class: "pf-grid" },
+  const local = loadProfile();
+  const form = el("div", { class: `pf-grid${editable ? "" : " readonly"}` },
       el("div", { class: "pf-field wide" }, el("label", {}, "Vendors and products you run"),
         el("div", { class: "pf-row" }, vIn, pIn,
           el("label", { class: "pf-check", for: "pf-net" }, netIn, " internet-facing"),
@@ -735,12 +748,29 @@ function viewProfile() {
       chipEditor("Countries", p.countries, cat.countries.map((c) => c.name), "e.g. United Kingdom"),
       chipEditor("Regions", p.regions, cat.regions, "e.g. Europe"),
       chipEditor("Platforms (cloud, identity, endpoint)", p.platforms, [...cat.platforms, "Okta", "Entra ID", "Google Workspace", "Salesforce", "VMware"], "e.g. Microsoft 365"),
-      chipEditor("Priority actors to watch", p.actors, cat.actors.map((a) => a.name), "e.g. Scattered Spider")),
+      chipEditor("Priority actors to watch", p.actors, cat.actors.map((a) => a.name), "e.g. Scattered Spider"));
+  if (!editable) form.querySelectorAll("input, button").forEach((x) => { x.disabled = true; });
+  return [el("h2", {}, "Organisation profile"),
+    team
+      ? el("p", { class: "dim", style: { marginTop: "-6px" } }, "Team profile for ", el("b", {}, team.name),
+          editable ? ". Changes are shared with everyone in the team and recorded in its audit log." : ". You're a viewer, so it's read only.",
+          " It is stored in the team's private Supabase database, never in public files or sent to Claude. Matching runs in your browser.")
+      : el("p", { class: "dim", style: { marginTop: "-6px" } },
+          "Describe what you run and who you are, and the dashboard highlights what's relevant to you. ",
+          el("b", {}, "The profile is stored only in this browser."), " It isn't uploaded, sent to Claude or put in links. Matching runs here as plain code.",
+          authEnabled() ? " Sign in to share a profile with your team." : ""),
+    form,
     el("div", { class: "btnrow", style: { marginTop: "12px" } },
-      el("button", { class: "btn", type: "button", onclick: save }, "Save profile"),
+      editable ? el("button", { class: "btn", type: "button", onclick: save }, team ? "Save team profile" : "Save profile") : null,
+      team && editable && !profileEmpty(local) ? el("button", { class: "btn ghost", type: "button", onclick: async () => {
+        if (confirm(`Replace ${team.name}'s profile with the one saved in this browser?`) && await persist(sanitizeProfile(local), "Copied this browser's profile")) route(false);
+      } }, "Use this browser's profile") : null,
       el("button", { class: "btn ghost", type: "button", onclick: () => download("threat-intel-kit-profile.json", JSON.stringify(sanitizeProfile(p), null, 1), "application/json") }, "Export"),
-      el("button", { class: "btn ghost", type: "button", onclick: () => fileIn.click() }, "Import"),
-      el("button", { class: "btn ghost", type: "button", onclick: () => { if (confirm("Delete the profile from this browser?")) { clearProfile(); route(false); renderPanels(); } } }, "Delete profile"),
+      editable ? el("button", { class: "btn ghost", type: "button", onclick: () => fileIn.click() }, "Import") : null,
+      editable ? el("button", { class: "btn ghost", type: "button", onclick: async () => {
+        if (team) { if (confirm(`Clear ${team.name}'s shared profile for everyone?`) && await persist(EMPTY_PROFILE(), "Cleared")) route(false); }
+        else if (confirm("Delete the profile from this browser?")) { clearProfile(); route(false); renderPanels(); }
+      } }, team ? "Clear team profile" : "Delete profile") : null,
       fileIn),
     status,
     profileEmpty(state.profile) ? null : el("div", {},
@@ -769,6 +799,286 @@ function stixFor(iocs) {
     labels: ["malicious-activity"], object_marking_refs: ["marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9"],
   }));
   return { type: "bundle", id: `bundle--${crypto.randomUUID()}`, objects: objs };
+}
+
+// ---------- accounts and teams (Supabase) ----------
+// Signing in is optional. Team data lives in Supabase behind row-level security;
+// the public dashboard data never depends on it.
+const TEAM_KEY = "tik.team";
+const INVITE_KEY = "tik.pendingInvite";
+function toast(msg, kind = "info") {
+  const t = el("div", { class: `toast ${kind}`, role: "status" }, msg);
+  document.body.append(t);
+  setTimeout(() => t.remove(), kind === "error" ? 8000 : 4000);
+}
+const roleLabel = { owner: "Owner", editor: "Editor", viewer: "Viewer" };
+const activeTeam = () => (state.team && state.teams.find((t) => t.id === state.team)) || null;
+const canEdit = () => { const t = activeTeam(); return !t || t.role === "owner" || t.role === "editor"; };
+
+async function loadTeams() {
+  if (!currentUser()) { state.teams = []; state.team = null; return; }
+  try {
+    state.me = await rpc("whoami");
+    const rows = await api(`team_members?select=role,team_id,teams(id,name,briefings_enabled)&user_id=eq.${encodeURIComponent(currentUser().id)}`);
+    state.teams = (rows || []).filter((r) => r.teams).map((r) => ({ id: r.teams.id, name: r.teams.name, role: r.role, briefings: r.teams.briefings_enabled }))
+      .sort((a, b) => a.name.localeCompare(b.name));
+  } catch (e) { toast(`Couldn't load your teams: ${e.message}`, "error"); state.teams = []; }
+  let saved = null;
+  try { saved = localStorage.getItem(TEAM_KEY); } catch { /* ignore */ }
+  state.team = state.teams.some((t) => t.id === saved) ? saved : null;
+  await loadTeamProfile();
+}
+async function loadTeamProfile() {
+  if (!state.team) { state.profile = loadProfile(); computeRelevance(); return; }
+  try {
+    const rows = await api(`team_profiles?select=profile,updated_at&team_id=eq.${state.team}`);
+    state.teamProfileUpdated = rows && rows[0] ? rows[0].updated_at : null;
+    state.profile = sanitizeProfile((rows && rows[0] && rows[0].profile) || {});
+  } catch (e) { toast(`Couldn't load the team profile: ${e.message}`, "error"); state.profile = loadProfile(); }
+  computeRelevance();
+}
+async function switchTeam(id) {
+  state.team = id || null;
+  try { if (id) localStorage.setItem(TEAM_KEY, id); else localStorage.removeItem(TEAM_KEY); } catch { /* ignore */ }
+  await loadTeamProfile();
+  renderAccount(); renderStage(); renderPanels(); renderSummary(); route(false);
+}
+function renderAccount() {
+  const box = $("acct");
+  if (!box) return;
+  if (!authEnabled()) { box.hidden = true; return; }
+  box.hidden = false;
+  const u = currentUser();
+  if (!u) {
+    box.replaceChildren(el("button", { class: "acct-btn", type: "button", onclick: () => signIn().catch((e) => toast(e.message, "error")) }, "Sign in with GitHub"));
+    return;
+  }
+  const t = activeTeam();
+  const menu = el("div", { class: "acct-menu", hidden: true, role: "menu" },
+    el("div", { class: "acct-h" }, `Signed in as @${u.login || "unknown"}`),
+    el("div", { class: "acct-h" }, "Profile used for matching"),
+    el("button", { type: "button", role: "menuitemradio", "aria-checked": String(!t), class: !t ? "on" : "", onclick: () => switchTeam(null) }, "This browser only"),
+    ...state.teams.map((x) => el("button", { type: "button", role: "menuitemradio", "aria-checked": String(t && t.id === x.id), class: t && t.id === x.id ? "on" : "",
+      onclick: () => switchTeam(x.id) }, `${x.name} · ${roleLabel[x.role]}`)),
+    el("hr"),
+    el("a", { href: "#/team", role: "menuitem" }, "Teams and invites"),
+    el("a", { href: "#/settings", role: "menuitem" }, "Settings"),
+    el("button", { type: "button", role: "menuitem", onclick: () => signOut().then(() => { state.teams = []; state.team = null; loadTeamProfile(); renderAccount(); route(false); toast("Signed out."); }) }, "Sign out"));
+  const btn = el("button", { class: "acct-btn signed", type: "button", "aria-haspopup": "menu", "aria-expanded": "false" },
+    `@${u.login || "account"}`, t ? el("span", { class: "acct-team" }, ` · ${t.name}`) : null, " ▾");
+  btn.addEventListener("click", (e) => { e.stopPropagation(); menu.hidden = !menu.hidden; btn.setAttribute("aria-expanded", String(!menu.hidden)); });
+  menu.addEventListener("click", () => { menu.hidden = true; btn.setAttribute("aria-expanded", "false"); });
+  document.addEventListener("click", () => { menu.hidden = true; btn.setAttribute("aria-expanded", "false"); });
+  box.replaceChildren(btn, menu);
+}
+async function initAccount() {
+  if (!authEnabled()) { renderAccount(); return; }
+  try { await initAuth(); } catch (e) { toast(`Sign-in failed: ${e.message}`, "error"); }
+  onAuthChange(() => renderAccount());
+  await loadTeams();
+  await loadSettingsFromServer();
+  renderAccount();
+  // An invite link opened before signing in is finished now.
+  let pending = null;
+  try { pending = sessionStorage.getItem(INVITE_KEY); } catch { /* ignore */ }
+  if (pending && currentUser()) { try { sessionStorage.removeItem(INVITE_KEY); } catch { /* ignore */ } await acceptInvite(pending); }
+}
+async function acceptInvite(tok) {
+  try {
+    const teamId = await rpc("accept_invite", { p_token: tok });
+    await loadTeams();
+    await switchTeam(teamId);
+    toast("You've joined the team.");
+    location.hash = "#/team";
+  } catch (e) { toast(e.message, "error"); location.hash = "#/team"; }
+}
+function viewJoin(tok) {
+  if (!/^[0-9a-f]{48}$/.test(tok || "")) return [el("h2", {}, "Join a team"), el("p", {}, "This invite link isn't valid.")];
+  if (!authEnabled()) return [el("h2", {}, "Join a team"), el("p", {}, "Accounts aren't switched on for this site.")];
+  if (!currentUser()) {
+    try { sessionStorage.setItem(INVITE_KEY, tok); } catch { /* ignore */ }
+    return [el("h2", {}, "Join a team"),
+      el("p", {}, "You've been invited to a team on Threat Intel Kit. Sign in with GitHub to accept; you'll come straight back here."),
+      el("button", { class: "btn", type: "button", onclick: () => signIn() }, "Sign in with GitHub")];
+  }
+  history.replaceState(null, "", "#/team");  // don't leave the token in the address bar or history
+  acceptInvite(tok);
+  return [el("h2", {}, "Joining…")];
+}
+
+function viewTeam() {
+  if (!authEnabled()) return [el("h2", {}, "Teams"), el("p", { class: "dim" }, "Accounts aren't switched on for this site yet.")];
+  if (!currentUser()) return [el("h2", {}, "Teams"),
+    el("p", {}, "Sign in with GitHub to share an organisation profile with your team. Without signing in, the dashboard still works and your profile stays in this browser."),
+    el("button", { class: "btn", type: "button", onclick: () => signIn() }, "Sign in with GitHub")];
+  const wrap = el("div", {});
+  const t = activeTeam();
+  const teamList = el("div", { class: "team-list" },
+    ...state.teams.map((x) => el("div", { class: `list-row${t && t.id === x.id ? " on" : ""}`, onclick: () => switchTeam(x.id) },
+      el("div", { class: "t" }, x.name, el("span", { class: "badge", style: { marginLeft: "6px" } }, roleLabel[x.role]), t && t.id === x.id ? el("span", { class: "dim" }, "  (active)") : null))),
+    state.teams.length ? null : el("p", { class: "dim" }, "You're not in any team yet. Create one or open an invite link."));
+  const nameIn = el("input", { placeholder: "New team name", "aria-label": "New team name", maxlength: "60" });
+  const create = el("div", { class: "toolbar" }, nameIn, el("button", { class: "btn", type: "button", onclick: async () => {
+    try { const id = await rpc("create_team", { p_name: nameIn.value.trim() }); await loadTeams(); await switchTeam(id); toast("Team created."); }
+    catch (e) { toast(e.message, "error"); }
+  } }, "Create team"));
+  wrap.append(el("h2", {}, "Teams"), teamList,
+    state.me && state.me.can_create_teams ? create : el("p", { class: "dim", style: { fontSize: "12px" } }, "Only approved accounts can create teams. Others join with an invite link."));
+  if (t) wrap.append(teamDetail(t));
+  return [wrap];
+}
+function teamDetail(t) {
+  const box = el("div", { class: "team-detail" }, el("h3", {}, `${t.name} · you are ${roleLabel[t.role].toLowerCase()}`), el("p", { class: "dim" }, "Loading…"));
+  (async () => {
+    try {
+      const [members, audit, invites] = await Promise.all([
+        api(`team_members?select=user_id,role,github_login,added_at&team_id=eq.${t.id}&order=added_at`),
+        api(`audit_log?select=at,actor_login,action,detail&team_id=eq.${t.id}&order=at.desc&limit=50`),
+        t.role === "owner" ? api(`invites?select=id,role,expires_at,max_uses,uses,revoked,created_at&team_id=eq.${t.id}&order=created_at.desc`) : Promise.resolve([]),
+      ]);
+      const me = currentUser().id;
+      const act = (fn) => async () => { try { await fn(); toast("Done."); route(false); } catch (e) { toast(e.message, "error"); } };
+      const memberRows = members.map((m) => el("tr", {},
+        el("td", {}, `@${m.github_login || "unknown"}`, m.user_id === me ? el("span", { class: "dim" }, " (you)") : null),
+        el("td", {}, t.role === "owner" && m.user_id !== me
+          ? (() => { const s = el("select", { "aria-label": `Role for ${m.github_login}` }, ...["owner", "editor", "viewer"].map((r) => el("option", { value: r }, roleLabel[r])));
+              s.value = m.role; s.addEventListener("change", act(() => rpc("set_member_role", { p_team: t.id, p_user: m.user_id, p_role: s.value }))); return s; })()
+          : roleLabel[m.role]),
+        el("td", { class: "dim" }, fmtDate(m.added_at)),
+        el("td", {}, t.role === "owner" && m.user_id !== me ? el("button", { class: "btn ghost mini", type: "button",
+          onclick: () => { if (confirm(`Remove @${m.github_login} from ${t.name}?`)) act(() => rpc("remove_member", { p_team: t.id, p_user: m.user_id }))(); } }, "Remove") : null)));
+      const sections = [
+        el("h4", {}, `Members (${members.length})`),
+        el("table", { class: "ents" }, el("thead", {}, el("tr", {}, ...["Member", "Role", "Joined", ""].map((h) => el("th", {}, h)))), el("tbody", {}, ...memberRows)),
+      ];
+      if (t.role === "owner") {
+        const role = el("select", { "aria-label": "Invite role" }, el("option", { value: "viewer" }, "Viewer (read only)"), el("option", { value: "editor" }, "Editor (can edit the profile)"));
+        const days = el("select", { "aria-label": "Invite lasts" }, ...[1, 7, 14, 30].map((d) => el("option", { value: String(d) }, `${d} day${d > 1 ? "s" : ""}`)));
+        days.value = "7";
+        const uses = el("select", { "aria-label": "Invite uses" }, ...[1, 5, 10, 50].map((n) => el("option", { value: String(n) }, `${n} use${n > 1 ? "s" : ""}`)));
+        const out = el("div", {});
+        const mk = el("button", { class: "btn", type: "button", onclick: async () => {
+          try {
+            const tok = await rpc("create_invite", { p_team: t.id, p_role: role.value, p_days: Number(days.value), p_max_uses: Number(uses.value) });
+            const link = `${location.origin}${location.pathname}#/join/${tok}`;
+            out.replaceChildren(el("div", { class: "warn" }, "Copy this link now: it is shown only once. Anyone with it can join until it expires or is used up."),
+              el("div", { class: "mono", style: { wordBreak: "break-all", margin: "6px 0" } }, link), copyBtn(link, "Copy invite link"));
+          } catch (e) { toast(e.message, "error"); }
+        } }, "Create invite link");
+        const live = invites.filter((i) => !i.revoked && Date.parse(i.expires_at) > Date.now() && i.uses < i.max_uses);
+        sections.push(el("h4", { style: { marginTop: "14px" } }, "Invite people"), el("div", { class: "toolbar" }, role, days, uses, mk), out,
+          live.length ? el("table", { class: "ents" }, el("thead", {}, el("tr", {}, ...["Role", "Expires", "Used", ""].map((h) => el("th", {}, h)))),
+            el("tbody", {}, ...live.map((i) => el("tr", {}, el("td", {}, roleLabel[i.role]), el("td", { class: "dim" }, fmtDate(i.expires_at)),
+              el("td", {}, `${i.uses}/${i.max_uses}`), el("td", {}, el("button", { class: "btn ghost mini", type: "button", onclick: act(() => rpc("revoke_invite", { p_invite: i.id })) }, "Revoke")))))) : null);
+      }
+      sections.push(el("h4", { style: { marginTop: "14px" } }, "Audit log"),
+        audit.length ? el("table", { class: "ents" }, el("tbody", {}, ...audit.map((a) => el("tr", {},
+          el("td", { class: "dim", title: new Date(a.at).toUTCString() }, fmtDate(a.at)), el("td", {}, `@${a.actor_login || "?"}`),
+          el("td", {}, a.action), el("td", { class: "dim mono", style: { fontSize: "11px" } }, JSON.stringify(a.detail).slice(0, 160))))))
+          : el("p", { class: "dim" }, "No changes yet."));
+      const leave = el("button", { class: "btn ghost", type: "button", onclick: () => { if (confirm(`Leave ${t.name}?`)) act(async () => { await rpc("remove_member", { p_team: t.id, p_user: me }); await loadTeams(); await switchTeam(null); })(); } }, "Leave team");
+      const del = t.role === "owner" ? el("button", { class: "btn ghost danger", type: "button", onclick: () => {
+        const n = prompt(`This permanently deletes ${t.name}, its profile, invites and audit log for everyone. Type the team name to confirm:`);
+        if (n !== null) act(async () => { await rpc("delete_team", { p_team: t.id, p_confirm_name: n }); await loadTeams(); await switchTeam(null); })();
+      } }, "Delete team") : null;
+      sections.push(el("div", { class: "btnrow", style: { marginTop: "14px" } }, leave, del));
+      box.replaceChildren(el("h3", {}, `${t.name} · you are ${roleLabel[t.role].toLowerCase()}`), ...sections);
+    } catch (e) { box.replaceChildren(el("p", { class: "warn" }, `Couldn't load the team: ${e.message}`)); }
+  })();
+  return box;
+}
+
+// ---------- settings: look and layout (browser, synced to your account) ----------
+const SETTINGS_KEY = "tik.settings";
+const PANEL_NAMES = { briefing: "Briefing", "p-actors": "Actors", "p-malware": "Malware", "p-new": "What's new", "p-stories": "Stories",
+  "p-kev": "KEV", "p-ransom": "Ransomware", "p-exports": "Sentinel exports", "p-vendors": "Vendors", "p-tactics": "ATT&CK heatmap",
+  "p-feeds": "Sources", "p-wire": "Wire", "p-targets": "Targets" };
+const DEFAULT_SETTINGS = { theme: "dark", density: "comfortable", start: "#/", panels: { order: [], hidden: [] } };
+function readSettings() {
+  let s = null;
+  try { s = JSON.parse(localStorage.getItem(SETTINGS_KEY)); } catch { /* ignore */ }
+  return cleanSettings(s || {});
+}
+function cleanSettings(s) {
+  const ok = (v, list, d) => (list.includes(v) ? v : d);
+  const ids = Object.keys(PANEL_NAMES);
+  return {
+    theme: ok(s.theme, ["dark", "light", "contrast"], "dark"),
+    density: ok(s.density, ["comfortable", "compact"], "comfortable"),
+    start: ok(s.start, ["#/", "#/new", "#/brief", "#/stories", "#/iocs"], "#/"),
+    lite: typeof s.lite === "boolean" ? s.lite : undefined,
+    panels: {
+      order: ((s.panels && s.panels.order) || []).filter((x) => ids.includes(x)),
+      hidden: ((s.panels && s.panels.hidden) || []).filter((x) => ids.includes(x)),
+    },
+  };
+}
+function applySettings() {
+  const s = state.settings;
+  document.documentElement.dataset.theme = s.theme;
+  document.body.classList.toggle("compact", s.density === "compact");
+  const order = [...s.panels.order, ...Object.keys(PANEL_NAMES).filter((x) => !s.panels.order.includes(x))];
+  for (const art of document.querySelectorAll(".grid > .panel")) {
+    const id = (art.querySelector(".body") || {}).id;
+    if (!id || !(id in PANEL_NAMES)) continue;
+    art.style.order = String(order.indexOf(id));
+    art.hidden = s.panels.hidden.includes(id);
+  }
+  if (typeof s.lite === "boolean" && s.lite !== state.lite) setLite(s.lite, false);
+}
+let settingsTimer = null;
+function saveSettings(next) {
+  state.settings = cleanSettings(next);
+  try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(state.settings)); } catch { /* ignore */ }
+  applySettings();
+  if (currentUser()) {
+    clearTimeout(settingsTimer);
+    settingsTimer = setTimeout(() => rpc("save_settings", { p_settings: state.settings }).catch((e) => toast(`Settings not synced: ${e.message}`, "error")), 600);
+  }
+}
+async function loadSettingsFromServer() {
+  if (!currentUser()) return;
+  try {
+    const rows = await api(`user_settings?select=settings&user_id=eq.${encodeURIComponent(currentUser().id)}`);
+    if (rows && rows[0]) { state.settings = cleanSettings(rows[0].settings); try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(state.settings)); } catch { /* ignore */ } applySettings(); }
+  } catch { /* keep local settings */ }
+}
+function viewSettings() {
+  const s = JSON.parse(JSON.stringify(state.settings));
+  const radio = (name, value, label, current, onPick) => el("label", { class: "pf-check" },
+    (() => { const i = el("input", { type: "radio", name, value }); i.checked = current === value; i.addEventListener("change", () => onPick(value)); return i; })(), ` ${label}`);
+  const panelList = el("div", {});
+  const order = () => [...s.panels.order, ...Object.keys(PANEL_NAMES).filter((x) => !s.panels.order.includes(x))];
+  const drawPanels = () => panelList.replaceChildren(...order().map((id, i, arr) => el("div", { class: "list-row", style: { cursor: "default", display: "flex", gap: "8px", alignItems: "center" } },
+    (() => { const c = el("input", { type: "checkbox", "aria-label": `Show ${PANEL_NAMES[id]}` }); c.checked = !s.panels.hidden.includes(id);
+      c.addEventListener("change", () => { s.panels.hidden = c.checked ? s.panels.hidden.filter((x) => x !== id) : [...s.panels.hidden, id]; saveSettings(s); }); return c; })(),
+    el("span", { style: { flex: "1" } }, PANEL_NAMES[id]),
+    el("button", { class: "btn ghost mini", type: "button", "aria-label": `Move ${PANEL_NAMES[id]} up`, disabled: i === 0 ? "" : null,
+      onclick: () => { const o = arr.slice(); [o[i - 1], o[i]] = [o[i], o[i - 1]]; s.panels.order = o; saveSettings(s); drawPanels(); } }, "↑"),
+    el("button", { class: "btn ghost mini", type: "button", "aria-label": `Move ${PANEL_NAMES[id]} down`, disabled: i === arr.length - 1 ? "" : null,
+      onclick: () => { const o = arr.slice(); [o[i + 1], o[i]] = [o[i], o[i + 1]]; s.panels.order = o; saveSettings(s); drawPanels(); } }, "↓"))));
+  drawPanels();
+  const pick = (key) => (v) => { s[key] = v; saveSettings(s); };
+  return [el("h2", {}, "Settings"),
+    el("p", { class: "dim", style: { marginTop: "-6px" } }, currentUser() ? "Saved to your account, so they follow you to other browsers." : "Saved in this browser. Sign in to keep them across browsers."),
+    el("div", { class: "pf-grid" },
+      el("div", { class: "pf-field" }, el("label", {}, "Theme"),
+        radio("theme", "dark", "Dark (HUD)", s.theme, pick("theme")), radio("theme", "light", "Light", s.theme, pick("theme")), radio("theme", "contrast", "High contrast", s.theme, pick("theme"))),
+      el("div", { class: "pf-field" }, el("label", {}, "Layout"),
+        radio("density", "comfortable", "Comfortable", s.density, pick("density")), radio("density", "compact", "Compact", s.density, pick("density")),
+        el("label", { class: "pf-check", style: { marginTop: "6px" } },
+          (() => { const c = el("input", { type: "checkbox" }); c.checked = state.lite; c.addEventListener("change", () => { s.lite = c.checked; saveSettings(s); }); return c; })(), " Lite mode (hide the 3D map)")),
+      el("div", { class: "pf-field" }, el("label", {}, "Open on"),
+        ...[["#/", "Overview"], ["#/new", "What's new"], ["#/brief", "Board briefing"], ["#/stories", "Stories"], ["#/iocs", "Indicators"]]
+          .map(([v, l]) => radio("start", v, l, s.start, pick("start")))),
+      el("div", { class: "pf-field wide" }, el("label", {}, "Overview panels (show, hide, reorder)"), panelList)),
+    el("div", { class: "btnrow", style: { marginTop: "12px" } },
+      el("button", { class: "btn ghost", type: "button", onclick: () => { saveSettings({ ...DEFAULT_SETTINGS }); route(false); } }, "Reset to defaults"),
+      currentUser() ? el("button", { class: "btn ghost danger", type: "button", onclick: async () => {
+        if (!confirm("Remove your team memberships and settings from the server? Teams where you're the only member are deleted.")) return;
+        try { await rpc("delete_my_data"); await loadTeams(); await switchTeam(null); toast("Your data was removed. To delete the sign-in itself, ask the site owner."); }
+        catch (e) { toast(e.message, "error"); }
+      } }, "Delete my account data") : null)];
 }
 
 // ---------- what's new helpers ----------
@@ -1025,7 +1335,7 @@ function resumeAnims() {
 }
 function startCoreOnce() {
   if (core || state.lite) return;
-  import("./core.js?v=20261201e").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
+  import("./core.js?v=20261201f").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
 }
 // Lite mode hides the 3D map: default on small screens and with reduced motion; remembered per browser.
 function initLite() {
@@ -1034,9 +1344,10 @@ function initLite() {
   state.lite = saved == null ? (reduced || matchMedia("(max-width: 700px)").matches) : saved === "1";
   document.body.classList.toggle("lite", state.lite);
 }
-function setLite(on) {
+function setLite(on, persist = true) {
   state.lite = on;
   try { localStorage.setItem("tik.lite", on ? "1" : "0"); } catch { /* ignore */ }
+  if (persist && state.settings && state.settings.lite !== on) saveSettings({ ...state.settings, lite: on });
   document.body.classList.toggle("lite", on);
   if (!on) { startCoreOnce(); requestAnimationFrame(() => { renderStage(); resumeAnims(); }); }
   renderSummary();
@@ -2346,6 +2657,8 @@ function viewAbout() {
       el("p", {}, "Threat Intel Kit reads public security news and vendor threat research, extracts threat actors, malware, CVEs and MITRE ATT&CK techniques from each report, and links reports that describe the same activity into correlated stories."),
       el("p", {}, `Engine: ${d.mode === "ai" ? "Claude (structured extraction and a daily briefing)" : "keyword matching against the MITRE ATT&CK catalogue"}. Updated ${ago(d.generated_at)}. Exploited vulnerabilities come from the CISA KEV catalogue.`),
       el("p", {}, "Everything links back to its original source. AI-extracted details can be wrong, so verify before acting."),
+      authEnabled() ? el("p", {}, el("b", {}, "Accounts: "),
+        "signing in is optional. If you sign in with GitHub, the site's Supabase database stores your GitHub user ID, username and the email address GitHub shares, your team memberships, your teams' shared profiles and their audit logs, and your display settings. Only members of a team can read its data. Team profiles are never put in public files or sent to Claude. Use Settings > Delete my account data to remove your memberships and settings; to remove the sign-in itself, ask the site owner.") : null,
       el("p", {}, el("b", {}, "Privacy: "), "your organisation profile (", el("a", { href: "#/profile" }, "Profile"),
         ") is stored only in your browser's local storage. It isn't uploaded, sent to Claude, put in links or shared with anyone, and matching runs in your browser. Delete it from the Profile page at any time. The site sets no cookies and has no analytics."),
       el("p", {}, el("b", {}, "Indicator confirmation: "),
@@ -2361,7 +2674,14 @@ function route(fromNav = true) {
     ensureVictims().then(() => route(fromNav));
     return;
   }
-  const views = { "#/stories": viewStories, "#/actors": viewActors, "#/techniques": viewTechniques, "#/ransomware": viewRansomware, "#/iocs": viewIocs, "#/brief": viewBrief, "#/new": viewNew, "#/search": viewSearch, "#/profile": viewProfile, "#/cves": viewCves, "#/entities": viewEntities, "#/feed": viewFeed, "#/about": viewAbout };
+  const views = { "#/stories": viewStories, "#/actors": viewActors, "#/techniques": viewTechniques, "#/ransomware": viewRansomware, "#/iocs": viewIocs, "#/brief": viewBrief, "#/team": viewTeam, "#/settings": viewSettings, "#/new": viewNew, "#/search": viewSearch, "#/profile": viewProfile, "#/cves": viewCves, "#/entities": viewEntities, "#/feed": viewFeed, "#/about": viewAbout };
+  if (h.startsWith("#/join/")) {  // invite links: #/join/<token>
+    closeDrawerSilently();
+    $("overview").classList.add("hidden");
+    $("view").classList.remove("hidden");
+    $("view").replaceChildren(...viewJoin(h.slice(7)));
+    return;
+  }
   const detail = h.startsWith("#/e/") || h.startsWith("#/s/") || h.startsWith("#/t/");
   if (!detail) {
     state.returnTo = h;
@@ -2395,7 +2715,14 @@ async function boot() {
     return;
   }
   renderStats();
+  state.settings = readSettings();
   initLite();
+  if (typeof state.settings.lite === "boolean") { state.lite = state.settings.lite; document.body.classList.toggle("lite", state.lite); }
+  applySettings();
+  const startHash = state.settings.start;
+  if ((!location.hash || location.hash === "#/") && !new URLSearchParams(location.search).has("code") && startHash !== "#/") {
+    history.replaceState(null, "", startHash);
+  }
   streams = startStreams($("streams"), $("stage"), { reduced, isActive: animActive });
   startCoreOnce();
   // Restart the loops when the map scrolls back into view (they stop themselves when it leaves).
@@ -2412,6 +2739,8 @@ async function boot() {
   renderSummary();
   initSearch();
   route();
+  applySettings();  // panels exist now
+  initAccount().then(() => { renderStage(); renderPanels(); renderSummary(); route(false); });
   // Fetch the victim list once the page is idle, so ransomware search and relevance are ready.
   (window.requestIdleCallback || ((f) => setTimeout(f, 1500)))(() => ensureVictims().then(() => { renderSummary(); }));
   let t;

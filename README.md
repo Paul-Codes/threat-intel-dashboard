@@ -113,3 +113,7 @@ For situational awareness and research. AI extraction can be wrong or incomplete
 ## Licence
 
 MIT
+
+## Accounts and teams (optional)
+
+Sign in with GitHub to share an organisation profile with your team. Teams have owners, editors and viewers, invite links (expiring, limited uses, stored hashed), and an audit log of every change. Settings (theme: dark, light or high contrast; lite mode; start page; panel layout; density) follow your account. It runs on a free Supabase project with row-level security; all writes go through checked database functions. Setup: [docs/ACCOUNTS-SETUP.md](docs/ACCOUNTS-SETUP.md). The site works exactly as before when accounts aren't configured.
