@@ -2,8 +2,9 @@
 // Security note: every string from the data file came from the internet, so it
 // is only ever inserted with textContent (never innerHTML), and links are
 // restricted to http(s).
-import { startStreams } from "./streams.js";
-import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql } from "./kql.js";
+// The ?v= query keeps these modules in step with app.js after a deploy (Pages caches for 10 minutes).
+import { startStreams } from "./streams.js?v=20261201b";
+import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql } from "./kql.js?v=20261201b";
 
 const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", technique: "#6fd6ff" };
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
@@ -31,6 +32,14 @@ function el(tag, attrs = {}, ...children) {
   for (const c of children.flat()) {
     if (c == null || c === false) continue;
     node.append(c instanceof Node ? c : document.createTextNode(String(c)));
+  }
+  // Clickable rows (div/tr/span with onclick) are reachable with Tab and open with Enter or Space.
+  if (attrs.onclick && !["A", "BUTTON", "INPUT", "SELECT", "TEXTAREA"].includes(node.tagName)) {
+    if (!node.hasAttribute("tabindex")) node.tabIndex = 0;
+    if (!node.hasAttribute("role")) node.setAttribute("role", "button");
+    node.addEventListener("keydown", (e) => {
+      if ((e.key === "Enter" || e.key === " ") && e.target === node) { e.preventDefault(); node.click(); }
+    });
   }
   return node;
 }
@@ -60,7 +69,16 @@ function chip(key) {
 function sev(level) { return el("span", { class: `sev ${level}` }, level); }
 
 // ---------- data ----------
+const getJson = (path) => fetch(path, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+
+// All data files download in parallel. The overview draws as soon as
+// dashboard.json arrives; the rest (CVEs, actors, ransomware...) fill in after.
 async function load() {
+  const pending = {
+    cves: getJson("data/cves.json"), iocs: getJson("data/iocs.json"), actors: getJson("data/actors.json"),
+    techniques: getJson("data/techniques.json"), ransomware: getJson("data/ransomware.json"),
+    changes: getJson("data/changes.json"), catalog: getJson("data/catalog.json"),
+  };
   const res = await fetch("data/dashboard.json", { cache: "no-cache" });
   if (!res.ok) throw new Error(`data/dashboard.json: HTTP ${res.status}`);
   const data = await res.json();
@@ -73,69 +91,52 @@ async function load() {
     (state.related[b] ||= []).push({ key: a, w });
   }
   for (const k in state.related) state.related[k].sort((x, y) => y.w - x.w);
-  try {
-    const cr = await fetch("data/cves.json", { cache: "no-cache" });
-    if (cr.ok) {
-      const cv = await cr.json();
-      state.cveList = cv.cves || [];
-      for (const c of state.cveList) state.cves[c.id] = c;
+  // Wrapped in an object so the caller can draw before these arrive.
+  return { rest: Promise.all(Object.values(pending)).then(([cv, io, ac, te, rw, ch, ca]) => ({ cv, io, ac, te, rw, ch, ca })) };
+}
+
+function applyExtras({ cv, io, ac, te, rw, ch, ca }) {
+  if (cv) {
+    state.cveList = cv.cves || [];
+    for (const c of state.cveList) state.cves[c.id] = c;
+  }
+  if (io) {
+    state.iocs = io.iocs || [];
+    for (const i of state.iocs) for (const a of i.articles) (state.iocsByArticle[a] ||= []).push(i);
+  }
+  if (ac) {
+    state.actorList = ac.actors || [];
+    for (const a of state.actorList) state.actors[a.name] = a;
+  }
+  if (te) {
+    state.techView = te;
+    for (const t of te.techniques) state.techs[t.id] = t;
+  }
+  if (rw) {
+    state.rw = rw;
+    for (const g of rw.groups) {
+      state.rwGroups[g.name] = g;
+      for (const k of g.entities) (state.rwByEntity[k] ||= []).push(g.name);
     }
-  } catch { /* CVE intel is optional */ }
-  try {
-    const ir = await fetch("data/iocs.json", { cache: "no-cache" });
-    if (ir.ok) {
-      state.iocs = (await ir.json()).iocs || [];
-      for (const i of state.iocs) for (const a of i.articles) (state.iocsByArticle[a] ||= []).push(i);
-    }
-  } catch { /* IOC exports are optional */ }
-  try {
-    const ar = await fetch("data/actors.json", { cache: "no-cache" });
-    if (ar.ok) {
-      state.actorList = (await ar.json()).actors || [];
-      for (const a of state.actorList) state.actors[a.name] = a;
-    }
-  } catch { /* actor profiles are optional */ }
-  try {
-    const tr = await fetch("data/techniques.json", { cache: "no-cache" });
-    if (tr.ok) {
-      state.techView = await tr.json();
-      for (const t of state.techView.techniques) state.techs[t.id] = t;
-    }
-  } catch { /* technique heatmap is optional */ }
-  try {
-    const rr = await fetch("data/ransomware.json", { cache: "no-cache" });
-    if (rr.ok) {
-      state.rw = await rr.json();
-      for (const g of state.rw.groups) {
-        state.rwGroups[g.name] = g;
-        for (const k of g.entities) (state.rwByEntity[k] ||= []).push(g.name);
+  }
+  if (ch) {
+    state.changes = ch;
+    const w = ch.windows["1d"];
+    if (w) {
+      const add = (x) => state.isNew.add(x);
+      w.articles.forEach((a) => add(`a:${a}`));
+      w.stories_new.forEach((x) => add(`s:${x.id}`));
+      w.stories_grown.forEach((x) => add(`s:${x.id}`));
+      w.entities_new.forEach((x) => add(x.key));
+      [...w.cves.kev_added, ...w.cves.ransomware, ...w.cves.epss_jumps.map((x) => x.id), ...w.cves.poc_new.map((x) => x.id)]
+        .forEach((id) => add(`cve:${id}`));
+      if (w.ransomware) {
+        w.ransomware.victims.forEach((v) => add(`v:${v.g}|${v.t}`));
+        [...w.ransomware.groups_new, ...w.ransomware.surges.map((x) => x.name)].forEach((g) => add(`rw:${g}`));
       }
     }
-  } catch { /* ransomware data is optional */ }
-  try {
-    const cr = await fetch("data/changes.json", { cache: "no-cache" });
-    if (cr.ok) {
-      state.changes = await cr.json();
-      const w = state.changes.windows["1d"];
-      if (w) {
-        const add = (x) => state.isNew.add(x);
-        w.articles.forEach((a) => add(`a:${a}`));
-        w.stories_new.forEach((x) => add(`s:${x.id}`));
-        w.stories_grown.forEach((x) => add(`s:${x.id}`));
-        w.entities_new.forEach((x) => add(x.key));
-        [...w.cves.kev_added, ...w.cves.ransomware, ...w.cves.epss_jumps.map((x) => x.id), ...w.cves.poc_new.map((x) => x.id)]
-          .forEach((id) => add(`cve:${id}`));
-        if (w.ransomware) {
-          w.ransomware.victims.forEach((v) => add(`v:${v.g}|${v.t}`));
-          [...w.ransomware.groups_new, ...w.ransomware.surges.map((x) => x.name)].forEach((g) => add(`rw:${g}`));
-        }
-      }
-    }
-  } catch { /* what's-new data is optional */ }
-  try {
-    const kr = await fetch("data/catalog.json", { cache: "no-cache" });
-    if (kr.ok) state.catalog = await kr.json();
-  } catch { /* profile form needs it; the rest works without */ }
+  }
+  if (ca) state.catalog = ca;
 }
 
 // ---------- search ----------
@@ -430,6 +431,7 @@ function saveProfile(p) {
   state.profile = p;
   computeRelevance();
   renderStage();
+  renderSummary();
 }
 function clearProfile() {
   try { localStorage.removeItem(PROFILE_KEY); localStorage.removeItem(RELONLY_KEY); } catch { /* ignore */ }
@@ -437,6 +439,7 @@ function clearProfile() {
   state.relOnly = false;
   computeRelevance();
   renderStage();
+  renderSummary();
 }
 const profileEmpty = (p) => !p || !(p.products.length || p.sectors.length || p.countries.length || p.regions.length || p.platforms.length || p.actors.length);
 
@@ -770,7 +773,7 @@ function ransomSection(entityKey) {
 function victimRow(v, showGroup = true) {
   return el("tr", { title: v.x || "" },
     el("td", { class: "dim" }, v.d.slice(0, 10)),
-    el("td", {}, v.t, marks(`v:${v.g}|${v.t}`), v.w ? el("div", { class: "dim", style: { fontSize: "10.5px" } }, v.w) : null),
+    el("td", {}, v.t, marks(`v:${v.g}|${v.t}`), v.w ? el("div", { class: "dim", style: { fontSize: "11px" } }, v.w) : null),
     showGroup ? el("td", {}, el("a", { href: rwKey(v.g) }, v.g)) : null,
     el("td", { class: "dim" }, v.s),
     el("td", { class: "dim" }, v.c));
@@ -836,6 +839,11 @@ function download(filename, text, type = "text/csv") {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
+function copyBtn(text, label = "Copy") {
+  const b = el("button", { class: "btn ghost mini", type: "button", title: `Copy ${text}` }, label);
+  b.addEventListener("click", (e) => { e.stopPropagation(); copyText(text, b); });
+  return b;
+}
 async function copyText(text, button) {
   try {
     await navigator.clipboard.writeText(text);
@@ -887,9 +895,16 @@ function cveBadges(c) {
 }
 
 // ---------- header ----------
+function freshness() {
+  const hours = (Date.now() - Date.parse(state.data.generated_at)) / 36e5;
+  return { hours, cls: hours > 48 ? "stale" : hours > 12 ? "aging" : "fresh",
+    label: hours > 48 ? "Data is over 2 days old" : hours > 12 ? "Data is over 12 hours old" : "Data is current" };
+}
 function renderStats() {
   const s = state.data.stats;
+  const f = freshness();
   const items = [
+    ["Updated", ago(state.data.generated_at), f.cls, `${f.label}. Last update ${new Date(state.data.generated_at).toUTCString()}`],
     ["Feeds", `${s.feeds_ok}/${s.feeds_total}`, s.feeds_ok === s.feeds_total ? "ok" : "hot"],
     ["Items 24h", s.articles_24h],
     ["Items 30d", s.articles_30d],
@@ -898,14 +913,94 @@ function renderStats() {
     ["KEV 7d", s.kev_7d, s.kev_7d ? "hot" : ""],
     ["Stories", s.stories],
     ["Engine", state.data.mode === "ai" ? "Claude" : "Keyword"],
-    ["Updated", ago(state.data.generated_at)],
   ];
-  $("stats").replaceChildren(...items.map(([k, v, cls]) =>
-    el("div", { class: "stat" }, el("span", { class: "k" }, k), el("span", { class: `v ${cls || ""}` }, v))));
+  $("stats").replaceChildren(...items.map(([k, v, cls, title]) =>
+    el("div", { class: "stat", title: title || null }, el("span", { class: "k" }, k), el("span", { class: `v ${cls || ""}` }, v))));
+}
+
+// ---------- executive summary (the at-a-glance strip) ----------
+const SEV_ORDER = { critical: 3, high: 2, medium: 1, low: 0 };
+function trendArrow(now, prev) {
+  const d = now - prev;
+  return el("span", { class: d > 0 ? "up" : d < 0 ? "down" : "flat", title: `${now} vs ${prev} in the previous period` },
+    d > 0 ? ` ▲ ${d}` : d < 0 ? ` ▼ ${-d}` : " → 0");
+}
+function renderSummary() {
+  const box = $("summary");
+  if (!box || !state.data) return;
+  const d = state.data;
+  const f = freshness();
+  const w1 = state.changes && state.changes.windows && state.changes.windows["1d"];
+  const tile = (title, href, ...body) => el("a", { class: "sum-tile", href }, el("div", { class: "sum-h" }, title), ...body);
+
+  const top = [...d.stories].sort((a, b) => (SEV_ORDER[b.severity] || 0) - (SEV_ORDER[a.severity] || 0) || b.score - a.score).slice(0, 3);
+  const kevNew = w1 ? w1.cves.kev_added.length : null;
+  const topKev = state.cveList.filter((c) => c.kev).sort((a, b) => (b.kev.added || "").localeCompare(a.kev.added || "") || b.score - a.score)[0];
+  let rwTile = null;
+  if (state.rw && state.rw.daily) {
+    const dly = state.rw.daily, now7 = dly.slice(-7).reduce((a, b) => a + b, 0), prev7 = dly.slice(-14, -7).reduce((a, b) => a + b, 0);
+    const g = state.rw.groups[0];
+    rwTile = tile("Ransomware · 7 days", "#/ransomware",
+      el("div", { class: "sum-big" }, `${now7}`, trendArrow(now7, prev7)),
+      el("div", { class: "sum-s" }, "victims claimed", g ? ` · most active: ${g.name} (${g.count_7d})` : ""));
+  }
+  const profile = !profileEmpty(state.profile);
+  const relHigh = profile ? [...state.rel.values()].filter((v) => v.level === "high").length : 0;
+  box.replaceChildren(
+    el("div", { class: `sum-tile sum-fresh ${f.cls}` },
+      el("div", { class: "sum-h" }, "Data"),
+      el("div", { class: "sum-big", title: new Date(d.generated_at).toUTCString() }, ago(d.generated_at)),
+      el("div", { class: "sum-s" }, f.label, ` · ${d.stats.feeds_ok}/${d.stats.feeds_total} feeds OK`),
+      el("button", { class: "btn ghost sum-btn", type: "button", onclick: () => setLite(!state.lite) }, state.lite ? "Show 3D map" : "Hide 3D map (lite)")),
+    el("div", { class: "sum-tile sum-top" },
+      el("div", { class: "sum-h" }, "Top stories now"),
+      ...(top.length ? top.map((st) => el("a", { class: "sum-story", href: `#/s/${st.id}` }, sev(st.severity), st.title, ...marks(`s:${st.id}`)))
+        : [el("div", { class: "sum-s" }, "No multi-source stories yet.")])),
+    tile("Exploited vulnerabilities · 7 days", "#/cves",
+      el("div", { class: "sum-big" }, `${d.stats.kev_7d}`, kevNew != null ? el("span", { class: kevNew ? "up" : "flat" }, ` +${kevNew} today`) : null),
+      el("div", { class: "sum-s" }, "added to CISA KEV", topKev ? ` · latest: ${topKev.id} (${topKev.kev.vendor} ${topKev.kev.product})` : "")),
+    rwTile,
+    tile("Since yesterday", "#/new",
+      w1 ? el("div", { class: "sum-big" }, `${w1.articles_new}`, el("span", { class: "sum-unit" }, " new reports")) : el("div", { class: "sum-big" }, "–"),
+      el("div", { class: "sum-s" }, w1 ? `${w1.stories_new.length} new stories · ${w1.entities_new.filter((e) => e.type !== "cve").length} new actors/malware`
+        : "Comparison starts after the next day's run")),
+    tile("Relevant to us", "#/profile",
+      profile ? el("div", { class: "sum-big" }, `${relHigh}`, el("span", { class: "sum-unit" }, " high-relevance items"))
+        : el("div", { class: "sum-big sum-cta" }, "Set up"),
+      el("div", { class: "sum-s" }, profile ? `${state.rel.size} matches in total · profile stored in this browser`
+        : "Add your products, sectors and countries to see what matters to you")));
 }
 
 // ---------- stage ----------
-let streams;
+let streams, core = null;
+// Animations run only while the map is actually on screen (and not in lite mode).
+function animActive() {
+  if (state.lite) return false;
+  const r = $("stage").getBoundingClientRect();
+  return r.height > 0 && r.bottom > 0 && r.top < window.innerHeight;
+}
+function resumeAnims() {
+  if (streams && streams.resume) streams.resume();
+  if (core && core.resume) core.resume();
+}
+function startCoreOnce() {
+  if (core || state.lite) return;
+  import("./core.js?v=20261201b").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
+}
+// Lite mode hides the 3D map: default on small screens and with reduced motion; remembered per browser.
+function initLite() {
+  let saved = null;
+  try { saved = localStorage.getItem("tik.lite"); } catch { /* ignore */ }
+  state.lite = saved == null ? (reduced || matchMedia("(max-width: 700px)").matches) : saved === "1";
+  document.body.classList.toggle("lite", state.lite);
+}
+function setLite(on) {
+  state.lite = on;
+  try { localStorage.setItem("tik.lite", on ? "1" : "0"); } catch { /* ignore */ }
+  document.body.classList.toggle("lite", on);
+  if (!on) { startCoreOnce(); requestAnimationFrame(() => { renderStage(); resumeAnims(); }); }
+  renderSummary();
+}
 function renderStage() {
   const stage = $("stage");
   const wrap = $("cards");
@@ -1093,7 +1188,7 @@ function renderBriefing() {
     el("b", {}, state.stories[it.story_id] ? el("a", { href: `#/s/${it.story_id}` }, it.title) : it.title),
     el("span", {}, it.detail),
     el("div", { class: "act" }, `▸ ${it.action}`))),
-    el("div", { class: "dim mono", style: { fontSize: "10.5px" } }, `Generated by Claude ${ago(b.generated_at)} from correlated stories. Verify against sources.`));
+    el("div", { class: "dim mono", style: { fontSize: "11px" } }, `Generated by Claude ${ago(b.generated_at)} from correlated stories. Verify against sources.`));
   typewriter(head, b.headline, 18);
   setTimeout(() => typewriter(over, b.overview, 6), 400);
 }
@@ -1208,14 +1303,17 @@ function renderPanels() {
   const sectors = Object.entries(d.sectors), countries = Object.entries(d.countries);
   $("p-targets").replaceChildren(
     el("div", { class: "dim", style: { fontSize: "11px", marginBottom: "6px" } }, "Click one to explore it, then use “Narrow by” to combine, e.g. United Kingdom + government."),
-    el("div", { class: "mono dim", style: { fontSize: "10px", letterSpacing: ".15em" } }, "SECTORS"), el("div", {}, ...countChips(sectors, "#c9b8ff", "sector")),
-    el("div", { class: "mono dim", style: { fontSize: "10px", letterSpacing: ".15em", marginTop: "10px" } }, "COUNTRIES"),
+    el("div", { class: "mono dim", style: { fontSize: "11px", letterSpacing: ".15em" } }, "SECTORS"), el("div", {}, ...countChips(sectors, "#c9b8ff", "sector")),
+    el("div", { class: "mono dim", style: { fontSize: "11px", letterSpacing: ".15em", marginTop: "10px" } }, "COUNTRIES"),
     el("div", {}, ...(countries.length ? countChips(countries, "#c9b8ff", "country") : [el("span", { class: "dim" }, "Country targeting fills in with the Claude engine.")])));
 }
 
 // ---------- drawer (analyst detail) ----------
 function openDrawer(...content) {
+  const linkBtn = el("button", { class: "copylink", type: "button", title: "Copy a link to this item" }, "Copy link");
+  linkBtn.addEventListener("click", () => copyText(location.href, linkBtn));
   $("drawer").replaceChildren(el("button", { class: "close", "aria-label": "Close", onclick: closeDrawer }, "✕"),
+    /^#\/[est]\//.test(location.hash) ? linkBtn : null,
     ...content.filter((c) => c != null && c !== false));
   $("drawer").classList.add("open");
   $("scrim").classList.add("open");
@@ -1231,7 +1329,7 @@ function closeDrawer() {
 }
 
 function articleRow(a) {
-  return el("div", { class: "list-row" },
+  return el("div", { class: "list-row", title: `Published ${new Date(a.published).toUTCString()}` },
     el("div", { class: "t" }, sev(a.severity), el("a", { href: a.url, target: "_blank", rel: "noopener noreferrer" }, a.title), marks(`a:${a.id}`)),
     el("div", { class: "s" }, `${a.source} · ${fmtDate(a.published)}${a.method === "ai" ? " · AI-extracted" : ""}`),
     a.summary ? el("div", { class: "dim", style: { fontSize: "12.5px", marginTop: "3px" } }, a.summary) : null);
@@ -1268,7 +1366,7 @@ function openEntity(key) {
         el("div", {}, el("div", { class: "k" }, "Sources"), el("div", { class: "v" }, e.sources.length))),
       el("h4", { style: { marginTop: "12px" } }, "Activity · 30 days"),
       el("div", { class: "spark" }, ...days.map((d) => el("i", { style: { height: `${(d / peak) * 100}%` } }))),
-      el("div", { class: "s mono dim", style: { fontSize: "10.5px", marginTop: "4px" } }, `First seen ${fmtDate(e.first_seen)} · last seen ${fmtDate(e.last_seen)}`)),
+      el("div", { class: "s mono dim", style: { fontSize: "11px", marginTop: "4px" } }, `First seen ${fmtDate(e.first_seen)} · last seen ${fmtDate(e.last_seen)}`)),
     e.detail.kev ? el("section", {}, el("h4", {}, "CISA Known Exploited Vulnerability"),
       el("div", {}, e.detail.kev.name),
       el("div", { class: "dim mono", style: { fontSize: "11.5px" } },
@@ -1414,12 +1512,12 @@ function openActor(name) {
     el("section", {},
       el("div", { class: "kv" },
         el("div", {}, el("div", { class: "k" }, "7 days"), el("div", { class: "v" }, a.count_7d),
-          el("div", { class: "dim mono", style: { fontSize: "10.5px" } }, `${trend} vs prior week`)),
+          el("div", { class: "dim mono", style: { fontSize: "11px" } }, `${trend} vs prior week`)),
         el("div", {}, el("div", { class: "k" }, "30 days"), el("div", { class: "v" }, a.count_30d)),
         el("div", {}, el("div", { class: "k" }, "Sources"), el("div", { class: "v" }, a.sources.length))),
       el("h4", { style: { marginTop: "12px" } }, "Activity · 30 days"),
       el("div", { class: "spark" }, ...a.activity.map((d) => el("i", { style: { height: `${(d / peak) * 100}%` } }))),
-      el("div", { class: "s mono dim", style: { fontSize: "10.5px", marginTop: "4px" } }, `First seen ${fmtDate(a.first_seen)} · last seen ${fmtDate(a.last_seen)}`)),
+      el("div", { class: "s mono dim", style: { fontSize: "11px", marginTop: "4px" } }, `First seen ${fmtDate(a.first_seen)} · last seen ${fmtDate(a.last_seen)}`)),
     a.description ? el("section", {}, el("h4", {}, "MITRE ATT&CK description"), el("div", { class: "dim" }, a.description)) : null,
     a.evidence.length ? el("section", {}, el("h4", {}, "In the reports"),
       ...a.evidence.map((e) => el("div", { class: "list-row", onclick: () => openArticle(e.article) },
@@ -1483,7 +1581,7 @@ function openTechnique(id) {
     el("section", {},
       el("div", { class: "kv" },
         el("div", {}, el("div", { class: "k" }, "7 days"), el("div", { class: "v" }, t.count_7d),
-          el("div", { class: "dim mono", style: { fontSize: "10.5px" } }, `${trend > 0 ? "▲" : trend < 0 ? "▼" : "→"} ${Math.abs(trend)} vs prior week`)),
+          el("div", { class: "dim mono", style: { fontSize: "11px" } }, `${trend > 0 ? "▲" : trend < 0 ? "▼" : "→"} ${Math.abs(trend)} vs prior week`)),
         el("div", {}, el("div", { class: "k" }, "30 days"), el("div", { class: "v" }, t.count_30d)),
         el("div", {}, el("div", { class: "k" }, "Actors"), el("div", { class: "v" }, t.actors.length))),
       el("h4", { style: { marginTop: "12px" } }, "Activity · 30 days"),
@@ -1509,7 +1607,7 @@ function openRansomGroup(name) {
     el("section", {},
       el("div", { class: "kv" },
         el("div", {}, el("div", { class: "k" }, "7 days"), el("div", { class: "v" }, g.count_7d),
-          el("div", { class: "dim mono", style: { fontSize: "10.5px" } }, trendText(g.count_7d, g.prev_7d))),
+          el("div", { class: "dim mono", style: { fontSize: "11px" } }, trendText(g.count_7d, g.prev_7d))),
         el("div", {}, el("div", { class: "k" }, "30 days"), el("div", { class: "v" }, g.count_30d)),
         el("div", {}, el("div", { class: "k" }, "Last post"), el("div", { class: "v", style: { fontSize: "14px" } }, g.last.slice(0, 10)))),
       el("h4", { style: { marginTop: "12px" } }, "Victims per day · 30 days"),
@@ -1777,7 +1875,7 @@ function openCve(id) {
   openDrawer(
     el("div", { class: "head", style: tc("cve") },
       el("div", { class: "kind" }, "CVE", cv.score != null ? ` · CVSS ${cv.score} ${cv.severity || ""}` : ""),
-      el("h2", {}, c.id),
+      el("h2", {}, c.id, " ", copyBtn(c.id, "Copy ID")),
       product ? el("div", { class: "dim" }, product) : null,
       el("div", { class: "badges", style: { marginTop: "6px" } }, ...cveBadges(c)),
       el("div", { style: { marginTop: "6px", fontSize: "12px" } },
@@ -1788,11 +1886,11 @@ function openCve(id) {
     el("section", {},
       el("div", { class: "kv" },
         el("div", {}, el("div", { class: "k" }, "EPSS"), el("div", { class: "v" }, pct(c.epss)),
-          el("div", { class: "dim mono", style: { fontSize: "10.5px" } }, `${c.epss_percentile != null ? "top " + pct(1 - c.epss_percentile) : ""}${trend}`)),
+          el("div", { class: "dim mono", style: { fontSize: "11px" } }, `${c.epss_percentile != null ? "top " + pct(1 - c.epss_percentile) : ""}${trend}`)),
         el("div", {}, el("div", { class: "k" }, `CVSS ${cv.version || ""}`), el("div", { class: "v" }, cv.score ?? "–"),
-          el("div", { class: "dim mono", style: { fontSize: "10.5px" } }, cv.severity || (c.nvd_status ? `NVD: ${c.nvd_status}` : "not yet in NVD"))),
+          el("div", { class: "dim mono", style: { fontSize: "11px" } }, cv.severity || (c.nvd_status ? `NVD: ${c.nvd_status}` : "not yet in NVD"))),
         el("div", {}, el("div", { class: "k" }, "Mentions"), el("div", { class: "v" }, `${c.mentions_7d}/${c.mentions_30d}`),
-          el("div", { class: "dim mono", style: { fontSize: "10.5px" } }, "7d / 30d"))),
+          el("div", { class: "dim mono", style: { fontSize: "11px" } }, "7d / 30d"))),
       el("h4", { style: { marginTop: "14px" } }, "Exploitation timeline"),
       cveTimeline(c.timeline)),
     c.description ? el("section", {}, el("h4", {}, "Description (NVD)"), el("div", { class: "dim" }, c.description),
@@ -1866,26 +1964,43 @@ function openArticle(id) {
       ...Object.entries(a.attribution || {}).filter(([, lvl]) => lvl && lvl !== "confirmed").map(([n, lvl]) =>
         el("div", { class: "dim", style: { fontSize: "11.5px", marginTop: "4px" } },
           `${n}: ${lvl === "suspected" ? "suspected attribution (hedged in the report)" : "mentioned only, not attributed"}`))) : null,
-    a.iocs.length ? el("section", {}, el("h4", {}, "Indicators"), ...a.iocs.map((i) => el("div", { class: "ioc" }, `${i.type}  ${i.value}`))) : null);
+    a.iocs.length ? el("section", {}, el("h4", {}, "Indicators"), ...a.iocs.map((i) => el("div", { class: "ioc" },
+      `${i.type}  ${i.value}  `, copyBtn(refangText(i.value), "Copy"), " ",
+      el("a", { href: `#/search?q=${encodeURIComponent(refangText(i.value))}`, class: "mini-link" }, "search")))) : null);
 }
 
 // ---------- full-page views ----------
+// Shared filters for list pages: minimum severity and time window.
+function sevSelect() {
+  return el("select", { "aria-label": "Minimum severity" }, el("option", { value: "0" }, "Any severity"),
+    el("option", { value: "3" }, "Critical"), el("option", { value: "2" }, "High and above"), el("option", { value: "1" }, "Medium and above"));
+}
+function windowSelect() {
+  return el("select", { "aria-label": "Time window" }, el("option", { value: "" }, "Last 30 days"),
+    el("option", { value: "24" }, "Last 24 hours"), el("option", { value: "72" }, "Last 3 days"), el("option", { value: "168" }, "Last 7 days"));
+}
+const withinHours = (iso, hours) => !hours || Date.now() - Date.parse(iso) <= Number(hours) * 36e5;
+const sevAtLeast = (sevName, min) => (SEV_ORDER[sevName] || 0) >= Number(min);
+
 function viewStories() {
   const list = el("div", {});
   const q = el("input", { placeholder: "Filter stories…", "aria-label": "Filter stories" });
+  const sevSel = sevSelect(), winSel = windowSelect();
   const draw = () => {
     const term = q.value.toLowerCase();
     list.replaceChildren(...relView(state.data.stories, (s) => `s:${s.id}`)
+      .filter((s) => sevAtLeast(s.severity, sevSel.value) && withinHours(s.last_seen, winSel.value))
       .filter((s) => !term || s.title.toLowerCase().includes(term) || s.entities.some((k) => k.toLowerCase().includes(term)))
-      .map((s) => el("div", { class: "story", onclick: () => (location.hash = `#/s/${s.id}`) },
+      .map((s) => el("div", { class: "story", title: `Latest report ${new Date(s.last_seen).toUTCString()}`, onclick: () => (location.hash = `#/s/${s.id}`) },
         el("div", { class: "m" }, sev(s.severity), `${s.articles.length} reports · ${s.sources.join(", ")} · ${ago(s.last_seen)}`),
         el("div", { class: "t" }, s.title, marks(`s:${s.id}`)),
         s.summary ? el("p", {}, s.summary) : null,
         el("div", {}, ...s.shared_entities.map(chip)))));
   };
   q.addEventListener("input", draw);
+  [sevSel, winSel].forEach((x) => x.addEventListener("change", draw));
   draw();
-  return [el("h2", {}, "Correlated stories"), el("div", { class: "toolbar" }, q), list];
+  return [el("h2", {}, "Correlated stories"), el("div", { class: "toolbar" }, q, sevSel, winSel), list];
 }
 
 function viewEntities() {
@@ -1915,22 +2030,28 @@ function viewFeed() {
   const q = el("input", { placeholder: "Search headlines and summaries…", "aria-label": "Search articles" });
   const src = el("select", { "aria-label": "Source" }, el("option", { value: "" }, "All sources"),
     ...Object.keys(state.data.feeds).map((s) => el("option", { value: s }, s)));
+  const sevSel = sevSelect(), winSel = windowSelect();
+  const kind = el("select", { "aria-label": "Report type" }, el("option", { value: "" }, "News and research"),
+    el("option", { value: "research" }, "Vendor research only"), el("option", { value: "news" }, "News only"),
+    el("option", { value: "ai" }, "AI-extracted only"));
   const draw = () => {
     const term = q.value.toLowerCase();
     list.replaceChildren(...relView([...state.data.articles]
       .sort((a, b) => b.published.localeCompare(a.published)), (a) => `a:${a.id}`)
+      .filter((a) => sevAtLeast(a.severity, sevSel.value) && withinHours(a.published, winSel.value)
+        && (!kind.value || (kind.value === "ai" ? a.method === "ai" : a.kind === kind.value)))
       .filter((a) => (!src.value || a.source === src.value) && (!term || a.title.toLowerCase().includes(term) || (a.summary || "").toLowerCase().includes(term)))
       .slice(0, 200)
-      .map((a) => el("div", { class: "article", onclick: () => openArticle(a.id) },
+      .map((a) => el("div", { class: "article", title: `Published ${new Date(a.published).toUTCString()}`, onclick: () => openArticle(a.id) },
         el("div", { class: "m" }, sev(a.severity), `${a.source} · ${ago(a.published)}`),
         el("div", { class: "t" }, a.title, ...marks(`a:${a.id}`)),
         a.summary ? el("p", {}, a.summary) : null,
         el("div", {}, ...a.entities.slice(0, 8).map(chip)))));
   };
   q.addEventListener("input", draw);
-  src.addEventListener("change", draw);
+  [src, sevSel, winSel, kind].forEach((x) => x.addEventListener("change", draw));
   draw();
-  return [el("h2", {}, "Feed"), el("div", { class: "toolbar" }, q, src), list];
+  return [el("h2", {}, "Feed"), el("div", { class: "toolbar" }, q, src, kind, sevSel, winSel), list];
 }
 
 function viewCves() {
@@ -2021,7 +2142,7 @@ function route(fromNav = true) {
     $("overview").classList.toggle("hidden", !!page);
     $("view").classList.toggle("hidden", !page);
     if (page) { $("view").replaceChildren(...page().filter(Boolean)); window.scrollTo(0, 0); }
-    else if (fromNav) requestAnimationFrame(() => streams && streams.relayout());
+    else { if (fromNav) requestAnimationFrame(() => streams && streams.relayout()); resumeAnims(); }
     for (const a of document.querySelectorAll(".brand nav a")) {
       a.classList.toggle("active", (a.getAttribute("href") === h.split("?")[0]) || (h === "#/" && a.dataset.view === "overview"));
     }
@@ -2038,20 +2159,29 @@ function closeDrawerSilently() {
 
 // ---------- boot ----------
 async function boot() {
+  let rest;
   try {
-    await load();
+    ({ rest } = await load());
   } catch (err) {
     $("stats").replaceChildren(el("div", { class: "stat" }, el("span", { class: "k" }, "Error"), el("span", { class: "v hot" }, String(err.message))));
     return;
   }
   renderStats();
-  streams = startStreams($("streams"), $("stage"), { reduced });
-  import("./core.js").then(({ startCore }) => startCore($("core"), { reduced })).catch(() => {});
+  initLite();
+  streams = startStreams($("streams"), $("stage"), { reduced, isActive: animActive });
+  startCoreOnce();
+  // Restart the loops when the map scrolls back into view (they stop themselves when it leaves).
+  new IntersectionObserver(() => resumeAnims()).observe($("stage"));
+  renderStage();
+  renderPanels();
+  renderBriefing();
+  renderSummary();
+  applyExtras(await rest);
   initProfile();
   renderStage();
   renderPanels();
+  renderSummary();
   initSearch();
-  renderBriefing();
   route();
   let t;
   window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(renderStage, 200); });

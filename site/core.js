@@ -2,7 +2,9 @@
 // drifting particle field. Pure decoration, drawn with three.js (WebGL).
 import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js";
 
-export function startCore(canvas, { reduced = false } = {}) {
+// isActive(): false while the overview is off screen, so the loop stops (saves battery).
+export function startCore(canvas, { reduced = false, isActive = () => true } = {}) {
+  let running = false;
   let renderer;
   try {
     renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
@@ -123,9 +125,11 @@ export function startCore(canvas, { reduced = false } = {}) {
     glow.scale.set(4.2 * s, 4.2 * s, 1);
     crystal.material.emissiveIntensity = 0.85 + pulseT;
     renderer.render(scene, camera);
-    if (!document.hidden) requestAnimationFrame(frame);
+    if (!document.hidden && isActive()) requestAnimationFrame(frame);
+    else running = false;
   }
-  document.addEventListener("visibilitychange", () => { if (!document.hidden) requestAnimationFrame(frame); });
-  requestAnimationFrame(frame);
-  return { pulse() { pulseT = 1; } };
+  const resume = () => { if (!running && !document.hidden && isActive()) { running = true; requestAnimationFrame(frame); } };
+  document.addEventListener("visibilitychange", resume);
+  resume();
+  return { pulse() { pulseT = 1; }, resume };
 }

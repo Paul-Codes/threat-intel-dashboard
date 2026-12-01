@@ -4,7 +4,8 @@
 
 const TAU = Math.PI * 2;
 
-export function startStreams(canvas, stage, { reduced = false } = {}) {
+export function startStreams(canvas, stage, { reduced = false, isActive = () => true } = {}) {
+  let running = false;
   const ctx = canvas.getContext("2d");
   let W = 0, H = 0, dpr = 1, cx = 0, cy = 0, ringR = 0;
   let targets = []; // {el, color, weight, key}
@@ -129,17 +130,22 @@ export function startStreams(canvas, stage, { reduced = false } = {}) {
       }
     }
     ctx.globalCompositeOperation = "source-over";
-    if (!document.hidden) requestAnimationFrame(frame);
+    if (!document.hidden && isActive()) requestAnimationFrame(frame);
+    else running = false;
   }
+  const resume = () => {
+    if (!running && !document.hidden && isActive()) { running = true; last = performance.now(); requestAnimationFrame(frame); }
+  };
 
   new ResizeObserver(resize).observe(stage);
-  document.addEventListener("visibilitychange", () => { if (!document.hidden) { last = performance.now(); requestAnimationFrame(frame); } });
+  document.addEventListener("visibilitychange", resume);
   resize();
-  requestAnimationFrame(frame);
+  resume();
 
   return {
     setTargets(list, edgeList) { targets = list; links = edgeList; buildBundles(); },
     relayout() { buildBundles(); },
+    resume,
     focus(key) { focusKey = key; },
   };
 }
