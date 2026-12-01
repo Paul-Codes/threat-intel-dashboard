@@ -1207,6 +1207,7 @@ function renderPanels() {
 
   const sectors = Object.entries(d.sectors), countries = Object.entries(d.countries);
   $("p-targets").replaceChildren(
+    el("div", { class: "dim", style: { fontSize: "11px", marginBottom: "6px" } }, "Click one to explore it, then use “Narrow by” to combine, e.g. United Kingdom + government."),
     el("div", { class: "mono dim", style: { fontSize: "10px", letterSpacing: ".15em" } }, "SECTORS"), el("div", {}, ...countChips(sectors, "#c9b8ff", "sector")),
     el("div", { class: "mono dim", style: { fontSize: "10px", letterSpacing: ".15em", marginTop: "10px" } }, "COUNTRIES"),
     el("div", {}, ...(countries.length ? countChips(countries, "#c9b8ff", "country") : [el("span", { class: "dim" }, "Country targeting fills in with the Claude engine.")])));
@@ -1297,44 +1298,86 @@ function countChips(pairs, color = "#c9b8ff", kind = null) {
     : el("span", { class: "chip", style: { "--tc": color } }, `${n} ${c}`));
 }
 const targetKey = (kind, name) => `#/t/${encodeURIComponent(`${kind}:${name}`)}`;
+const targetSpecKey = (filters) => `#/t/${encodeURIComponent(filters.map((f) => `${f.kind}:${f.name}`).join("|"))}`;
 const sameText = (a, b) => String(a || "").toLowerCase().trim() === String(b || "").toLowerCase().trim();
+// Sector and country names vary between sources ("UK", "Government & Defense"), so
+// compare through the shared catalog where we can.
+function sectorMatch(value, name) {
+  if (sameText(value, name)) return true;
+  const want = sectorIds(name);
+  return want.size > 0 && [...sectorIds(value)].some((x) => want.has(x));
+}
+function countryMatch(value, name) {
+  if (sameText(value, name)) return true;
+  const a = countryOf(value), b = countryOf(name);
+  return !!a && !!b && a.code === b.code;
+}
+const matchOne = (f, value) => (f.kind === "sector" ? sectorMatch(value, f.name) : countryMatch(value, f.name));
+
+function parseTargets(spec) {
+  return spec.split("|").map((part) => {
+    const i = part.indexOf(":");
+    return { kind: part.slice(0, i), name: part.slice(i + 1) };
+  }).filter((f) => ["sector", "country"].includes(f.kind) && f.name).slice(0, 4);
+}
 
 function openTarget(spec) {
-  const i = spec.indexOf(":");
-  const kind = spec.slice(0, i), name = spec.slice(i + 1);
-  if (!["sector", "country"].includes(kind) || !name) return;
+  const filters = parseTargets(spec);
+  if (!filters.length) return;
   const d = state.data;
-  const field = kind === "sector" ? "sectors" : "countries";
-  const arts = d.articles.filter((a) => (a[field] || []).some((x) => sameText(x, name)))
+  const fieldOf = (f) => (f.kind === "sector" ? "sectors" : "countries");
+  // A report must match every filter (UK *and* government).
+  const arts = d.articles.filter((a) => filters.every((f) => (a[fieldOf(f)] || []).some((x) => matchOne(f, x))))
     .sort((a, b) => b.published.localeCompare(a.published));
-  const actors = state.actorList.map((a) => [a, (a[field].find(([x]) => sameText(x, name)) || [null, 0])[1]])
-    .filter(([, n]) => n).sort((x, y) => y[1] - x[1]);
+  const artIds = new Set(arts.map((a) => a.id));
+  const stories = d.stories.filter((st) => st.articles.some((id) => artIds.has(id)));
+  const actors = state.actorList.map((a) => [a, Math.min(...filters.map((f) =>
+      a[fieldOf(f)].filter(([x]) => matchOne(f, x)).reduce((n, [, c]) => n + c, 0)))])
+    .filter(([, n]) => n > 0).sort((x, y) => y[1] - x[1]);
   const tally = (prefix) => {
     const c = new Map();
     for (const a of arts) for (const k of a.entities) if (k.startsWith(prefix)) c.set(k, (c.get(k) || 0) + 1);
     return [...c.entries()].sort((x, y) => y[1] - x[1]).slice(0, 12).map(([k]) => k);
   };
   const malware = tally("malware:"), cves = tally("cve:");
-  // Ransomware victims use their own sector names and ISO country codes.
-  let victims = [];
-  if (state.rw) {
-    if (kind === "sector") {
-      const want = sectorIds(name);
-      victims = want.size ? state.rw.victims.filter((v) => [...sectorIds(v.s)].some((x) => want.has(x))) : [];
-    } else {
-      const c = countryOf(name);
-      victims = c ? state.rw.victims.filter((v) => v.c === c.code) : [];
-    }
-  }
+  // Ransomware victims carry ransomware.live's sector names and ISO country codes.
+  const victims = !state.rw ? [] : state.rw.victims.filter((v) => filters.every((f) =>
+    f.kind === "sector" ? sectorMatch(v.s, f.name) : countryMatch(v.c, f.name)));
   const groups = new Map();
   for (const v of victims) groups.set(v.g, (groups.get(v.g) || 0) + 1);
   const topGroups = [...groups.entries()].sort((x, y) => y[1] - x[1]).slice(0, 8);
+
+  // "Narrow by": other sectors / countries that co-occur in these reports and victims.
+  const narrow = { sector: new Map(), country: new Map() };
+  const bump = (kind, name) => {
+    if (!name || name === "Unknown" || filters.some((f) => f.kind === kind && matchOne(f, name))) return;
+    const label = kind === "country" ? ((countryOf(name) || {}).name || name) : name.toLowerCase();
+    narrow[kind].set(label, (narrow[kind].get(label) || 0) + 1);
+  };
+  for (const a of arts) { (a.sectors || []).forEach((x) => bump("sector", x)); (a.countries || []).forEach((x) => bump("country", x)); }
+  for (const v of victims) { bump("sector", v.s); bump("country", v.c); }
+  const narrowChips = (kind) => [...narrow[kind].entries()].sort((x, y) => y[1] - x[1]).slice(0, 14)
+    .map(([n, c]) => el("a", { class: "chip", style: { "--tc": kind === "sector" ? "#c9b8ff" : "#6fd6ff" },
+      href: targetSpecKey([...filters, { kind, name: n }]), title: `Only items that also match ${n}` }, `+ ${n} ${c}`));
+
+  const title = filters.map((f) => f.name).join(" + ");
+  const kinds = [...new Set(filters.map((f) => f.kind))];
   openDrawer(
     el("div", { class: "head", style: { "--tc": "#c9b8ff" } },
-      el("div", { class: "kind" }, kind === "sector" ? "Targeted sector" : "Targeted country"),
-      el("h2", {}, name),
+      el("div", { class: "kind" }, filters.length > 1 ? "Targeting · combined" : kinds[0] === "sector" ? "Targeted sector" : "Targeted country"),
+      el("h2", {}, title),
       el("div", { class: "dim mono", style: { fontSize: "11.5px" } },
-        `${arts.length} report(s) in 30 days · ${actors.length} actor(s) · ${victims.length} ransomware victim(s) claimed`)),
+        `${stories.length} stor${stories.length === 1 ? "y" : "ies"} · ${arts.length} report(s) in 30 days · ${actors.length} actor(s) · ${victims.length} ransomware victim(s) claimed`),
+      filters.length > 1 ? el("div", { style: { marginTop: "6px" } }, ...filters.map((f, i) =>
+        el("a", { class: "chip", style: { "--tc": f.kind === "sector" ? "#c9b8ff" : "#6fd6ff" },
+          href: targetSpecKey(filters.filter((_, j) => j !== i)), title: `Remove ${f.name}` }, `${f.name} ×`))) : null),
+    (narrow.sector.size || narrow.country.size) && filters.length < 4 ? el("section", {}, el("h4", {}, "Narrow by"),
+      narrow.sector.size ? el("div", {}, ...narrowChips("sector")) : null,
+      narrow.country.size ? el("div", { style: { marginTop: "6px" } }, ...narrowChips("country")) : null) : null,
+    stories.length ? el("section", {}, el("h4", {}, `Stories (${stories.length})`),
+      ...stories.slice(0, 15).map((st) => el("div", { class: "list-row", onclick: () => (location.hash = `#/s/${st.id}`) },
+        el("div", { class: "t" }, sev(st.severity), st.title, ...marks(`s:${st.id}`)),
+        el("div", { class: "s" }, `${st.articles.filter((id) => artIds.has(id)).length} matching of ${st.articles.length} reports · ${st.sources.slice(0, 3).join(", ")}`)))) : null,
     actors.length ? el("section", {}, el("h4", {}, "Actors targeting it"),
       el("div", {}, ...actors.slice(0, 20).map(([a, n]) => el("a", { class: "chip", style: tc("actor"), href: `#/e/${encodeURIComponent(a.key)}` }, `${a.name} ${n}`)))) : null,
     malware.length ? el("section", {}, el("h4", {}, "Malware & tools in these reports"), el("div", {}, ...malware.map(chip))) : null,
@@ -1342,9 +1385,9 @@ function openTarget(spec) {
     victims.length ? el("section", {}, el("h4", {}, `Ransomware victims · 30 days (${victims.length})`),
       ...barRows(topGroups, (g) => (location.hash = rwKey(g))),
       el("div", { style: { marginTop: "8px" } }, ...listFilter("Filter victims…", victims, (v) => victimRow(v), (v) => [v.t, v.w, v.g, v.s, v.c, v.x], "table"))) : null,
-    (cves.length || arts.length) ? sentinelSection(`${kind === "sector" ? "Sector" : "Country"}: ${name}`, {
-      cves: cves.map((k) => k.slice(4)), iocs: iocsForArticles(arts.map((a) => a.id)) }, `${kind}-${name.replace(/[^A-Za-z0-9]+/g, "_")}`) : null,
-    el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...(arts.length ? reportList(arts) : [el("div", { class: "dim" }, "No reports in the last 30 days.")])));
+    (cves.length || arts.length) ? sentinelSection(`Targeting: ${title}`, {
+      cves: cves.map((k) => k.slice(4)), iocs: iocsForArticles(arts.map((a) => a.id)) }, `target-${title.replace(/[^A-Za-z0-9]+/g, "_")}`) : null,
+    el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...(arts.length ? reportList(arts) : [el("div", { class: "dim" }, "No reports match all of these in the last 30 days.")])));
 }
 
 function openActor(name) {
