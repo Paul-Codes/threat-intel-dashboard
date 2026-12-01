@@ -14,6 +14,7 @@
 - **Correlates** reports that share an actor, malware family or CVE across **independent sources** into stories, scores what's trending, and builds a co-occurrence graph. Roundup posts ("Weekly Recap") are excluded from linking so they don't chain unrelated stories together.
 - **CVE intelligence** (no AI cost): EPSS exploit probability (FIRST), CVSS, CWE and affected products (NVD), public exploits (Exploit-DB) and proof-of-concept repos (PoC-in-GitHub), CISA KEV and ransomware use, plus the actors and malware reported alongside each CVE. Each CVE gets an exploitation timeline (disclosed → first PoC → exploited in the wild → added to KEV) and a rank combining EPSS, KEV, ransomware, mentions, PoCs and CVSS. Vendors are ranked by exploited CVEs.
 - **Microsoft Sentinel exports**: "Copy KQL" on every story, actor, malware and CVE: a `DeviceTvmSoftwareVulnerabilities` exposure query, and IOC hunts across `DeviceNetworkEvents`, `DnsEvents`, `CommonSecurityLog`, `DeviceFileEvents`, `EmailEvents`/`EmailUrlInfo` and `SigninLogs`. Indicators are refanged in queries and defanged on screen. Also a watchlist CSV for `_GetWatchlist('ThreatIntelKit_IOCs')` and a STIX 2.1 bundle for Sentinel Threat Intelligence (`ThreatIntelIndicators`). **All KQL is a starting template to review, not a validated detection.**
+- **Actor profiles**: aliases, attributed country and motivation, targeted sectors and countries, favourite ATT&CK techniques (with a "new" flag for behaviour MITRE hasn't documented for the group), linked CVEs and malware, related actors, a 30-day activity chart, and MITRE's description and documented techniques and software.
 - **Briefs**: once a day Claude writes an analyst briefing from the top correlated stories, with a concrete defensive action for each.
 - **Publishes** a static site to GitHub Pages. There's no server, no database and nothing to attack.
 
@@ -48,6 +49,7 @@ A GitHub Action runs the pipeline (every 6 hours when the schedule is enabled, o
 | `src/threat_intel_kit/correlate.py` | Entities, links, stories, scoring |
 | `src/threat_intel_kit/brief.py` | Daily briefing |
 | `src/threat_intel_kit/cve_intel.py` | EPSS, NVD, Exploit-DB, PoC-in-GitHub, timelines, vendor trends |
+| `src/threat_intel_kit/actors.py` | Actor profiles |
 | `src/threat_intel_kit/exports.py` | IOC normalisation, Sentinel watchlist CSV, STIX 2.1 bundle |
 | `site/kql.js` | KQL templates built in the browser |
 | `site/` | The dashboard: plain HTML/CSS/JS, three.js for the core, no build step |

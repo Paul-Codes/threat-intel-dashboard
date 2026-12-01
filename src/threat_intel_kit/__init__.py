@@ -15,7 +15,7 @@ warnings.filterwarnings("ignore", category=Warning, module="urllib3")
 from . import config  # noqa: E402
 from .attack import Resolver, load_index  # noqa: E402
 from .collect import fetch_all_feeds, fetch_full_text, fetch_kev  # noqa: E402
-from . import cve_intel, exports  # noqa: E402
+from . import actors, cve_intel, exports  # noqa: E402
 from .correlate import ROUNDUP_RE, correlate  # noqa: E402
 from .heuristic import HeuristicExtractor  # noqa: E402
 
@@ -125,7 +125,8 @@ def build_cve_intel(result: dict, kev: list[dict], kev_all: list[dict]) -> dict:
 
 
 def build_dashboard(store: dict, feed_status: dict, kev: list[dict], resolver: Resolver,
-                    kev_all: list[dict] | None = None, with_cve_intel: bool = True) -> tuple[dict, dict | None, list]:
+                    kev_all: list[dict] | None = None, with_cve_intel: bool = True) -> tuple[dict, dict]:
+    """Returns (dashboard, extras). extras holds the side files: cves, iocs, actors."""
     articles = [{"id": k, **v} for k, v in store["articles"].items()]
     result = correlate(articles, resolver, kev)
     entities = result["entities"]
@@ -134,6 +135,8 @@ def build_dashboard(store: dict, feed_status: dict, kev: list[dict], resolver: R
     cve_view = build_cve_intel(result, kev, kev_all or kev) if with_cve_intel else None
     ioc_export = exports.write_exports(result["items"], entities)
     print(f"[exports] {ioc_export['summary']}")
+    profiles = actors.build_profiles(result, resolver, (cve_view or {}).get("cves", []))
+    print(f"[actors] {len(profiles)} profiles")
     if cve_view:
         # Rank CVE cards by the CVE-intel score (EPSS + KEV + mentions + PoCs + CVSS)
         # and give the cards the headline numbers.
@@ -242,7 +245,7 @@ def build_dashboard(store: dict, feed_status: dict, kev: list[dict], resolver: R
         "tactics": dict(tactic_counts.most_common()),
         "sectors": dict(sector_counts.most_common(12)),
         "countries": dict(country_counts.most_common(12)),
-    }, cve_view, ioc_export["iocs"]
+    }, {"cves": cve_view, "iocs": ioc_export["iocs"], "actors": profiles}
 
 
 def run(use_ai: bool, refresh_attack: bool = False) -> None:
@@ -265,7 +268,7 @@ def run(use_ai: bool, refresh_attack: bool = False) -> None:
     print(f"[extract] {stats}")
     prune(store)
 
-    dashboard, cve_view, iocs = build_dashboard(store, feed_status, kev, resolver, kev_all=kev_all)
+    dashboard, extras = build_dashboard(store, feed_status, kev, resolver, kev_all=kev_all)
 
     # One AI briefing per day (cheap, and the picture rarely changes faster).
     today = started.date().isoformat()
@@ -289,12 +292,14 @@ def run(use_ai: bool, refresh_attack: bool = False) -> None:
     save_store(store)
     config.SITE_DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
     config.SITE_DATA_FILE.write_text(json.dumps(dashboard, ensure_ascii=False, separators=(",", ":")))
-    (config.SITE_DATA_FILE.parent / "iocs.json").write_text(
-        json.dumps({"generated_at": dashboard["generated_at"], "iocs": iocs}, ensure_ascii=False, separators=(",", ":")))
-    if cve_view is not None:
-        (config.SITE_DATA_FILE.parent / "cves.json").write_text(
-            json.dumps({"generated_at": dashboard["generated_at"], **cve_view},
-                       ensure_ascii=False, separators=(",", ":")))
+    def side_file(name: str, payload: dict) -> None:
+        (config.SITE_DATA_FILE.parent / name).write_text(
+            json.dumps({"generated_at": dashboard["generated_at"], **payload}, ensure_ascii=False, separators=(",", ":")))
+
+    side_file("iocs.json", {"iocs": extras["iocs"]})
+    side_file("actors.json", {"actors": extras["actors"]})
+    if extras["cves"] is not None:
+        side_file("cves.json", extras["cves"])
     s = dashboard["stats"]
     print(f"[publish] {s['articles_30d']} articles, {len(dashboard['entities'])} entities, "
           f"{s['stories']} stories -> {config.SITE_DATA_FILE.relative_to(config.ROOT)}")

@@ -19,6 +19,7 @@ import httpx
 from .config import ATTACK_INDEX_FILE, ATTACK_URL, USER_AGENT
 
 MAX_AGE_SECONDS = 7 * 24 * 3600
+INDEX_VERSION = 2  # bump when the index format changes, to force a rebuild
 
 
 def _external_id(obj: dict) -> str | None:
@@ -26,6 +27,15 @@ def _external_id(obj: dict) -> str | None:
         if ref.get("source_name") == "mitre-attack":
             return ref.get("external_id")
     return None
+
+
+def _clean_description(text: str) -> str:
+    text = re.sub(r"\(Citation:[^)]*\)", "", text or "")
+    text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", text)  # markdown links -> text
+    text = re.sub(r"\s+", " ", text).strip()
+    if len(text) > 600:
+        text = text[:600].rsplit(". ", 1)[0] + "."
+    return text
 
 
 def build_index() -> dict:
@@ -36,6 +46,23 @@ def build_index() -> dict:
     techniques: dict[str, dict] = {}
     groups: list[dict] = []
     software: list[dict] = []
+    stix_to_ext: dict[str, tuple[str, str, str]] = {}  # stix id -> (type, external id, name)
+    for obj in bundle["objects"]:
+        ext = _external_id(obj)
+        if ext and not (obj.get("revoked") or obj.get("x_mitre_deprecated")):
+            stix_to_ext[obj["id"]] = (obj["type"], ext, obj.get("name", ""))
+    group_uses: dict[str, dict] = {}
+    for obj in bundle["objects"]:
+        if obj.get("type") != "relationship" or obj.get("relationship_type") != "uses" or obj.get("revoked"):
+            continue
+        src, tgt = stix_to_ext.get(obj["source_ref"]), stix_to_ext.get(obj["target_ref"])
+        if not src or not tgt or src[0] != "intrusion-set":
+            continue
+        uses = group_uses.setdefault(src[1], {"techniques": set(), "software": set()})
+        if tgt[0] == "attack-pattern":
+            uses["techniques"].add(tgt[1])
+        elif tgt[0] in ("malware", "tool"):
+            uses["software"].add(tgt[2])
     for obj in bundle["objects"]:
         if obj.get("revoked") or obj.get("x_mitre_deprecated"):
             continue
@@ -47,12 +74,20 @@ def build_index() -> dict:
                 "tactics": sorted(p["phase_name"] for p in obj.get("kill_chain_phases", [])),
             }
         elif kind == "intrusion-set" and ext_id:
-            groups.append({"id": ext_id, "name": obj["name"], "aliases": sorted(set(obj.get("aliases", [])) - {obj["name"]})})
+            uses = group_uses.get(ext_id, {"techniques": set(), "software": set()})
+            groups.append({
+                "id": ext_id, "name": obj["name"],
+                "aliases": sorted(set(obj.get("aliases", [])) - {obj["name"]}),
+                "description": _clean_description(obj.get("description", "")),
+                "techniques": sorted(uses["techniques"]),
+                "software": sorted(uses["software"]),
+            })
         elif kind in ("malware", "tool") and ext_id:
             aliases = set(obj.get("x_mitre_aliases", [])) - {obj["name"]}
             software.append({"id": ext_id, "name": obj["name"], "kind": kind, "aliases": sorted(aliases)})
 
     return {
+        "version": INDEX_VERSION,
         "built": int(time.time()),
         "techniques": dict(sorted(techniques.items())),
         "groups": sorted(groups, key=lambda g: g["name"]),
@@ -64,7 +99,7 @@ def load_index(refresh: bool = False) -> dict:
     """Return the ATT&CK index, rebuilding it if missing, stale or requested."""
     if ATTACK_INDEX_FILE.exists() and not refresh:
         index = json.loads(ATTACK_INDEX_FILE.read_text())
-        if time.time() - index.get("built", 0) < MAX_AGE_SECONDS:
+        if index.get("version") == INDEX_VERSION and time.time() - index.get("built", 0) < MAX_AGE_SECONDS:
             return index
     try:
         index = build_index()
