@@ -23,6 +23,10 @@ on:
         description: "Claude calls allowed today, across all runs (default 120, max 300)"
         required: false
         default: "120"
+      max_verify:
+        description: "Batched quality checks allowed today (default 40, max 300; half price)"
+        required: false
+        default: "40"
   push:
     branches: [main]
     paths: ["site/**", "src/**", ".github/workflows/update.yml"]
@@ -109,6 +113,7 @@ jobs:
           # Only the scheduled 08:00 UK run replaces the day's "what's new" baseline.
           TIK_SNAPSHOT: ${{ (github.event_name == 'schedule' && needs.gate.outputs.mode == 'full') && 'always' || 'if-missing' }}
           TIK_MAX_AI_PER_DAY: ${{ inputs.max_per_day || '120' }}
+          TIK_MAX_VERIFY_PER_DAY: ${{ inputs.max_verify || '40' }}
           NVD_API_KEY: ${{ secrets.NVD_API_KEY }}   # optional; empty if the secret isn't set
           # Indicator confirmation (look-ups only; nothing from these sources is republished).
           ABUSECH_AUTH_KEY: ${{ secrets.ABUSECH_AUTH_KEY }}   # optional, free: abuse.ch Authentication Portal

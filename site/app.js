@@ -3,11 +3,11 @@
 // is only ever inserted with textContent (never innerHTML), and links are
 // restricted to http(s).
 // The ?v= query keeps these modules in step with app.js after a deploy (Pages caches for 10 minutes).
-import { startStreams } from "./streams.js?v=20261201w";
-import { initTips } from "./tips.js?v=20261201w";
-import { GLOSSARY } from "./glossary.js?v=20261201w";
-import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261201w";
-import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261201w";
+import { startStreams } from "./streams.js?v=20261201x";
+import { initTips } from "./tips.js?v=20261201x";
+import { GLOSSARY } from "./glossary.js?v=20261201x";
+import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261201x";
+import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261201x";
 
 const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", technique: "#6fd6ff" };
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
@@ -1337,7 +1337,7 @@ function resumeAnims() {
 }
 function startCoreOnce() {
   if (core || state.lite) return;
-  import("./core.js?v=20261201w").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
+  import("./core.js?v=20261201x").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
 }
 // Lite mode hides the 3D map: default on small screens and with reduced motion; remembered per browser.
 function initLite() {
@@ -1790,17 +1790,18 @@ function openTarget(spec) {
   const listMatch = (a) => filters.every((f) => (a[fieldOf(f)] || []).some((x) => matchOne(f, x)));
   const victimMatch = (a) => (a.victims || []).some((v) =>
     sectorF.every((f) => sectorMatch(v.s, f.name)) && countryF.every((f) => countryMatch(v.c, f.name)));
-  const approx = new Set();
   const roundups = [];
   const arts = [];
+  const possible = [];  // older reports with no victim record yet: separate lists only, so not counted
   for (const a of d.articles) {
     const hit = mixed && Array.isArray(a.victims) ? victimMatch(a) : listMatch(a);
     if (!hit) continue;
     if (filters.length > 1 && a.roundup) { roundups.push(a); continue; }
-    if (mixed && !Array.isArray(a.victims)) approx.add(a.id);  // read before victims were recorded
+    if (mixed && !Array.isArray(a.victims)) { possible.push(a); continue; }
     arts.push(a);
   }
   arts.sort((a, b) => b.published.localeCompare(a.published));
+  possible.sort((a, b) => b.published.localeCompare(a.published));
   roundups.sort((a, b) => b.published.localeCompare(a.published));
   const artIds = new Set(arts.map((a) => a.id));
   const stories = d.stories.filter((st) => st.articles.some((id) => artIds.has(id)));
@@ -1872,10 +1873,13 @@ function openTarget(spec) {
     (cves.length || arts.length) ? sentinelSection(`Targeting: ${title}`, {
       cves: cves.map((k) => k.slice(4)), iocs: iocsForArticles(arts.map((a) => a.id)) }, `target-${title.replace(/[^A-Za-z0-9]+/g, "_")}`) : null,
     el("section", {}, el("h4", {}, `Reports (${arts.length})`),
-      approx.size ? el("div", { class: "warn", style: { marginBottom: "8px" } },
-        `${approx.size} of these were read before victims were recorded, so they're matched on separate sector and country lists and may be looser. They're tightened as earlier reports are re-checked.`) : null,
-      ...(arts.length ? arts.map((a) => approx.has(a.id) ? el("div", { class: "approx" }, el("span", { class: "badge", title: "Matched on separate sector and country lists" }, "approximate"), articleRow(a)) : articleRow(a))
-        : [el("div", { class: "dim" }, "No reports match all of these in the last 30 days.")])),
+      ...(arts.length ? reportList(arts) : [el("div", { class: "dim" }, mixed
+        ? "No report names a victim matching all of these in the last 30 days."
+        : "No reports match all of these in the last 30 days.")])),
+    possible.length ? el("section", {}, el("details", {},
+      el("summary", { class: "dim" }, `Possibly related: ${possible.length} older report${possible.length > 1 ? "s" : ""} not yet re-checked (not counted above)`),
+      el("p", { class: "dim", style: { fontSize: "12px" } }, "These mention the sector and the country separately, but haven't yet been checked for a victim that is both. They move up into the results, or drop out, once re-checked."),
+      ...possible.map(articleRow))) : null,
     roundups.length ? el("section", {}, el("details", {},
       el("summary", { class: "dim" }, `Also mentioned in ${roundups.length} weekly roundup${roundups.length > 1 ? "s" : ""} (not counted above)`),
       ...roundups.map(articleRow))) : null);
