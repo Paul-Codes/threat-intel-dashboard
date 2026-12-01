@@ -44,9 +44,17 @@ def save_store(store: dict) -> None:
 
 def prune(store: dict) -> None:
     cutoff = (_now() - timedelta(days=config.KEEP_DAYS)).isoformat()
+    # Also drop articles from sources that are no longer configured (e.g. removed after a
+    # terms review), so their summaries, indicators and stories leave the site straight away.
+    sources = {f.name for f in config.FEEDS}
+    before = len(store["articles"])
     store["articles"] = {
-        k: v for k, v in store["articles"].items() if (v.get("published") or v["collected"]) >= cutoff
+        k: v for k, v in store["articles"].items()
+        if (v.get("published") or v["collected"]) >= cutoff and v.get("source") in sources
     }
+    removed = before - len(store["articles"])
+    if removed:
+        print(f"[prune] removed {removed} article(s) that are too old or from removed sources")
     store["runs"] = store["runs"][-50:]
 
 

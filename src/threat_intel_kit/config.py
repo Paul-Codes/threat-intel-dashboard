@@ -44,9 +44,9 @@ MAX_AI_CALLS_PER_DAY = _limit("TIK_MAX_AI_PER_DAY", 120)
 SOURCE_WEIGHT = {
     "CISA Advisories": 1.3, "CISA KEV": 1.3, "NCSC (UK)": 1.3, "CERT-EU": 1.25, "Bitdefender Labs": 1.2,
     "Unit 42": 1.25, "Cisco Talos": 1.25, "Microsoft Security": 1.25, "Securelist": 1.25,
-    "Google Threat Intelligence": 1.25, "Proofpoint Threat Insight": 1.2, "Sekoia": 1.2, "Check Point Research": 1.2, "ESET WeLiveSecurity": 1.2,
-    "The Record": 1.0, "BleepingComputer": 1.0, "SecurityWeek": 1.0, "Krebs on Security": 1.0,
-    "The Hacker News": 0.9, "Dark Reading": 0.9,
+    "Google Threat Intelligence": 1.25, "Proofpoint Threat Insight": 1.2, "Sekoia": 1.2, "ESET WeLiveSecurity": 1.2,
+    "The Record": 1.0, "SecurityWeek": 1.0, "Krebs on Security": 1.0,
+    "The Hacker News": 0.9,
 }
 DEFAULT_SOURCE_WEIGHT = 1.0
 # Claude quality checks (story, attribution, spot checks) per UTC day, batched at half price.
@@ -76,11 +76,9 @@ class Feed:
 FEEDS: list[Feed] = [
     # Security news
     Feed("The Hacker News", "https://feeds.feedburner.com/TheHackersNews", "news"),
-    Feed("BleepingComputer", "https://www.bleepingcomputer.com/feed/", "news"),
     Feed("Krebs on Security", "https://krebsonsecurity.com/feed/", "news"),
     Feed("SecurityWeek", "https://www.securityweek.com/feed/", "news"),
     Feed("The Record", "https://therecord.media/feed", "news"),
-    Feed("Dark Reading", "https://www.darkreading.com/rss.xml", "news"),
     Feed("CISA Advisories", "https://www.cisa.gov/cybersecurity-advisories/all.xml", "news"),
     # Vendor threat research
     Feed("Unit 42", "https://unit42.paloaltonetworks.com/feed/", "research"),
@@ -90,8 +88,9 @@ FEEDS: list[Feed] = [
     Feed("Google Threat Intelligence", "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v", "research"),
     Feed("Proofpoint Threat Insight", "https://www.proofpoint.com/us/threat-insight-blog.xml", "research"),
     Feed("Sekoia", "https://blog.sekoia.io/feed/", "research"),
-    Feed("Check Point Research", "https://research.checkpoint.com/feed/", "research"),
     Feed("ESET WeLiveSecurity", "https://www.welivesecurity.com/en/rss/feed/", "research"),
+    # Removed 2026-12-01 after a terms review: BleepingComputer, Dark Reading (TechTarget)
+    # and Check Point Research restrict automated collection / data mining.
     # UK and EU sources (terms checked 2026-12-01):
     #   NCSC: Open Government Licence v3.0 (credit + link to the OGL, on the About page).
     #   CERT-EU: CC BY 4.0 (credit, on the About page).
