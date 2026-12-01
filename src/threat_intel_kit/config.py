@@ -23,10 +23,22 @@ MODEL = os.environ.get("TIK_MODEL", "claude-sonnet-5-5")
 EXTRACT_EFFORT = os.environ.get("TIK_EXTRACT_EFFORT", "low")
 BRIEF_EFFORT = os.environ.get("TIK_BRIEF_EFFORT", "medium")
 
-# How much work one run may do (keeps cost predictable).
-MAX_NEW_ARTICLES_PER_RUN = int(os.environ.get("TIK_MAX_NEW", "40"))
-# Hard ceiling on Claude extraction calls per UTC day, across all runs.
-MAX_AI_CALLS_PER_DAY = int(os.environ.get("TIK_MAX_AI_PER_DAY", "120"))
+# How much work one run may do (keeps cost predictable). Values typed into the
+# Run workflow form are clamped, so a typo can't run up a large bill.
+HARD_CEILING = 300
+
+
+def _limit(name: str, default: int) -> int:
+    try:
+        value = int(str(os.environ.get(name, default)).strip())
+    except ValueError:
+        return default
+    return max(0, min(value, HARD_CEILING))
+
+
+MAX_NEW_ARTICLES_PER_RUN = _limit("TIK_MAX_NEW", 40)
+# Ceiling on Claude extraction calls per UTC day, across all runs.
+MAX_AI_CALLS_PER_DAY = _limit("TIK_MAX_AI_PER_DAY", 120)
 KEEP_DAYS = int(os.environ.get("TIK_KEEP_DAYS", "45"))
 ARTICLE_TEXT_LIMIT = 12_000         # characters of article body sent to Claude
 

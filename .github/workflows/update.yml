@@ -8,9 +8,13 @@ on:
   workflow_dispatch:          # "Run workflow" button
     inputs:
       max_new:
-        description: "Max articles for Claude this run (small = cheap test run)"
+        description: "Max Claude calls this run (small = cheap test run; max 300)"
         required: false
         default: "40"
+      max_per_day:
+        description: "Claude calls allowed today, across all runs (default 120, max 300)"
+        required: false
+        default: "120"
   push:
     branches: [main]
     paths: ["site/**", "src/**", ".github/workflows/update.yml"]
@@ -57,7 +61,7 @@ jobs:
           ANTHROPIC_WORKSPACE_ID: wrkspc_01WedfaL54kFsF2dXkpErz81
           ANTHROPIC_IDENTITY_TOKEN_FILE: ${{ runner.temp }}/gha-oidc-token
           TIK_MAX_NEW: ${{ inputs.max_new || '40' }}
-          TIK_MAX_AI_PER_DAY: "120"
+          TIK_MAX_AI_PER_DAY: ${{ inputs.max_per_day || '120' }}
           NVD_API_KEY: ${{ secrets.NVD_API_KEY }}   # optional; empty if the secret isn't set
         run: |
           umask 077
