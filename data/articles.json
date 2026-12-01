@@ -8079,6 +8079,29 @@
    "title": "Elecbrakes EB2, VM1, ELBC2000",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02"
   },
+  "7533c27b713da020": {
+   "collected": "2026-12-01T16:15:20.353795+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-136998"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-01T15:40:23+00:00",
+   "source": "The Hacker News",
+   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+   "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+  },
   "759d50b40080dffe": {
    "collected": "2026-11-30T20:17:24.464292+00:00",
    "extraction": {
@@ -16766,6 +16789,30 @@
    "title": "Dialing for Data: Inside the Com’s High-Profile Heists",
    "url": "https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/"
   },
+  "eccc11dfc0f79146": {
+   "collected": "2026-12-01T16:15:21.572362+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-01T12:00:00+00:00",
+   "source": "NCSC (UK)",
+   "title": "A major step change in AI's offensive cyber capability demands a response",
+   "url": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response"
+  },
   "ed5681c5ccc07e12": {
    "collected": "2026-12-01T14:20:19.227568+00:00",
    "extraction": {
@@ -18356,6 +18403,20 @@
    "at": "2026-12-01T15:55:59.161348+00:00",
    "seconds": 7.4,
    "stats": {},
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-01T16:15:16.097852+00:00",
+   "seconds": 416.5,
+   "stats": {
+    "heuristic": 2,
+    "left_for_next_run": 2
+   },
    "usage": {
     "cache_read_input_tokens": 0,
     "calls": 0,
