@@ -20,8 +20,9 @@ import uuid
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 
-from .config import SITE_DIR
+from .config import FEEDS, SITE_DIR
 from .correlate import attributed_actors
+from .iocintel import Allowlist, enrich
 
 EXPORT_DIR = SITE_DIR / "exports"
 NAMESPACE = uuid.UUID("6f0e3a8c-5f3b-4d61-9b8c-2b8f1b7e4a10")  # stable STIX ids
@@ -116,8 +117,9 @@ def collect_iocs(items: list) -> list[dict]:
             rec = found.setdefault(key, {
                 "value": value, "display": defang(value, kind), "kind": kind, "subtype": subtype,
                 "first_seen": published, "last_seen": published, "articles": [], "sources": set(),
-                "actors": set(), "malware": set(), "source_url": art["url"],
+                "actors": set(), "malware": set(), "source_url": art["url"], "roles": [],
             })
+            rec["roles"].append(raw.get("role") or "unknown")
             rec["first_seen"] = min(rec["first_seen"], published)
             rec["last_seen"] = max(rec["last_seen"], published)
             if art["id"] not in rec["articles"]:
@@ -142,13 +144,17 @@ def _csv_safe(value: str) -> str:
 
 
 def watchlist_csv(iocs: list[dict]) -> str:
+    """Watchlist-ready indicators only: not expired, not shared infrastructure, confident enough."""
     buf = io.StringIO()
     w = csv.writer(buf, lineterminator="\n")
-    w.writerow(["Indicator", "Type", "FirstSeen", "LastSeen", "Actor", "Malware", "SourceUrl"])
+    w.writerow(["Indicator", "Type", "Confidence", "Role", "FirstSeen", "LastSeen", "ExpiresOn",
+                "Actor", "Malware", "Sources", "SourceUrl"])
     for r in iocs:
-        w.writerow([_csv_safe(x) for x in (
-            r["value"], r["subtype"], r["first_seen"][:10], r["last_seen"][:10],
-            "; ".join(r["actors"]), "; ".join(r["malware"]), r["source_url"])])
+        if not r.get("watchlist"):
+            continue
+        w.writerow([_csv_safe(str(x)) for x in (
+            r["value"], r["subtype"], r["confidence"], r["role_label"], r["first_seen"][:10], r["last_seen"][:10],
+            r["expires"], "; ".join(r["actors"]), "; ".join(r["malware"]), "; ".join(r["sources"]), r["source_url"])])
     return buf.getvalue()
 
 
@@ -193,6 +199,8 @@ def stix_bundle(iocs: list[dict], actors: dict, now: datetime) -> dict:
     actor_ids, malware_ids = {}, {}
     rels = set()
     for r in iocs:
+        if r.get("expired") or r.get("shared"):
+            continue  # expired or shared infrastructure: not shared as an indicator
         for name in r["actors"]:
             if name not in actor_ids:
                 actor_ids[name] = _sid("threat-actor", name)
@@ -214,9 +222,11 @@ def stix_bundle(iocs: list[dict], actors: dict, now: datetime) -> dict:
                             + f". Sources: {', '.join(r['sources'])}."),
             "indicator_types": ["malicious-activity"],
             "pattern": stix_pattern(r), "pattern_type": "stix", "pattern_version": "2.1",
-            "valid_from": first, "valid_until": until,
-            "confidence": 60 if (r["actors"] or r["malware"]) else 40,
-            "labels": ["threat-intel-kit"] + [f"actor:{a}" for a in r["actors"][:3]] + [f"malware:{m}" for m in r["malware"][:3]],
+            "valid_from": first,
+            "valid_until": (r["expires"] + "T00:00:00.000Z") if r.get("expires") else until,
+            "confidence": r.get("confidence", 40),
+            "labels": ["threat-intel-kit", f"role:{r.get('role', 'unknown')}"]
+                      + [f"actor:{a}" for a in r["actors"][:3]] + [f"malware:{m}" for m in r["malware"][:3]],
             "external_references": [{"source_name": r["sources"][0] if r["sources"] else "report", "url": r["source_url"]}],
         })
         for target in [actor_ids[a] for a in r["actors"]] + [malware_ids[m] for m in r["malware"]]:
@@ -230,10 +240,23 @@ def stix_bundle(iocs: list[dict], actors: dict, now: datetime) -> dict:
     return {"type": "bundle", "id": f"bundle--{uuid.uuid4()}", "objects": objects}
 
 
-def write_exports(items: list, actor_entities: dict) -> dict:
-    """Build iocs.json, the watchlist CSV and the STIX bundle. Returns a summary."""
+RESEARCH_SOURCES = {f.name for f in FEEDS if f.kind != "news"}
+
+
+def write_exports(items: list, actor_entities: dict, confirmer=None, verdicts: dict | None = None) -> dict:
+    """Build iocs.json, the watchlist CSV and the STIX bundle. Returns a summary.
+
+    confirmer(iocs) -> {key: confirmation}: optional outside confirmation (abuse.ch, OTX, vendor repos).
+    """
     now = datetime.now(timezone.utc)
     iocs = collect_iocs(items)
+    confirmations = {}
+    if confirmer is not None:
+        try:
+            confirmations = confirmer(iocs)
+        except Exception as exc:  # confirmation is a bonus; never fail the run for it
+            print(f"[iocs] confirmation failed: {exc}")
+    iocs = enrich(iocs, RESEARCH_SOURCES, Allowlist(), confirmations, verdicts)
     EXPORT_DIR.mkdir(parents=True, exist_ok=True)
     (EXPORT_DIR / "ThreatIntelKit_IOCs.csv").write_text(watchlist_csv(iocs))
     actors = {e["name"]: {"aliases": sorted(e["aliases"])} for e in actor_entities.values() if e["type"] == "actor"}
@@ -243,4 +266,8 @@ def write_exports(items: list, actor_entities: dict) -> dict:
     for r in iocs:
         by_kind[r["kind"]] += 1
     return {"iocs": iocs, "summary": {"total": len(iocs), "by_kind": dict(by_kind),
+                                      "watchlist": sum(1 for r in iocs if r["watchlist"]),
+                                      "shared": sum(1 for r in iocs if r["shared"]),
+                                      "expired": sum(1 for r in iocs if r["expired"]),
+                                      "confirmed": sum(1 for r in iocs if r["confirm"]),
                                       "stix_objects": len(bundle["objects"]), "generated_at": now.isoformat()}}

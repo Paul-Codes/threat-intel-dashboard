@@ -178,6 +178,57 @@ export function watchlistKql(lookback = "14d") {
   ].join("\n");
 }
 
+// Reads the published watchlist CSV straight from the site: no upload, always current.
+export function externaldataKql(minConfidence = 60, lookback = "14d") {
+  const src = [
+    `let lookback = ${lookback};`,
+    "let ioc = externaldata(Indicator:string, Type:string, Confidence:int, Role:string, FirstSeen:datetime,",
+    "    LastSeen:datetime, ExpiresOn:datetime, Actor:string, Malware:string, Sources:string, SourceUrl:string)",
+    `    [@"${SITE}exports/ThreatIntelKit_IOCs.csv"]`,
+    "    with (format=\"csv\", ignoreFirstRecord=true)",
+    `    | where Confidence >= ${minConfidence} and ExpiresOn > now();`,
+  ];
+  return [
+    header("Hunt with the live Threat Intel Kit indicator feed (externaldata)", [
+      "Reads exports/ThreatIntelKit_IOCs.csv directly from the public site each time it runs:",
+      "no watchlist upload, and expired or low-confidence indicators are already left out.",
+      "Your workspace must be able to reach github.io over HTTPS.",
+    ]),
+    ...src,
+    "let ipIoc = ioc | where Type in (\"IPv4\", \"IPv6\");",
+    "let hashIoc = ioc | where Type in (\"SHA-256\", \"SHA-1\", \"MD5\");",
+    "let domIoc = ioc | where Type == \"Domain\";",
+    "let urlIoc = ioc | where Type == \"URL\";",
+    "union isfuzzy=true",
+    "    (DeviceNetworkEvents | where TimeGenerated > ago(lookback)",
+    "     | join kind=inner (ipIoc) on $left.RemoteIP == $right.Indicator",
+    "     | project TimeGenerated, Table = \"DeviceNetworkEvents\", Indicator, Type, Confidence, Role, Actor, Malware, DeviceName),",
+    "    (CommonSecurityLog | where TimeGenerated > ago(lookback)",
+    "     | join kind=inner (ipIoc) on $left.DestinationIP == $right.Indicator",
+    "     | project TimeGenerated, Table = \"CommonSecurityLog\", Indicator, Type, Confidence, Role, Actor, Malware, DeviceName = SourceIP),",
+    "    (SigninLogs | where TimeGenerated > ago(lookback)",
+    "     | join kind=inner (ipIoc) on $left.IPAddress == $right.Indicator",
+    "     | project TimeGenerated, Table = \"SigninLogs\", Indicator, Type, Confidence, Role, Actor, Malware, DeviceName = UserPrincipalName),",
+    "    (DeviceFileEvents | where TimeGenerated > ago(lookback)",
+    "     | extend Hashes = pack_array(SHA256, SHA1, MD5)",
+    "     | mv-expand Indicator = Hashes to typeof(string)",
+    "     | where isnotempty(Indicator)",
+    "     | join kind=inner (hashIoc) on Indicator",
+    "     | project TimeGenerated, Table = \"DeviceFileEvents\", Indicator, Type, Confidence, Role, Actor, Malware, DeviceName),",
+    "    (DnsEvents | where TimeGenerated > ago(lookback)",
+    "     | join kind=inner (domIoc) on $left.Name == $right.Indicator",
+    "     | project TimeGenerated, Table = \"DnsEvents\", Indicator, Type, Confidence, Role, Actor, Malware, DeviceName = Computer),",
+    "    (DeviceNetworkEvents | where TimeGenerated > ago(lookback) and isnotempty(RemoteUrl)",
+    "     | extend Host = tostring(parse_url(RemoteUrl).Host)",
+    "     | join kind=inner (domIoc) on $left.Host == $right.Indicator",
+    "     | project TimeGenerated, Table = \"DeviceNetworkEvents (URL host)\", Indicator, Type, Confidence, Role, Actor, Malware, DeviceName),",
+    "    (EmailUrlInfo | where TimeGenerated > ago(lookback)",
+    "     | join kind=inner (urlIoc) on $left.Url == $right.Indicator",
+    "     | project TimeGenerated, Table = \"EmailUrlInfo\", Indicator, Type, Confidence, Role, Actor, Malware, DeviceName = NetworkMessageId)",
+    "| order by Confidence desc, TimeGenerated desc",
+  ].join("\n");
+}
+
 export function stixImportedKql() {
   return [
     header("Check the imported STIX indicators", [
@@ -208,10 +259,10 @@ export function iocCsv(iocs) {
     if (/^[=+\-@\t\r]/.test(s)) s = "'" + s;           // spreadsheet formula injection
     return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
   };
-  const rows = [["Indicator", "Type", "FirstSeen", "LastSeen", "Actor", "Malware", "SourceUrl"]];
+  const rows = [["Indicator", "Type", "Confidence", "Role", "FirstSeen", "LastSeen", "ExpiresOn", "Actor", "Malware", "SourceUrl"]];
   for (const i of iocs) {
-    rows.push([i.value, i.subtype, i.first_seen.slice(0, 10), i.last_seen.slice(0, 10),
-      i.actors.join("; "), i.malware.join("; "), i.source_url]);
+    rows.push([i.value, i.subtype, i.confidence ?? "", i.role_label || "", i.first_seen.slice(0, 10), i.last_seen.slice(0, 10),
+      i.expires || "", i.actors.join("; "), i.malware.join("; "), i.source_url]);
   }
   return rows.map((r) => r.map(safe).join(",")).join("\n") + "\n";
 }

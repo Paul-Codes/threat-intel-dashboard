@@ -63,6 +63,10 @@ jobs:
           TIK_MAX_NEW: ${{ inputs.max_new || '40' }}
           TIK_MAX_AI_PER_DAY: ${{ inputs.max_per_day || '120' }}
           NVD_API_KEY: ${{ secrets.NVD_API_KEY }}   # optional; empty if the secret isn't set
+          # Indicator confirmation (look-ups only; nothing from these sources is republished).
+          ABUSECH_AUTH_KEY: ${{ secrets.ABUSECH_AUTH_KEY }}   # optional, free: abuse.ch Authentication Portal
+          OTX_API_KEY: ${{ secrets.OTX_API_KEY }}             # optional, free: otx.alienvault.com account
+          GITHUB_TOKEN: ${{ github.token }}                   # read-only use: raises GitHub API limits for vendor IOC repos
         run: |
           umask 077
           # GitHub OIDC tokens last ~5 minutes and are single-use, and the SDK

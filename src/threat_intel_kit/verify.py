@@ -50,7 +50,13 @@ class SpotCheck(BaseModel):
     missed: list[str] = Field(description="Threat actors, malware families or CVE IDs the article clearly discusses that the keyword list missed.")
 
 
-SCHEMAS = {"story": StoryCheck, "attribution": AttributionCheck, "spot": SpotCheck}
+class IocCheck(BaseModel):
+    verdict: Literal["malicious", "likely_benign", "unclear"] = Field(description="Is this indicator plausibly attacker infrastructure or a malicious file, per the reports? 'likely_benign' for legitimate services, researchers, victims or common software.")
+    reason: str = Field(description="One short sentence.")
+
+
+SCHEMAS = {"story": StoryCheck, "attribution": AttributionCheck, "spot": SpotCheck, "ioc": IocCheck}
+IOC_CHECKS_PER_RUN = 15
 
 
 def _now() -> datetime:
@@ -66,7 +72,7 @@ def load_state() -> dict:
         state = json.loads(STATE_FILE.read_text())
     except (OSError, ValueError):
         state = {}
-    for k, v in (("pending", None), ("stories", {}), ("attribution", {}), ("spot", []), ("daily", {}),
+    for k, v in (("pending", None), ("stories", {}), ("attribution", {}), ("spot", []), ("daily", {}), ("iocs", {}),
                  ("usage", {"input_tokens": 0, "output_tokens": 0, "requests": 0})):
         state.setdefault(k, v)
     return state
@@ -133,7 +139,7 @@ def _request(custom_id: str, kind: str, content: str) -> dict:
 
 
 def plan_requests(state: dict, stories: list[dict], items: list, texts: dict[str, str],
-                  articles: dict[str, dict]) -> tuple[list[dict], dict]:
+                  articles: dict[str, dict], iocs: list[dict] | None = None) -> tuple[list[dict], dict]:
     today = _now().date().isoformat()
     budget = max(0, MAX_VERIFY_PER_DAY - state["daily"].get(today, 0))
     reqs, meta = [], {}
@@ -184,7 +190,26 @@ def plan_requests(state: dict, stories: list[dict], items: list, texts: dict[str
             if not add("attribution", {"key": key}, content):
                 break
 
-    # 3. Daily spot check of keyword-only articles (measures the free engine).
+    # 3. Unclear indicators about to reach the watchlist (middling confidence, no verdict yet).
+    n = 0
+    for r in iocs or []:
+        key = f"{r['kind']}:{r['value']}"
+        if n >= IOC_CHECKS_PER_RUN or r.get("shared") or r.get("expired") or key in state["iocs"]:
+            continue
+        if not 45 <= r.get("confidence", 0) < 75:
+            continue
+        titles = [articles[a]["title"] for a in r["articles"][:3] if a in articles]
+        content = (f"Indicator ({r['subtype']}, shown defanged): {r['display']}\n"
+                   f"Role given by the reports: {r.get('role_label', 'Unknown')}\n"
+                   f"Linked to: {', '.join(r['actors'] + r['malware']) or 'nothing named'}\n"
+                   f"Reported in: {json.dumps(titles)}\n\n"
+                   "Is this plausibly attacker infrastructure or a malicious file, or is it more likely benign "
+                   "(a legitimate service, a researcher, a victim, common software)?")
+        if not add("ioc", {"key": key}, content):
+            break
+        n += 1
+
+    # 4. Daily spot check of keyword-only articles (measures the free engine).
     done_today = sum(1 for x in state["spot"] if x["date"] == today)
     checked = {x["article"] for x in state["spot"]}
     for art, ext, _published, norm in items:
@@ -246,6 +271,8 @@ def collect(client: anthropic.Anthropic, state: dict) -> bool:
             state["stories"][meta["sig"]] = {**verdict, "checked_at": today}
         elif meta["kind"] == "attribution":
             state["attribution"][meta["key"]] = {**verdict, "checked_at": today}
+        elif meta["kind"] == "ioc":
+            state["iocs"][meta["key"]] = {**verdict, "checked_at": today}
         else:
             found = {f.lower() for f in meta["found"]}
             state["spot"].append({
@@ -274,6 +301,8 @@ def quality(state: dict, unverified_cves: int) -> dict:
         "stories_split": sum(1 for s in stories if s.get("outliers") or not s.get("same_event")),
         "attribution_checked": sum(attrib.values()), "attribution_rejected": attrib.get("no", 0),
         "unverified_cves": unverified_cves,
+        "iocs_checked": len(state["iocs"]),
+        "iocs_benign": sum(1 for v in state["iocs"].values() if v.get("verdict") == "likely_benign"),
         "pending_batch": bool(state["pending"]),
         "usage": state["usage"],
     }

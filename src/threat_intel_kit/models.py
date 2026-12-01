@@ -31,6 +31,13 @@ class Technique(BaseModel):
 class Ioc(BaseModel):
     type: Literal["ip", "domain", "url", "hash", "email", "other"]
     value: str = Field(description="The indicator exactly as written in the article (keep any defanging such as hxxp or [.]).")
+    role: Literal["c2", "payload_delivery", "phishing", "exfiltration", "scanner_or_bruteforce",
+                  "compromised_or_legitimate", "sinkhole", "unknown"] = Field(description=(
+        "What the indicator is used for, per the article: c2 = command-and-control server; payload_delivery = "
+        "hosts or is a malware download/sample; phishing = phishing page or sender; exfiltration = data theft "
+        "destination; scanner_or_bruteforce = scanning or password-spraying source; compromised_or_legitimate = "
+        "a legitimate or hijacked site/service that was abused; sinkhole = researcher-controlled sinkhole; "
+        "unknown if the article doesn't say."))
 
 
 class Affected(BaseModel):

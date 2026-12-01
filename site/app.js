@@ -3,14 +3,14 @@
 // is only ever inserted with textContent (never innerHTML), and links are
 // restricted to http(s).
 // The ?v= query keeps these modules in step with app.js after a deploy (Pages caches for 10 minutes).
-import { startStreams } from "./streams.js?v=20261201b";
-import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql } from "./kql.js?v=20261201b";
+import { startStreams } from "./streams.js?v=20261201d";
+import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261201d";
 
 const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", technique: "#6fd6ff" };
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-const state = { data: null, ents: {}, arts: {}, stories: {}, related: {}, cves: {}, cveList: [], iocs: [], iocsByArticle: {}, actors: {}, actorList: [], techs: {}, techView: null, rw: null, rwGroups: {}, rwByEntity: {}, changes: null, isNew: new Set(), profile: null, relOnly: false, rel: new Map(), catalog: null };
+const state = { data: null, ents: {}, arts: {}, stories: {}, related: {}, cves: {}, cveList: [], iocs: [], iocsByArticle: {}, actors: {}, actorList: [], techs: {}, techView: null, iocByKey: {}, rw: null, rwGroups: {}, rwByEntity: {}, changes: null, isNew: new Set(), profile: null, relOnly: false, rel: new Map(), catalog: null };
 const $ = (id) => document.getElementById(id);
 
 // ---------- tiny DOM helpers ----------
@@ -102,7 +102,10 @@ function applyExtras({ cv, io, ac, te, rw, ch, ca }) {
   }
   if (io) {
     state.iocs = io.iocs || [];
-    for (const i of state.iocs) for (const a of i.articles) (state.iocsByArticle[a] ||= []).push(i);
+    for (const i of state.iocs) {
+      state.iocByKey[`${i.kind}:${i.value}`] = i;
+      for (const a of i.articles) (state.iocsByArticle[a] ||= []).push(i);
+    }
   }
   if (ac) {
     state.actorList = ac.actors || [];
@@ -223,9 +226,9 @@ function buildSearchIndex() {
     }
   }
   for (const i of state.iocs) {
-    add("ioc", i.display, `${i.subtype} · ${i.sources.join(", ")}`,
-      [[i.value, 6], [[...i.actors, ...i.malware].join(" "), 2]],
-      () => openArticle(i.articles[0]), i.last_seen);
+    add("ioc", i.display, `${i.subtype} · confidence ${i.confidence ?? "–"} · ${i.role_label || "role unknown"}`,
+      [[i.value, 6], [[...i.actors, ...i.malware].join(" "), 2], [i.role_label || "", 1]],
+      iocHref(i), i.last_seen, `ioc:${i.kind}:${i.value}`);
   }
   searchDocs = docs;
 }
@@ -561,6 +564,13 @@ function computeRelevance() {
     const hits = e.articles.filter((id) => (rel.get(`a:${id}`) || {}).level === "high").length;
     if (hits) rel.set(e.key, { level: "medium", score: 2, reasons: [`In ${hits} report(s) highly relevant to you`] });
   }
+  for (const i of state.iocs) {
+    const vs = i.articles.map((id) => rel.get(`a:${id}`)).filter(Boolean);
+    const reasons = actorReasons(p, i.actors);
+    if (vs.some((v) => v.level === "high")) reasons.push({ level: "medium", w: 2, text: "Reported in a story highly relevant to you" });
+    const v = verdict(reasons);
+    if (v) rel.set(`ioc:${i.kind}:${i.value}`, v);
+  }
   if (state.rw) {
     const myS = new Set(p.sectors);
     const myC = new Set(p.countries.map((c) => (countryOf(c) || {}).code).filter(Boolean));
@@ -825,7 +835,9 @@ function heatColor(n, max) {
 
 function iocsForArticles(ids) {
   const seen = new Map();
-  for (const id of ids) for (const i of state.iocsByArticle[id] || []) seen.set(`${i.kind}:${i.value}`, i);
+  for (const id of ids) for (const i of state.iocsByArticle[id] || []) {
+    if (!i.shared && !i.expired) seen.set(`${i.kind}:${i.value}`, i);  // shared infrastructure would only add noise
+  }
   return [...seen.values()];
 }
 
@@ -985,7 +997,7 @@ function resumeAnims() {
 }
 function startCoreOnce() {
   if (core || state.lite) return;
-  import("./core.js?v=20261201b").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
+  import("./core.js?v=20261201d").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
 }
 // Lite mode hides the 3D map: default on small screens and with reduced motion; remembered per browser.
 function initLite() {
@@ -1217,10 +1229,14 @@ function renderPanels() {
   $("p-exports").replaceChildren(
     el("div", { class: "mono", style: { fontSize: "12px" } }, `${ex.total} indicators · `,
       ...Object.entries(ex.by_kind).map(([k, n]) => el("span", { class: "dim" }, `${n} ${k}  `))),
+    ex.watchlist != null ? el("div", { class: "dim", style: { fontSize: "12px", marginTop: "4px" } },
+      `${ex.watchlist} watchlist-ready (confidence 60+, not expired, not shared infrastructure) · `,
+      el("a", { href: "#/iocs" }, "Browse indicators →")) : null,
     el("div", { class: "btnrow", style: { marginTop: "8px" } },
       el("a", { class: "btn", href: "exports/ThreatIntelKit_IOCs.csv", download: "ThreatIntelKit_IOCs.csv" }, "Watchlist CSV"),
       el("a", { class: "btn", href: "exports/threat-intel-kit.stix.json", download: "threat-intel-kit.stix.json" }, "STIX 2.1 bundle")),
     el("div", { class: "btnrow" },
+      mkBtn("Copy live-feed KQL (externaldata)", (b) => copyText(externaldataKql(), b)),
       mkBtn("Copy watchlist KQL", (b) => copyText(watchlistKql(), b)),
       mkBtn("Copy STIX check KQL", (b) => copyText(stixImportedKql(), b)),
       mkBtn(`Copy exploited-CVE exposure KQL (${kevExposure.length})`, (b) => copyText(cveExposureKql(kevExposure, "Exploited CVEs (KEV + news)"), b))),
@@ -1340,6 +1356,7 @@ function openEntity(key) {
   if (key.startsWith("actor:") && state.actors[key.slice(6)]) return openActor(key.slice(6));
   if (key.startsWith("technique:") && state.techs[key.slice(10)]) return openTechnique(key.slice(10));
   if (key.startsWith("ransomware:") && state.rwGroups[key.slice(11)]) return openRansomGroup(key.slice(11));
+  if (key.startsWith("ioc:") && state.iocByKey[key.slice(4)]) return openIoc(key.slice(4));
   const e = state.ents[key];
   if (!e) { openDrawer(el("div", { class: "head" }, el("h2", {}, "Not found"))); return; }
   const days = activity(e, 30), peak = Math.max(...days, 1);
@@ -1738,6 +1755,101 @@ function viewNew() {
   return [el("h2", {}, "What's new"), el("div", { class: "toolbar" }, sel), out];
 }
 
+// ---------- indicators ----------
+const iocHref = (i) => `#/e/${encodeURIComponent(`ioc:${i.kind}:${i.value}`)}`;
+function confBadge(i) {
+  if (i.confidence == null) return null;
+  const cls = i.shared ? "shared" : i.expired ? "expired" : i.confidence >= 75 ? "high" : i.confidence >= 60 ? "ok" : "low";
+  return el("span", { class: `conf ${cls}`, title: (i.confidence_why || []).join("\n") },
+    i.shared ? "SHARED" : i.expired ? "EXPIRED" : `${i.confidence}`);
+}
+const CONFIRM_LABEL = { threatfox: "ThreatFox", urlhaus: "URLhaus", bazaar: "MalwareBazaar", otx: "OTX", vendor: "Vendor repo" };
+function confirmChips(i) {
+  return Object.entries(i.confirm || {}).filter(([, v]) => v).map(([k, v]) =>
+    el("a", { class: "chip", style: { "--tc": "#7dffb3" }, href: safeUrl(v.url || "#"), target: "_blank", rel: "noopener noreferrer",
+      title: k === "threatfox" ? `ThreatFox confidence ${v.confidence ?? "?"}${v.malware ? " · " + v.malware : ""}`
+        : k === "otx" ? `${v.pulses} OTX pulse(s)` : k === "bazaar" ? (v.signature || "") : (v.threat || "") },
+      `✓ ${CONFIRM_LABEL[k]}${k === "otx" ? " " + v.pulses : ""}`));
+}
+function openIoc(key) {
+  const i = state.iocByKey[key];
+  if (!i) return;
+  const arts = i.articles.map((a) => state.arts[a]).filter(Boolean);
+  openDrawer(
+    el("div", { class: "head", style: { "--tc": "#7dffb3" } },
+      el("div", { class: "kind" }, `Indicator · ${i.subtype} · ${i.role_label || "role unknown"}`),
+      el("h2", { class: "mono", style: { wordBreak: "break-all" } }, i.display, " ", confBadge(i)),
+      el("div", { class: "btnrow", style: { marginTop: "6px" } }, copyBtn(i.value, "Copy (refanged)"), copyBtn(i.display, "Copy (defanged)")),
+      el("div", { class: "dim mono", style: { fontSize: "11px", marginTop: "4px" } },
+        `First reported ${fmtDate(i.first_seen)} · last ${fmtDate(i.last_seen)} · expires ${i.expires || "–"}`)),
+    relSection(`ioc:${key}`),
+    el("section", {}, el("h4", {}, `Confidence ${i.confidence ?? "–"} / 100`),
+      ...(i.confidence_why || []).map((w) => el("div", { class: "rel-reason" }, w)),
+      i.shared ? el("div", { class: "warn" }, `Shared infrastructure (${i.shared}): kept out of the watchlist and exports.`) : null,
+      i.expired ? el("div", { class: "warn" }, "Expired: not reported recently enough to hunt on.") : null,
+      i.watchlist ? el("div", { class: "dim", style: { marginTop: "6px" } }, "✓ In the watchlist CSV, STIX bundle and live-feed KQL.") : null),
+    el("section", {}, el("h4", {}, "Confirmed by"),
+      ...(Object.keys(i.confirm || {}).length ? [el("div", {}, ...confirmChips(i))]
+        : [el("div", { class: "dim" }, "No outside source has this indicator yet (or it hasn't been checked).")]),
+      i.verdict ? el("div", { class: "dim", style: { marginTop: "6px" } }, `Claude check: ${i.verdict.verdict.replace("_", " ")}. ${i.verdict.reason || ""}`) : null),
+    (i.actors.length || i.malware.length) ? el("section", {}, el("h4", {}, "Linked to"),
+      el("div", {}, ...i.actors.map((n) => chip(`actor:${n}`)), ...i.malware.map((n) => chip(`malware:${n}`)))) : null,
+    !i.shared && !i.expired ? sentinelSection(`Indicator ${i.display}`, { iocs: [i] }, `ioc-${i.kind}`) : null,
+    el("section", {}, el("h4", {}, `Reported in (${arts.length})`), ...reportList(arts)));
+}
+function viewIocs() {
+  const all = state.iocs;
+  if (!all.length) return [el("h2", {}, "Indicators"), el("div", { class: "dim" }, "Indicators appear after the next pipeline run.")];
+  const params = new URLSearchParams((location.hash.split("?")[1]) || "");
+  const q = el("input", { placeholder: "Search indicator, actor, malware…", "aria-label": "Search indicators" });
+  const kind = el("select", { "aria-label": "Type" }, el("option", { value: "" }, "All types"),
+    ...["ip", "domain", "url", "hash", "email"].filter((k) => all.some((i) => i.kind === k)).map((k) => el("option", { value: k }, k.toUpperCase())));
+  const roles = [...new Set(all.map((i) => i.role_label).filter(Boolean))].sort();
+  const role = el("select", { "aria-label": "Role" }, el("option", { value: "" }, "Any role"), ...roles.map((r) => el("option", { value: r }, r)));
+  const minC = el("select", { "aria-label": "Minimum confidence" }, el("option", { value: "0" }, "Any confidence"),
+    el("option", { value: "40" }, "40+"), el("option", { value: "60" }, "60+ (watchlist level)"), el("option", { value: "75" }, "75+"));
+  const show = el("select", { "aria-label": "Show" }, el("option", { value: "watch" }, "Watchlist-ready only"),
+    el("option", { value: "active" }, "All active (not expired or shared)"), el("option", { value: "all" }, "Everything"),
+    el("option", { value: "confirmed" }, "Confirmed by an outside source"));
+  show.value = params.get("show") || "active";
+  const body = el("tbody");
+  const count = el("div", { class: "dim mono", style: { fontSize: "11px", margin: "4px 0 8px" } });
+  let visible = [];
+  const draw = () => {
+    visible = relView(all, (i) => `ioc:${i.kind}:${i.value}`).filter((i) =>
+      (!kind.value || i.kind === kind.value) && (!role.value || i.role_label === role.value) && (i.confidence ?? 0) >= Number(minC.value)
+      && (show.value === "all" || (show.value === "watch" ? i.watchlist : show.value === "confirmed" ? Object.keys(i.confirm || {}).length : !i.shared && !i.expired))
+      && matchesAll(q.value, i.value, i.display, i.actors, i.malware, i.role_label, i.sources));
+    count.textContent = `${visible.length} of ${all.length} indicators`;
+    body.replaceChildren(...visible.slice(0, 400).map((i) => el("tr", { onclick: () => (location.hash = iocHref(i)) },
+      el("td", { class: "mono", style: { wordBreak: "break-all" } }, i.display, ...marks(`ioc:${i.kind}:${i.value}`)),
+      el("td", { class: "dim" }, i.subtype),
+      el("td", {}, confBadge(i)),
+      el("td", { class: "dim" }, i.role_label || "–"),
+      el("td", {}, ...(i.actors.length || i.malware.length ? [...i.actors, ...i.malware].slice(0, 3).map((n) => el("span", { class: "chip", style: { "--tc": "#c9b8ff" } }, n)) : ["–"])),
+      el("td", {}, ...confirmChips(i).map((c) => { c.textContent = "✓"; c.title = c.title || "confirmed"; return c; }), ` ${i.sources.length}`),
+      el("td", { class: "dim", title: new Date(i.last_seen).toUTCString() }, fmtDate(i.last_seen)),
+      el("td", { class: "dim" }, i.expires || "–"))));
+  };
+  [kind, role, minC, show].forEach((x) => x.addEventListener("change", draw));
+  q.addEventListener("input", draw);
+  draw();
+  const huntBtn = el("button", { class: "btn ghost", type: "button" }, "Copy hunt KQL (shown)");
+  huntBtn.addEventListener("click", () => copyText(bundleKql("Indicators (filtered)", { iocs: visible.filter((i) => !i.shared && !i.expired).slice(0, 500) }), huntBtn));
+  const listBtn = el("button", { class: "btn ghost", type: "button" }, "Copy values (shown)");
+  listBtn.addEventListener("click", () => copyText(visible.map((i) => i.value).join("\n"), listBtn));
+  const liveBtn = el("button", { class: "btn ghost", type: "button" }, "Copy live-feed KQL");
+  liveBtn.addEventListener("click", () => copyText(externaldataKql(), liveBtn));
+  return [el("h2", {}, "Indicators"),
+    el("p", { class: "dim", style: { marginTop: "-6px" } },
+      "Indicators from public reporting, scored 0–100 (hover a score for the reasons). Outside sources only confirm indicators we already found; their own lists aren't republished. ",
+      "Watchlist-ready = confidence 60+, not expired, not shared infrastructure (cloud ranges, popular domains, sinkholes)."),
+    el("div", { class: "toolbar" }, q, show, kind, role, minC), count,
+    el("div", { class: "btnrow" }, huntBtn, listBtn, liveBtn,
+      el("button", { class: "btn ghost", type: "button", onclick: () => download("ThreatIntelKit_IOCs_filtered.csv", iocCsv(visible)) }, "Download CSV (shown)")),
+    el("table", { class: "ents" }, el("thead", {}, el("tr", {}, ...["Indicator", "Type", "Confidence", "Role", "Linked to", "Confirmed · sources", "Last reported", "Expires"].map((h) => el("th", {}, h)))), body)];
+}
+
 function viewTechniques() {
   const tv = state.techView;
   if (!tv) return [el("h2", {}, "ATT&CK heatmap"), el("div", { class: "dim" }, "Technique data appears after the next pipeline run.")];
@@ -1964,9 +2076,13 @@ function openArticle(id) {
       ...Object.entries(a.attribution || {}).filter(([, lvl]) => lvl && lvl !== "confirmed").map(([n, lvl]) =>
         el("div", { class: "dim", style: { fontSize: "11.5px", marginTop: "4px" } },
           `${n}: ${lvl === "suspected" ? "suspected attribution (hedged in the report)" : "mentioned only, not attributed"}`))) : null,
-    a.iocs.length ? el("section", {}, el("h4", {}, "Indicators"), ...a.iocs.map((i) => el("div", { class: "ioc" },
-      `${i.type}  ${i.value}  `, copyBtn(refangText(i.value), "Copy"), " ",
-      el("a", { href: `#/search?q=${encodeURIComponent(refangText(i.value))}`, class: "mini-link" }, "search")))) : null);
+    a.iocs.length ? el("section", {}, el("h4", {}, "Indicators"), ...a.iocs.map((i) => {
+      const rec = (state.iocsByArticle[a.id] || []).find((r) => r.value === refangText(i.value).toLowerCase() || r.value === refangText(i.value));
+      return el("div", { class: "ioc" }, `${i.type}  ${i.value}  `,
+        rec ? confBadge(rec) : null, " ",
+        copyBtn(refangText(i.value), "Copy"), " ",
+        rec ? el("a", { href: iocHref(rec), class: "mini-link" }, "details") : el("a", { href: `#/search?q=${encodeURIComponent(refangText(i.value))}`, class: "mini-link" }, "search"));
+    })) : null);
 }
 
 // ---------- full-page views ----------
@@ -2126,6 +2242,8 @@ function viewAbout() {
       el("p", {}, "Everything links back to its original source. AI-extracted details can be wrong, so verify before acting."),
       el("p", {}, el("b", {}, "Privacy: "), "your organisation profile (", el("a", { href: "#/profile" }, "Profile"),
         ") is stored only in your browser's local storage. It isn't uploaded, sent to Claude, put in links or shared with anyone, and matching runs in your browser. Delete it from the Profile page at any time. The site sets no cookies and has no analytics."),
+      el("p", {}, el("b", {}, "Indicator confirmation: "),
+        "indicators are looked up (never bulk-imported) in abuse.ch ThreatFox, URLhaus and MalwareBazaar, AlienVault OTX, and the ESET and Unit 42 IOC repositories on GitHub. A match raises the confidence score and links to that source; their own indicator lists are not republished here. Thanks to abuse.ch/Spamhaus, LevelBlue OTX, ESET and Palo Alto Networks Unit 42."),
       qualitySection(d),
       el("p", {}, el("a", { href: "https://github.com/Paul-Codes/threat-intel-dashboard", target: "_blank", rel: "noopener noreferrer" }, "Source code on GitHub ↗")))];
 }
@@ -2133,7 +2251,7 @@ function viewAbout() {
 // ---------- routing ----------
 function route(fromNav = true) {
   const h = decodeURIComponent(location.hash || "#/");
-  const views = { "#/stories": viewStories, "#/actors": viewActors, "#/techniques": viewTechniques, "#/ransomware": viewRansomware, "#/new": viewNew, "#/search": viewSearch, "#/profile": viewProfile, "#/cves": viewCves, "#/entities": viewEntities, "#/feed": viewFeed, "#/about": viewAbout };
+  const views = { "#/stories": viewStories, "#/actors": viewActors, "#/techniques": viewTechniques, "#/ransomware": viewRansomware, "#/iocs": viewIocs, "#/new": viewNew, "#/search": viewSearch, "#/profile": viewProfile, "#/cves": viewCves, "#/entities": viewEntities, "#/feed": viewFeed, "#/about": viewAbout };
   const detail = h.startsWith("#/e/") || h.startsWith("#/s/") || h.startsWith("#/t/");
   if (!detail) {
     state.returnTo = h;

@@ -432,3 +432,11 @@ body.lite .stage { display: none; }
   .stats { width: 100%; }
   .relbtn { align-self: flex-start; }
 }
+
+/* ---------- indicators ---------- */
+.conf { display: inline-block; min-width: 28px; text-align: center; padding: 0 5px; font: 600 11px var(--mono);
+  border: 1px solid var(--line-hi); border-radius: 3px; cursor: help; }
+.conf.high { color: #7dffb3; border-color: #7dffb3; }
+.conf.ok { color: var(--ok); border-color: var(--ok); }
+.conf.low { color: var(--dim); }
+.conf.shared, .conf.expired { color: var(--faint); border-style: dashed; font-weight: 400; }

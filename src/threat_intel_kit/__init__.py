@@ -18,7 +18,8 @@ from .collect import fetch_all_feeds, fetch_full_text, fetch_kev  # noqa: E402
 from . import actors, changes, cve_intel, exports, ransomware, techniques
 from .products import ProductNames
 from . import verify
-from .catalog import write_catalog  # noqa: E402
+from .catalog import write_catalog
+from .ioc_confirm import make_confirmer  # noqa: E402
 from .correlate import ROUNDUP_RE, correlate  # noqa: E402
 from .heuristic import HeuristicExtractor  # noqa: E402
 
@@ -146,7 +147,8 @@ def build_cve_intel(result: dict, kev: list[dict], kev_all: list[dict]) -> dict:
 
 def build_dashboard(store: dict, feed_status: dict, kev: list[dict], resolver: Resolver,
                     kev_all: list[dict] | None = None, with_cve_intel: bool = True,
-                    products: ProductNames | None = None, verify_state: dict | None = None) -> tuple[dict, dict]:
+                    products: ProductNames | None = None, verify_state: dict | None = None,
+                    confirm_iocs: bool = False) -> tuple[dict, dict]:
     """Returns (dashboard, extras). extras holds the side files: cves, iocs, actors."""
     articles = [{"id": k, **v} for k, v in store["articles"].items()]
     result = correlate(articles, resolver, kev)
@@ -157,7 +159,9 @@ def build_dashboard(store: dict, feed_status: dict, kev: list[dict], resolver: R
     now = _now()
 
     cve_view = build_cve_intel(result, kev, kev_all or kev) if with_cve_intel else None
-    ioc_export = exports.write_exports(result["items"], entities)
+    ioc_export = exports.write_exports(result["items"], entities,
+                                       confirmer=make_confirmer() if confirm_iocs else None,
+                                       verdicts=verify_state.get("iocs"))
     print(f"[exports] {ioc_export['summary']}")
     profiles = actors.build_profiles(result, resolver, (cve_view or {}).get("cves", []))
     print(f"[actors] {len(profiles)} profiles")
@@ -328,11 +332,12 @@ def run(use_ai: bool, refresh_attack: bool = False) -> None:
     if downgraded:
         print(f"[verify] {downgraded} actor link(s) downgraded to mentions after Claude checks")
     dashboard, extras = build_dashboard(store, feed_status, kev, resolver, kev_all=kev_all, products=products,
-                                        verify_state=vstate)
+                                        verify_state=vstate, confirm_iocs=True)
     if ai is not None and not vstate["pending"]:
         try:
             reqs, meta = verify.plan_requests(vstate, extras["result"]["stories"], extras["result"]["items"],
-                                              {e["id"]: e["feed_text"] for e in entries}, store["articles"])
+                                              {e["id"]: e["feed_text"] for e in entries}, store["articles"],
+                                              extras["iocs"])
             verify.submit(ai.client, vstate, reqs, meta)
         except Exception as exc:
             print(f"[verify] submitting checks failed: {exc}")
