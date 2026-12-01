@@ -312,7 +312,8 @@ def run(use_ai: bool, refresh_attack: bool = False) -> None:
     prune(store)
 
     products = ProductNames(kev_all)
-    if ai is not None:
+    # The product-name lookup is a Claude call too, so it respects the same daily limit.
+    if ai is not None and ai_calls_today(store) + ai.usage["calls"] < config.MAX_AI_CALLS_PER_DAY:
         pairs = [(a.get("vendor", ""), a.get("product", "")) for v in store["articles"].values()
                  for a in (v.get("extraction") or {}).get("affected", [])]
         n = products.resolve_unknown(pairs, ai.client)
