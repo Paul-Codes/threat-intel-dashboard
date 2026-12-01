@@ -1206,11 +1206,10 @@ function renderPanels() {
       el("span", { class: "src" }, `${a.source.toUpperCase()} `), a.title, relBadge(`a:${a.id}`)))));
 
   const sectors = Object.entries(d.sectors), countries = Object.entries(d.countries);
-  const mk = (pairs) => pairs.map(([n, c]) => el("span", { class: "chip", style: { "--tc": "#c9b8ff" } }, `${n} ${c}`));
   $("p-targets").replaceChildren(
-    el("div", { class: "mono dim", style: { fontSize: "10px", letterSpacing: ".15em" } }, "SECTORS"), el("div", {}, ...mk(sectors)),
+    el("div", { class: "mono dim", style: { fontSize: "10px", letterSpacing: ".15em" } }, "SECTORS"), el("div", {}, ...countChips(sectors, "#c9b8ff", "sector")),
     el("div", { class: "mono dim", style: { fontSize: "10px", letterSpacing: ".15em", marginTop: "10px" } }, "COUNTRIES"),
-    el("div", {}, ...(countries.length ? mk(countries) : [el("span", { class: "dim" }, "Country targeting fills in with the Claude engine.")])));
+    el("div", {}, ...(countries.length ? countChips(countries, "#c9b8ff", "country") : [el("span", { class: "dim" }, "Country targeting fills in with the Claude engine.")])));
 }
 
 // ---------- drawer (analyst detail) ----------
@@ -1224,7 +1223,7 @@ function openDrawer(...content) {
 function closeDrawer() {
   $("drawer").classList.remove("open");
   $("scrim").classList.remove("open");
-  if (location.hash.startsWith("#/e/") || location.hash.startsWith("#/s/")) {
+  if (/^#\/[est]\//.test(location.hash)) {
     history.replaceState(null, "", state.returnTo || "#/");
     route(false);
   }
@@ -1291,8 +1290,61 @@ function openEntity(key) {
   );
 }
 
-function countChips(pairs, color = "#c9b8ff") {
-  return pairs.map(([n, c]) => el("span", { class: "chip", style: { "--tc": color } }, `${n} ${c}`));
+function countChips(pairs, color = "#c9b8ff", kind = null) {
+  // With a kind ("sector" / "country") each chip opens the targeting drawer.
+  return pairs.map(([n, c]) => kind
+    ? el("a", { class: "chip", style: { "--tc": color }, href: targetKey(kind, n), title: `Everything targeting ${n}` }, `${n} ${c}`)
+    : el("span", { class: "chip", style: { "--tc": color } }, `${n} ${c}`));
+}
+const targetKey = (kind, name) => `#/t/${encodeURIComponent(`${kind}:${name}`)}`;
+const sameText = (a, b) => String(a || "").toLowerCase().trim() === String(b || "").toLowerCase().trim();
+
+function openTarget(spec) {
+  const i = spec.indexOf(":");
+  const kind = spec.slice(0, i), name = spec.slice(i + 1);
+  if (!["sector", "country"].includes(kind) || !name) return;
+  const d = state.data;
+  const field = kind === "sector" ? "sectors" : "countries";
+  const arts = d.articles.filter((a) => (a[field] || []).some((x) => sameText(x, name)))
+    .sort((a, b) => b.published.localeCompare(a.published));
+  const actors = state.actorList.map((a) => [a, (a[field].find(([x]) => sameText(x, name)) || [null, 0])[1]])
+    .filter(([, n]) => n).sort((x, y) => y[1] - x[1]);
+  const tally = (prefix) => {
+    const c = new Map();
+    for (const a of arts) for (const k of a.entities) if (k.startsWith(prefix)) c.set(k, (c.get(k) || 0) + 1);
+    return [...c.entries()].sort((x, y) => y[1] - x[1]).slice(0, 12).map(([k]) => k);
+  };
+  const malware = tally("malware:"), cves = tally("cve:");
+  // Ransomware victims use their own sector names and ISO country codes.
+  let victims = [];
+  if (state.rw) {
+    if (kind === "sector") {
+      const want = sectorIds(name);
+      victims = want.size ? state.rw.victims.filter((v) => [...sectorIds(v.s)].some((x) => want.has(x))) : [];
+    } else {
+      const c = countryOf(name);
+      victims = c ? state.rw.victims.filter((v) => v.c === c.code) : [];
+    }
+  }
+  const groups = new Map();
+  for (const v of victims) groups.set(v.g, (groups.get(v.g) || 0) + 1);
+  const topGroups = [...groups.entries()].sort((x, y) => y[1] - x[1]).slice(0, 8);
+  openDrawer(
+    el("div", { class: "head", style: { "--tc": "#c9b8ff" } },
+      el("div", { class: "kind" }, kind === "sector" ? "Targeted sector" : "Targeted country"),
+      el("h2", {}, name),
+      el("div", { class: "dim mono", style: { fontSize: "11.5px" } },
+        `${arts.length} report(s) in 30 days · ${actors.length} actor(s) · ${victims.length} ransomware victim(s) claimed`)),
+    actors.length ? el("section", {}, el("h4", {}, "Actors targeting it"),
+      el("div", {}, ...actors.slice(0, 20).map(([a, n]) => el("a", { class: "chip", style: tc("actor"), href: `#/e/${encodeURIComponent(a.key)}` }, `${a.name} ${n}`)))) : null,
+    malware.length ? el("section", {}, el("h4", {}, "Malware & tools in these reports"), el("div", {}, ...malware.map(chip))) : null,
+    cves.length ? el("section", {}, el("h4", {}, "CVEs in these reports"), el("div", {}, ...cves.map(chip))) : null,
+    victims.length ? el("section", {}, el("h4", {}, `Ransomware victims · 30 days (${victims.length})`),
+      ...barRows(topGroups, (g) => (location.hash = rwKey(g))),
+      el("div", { style: { marginTop: "8px" } }, ...listFilter("Filter victims…", victims, (v) => victimRow(v), (v) => [v.t, v.w, v.g, v.s, v.c, v.x], "table"))) : null,
+    (cves.length || arts.length) ? sentinelSection(`${kind === "sector" ? "Sector" : "Country"}: ${name}`, {
+      cves: cves.map((k) => k.slice(4)), iocs: iocsForArticles(arts.map((a) => a.id)) }, `${kind}-${name.replace(/[^A-Za-z0-9]+/g, "_")}`) : null,
+    el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...(arts.length ? reportList(arts) : [el("div", { class: "dim" }, "No reports in the last 30 days.")])));
 }
 
 function openActor(name) {
@@ -1331,8 +1383,8 @@ function openActor(name) {
         el("div", { class: "dim" }, `“${e.quote}”`, e.level === "suspected" ? el("span", { class: "badge", style: { marginLeft: "6px" } }, "suspected") : null),
         el("div", { class: "s" }, state.arts[e.article] ? state.arts[e.article].source : "")))) : null,
     (a.sectors.length || a.countries.length) ? el("section", {}, el("h4", {}, "Targeting (from reports)"),
-      a.sectors.length ? el("div", {}, ...countChips(a.sectors)) : null,
-      a.countries.length ? el("div", { style: { marginTop: "6px" } }, ...countChips(a.countries, "#6fd6ff")) : null) : null,
+      a.sectors.length ? el("div", {}, ...countChips(a.sectors, "#c9b8ff", "sector")) : null,
+      a.countries.length ? el("div", { style: { marginTop: "6px" } }, ...countChips(a.countries, "#6fd6ff", "country")) : null) : null,
     a.techniques_seen.length ? el("section", {}, el("h4", {}, "Favourite techniques (seen in reports)"),
       ...a.techniques_seen.map(techRow),
       a.techniques_new.length ? el("div", { class: "dim", style: { fontSize: "11px", marginTop: "6px" } },
@@ -1918,7 +1970,7 @@ function viewAbout() {
 function route(fromNav = true) {
   const h = decodeURIComponent(location.hash || "#/");
   const views = { "#/stories": viewStories, "#/actors": viewActors, "#/techniques": viewTechniques, "#/ransomware": viewRansomware, "#/new": viewNew, "#/search": viewSearch, "#/profile": viewProfile, "#/cves": viewCves, "#/entities": viewEntities, "#/feed": viewFeed, "#/about": viewAbout };
-  const detail = h.startsWith("#/e/") || h.startsWith("#/s/");
+  const detail = h.startsWith("#/e/") || h.startsWith("#/s/") || h.startsWith("#/t/");
   if (!detail) {
     state.returnTo = h;
     closeDrawerSilently();
@@ -1933,6 +1985,7 @@ function route(fromNav = true) {
     return;
   }
   if (h.startsWith("#/e/")) openEntity(h.slice(4));
+  else if (h.startsWith("#/t/")) openTarget(h.slice(4));
   else openStory(h.slice(4));
 }
 function closeDrawerSilently() {
