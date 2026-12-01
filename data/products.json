@@ -1,7 +1,51 @@
 {
+"1C|1C:Enterprise": {
+"vendor": "1C",
+"product": "1C:Enterprise"
+},
 "Ably|Ably": {
 "vendor": "Ably",
 "product": "Ably"
+},
+"Adobe|Magento (CosmicSting)": {
+"vendor": "Adobe",
+"product": "Magento"
+},
+"Adobe|Various products": {
+"vendor": "Adobe",
+"product": "Various products"
+},
+"Alibaba|Qwen3.5-4B and Qwen3.5-9B (research test models)": {
+"vendor": "Alibaba",
+"product": "Qwen"
+},
+"Amadeus|Reservation system": {
+"vendor": "Amadeus",
+"product": "Reservation system"
+},
+"Amazon|AWS API keys": {
+"vendor": "Amazon",
+"product": "AWS API keys"
+},
+"Amazon|AWS Cognito": {
+"vendor": "Amazon",
+"product": "AWS Cognito"
+},
+"Amazon|AWS S3": {
+"vendor": "Amazon",
+"product": "S3"
+},
+"Anthropic|Claude Code (harness)": {
+"vendor": "Anthropic",
+"product": "Claude Code"
+},
+"Apple|iOS code-signing (.p12 certificates)": {
+"vendor": "Apple",
+"product": "iOS code signing"
+},
+"Apple|iOS/iPadOS, macOS, watchOS, visionOS": {
+"vendor": "Apple",
+"product": "iOS, iPadOS, macOS, watchOS, visionOS"
 },
 "Apple|iPhone and iPad (older, outdated devices)": {
 "vendor": "Apple",
@@ -11,17 +55,57 @@
 "vendor": "BNB Chain",
 "product": "BNB Smart Chain"
 },
+"Barracuda|Barracuda products": {
+"vendor": "Barracuda Networks",
+"product": "Barracuda products"
+},
+"Barracuda|Email Security Gateway": {
+"vendor": "Barracuda Networks",
+"product": "Email Security Gateway"
+},
 "Bitcoin|Bitcoin blockchain": {
 "vendor": "Bitcoin",
 "product": "Bitcoin blockchain"
+},
+"Check Point|Security Gateway Mobile Access": {
+"vendor": "Check Point",
+"product": "Security Gateway Mobile Access"
+},
+"Check Point|Security management servers": {
+"vendor": "Check Point",
+"product": "Security Management Server"
+},
+"ConnectWise|ConnectWise application": {
+"vendor": "ConnectWise",
+"product": "ScreenConnect"
+},
+"ConnectWise|ScreenConnect RMM+ extension": {
+"vendor": "ConnectWise",
+"product": "ScreenConnect"
+},
+"Danfoss|refrigeration controllers (800A web interface / System Manager)": {
+"vendor": "Danfoss",
+"product": "AK-SM 800A System Manager"
+},
+"Discord|Discord": {
+"vendor": "Discord",
+"product": "Discord"
 },
 "Dorsett Controls|InfoScan": {
 "vendor": "Dorsett Controls",
 "product": "InfoScan"
 },
+"Drupal|Drupal": {
+"vendor": "Drupal",
+"product": "Drupal"
+},
 "Ethereum|Smart contracts": {
 "vendor": "Ethereum",
 "product": "Smart contracts"
+},
+"GitHub|Actions": {
+"vendor": "GitHub",
+"product": "Actions"
 },
 "GitHub|Copilot CLI": {
 "vendor": "GitHub",
@@ -31,29 +115,121 @@
 "vendor": "GitHub",
 "product": "GitHub"
 },
+"GitHub|GitHub repositories": {
+"vendor": "GitHub",
+"product": "Repositories"
+},
 "GitHub|OAuth device flow": {
 "vendor": "GitHub",
 "product": "OAuth device flow"
+},
+"GitLab|GitLab self-managed": {
+"vendor": "GitLab",
+"product": "GitLab"
+},
+"Google|Android": {
+"vendor": "Google",
+"product": "Android"
+},
+"Google|Brotli decoder": {
+"vendor": "Google",
+"product": "Brotli"
 },
 "Google|Workspace": {
 "vendor": "Google",
 "product": "Workspace"
 },
+"Hugging Face|Spaces": {
+"vendor": "Hugging Face",
+"product": "Spaces"
+},
+"Infatica|Infatica residential proxy": {
+"vendor": "Infatica",
+"product": "Residential Proxy"
+},
 "Linux|Linux kernel (SCSI core, usb-storage/uas)": {
 "vendor": "Linux",
 "product": "Linux kernel"
+},
+"Linux|Linux kernel KSMBD": {
+"vendor": "Linux",
+"product": "Kernel ksmbd"
+},
+"MDaemon|MDaemon mail server": {
+"vendor": "MDaemon Technologies",
+"product": "MDaemon Email Server"
+},
+"Magento|Magento": {
+"vendor": "Adobe",
+"product": "Magento"
 },
 "MeshCentral|MeshCentral Agent": {
 "vendor": "MeshCentral",
 "product": "MeshCentral Agent"
 },
+"Meta|React": {
+"vendor": "Meta",
+"product": "React"
+},
+"Microsoft|Active Directory Certificate Services": {
+"vendor": "Microsoft",
+"product": "Active Directory Certificate Services"
+},
+"Microsoft|Azure Key Vault": {
+"vendor": "Microsoft",
+"product": "Azure Key Vault"
+},
+"Microsoft|Entra Agent ID": {
+"vendor": "Microsoft",
+"product": "Entra Agent ID"
+},
 "Microsoft|Entra ID": {
 "vendor": "Microsoft",
 "product": "Entra ID"
 },
+"Microsoft|Exchange Online": {
+"vendor": "Microsoft",
+"product": "Exchange Online"
+},
+"Microsoft|Microsoft 365": {
+"vendor": "Microsoft",
+"product": "Microsoft 365"
+},
+"Microsoft|Microsoft 365 Apps for Enterprise": {
+"vendor": "Microsoft",
+"product": "Microsoft 365 Apps for Enterprise"
+},
 "Microsoft|Microsoft Graph API": {
 "vendor": "Microsoft",
 "product": "Microsoft Graph API"
+},
+"Microsoft|Office Equation Editor": {
+"vendor": "Microsoft",
+"product": "Equation Editor"
+},
+"Microsoft|OneDrive/SharePoint": {
+"vendor": "Microsoft",
+"product": "OneDrive/SharePoint"
+},
+"Microsoft|Teams": {
+"vendor": "Microsoft",
+"product": "Teams"
+},
+"Microsoft|Windows 11": {
+"vendor": "Microsoft",
+"product": "Windows"
+},
+"NIST standard|ML-DSA": {
+"vendor": "NIST",
+"product": "ML-DSA"
+},
+"NIST standard|ML-KEM": {
+"vendor": "NIST",
+"product": "ML-KEM"
+},
+"Node.js|Node.js": {
+"vendor": "OpenJS Foundation",
+"product": "Node.js"
 },
 "Node.js|Node.js (Brotli decoder)": {
 "vendor": "Node.js",
@@ -63,9 +239,33 @@
 "vendor": "Node.js",
 "product": "Node.js"
 },
+"OPSSHIELD|cPGuard": {
+"vendor": "OPSSHIELD",
+"product": "cPGuard"
+},
+"OpenAI|ChatGPT (HTML preview sandbox, Lockdown Mode, ChatGPT Classic)": {
+"vendor": "OpenAI",
+"product": "ChatGPT"
+},
+"OpenAI|Codex CLI (harness)": {
+"vendor": "OpenAI",
+"product": "Codex CLI"
+},
+"OpenAI|gpt-4.1-mini (research test model)": {
+"vendor": "OpenAI",
+"product": "GPT-4.1 mini"
+},
 "OpenJDK|Java": {
 "vendor": "OpenJDK",
 "product": "Java"
+},
+"OpenJS Foundation|Node.js": {
+"vendor": "OpenJS Foundation",
+"product": "Node.js"
+},
+"OpenSSH|OpenSSH": {
+"vendor": "OpenBSD",
+"product": "OpenSSH"
 },
 "Optimizely|Experimentation": {
 "vendor": "Optimizely",
@@ -75,6 +275,34 @@
 "vendor": "Oracle",
 "product": "Java HotSpot JVM"
 },
+"Oracle|MySQL": {
+"vendor": "Oracle",
+"product": "MySQL"
+},
+"PHP Project|PHP": {
+"vendor": "PHP Group",
+"product": "PHP"
+},
+"PHP|PHP core": {
+"vendor": "PHP Group",
+"product": "PHP"
+},
+"Plerdy|SEO Tracker": {
+"vendor": "Plerdy",
+"product": "SEO Tracker"
+},
+"Python Software Foundation|certifi/pip/uv": {
+"vendor": "Python Software Foundation",
+"product": "certifi/pip/uv"
+},
+"Rejetto|HFS (HTTP File Server)": {
+"vendor": "Rejetto",
+"product": "HTTP File Server"
+},
+"Roblox|Roblox": {
+"vendor": "Roblox",
+"product": "Roblox"
+},
 "Siemens|.NET Client Library for SIMATIC S7 Webserver API": {
 "vendor": "Siemens",
 "product": ".NET Client Library for SIMATIC S7 Webserver API"
@@ -82,6 +310,22 @@
 "Siemens|COMOS Walkinside": {
 "vendor": "Siemens",
 "product": "COMOS Walkinside"
+},
+"Siemens|Desigo CC family V8": {
+"vendor": "Siemens",
+"product": "Desigo CC"
+},
+"Siemens|Desigo CC family V9": {
+"vendor": "Siemens",
+"product": "Desigo CC"
+},
+"Siemens|Gridscale X DSA": {
+"vendor": "Siemens",
+"product": "Gridscale X DSA"
+},
+"Siemens|Gridscale X PSS®E": {
+"vendor": "Siemens",
+"product": "Gridscale X PSS®E"
 },
 "Siemens|HyperLynx": {
 "vendor": "Siemens",
@@ -326,5 +570,81 @@
 "Siemens|meta-iot2050": {
 "vendor": "Siemens",
 "product": "meta-iot2050"
+},
+"Skyworth Technology|MECOOL TV box": {
+"vendor": "Skyworth",
+"product": "MECOOL TV box"
+},
+"Telegram|Telegram": {
+"vendor": "Telegram",
+"product": "Telegram"
+},
+"Tencent|Sogou Input Method": {
+"vendor": "Tencent",
+"product": "Sogou Input Method"
+},
+"ThreatBook|ARTEX": {
+"vendor": "ThreatBook",
+"product": "ARTEX"
+},
+"ThreatBook|Artex Pro": {
+"vendor": "ThreatBook",
+"product": "Artex Pro"
+},
+"Vercel|Next.js": {
+"vendor": "Vercel",
+"product": "Next.js"
+},
+"Videostrong Technology Co.|Android TV set-top boxes": {
+"vendor": "Videostrong",
+"product": "Android TV set-top boxes"
+},
+"Videostrong|Android TV set-top boxes": {
+"vendor": "Videostrong",
+"product": "Android TV set-top boxes"
+},
+"WP Rocket|WP Rocket WordPress plugin": {
+"vendor": "WP Rocket",
+"product": "WP Rocket"
+},
+"Weaver|Weaver OA": {
+"vendor": "Weaver",
+"product": "E-cology"
+},
+"WordPress|WordPress": {
+"vendor": "WordPress",
+"product": "WordPress"
+},
+"cPanel|cPanel hosting": {
+"vendor": "cPanel",
+"product": "cPanel & WHM"
+},
+"eMudhra|G3 root intermediate certificates": {
+"vendor": "eMudhra",
+"product": "G3 root intermediate certificates"
+},
+"eMudhra|Intermediate CA certificates (eight)": {
+"vendor": "eMudhra",
+"product": "Intermediate CA certificates"
+},
+"eMudhra|emSign intermediate CAs": {
+"vendor": "eMudhra",
+"product": "emSign intermediate CAs"
+},
+"easyDNS|easyMail": {
+"vendor": "easyDNS",
+"product": "easyMail"
+},
+"easyDNS|easyRoute53 integration": {
+"vendor": "easyDNS",
+"product": "easyRoute53"
+},
+"|PHP web applications": {
+"vendor": "PHP Group",
+"product": "PHP"
+},
+"|WordPress web applications (e.g., Spectra plugin)": {
+"vendor": "WordPress",
+"product": "WordPress"
 }
 }

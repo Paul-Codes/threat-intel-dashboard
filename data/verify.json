@@ -248,5 +248,6 @@
 "input_tokens": 31155,
 "output_tokens": 3403,
 "requests": 40
-}
+},
+"victims": {}
 }
