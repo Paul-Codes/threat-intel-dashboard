@@ -2,6 +2,6 @@
 // publishable key only works together with the row-level security rules in
 // supabase/schema.sql. Leave them empty to run the site without accounts.
 export const SUPABASE = {
-  url: "",   // e.g. "https://abcdefghijkl.supabase.co"
-  key: "",   // publishable key, e.g. "sb_publishable_..."
+  url: "https://lwdoghwnrpmsrcypzyaf.supabase.co",
+  key: "sb_publishable_VdodgXeAcCjC2-eVpzxZwg_FiHB6KtM",
 };

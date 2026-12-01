@@ -2,7 +2,7 @@
 // with plain fetch: no third-party library. Only the publishable key and the
 // signed-in user's own token are ever used in the browser.
 
-import { SUPABASE } from "./supabase-config.js?v=20261201f";
+import { SUPABASE } from "./supabase-config.js?v=20261201h";
 
 const SESSION_KEY = "tik.session";
 const VERIFIER_KEY = "tik.pkce";
