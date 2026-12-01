@@ -9,7 +9,28 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-12-01T07:26:59.187334+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680518+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-94"
+    ],
+    "description": "Util/PHP/eval-stdin.php in PHPUnit before 4.8.28 and 5.x before 5.6.3 allows remote attackers to execute arbitrary PHP code via HTTP POST data beginning with a \"<?php \" substring, as demonstrated by an attack on a site with an exposed /vendor folder, i.e., external access to the /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php URI.",
+    "products": [
+     {
+      "product": "n/a",
+      "vendor": "n/a"
+     }
+    ],
+    "published": "2017-06-27T17:29:00.177",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T09:34:29.547303+00:00",
    "pocs": [
     {
      "created": "2020-05-18T20:55:05Z",
@@ -128,7 +149,72 @@
    "epss_history": {
     "2026-11-30": 0.14184
    },
-   "last_tracked": "2026-12-01T07:26:59.187336+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680521+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-367"
+    ],
+    "description": "An elevation of privilege vulnerability exists when the Windows Print Spooler service improperly allows arbitrary writing to the file system. An attacker who successfully exploited this vulnerability could run arbitrary code with elevated system privileges. An attacker could then install programs; view, change, or delete data; or create new accounts with full user rights.\nTo exploit this vulnerability, an attacker would have to log on to an affected system and run a specially crafted script or application.\nThe update addresses the vulnerability by correcting how the Windows Print Spooler Component writes to the file system.",
+    "products": [
+     {
+      "product": "Windows 10 Version 2004",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server version 2004",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1803",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1909",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server, version 1909 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1709 for 32-bit Systems",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1709",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1903 for 32-bit Systems",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1903 for x64-based Systems",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2020-08-17T19:15:14.210",
+    "status": "Modified"
+   },
+   "nvd_fetched": "2026-12-01T09:34:22.699813+00:00",
    "pocs": [
     {
      "created": "2020-08-12T10:05:36Z",
@@ -170,7 +256,70 @@
    "epss_history": {
     "2026-11-30": 0.99389
    },
-   "last_tracked": "2026-12-01T07:26:59.187337+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680523+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 5.5,
+     "severity": "MEDIUM",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
+     "version": "3.1"
+    },
+    "cwes": [],
+    "description": "An elevation of privilege vulnerability exists when an attacker establishes a vulnerable Netlogon secure channel connection to a domain controller, using the Netlogon Remote Protocol (MS-NRPC). An attacker who successfully exploited the vulnerability could run a specially crafted application on a device on the network.\nTo exploit the vulnerability, an unauthenticated attacker would be required to use MS-NRPC to connect to a domain controller to obtain domain administrator access.\nMicrosoft is addressing the vulnerability in a phased two-part rollout. These updates address the vulnerability by modifying how Netlogon handles the usage of Netlogon secure channels.\nFor guidelines on how to manage the changes required for this vulnerability and more information on the phased rollout, see  How to manage the changes in Netlogon secure channel connections associated with CVE-2020-1472 (updated September 28, 2020).\nWhen the second phase of Windows updates become available in Q1 2021, customers will be notified via a revision to this security vulnerability. If you wish to be notified when these updates are released, we recommend that you register for the security notifications mailer to be a",
+    "products": [
+     {
+      "product": "Windows Server version 2004",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server, version 1909 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server, version 1903 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2008 R2 Service Pack 1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2008 R2 Service Pack 1 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012 R2",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2020-08-17T19:15:15.117",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T09:34:15.991956+00:00",
    "pocs": [
     {
      "created": "2020-09-08T08:58:37Z",
@@ -289,7 +438,32 @@
    "epss_history": {
     "2026-11-30": 0.99865
    },
-   "last_tracked": "2026-12-01T07:26:59.187339+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680525+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-22"
+    ],
+    "description": "The vSphere Client (HTML5) contains a remote code execution vulnerability in a vCenter Server plugin. A malicious actor with network access to port 443 may exploit this issue to execute commands with unrestricted privileges on the underlying operating system that hosts vCenter Server. This affects VMware vCenter Server (7.x before 7.0 U1c, 6.7 before 6.7 U3l and 6.5 before 6.5 U3n) and VMware Cloud Foundation (4.x before 4.2 and 3.x before 3.10.1.2).",
+    "products": [
+     {
+      "product": "VMware vCenter Server",
+      "vendor": "n/a"
+     },
+     {
+      "product": "VMware Cloud Foundation",
+      "vendor": "n/a"
+     }
+    ],
+    "published": "2021-02-24T17:15:15.833",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T09:34:09.188352+00:00",
    "pocs": [
     {
      "created": "2022-10-04T03:39:27Z",
@@ -408,7 +582,32 @@
    "epss_history": {
     "2026-11-30": 0.45063
    },
-   "last_tracked": "2026-12-01T07:26:59.187339+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680526+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-787"
+    ],
+    "description": "OpenSLP as used in ESXi (7.0 before ESXi70U1c-17325551, 6.7 before ESXi670-202102401-SG, 6.5 before ESXi650-202102101-SG) has a heap-overflow vulnerability. A malicious actor residing within the same network segment as ESXi who has access to port 427 may be able to trigger the heap-overflow issue in OpenSLP service resulting in remote code execution.",
+    "products": [
+     {
+      "product": "VMware ESXi",
+      "vendor": "n/a"
+     },
+     {
+      "product": "VMware Cloud Foundation",
+      "vendor": "n/a"
+     }
+    ],
+    "published": "2021-02-24T17:15:16.017",
+    "status": "Modified"
+   },
+   "nvd_fetched": "2026-12-01T09:33:42.953676+00:00",
    "pocs": [
     {
      "created": "2021-05-25T17:14:38Z",
@@ -471,7 +670,30 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-12-01T07:26:59.187340+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680528+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-20",
+     "CWE-470",
+     "CWE-918"
+    ],
+    "description": "The vSphere Client (HTML5) contains a remote code execution vulnerability due to lack of input validation in the Virtual SAN Health Check plug-in which is enabled by default in vCenter Server. A malicious actor with network access to port 443 may exploit this issue to execute commands with unrestricted privileges on the underlying operating system that hosts vCenter Server.",
+    "products": [
+     {
+      "product": "VMware vCenter Server and VMware Cloud Foundation",
+      "vendor": "n/a"
+     }
+    ],
+    "published": "2021-05-26T15:15:07.937",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T09:33:36.203274+00:00",
    "pocs": [
     {
      "created": "2021-05-29T13:07:14Z",
@@ -562,7 +784,28 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-12-01T07:26:59.187341+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680529+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-22"
+    ],
+    "description": "The vCenter Server contains an arbitrary file upload vulnerability in the Analytics service. A malicious actor with network access to port 443 on vCenter Server may exploit this issue to execute code on vCenter Server by uploading a specially crafted file.",
+    "products": [
+     {
+      "product": "VMware vCenter Server, VMware Cloud Foundation",
+      "vendor": "n/a"
+     }
+    ],
+    "published": "2021-09-23T12:15:07.707",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T09:33:29.366280+00:00",
    "pocs": [
     {
      "created": "2021-12-18T08:18:50Z",
@@ -660,7 +903,7 @@
    "epss_history": {
     "2026-11-30": 0.99996
    },
-   "last_tracked": "2026-12-01T07:26:59.187342+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680530+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -844,7 +1087,7 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-12-01T07:26:59.187343+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680532+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -958,7 +1201,7 @@
    "epss_history": {
     "2026-11-30": 0.011
    },
-   "last_tracked": "2026-12-01T07:26:59.187344+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680533+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -992,7 +1235,7 @@
    "epss_history": {
     "2026-11-30": 0.01599
    },
-   "last_tracked": "2026-12-01T07:26:59.187344+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680535+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -1024,7 +1267,7 @@
    "epss_history": {
     "2026-11-30": 0.70922
    },
-   "last_tracked": "2026-12-01T07:26:59.187345+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680536+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -1164,7 +1407,7 @@
    "epss_history": {
     "2026-11-30": 0.02184
    },
-   "last_tracked": "2026-12-01T07:26:59.187346+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680537+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -1198,7 +1441,7 @@
    "epss_history": {
     "2026-11-30": 0.0294
    },
-   "last_tracked": "2026-12-01T07:26:59.187347+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680538+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -1232,7 +1475,7 @@
    "epss_history": {
     "2026-11-30": 0.99234
    },
-   "last_tracked": "2026-12-01T07:26:59.187348+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680539+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -1278,7 +1521,7 @@
    "epss_history": {
     "2026-11-30": 0.82803
    },
-   "last_tracked": "2026-12-01T07:26:59.187349+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680539+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -1416,7 +1659,7 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-12-01T07:26:59.187349+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680540+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -1553,7 +1796,7 @@
    "epss_history": {
     "2026-11-30": 0.0276
    },
-   "last_tracked": "2026-12-01T07:26:59.187350+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680541+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -1613,7 +1856,7 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-12-01T07:26:59.187351+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680542+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -1674,7 +1917,7 @@
    "epss_history": {
     "2026-11-30": 0.00789
    },
-   "last_tracked": "2026-12-01T07:26:59.187352+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680543+00:00",
    "nvd": {
     "cvss": {
      "score": 5.5,
@@ -1724,7 +1967,7 @@
    "epss_history": {
     "2026-11-30": 0.99813
    },
-   "last_tracked": "2026-12-01T07:26:59.187353+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680544+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -1865,7 +2108,7 @@
    "epss_history": {
     "2026-11-30": 0.03349
    },
-   "last_tracked": "2026-12-01T07:26:59.187353+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680545+00:00",
    "nvd": {
     "cvss": {
      "score": 7.2,
@@ -1934,7 +2177,7 @@
    "epss_history": {
     "2026-11-30": 0.10427
    },
-   "last_tracked": "2026-12-01T07:26:59.187354+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680546+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -1981,7 +2224,7 @@
    "epss_history": {
     "2026-11-30": 0.02264
    },
-   "last_tracked": "2026-12-01T07:26:59.187355+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680547+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -2023,7 +2266,7 @@
    "epss_history": {
     "2026-11-30": 0.00721
    },
-   "last_tracked": "2026-12-01T07:26:59.187356+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680548+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -2073,7 +2316,7 @@
    "epss_history": {
     "2026-11-30": 0.00459
    },
-   "last_tracked": "2026-12-01T07:26:59.187357+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680549+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -2120,7 +2363,7 @@
    "epss_history": {
     "2026-11-30": 0.26552
    },
-   "last_tracked": "2026-12-01T07:26:59.187357+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680550+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -2260,7 +2503,7 @@
    "epss_history": {
     "2026-11-30": 0.80625
    },
-   "last_tracked": "2026-12-01T07:26:59.187358+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680551+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -2401,7 +2644,7 @@
    "epss_history": {
     "2026-11-30": 0.05092
    },
-   "last_tracked": "2026-12-01T07:26:59.187359+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680552+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -2457,7 +2700,7 @@
    "epss_history": {
     "2026-11-30": 0.01102
    },
-   "last_tracked": "2026-12-01T07:26:59.187360+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680553+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -2499,7 +2742,7 @@
    "epss_history": {
     "2026-11-30": 0.53814
    },
-   "last_tracked": "2026-12-01T07:26:59.187361+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680554+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -2647,7 +2890,7 @@
    "epss_history": {
     "2026-11-30": 0.99922
    },
-   "last_tracked": "2026-12-01T07:26:59.187361+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680555+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -2792,7 +3035,7 @@
    "epss_history": {
     "2026-11-30": 0.00729
    },
-   "last_tracked": "2026-12-01T07:26:59.187362+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680556+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -2853,7 +3096,7 @@
    "epss_history": {
     "2026-11-30": 0.03177
    },
-   "last_tracked": "2026-12-01T07:26:59.187363+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680557+00:00",
    "nvd": {
     "cvss": {
      "score": 8.4,
@@ -2993,7 +3236,7 @@
    "epss_history": {
     "2026-11-30": 0.13394
    },
-   "last_tracked": "2026-12-01T07:26:59.187364+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680558+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -3089,7 +3332,7 @@
    "epss_history": {
     "2026-11-30": 0.03154
    },
-   "last_tracked": "2026-12-01T07:26:59.187365+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680559+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -3145,7 +3388,7 @@
    "epss_history": {
     "2026-11-30": 0.08546
    },
-   "last_tracked": "2026-12-01T07:26:59.187366+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680559+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -3189,7 +3432,7 @@
    "epss_history": {
     "2026-11-30": 0.01535
    },
-   "last_tracked": "2026-12-01T07:26:59.187366+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680560+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -3238,7 +3481,7 @@
    "epss_history": {
     "2026-11-30": 0.00298
    },
-   "last_tracked": "2026-12-01T07:26:59.187367+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680561+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -3316,7 +3559,7 @@
    "epss_history": {
     "2026-11-30": 0.00298
    },
-   "last_tracked": "2026-12-01T07:26:59.187368+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680562+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -3394,7 +3637,7 @@
    "epss_history": {
     "2026-11-30": 0.00143
    },
-   "last_tracked": "2026-12-01T07:26:59.187369+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680563+00:00",
    "nvd": {
     "cvss": {
      "score": 2.3,
@@ -3440,7 +3683,7 @@
    "epss_history": {
     "2026-11-30": 0.00364
    },
-   "last_tracked": "2026-12-01T07:26:59.187370+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680564+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -3498,7 +3741,7 @@
    "epss_history": {
     "2026-11-30": 0.00178
    },
-   "last_tracked": "2026-12-01T07:26:59.187370+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680564+00:00",
    "nvd": {
     "cvss": {
      "score": 8.6,
@@ -3532,7 +3775,7 @@
    "epss_history": {
     "2026-11-30": 0.00723
    },
-   "last_tracked": "2026-12-01T07:26:59.187371+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680565+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -3610,7 +3853,7 @@
    "epss_history": {
     "2026-11-30": 0.00921
    },
-   "last_tracked": "2026-12-01T07:26:59.187372+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680566+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -3644,7 +3887,7 @@
    "epss_history": {
     "2026-11-30": 0.0027
    },
-   "last_tracked": "2026-12-01T07:26:59.187373+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680567+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -3722,7 +3965,7 @@
    "epss_history": {
     "2026-11-30": 0.45083
    },
-   "last_tracked": "2026-12-01T07:26:59.187374+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680568+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -3909,7 +4152,7 @@
    "epss_history": {
     "2026-11-30": 0.20754
    },
-   "last_tracked": "2026-12-01T07:26:59.187375+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680569+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -4096,7 +4339,7 @@
    "epss_history": {
     "2026-11-30": 0.00194
    },
-   "last_tracked": "2026-12-01T07:26:59.187376+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680570+00:00",
    "nvd": {
     "cvss": {
      "score": 7.0,
@@ -4130,7 +4373,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187376+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680571+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -4172,7 +4415,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187377+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680573+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -4226,7 +4469,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187378+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680574+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -4280,7 +4523,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187379+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680574+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -4334,7 +4577,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187379+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680575+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -4388,7 +4631,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187380+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680576+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -4442,7 +4685,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187381+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680577+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -4484,7 +4727,7 @@
    "epss_history": {
     "2026-11-30": 0.99987
    },
-   "last_tracked": "2026-12-01T07:26:59.187382+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680578+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -4669,7 +4912,7 @@
    "epss_history": {
     "2026-11-30": 0.10795
    },
-   "last_tracked": "2026-12-01T07:26:59.187383+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680579+00:00",
    "nvd": {
     "cvss": {
      "score": 8.6,
@@ -4731,7 +4974,7 @@
    "epss_history": {
     "2026-11-30": 0.00985
    },
-   "last_tracked": "2026-12-01T07:26:59.187384+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680580+00:00",
    "nvd": {
     "cvss": {
      "score": 4.3,
@@ -4786,7 +5029,7 @@
    "epss_history": {
     "2026-11-30": 0.00427
    },
-   "last_tracked": "2026-12-01T07:26:59.187384+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680580+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -4824,7 +5067,7 @@
    "epss_history": {
     "2026-11-30": 0.00138
    },
-   "last_tracked": "2026-12-01T07:26:59.187385+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680581+00:00",
    "nvd": {
     "cvss": {
      "score": 5.1,
@@ -4862,7 +5105,7 @@
    "epss_history": {
     "2026-11-30": 0.00859
    },
-   "last_tracked": "2026-12-01T07:26:59.187386+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680582+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -4900,7 +5143,7 @@
    "epss_history": {
     "2026-11-30": 0.00264
    },
-   "last_tracked": "2026-12-01T07:26:59.187387+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680583+00:00",
    "nvd": {
     "cvss": {
      "score": 7.0,
@@ -4978,7 +5221,7 @@
    "epss_history": {
     "2026-11-30": 0.00202
    },
-   "last_tracked": "2026-12-01T07:26:59.187388+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680584+00:00",
    "nvd": {
     "cvss": {
      "score": 7.0,
@@ -5057,7 +5300,7 @@
    "epss_history": {
     "2026-11-30": 0.00974
    },
-   "last_tracked": "2026-12-01T07:26:59.187389+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680585+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -5119,7 +5362,7 @@
    "epss_history": {
     "2026-11-30": 0.14872
    },
-   "last_tracked": "2026-12-01T07:26:59.187390+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680586+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -5212,7 +5455,7 @@
    "epss_history": {
     "2026-11-30": 0.00608
    },
-   "last_tracked": "2026-12-01T07:26:59.187390+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680587+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -5291,7 +5534,7 @@
    "epss_history": {
     "2026-11-30": 0.00414
    },
-   "last_tracked": "2026-12-01T07:26:59.187391+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680587+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -5369,7 +5612,7 @@
    "epss_history": {
     "2026-11-30": 0.00348
    },
-   "last_tracked": "2026-12-01T07:26:59.187392+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680588+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -5403,7 +5646,7 @@
    "epss_history": {
     "2026-11-30": 0.00508
    },
-   "last_tracked": "2026-12-01T07:26:59.187393+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680589+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -5481,7 +5724,7 @@
    "epss_history": {
     "2026-11-30": 0.0027
    },
-   "last_tracked": "2026-12-01T07:26:59.187394+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680590+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -5551,7 +5794,7 @@
    "epss_history": {
     "2026-11-30": 0.00423
    },
-   "last_tracked": "2026-12-01T07:26:59.187395+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680591+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -5605,7 +5848,7 @@
    "epss_history": {
     "2026-11-30": 0.0027
    },
-   "last_tracked": "2026-12-01T07:26:59.187395+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680592+00:00",
    "nvd": {
     "cvss": {
      "score": 7.0,
@@ -5683,7 +5926,7 @@
    "epss_history": {
     "2026-11-30": 0.00282
    },
-   "last_tracked": "2026-12-01T07:26:59.187396+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680592+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -5761,7 +6004,7 @@
    "epss_history": {
     "2026-11-30": 0.00723
    },
-   "last_tracked": "2026-12-01T07:26:59.187397+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680593+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -5839,7 +6082,7 @@
    "epss_history": {
     "2026-11-30": 0.00282
    },
-   "last_tracked": "2026-12-01T07:26:59.187398+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680594+00:00",
    "nvd": {
     "cvss": {
      "score": 6.4,
@@ -5917,7 +6160,7 @@
    "epss_history": {
     "2026-11-30": 0.00207
    },
-   "last_tracked": "2026-12-01T07:26:59.187398+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680595+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -5987,7 +6230,7 @@
    "epss_history": {
     "2026-11-30": 0.00921
    },
-   "last_tracked": "2026-12-01T07:26:59.187399+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680596+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -6021,7 +6264,7 @@
    "epss_history": {
     "2026-11-30": 0.00837
    },
-   "last_tracked": "2026-12-01T07:26:59.187400+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680597+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -6102,7 +6345,7 @@
    "epss_history": {
     "2026-11-30": 0.10202
    },
-   "last_tracked": "2026-12-01T07:26:59.187401+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680598+00:00",
    "nvd": {
     "cvss": {
      "score": 7.7,
@@ -6165,7 +6408,7 @@
    "epss_history": {
     "2026-11-30": 0.00417
    },
-   "last_tracked": "2026-12-01T07:26:59.187402+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680599+00:00",
    "nvd": {
     "cvss": {
      "score": 9.9,
@@ -6199,7 +6442,7 @@
    "epss_history": {
     "2026-11-30": 0.72539
    },
-   "last_tracked": "2026-12-01T07:26:59.187402+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680600+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -6488,7 +6731,7 @@
    "epss_history": {
     "2026-11-30": 0.12579
    },
-   "last_tracked": "2026-12-01T07:26:59.187403+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680600+00:00",
    "nvd": {
     "cvss": {
      "score": 9.4,
@@ -6538,7 +6781,7 @@
    "epss_history": {
     "2026-11-30": 0.13801
    },
-   "last_tracked": "2026-12-01T07:26:59.187404+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680602+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -6587,7 +6830,7 @@
    "epss_history": {
     "2026-11-30": 0.00723
    },
-   "last_tracked": "2026-12-01T07:26:59.187405+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680603+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -6665,7 +6908,7 @@
    "epss_history": {
     "2026-11-30": 0.43693
    },
-   "last_tracked": "2026-12-01T07:26:59.187405+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680604+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -6751,7 +6994,7 @@
    "epss_history": {
     "2026-11-30": 0.00996
    },
-   "last_tracked": "2026-12-01T07:26:59.187406+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680604+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -6829,7 +7072,7 @@
    "epss_history": {
     "2026-11-30": 0.00831
    },
-   "last_tracked": "2026-12-01T07:26:59.187407+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680605+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -6867,7 +7110,7 @@
    "epss_history": {
     "2026-11-30": 0.00423
    },
-   "last_tracked": "2026-12-01T07:26:59.187408+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680606+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -6945,7 +7188,7 @@
    "epss_history": {
     "2026-11-30": 0.00795
    },
-   "last_tracked": "2026-12-01T07:26:59.187409+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680607+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7023,7 +7266,7 @@
    "epss_history": {
     "2026-11-30": 0.00795
    },
-   "last_tracked": "2026-12-01T07:26:59.187409+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680608+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7101,7 +7344,7 @@
    "epss_history": {
     "2026-11-30": 0.00913
    },
-   "last_tracked": "2026-12-01T07:26:59.187410+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680608+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7135,7 +7378,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187411+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680609+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7193,7 +7436,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187412+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680610+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7251,7 +7494,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187412+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680611+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7309,7 +7552,7 @@
    "epss_history": {
     "2026-11-30": 0.00582
    },
-   "last_tracked": "2026-12-01T07:26:59.187413+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680612+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -7343,7 +7586,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187414+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680612+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7401,7 +7644,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187415+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680613+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7455,7 +7698,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187416+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680614+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7513,7 +7756,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187416+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680615+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7571,7 +7814,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187417+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680616+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7629,7 +7872,7 @@
    "epss_history": {
     "2026-11-30": 0.00738
    },
-   "last_tracked": "2026-12-01T07:26:59.187418+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680616+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -7707,7 +7950,7 @@
    "epss_history": {
     "2026-11-30": 0.00175
    },
-   "last_tracked": "2026-12-01T07:26:59.187419+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680617+00:00",
    "nvd": {
     "cvss": {
      "score": 4.6,
@@ -7741,7 +7984,7 @@
    "epss_history": {
     "2026-11-30": 0.00341
    },
-   "last_tracked": "2026-12-01T07:26:59.187420+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680618+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -7819,7 +8062,7 @@
    "epss_history": {
     "2026-11-30": 0.28224
    },
-   "last_tracked": "2026-12-01T07:26:59.187420+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680619+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -7959,7 +8202,7 @@
    "epss_history": {
     "2026-11-30": 0.00282
    },
-   "last_tracked": "2026-12-01T07:26:59.187421+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680620+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -8037,7 +8280,7 @@
    "epss_history": {
     "2026-11-30": 0.00723
    },
-   "last_tracked": "2026-12-01T07:26:59.187422+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680621+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -8095,7 +8338,7 @@
    "epss_history": {
     "2026-11-30": 0.00723
    },
-   "last_tracked": "2026-12-01T07:26:59.187423+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680622+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -8173,7 +8416,7 @@
    "epss_history": {
     "2026-11-30": 0.0027
    },
-   "last_tracked": "2026-12-01T07:26:59.187424+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680622+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -8231,7 +8474,7 @@
    "epss_history": {
     "2026-11-30": 0.00996
    },
-   "last_tracked": "2026-12-01T07:26:59.187424+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680623+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -8324,7 +8567,7 @@
    "epss_history": {
     "2026-11-30": 0.00276
    },
-   "last_tracked": "2026-12-01T07:26:59.187425+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680624+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -8378,7 +8621,7 @@
    "epss_history": {
     "2026-11-30": 0.00542
    },
-   "last_tracked": "2026-12-01T07:26:59.187426+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680625+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -8457,7 +8700,7 @@
    "epss_history": {
     "2026-11-30": 0.00707
    },
-   "last_tracked": "2026-12-01T07:26:59.187427+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680626+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -8535,7 +8778,7 @@
    "epss_history": {
     "2026-11-30": 0.00707
    },
-   "last_tracked": "2026-12-01T07:26:59.187428+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680627+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -8613,7 +8856,7 @@
    "epss_history": {
     "2026-11-30": 0.00707
    },
-   "last_tracked": "2026-12-01T07:26:59.187429+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680628+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -8691,7 +8934,7 @@
    "epss_history": {
     "2026-11-30": 0.00276
    },
-   "last_tracked": "2026-12-01T07:26:59.187429+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680628+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -8745,7 +8988,7 @@
    "epss_history": {
     "2026-11-30": 0.00707
    },
-   "last_tracked": "2026-12-01T07:26:59.187430+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680629+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -8823,7 +9066,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187431+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680630+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -8901,7 +9144,7 @@
    "epss_history": {
     "2026-11-30": 0.02147
    },
-   "last_tracked": "2026-12-01T07:26:59.187432+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680631+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -9013,7 +9256,7 @@
    "epss_history": {
     "2026-11-30": 0.00921
    },
-   "last_tracked": "2026-12-01T07:26:59.187433+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680632+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -9047,7 +9290,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187433+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680633+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -9101,7 +9344,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187434+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680634+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -9223,7 +9466,7 @@
    "epss_history": {
     "2026-11-30": 0.00544
    },
-   "last_tracked": "2026-12-01T07:26:59.187435+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680635+00:00",
    "nvd": {
     "cvss": {
      "score": 8.9,
@@ -9247,14 +9490,14 @@
    "pocs_fetched": "2026-11-30T21:29:25.166639+00:00"
   },
   "CVE-2026-120704": {
-   "last_tracked": "2026-12-01T07:26:59.187436+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680636+00:00",
    "nvd": {},
    "nvd_fetched": "2026-11-30T21:35:22.770177+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:25.392019+00:00"
   },
   "CVE-2026-120705": {
-   "last_tracked": "2026-12-01T07:26:59.187436+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680637+00:00",
    "nvd": {
     "cvss": {
      "score": 8.6,
@@ -9288,7 +9531,7 @@
    "epss_history": {
     "2026-11-30": 0.00458
    },
-   "last_tracked": "2026-12-01T07:26:59.187437+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680638+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -9366,7 +9609,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187438+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680639+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -9424,7 +9667,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187439+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680640+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -9482,7 +9725,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T07:26:59.187440+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680641+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -9702,7 +9945,7 @@
    "epss_history": {
     "2026-11-30": 0.00837
    },
-   "last_tracked": "2026-12-01T07:26:59.187440+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680642+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -9736,7 +9979,7 @@
    "epss_history": {
     "2026-11-30": 0.46134
    },
-   "last_tracked": "2026-12-01T07:26:59.187441+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680643+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -9921,7 +10164,7 @@
    "epss_history": {
     "2026-11-30": 0.00232
    },
-   "last_tracked": "2026-12-01T07:26:59.187442+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680643+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -9982,7 +10225,7 @@
    "epss_history": {
     "2026-11-30": 0.89631
    },
-   "last_tracked": "2026-12-01T07:26:59.187443+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680644+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -10122,7 +10365,7 @@
    "epss_history": {
     "2026-11-30": 0.0078
    },
-   "last_tracked": "2026-12-01T07:26:59.187444+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680646+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -10164,7 +10407,7 @@
    "epss_history": {
     "2026-11-30": 0.22445
    },
-   "last_tracked": "2026-12-01T07:26:59.187445+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680646+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -10313,7 +10556,7 @@
    "epss_history": {
     "2026-11-30": 0.18333
    },
-   "last_tracked": "2026-12-01T07:26:59.187446+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680648+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -10433,7 +10676,7 @@
    "epss_history": {
     "2026-11-30": 0.05009
    },
-   "last_tracked": "2026-12-01T07:26:59.187447+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680649+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -10539,7 +10782,7 @@
    "epss_history": {
     "2026-11-30": 0.09228
    },
-   "last_tracked": "2026-12-01T07:26:59.187447+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680650+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -10600,7 +10843,7 @@
    "epss_history": {
     "2026-11-30": 0.01166
    },
-   "last_tracked": "2026-12-01T07:26:59.187448+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680651+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -10646,7 +10889,7 @@
    "epss_history": {
     "2026-11-30": 0.0119
    },
-   "last_tracked": "2026-12-01T07:26:59.187449+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680652+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -10692,7 +10935,7 @@
    "epss_history": {
     "2026-11-30": 0.0119
    },
-   "last_tracked": "2026-12-01T07:26:59.187450+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680653+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -10738,7 +10981,7 @@
    "epss_history": {
     "2026-11-30": 0.0119
    },
-   "last_tracked": "2026-12-01T07:26:59.187451+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680654+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -10784,7 +11027,7 @@
    "epss_history": {
     "2026-11-30": 0.00608
    },
-   "last_tracked": "2026-12-01T07:26:59.187452+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680655+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -10842,7 +11085,7 @@
    "epss_history": {
     "2026-11-30": 0.00608
    },
-   "last_tracked": "2026-12-01T07:26:59.187452+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680656+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -10884,7 +11127,7 @@
    "epss_history": {
     "2026-11-30": 0.01042
    },
-   "last_tracked": "2026-12-01T07:26:59.187453+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680656+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -10962,7 +11205,7 @@
    "epss_history": {
     "2026-11-30": 0.00236
    },
-   "last_tracked": "2026-12-01T07:26:59.187454+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680658+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -11004,7 +11247,7 @@
    "epss_history": {
     "2026-11-30": 0.01094
    },
-   "last_tracked": "2026-12-01T07:26:59.187455+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680658+00:00",
    "nvd": {
     "cvss": {
      "score": 8.9,
@@ -11039,7 +11282,7 @@
    "epss_history": {
     "2026-11-30": 0.00368
    },
-   "last_tracked": "2026-12-01T07:26:59.187456+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680659+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -11073,7 +11316,7 @@
    "epss_history": {
     "2026-11-30": 0.00564
    },
-   "last_tracked": "2026-12-01T07:26:59.187457+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680660+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -11107,7 +11350,7 @@
    "epss_history": {
     "2026-11-30": 0.00603
    },
-   "last_tracked": "2026-12-01T07:26:59.187457+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680661+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -11141,7 +11384,7 @@
    "epss_history": {
     "2026-11-30": 0.00423
    },
-   "last_tracked": "2026-12-01T07:26:59.187458+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680662+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -11219,7 +11462,7 @@
    "epss_history": {
     "2026-11-30": 0.00547
    },
-   "last_tracked": "2026-12-01T07:26:59.187459+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680663+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -11285,7 +11528,7 @@
    "epss_history": {
     "2026-11-30": 0.0027
    },
-   "last_tracked": "2026-12-01T07:26:59.187460+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680664+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -11363,7 +11606,7 @@
    "epss_history": {
     "2026-11-30": 0.00524
    },
-   "last_tracked": "2026-12-01T07:26:59.187460+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680665+00:00",
    "nvd": {
     "cvss": {
      "score": 6.3,
@@ -11397,7 +11640,7 @@
    "epss_history": {
     "2026-11-30": 0.00573
    },
-   "last_tracked": "2026-12-01T07:26:59.187461+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680666+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -11431,7 +11674,7 @@
    "epss_history": {
     "2026-11-30": 0.00282
    },
-   "last_tracked": "2026-12-01T07:26:59.187462+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680666+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -11473,7 +11716,7 @@
    "epss_history": {
     "2026-11-30": 0.00667
    },
-   "last_tracked": "2026-12-01T07:26:59.187463+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680667+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -11511,7 +11754,7 @@
    "epss_history": {
     "2026-11-30": 0.068
    },
-   "last_tracked": "2026-12-01T07:26:59.187464+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680668+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -11581,7 +11824,7 @@
    "epss_history": {
     "2026-11-30": 0.00475
    },
-   "last_tracked": "2026-12-01T07:26:59.187464+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680669+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -11672,7 +11915,7 @@
    "epss_history": {
     "2026-11-30": 0.01307
    },
-   "last_tracked": "2026-12-01T07:26:59.187465+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680670+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -11728,7 +11971,7 @@
    "epss_history": {
     "2026-11-30": 0.00327
    },
-   "last_tracked": "2026-12-01T07:26:59.187466+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680670+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -11981,14 +12224,14 @@
    "pocs_fetched": "2026-11-30T21:29:36.928208+00:00"
   },
   "CVE-2026-129242": {
-   "last_tracked": "2026-12-01T07:26:59.187467+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680671+00:00",
    "nvd": {},
    "nvd_fetched": "2026-11-30T21:25:52.492489+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:37.160527+00:00"
   },
   "CVE-2026-129243": {
-   "last_tracked": "2026-12-01T07:26:59.187467+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680672+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -12014,7 +12257,7 @@
    "pocs_fetched": "2026-11-30T21:29:37.378990+00:00"
   },
   "CVE-2026-129244": {
-   "last_tracked": "2026-12-01T07:26:59.187468+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680673+00:00",
    "nvd": {},
    "nvd_fetched": "2026-11-30T21:25:38.495006+00:00",
    "pocs": [
@@ -12029,7 +12272,7 @@
    "pocs_fetched": "2026-11-30T21:29:37.668210+00:00"
   },
   "CVE-2026-129245": {
-   "last_tracked": "2026-12-01T07:26:59.187469+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680674+00:00",
    "nvd": {},
    "nvd_fetched": "2026-11-30T21:25:31.583057+00:00",
    "pocs": [
@@ -12052,7 +12295,7 @@
    "epss_history": {
     "2026-11-30": 0.44302
    },
-   "last_tracked": "2026-12-01T07:26:59.187470+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680675+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -12116,7 +12359,7 @@
    "epss_history": {
     "2026-11-30": 0.24159
    },
-   "last_tracked": "2026-12-01T07:26:59.187470+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680676+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -12342,7 +12585,7 @@
    "epss_history": {
     "2026-11-30": 0.03162
    },
-   "last_tracked": "2026-12-01T07:26:59.187471+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680677+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -12384,7 +12627,7 @@
    "epss_history": {
     "2026-11-30": 0.0197
    },
-   "last_tracked": "2026-12-01T07:26:59.187472+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680678+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -12503,7 +12746,7 @@
    "epss_history": {
     "2026-11-30": 0.0123
    },
-   "last_tracked": "2026-12-01T07:26:59.187473+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680679+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -12741,7 +12984,7 @@
    "epss_history": {
     "2026-11-30": 0.04238
    },
-   "last_tracked": "2026-12-01T07:26:59.187474+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680680+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -12811,7 +13054,7 @@
    "epss_history": {
     "2026-11-30": 0.13979
    },
-   "last_tracked": "2026-12-01T07:26:59.187474+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680681+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -12895,7 +13138,7 @@
    "epss_history": {
     "2026-11-30": 0.01055
    },
-   "last_tracked": "2026-12-01T07:26:59.187475+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680682+00:00",
    "nvd": {
     "cvss": {
      "score": 7.1,
@@ -12963,7 +13206,7 @@
    "epss_history": {
     "2026-11-30": 0.01976
    },
-   "last_tracked": "2026-12-01T07:26:59.187476+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680683+00:00",
    "nvd": {
     "cvss": {
      "score": 7.4,
@@ -13047,7 +13290,7 @@
    "epss_history": {
     "2026-11-30": 0.00903
    },
-   "last_tracked": "2026-12-01T07:26:59.187477+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680683+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -13081,7 +13324,7 @@
    "epss_history": {
     "2026-11-30": 0.01551
    },
-   "last_tracked": "2026-12-01T07:26:59.187478+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680685+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -13115,7 +13358,7 @@
    "epss_history": {
     "2026-11-30": 0.01128
    },
-   "last_tracked": "2026-12-01T07:26:59.187478+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680686+00:00",
    "nvd": {
     "cvss": {
      "score": 5.9,
@@ -13149,7 +13392,7 @@
    "epss_history": {
     "2026-11-30": 0.12422
    },
-   "last_tracked": "2026-12-01T07:26:59.187479+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680686+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -13205,7 +13448,7 @@
    "epss_history": {
     "2026-11-30": 0.00973
    },
-   "last_tracked": "2026-12-01T07:26:59.187480+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680688+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -13239,7 +13482,7 @@
    "epss_history": {
     "2026-11-30": 0.33324
    },
-   "last_tracked": "2026-12-01T07:26:59.187481+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680688+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -13286,7 +13529,7 @@
    "epss_history": {
     "2026-11-30": 0.00474
    },
-   "last_tracked": "2026-12-01T07:26:59.187481+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680689+00:00",
    "nvd": {
     "cvss": {
      "score": 8.9,
@@ -13320,7 +13563,7 @@
    "epss_history": {
     "2026-11-30": 0.6275
    },
-   "last_tracked": "2026-12-01T07:26:59.187482+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680690+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -13383,7 +13626,7 @@
    "epss_history": {
     "2026-11-30": 0.0186
    },
-   "last_tracked": "2026-12-01T07:26:59.187483+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680691+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -13425,7 +13668,7 @@
    "epss_history": {
     "2026-11-30": 0.02126
    },
-   "last_tracked": "2026-12-01T07:26:59.187484+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680692+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -13481,7 +13724,7 @@
    "epss_history": {
     "2026-11-30": 0.02672
    },
-   "last_tracked": "2026-12-01T07:26:59.187485+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680693+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -13543,7 +13786,7 @@
    "epss_history": {
     "2026-11-30": 0.05483
    },
-   "last_tracked": "2026-12-01T07:26:59.187486+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680694+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -13598,7 +13841,7 @@
    "epss_history": {
     "2026-11-30": 0.06795
    },
-   "last_tracked": "2026-12-01T07:26:59.187486+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680695+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -13675,7 +13918,7 @@
    "epss_history": {
     "2026-11-30": 0.11791
    },
-   "last_tracked": "2026-12-01T07:26:59.187487+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680696+00:00",
    "nvd": {
     "cvss": {
      "score": 7.2,
@@ -13717,7 +13960,7 @@
    "epss_history": {
     "2026-11-30": 0.79552
    },
-   "last_tracked": "2026-12-01T07:26:59.187488+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680696+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -13784,7 +14027,7 @@
    "epss_history": {
     "2026-11-30": 0.0054
    },
-   "last_tracked": "2026-12-01T07:26:59.187489+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680697+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -13833,7 +14076,7 @@
    "epss_history": {
     "2026-11-30": 0.01301
    },
-   "last_tracked": "2026-12-01T07:26:59.187490+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680699+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -13875,7 +14118,7 @@
    "epss_history": {
     "2026-11-30": 0.0048
    },
-   "last_tracked": "2026-12-01T07:26:59.187491+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680700+00:00",
    "nvd": {
     "cvss": {
      "score": 3.5,
@@ -13913,7 +14156,7 @@
    "epss_history": {
     "2026-11-30": 0.00199
    },
-   "last_tracked": "2026-12-01T07:26:59.187492+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680701+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -13947,7 +14190,7 @@
    "epss_history": {
     "2026-11-30": 0.2063
    },
-   "last_tracked": "2026-12-01T07:26:59.187493+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680701+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -14013,7 +14256,7 @@
    "epss_history": {
     "2026-11-30": 0.78335
    },
-   "last_tracked": "2026-12-01T07:26:59.187509+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680702+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -14120,7 +14363,7 @@
    "epss_history": {
     "2026-11-30": 0.0247
    },
-   "last_tracked": "2026-12-01T07:26:59.187510+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680703+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -14309,7 +14552,7 @@
    "epss_history": {
     "2026-11-30": 0.02704
    },
-   "last_tracked": "2026-12-01T07:26:59.187511+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680704+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -14372,7 +14615,7 @@
    "epss_history": {
     "2026-11-30": 0.00778
    },
-   "last_tracked": "2026-12-01T07:26:59.187512+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680705+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -14549,7 +14792,7 @@
    "epss_history": {
     "2026-11-30": 0.00284
    },
-   "last_tracked": "2026-12-01T07:26:59.187512+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680706+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -14583,7 +14826,7 @@
    "epss_history": {
     "2026-11-30": 0.00519
    },
-   "last_tracked": "2026-12-01T07:26:59.187513+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680707+00:00",
    "nvd": {
     "cvss": {
      "score": 7.7,
@@ -14661,7 +14904,7 @@
    "epss_history": {
     "2026-11-30": 0.00386
    },
-   "last_tracked": "2026-12-01T07:26:59.187514+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680708+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -14710,7 +14953,7 @@
    "epss_history": {
     "2026-11-30": 0.00185
    },
-   "last_tracked": "2026-12-01T07:26:59.187515+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680709+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -14752,7 +14995,7 @@
    "epss_history": {
     "2026-11-30": 0.02284
    },
-   "last_tracked": "2026-12-01T07:26:59.187516+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680710+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -14810,7 +15053,7 @@
    "epss_history": {
     "2026-11-30": 0.88458
    },
-   "last_tracked": "2026-12-01T07:26:59.187517+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680711+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -14896,7 +15139,7 @@
    "epss_history": {
     "2026-11-30": 0.00405
    },
-   "last_tracked": "2026-12-01T07:26:59.187517+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680711+00:00",
    "nvd": {
     "cvss": {
      "score": 6.1,
@@ -14931,7 +15174,7 @@
    "epss_history": {
     "2026-11-30": 0.02274
    },
-   "last_tracked": "2026-12-01T07:26:59.187518+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680712+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -14973,7 +15216,7 @@
    "epss_history": {
     "2026-11-30": 0.09939
    },
-   "last_tracked": "2026-12-01T07:26:59.187519+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680713+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -15050,7 +15293,7 @@
    "epss_history": {
     "2026-11-30": 0.00168
    },
-   "last_tracked": "2026-12-01T07:26:59.187520+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680714+00:00",
    "nvd": {
     "cvss": {
      "score": 7.3,
@@ -15092,7 +15335,7 @@
    "epss_history": {
     "2026-11-30": 0.02697
    },
-   "last_tracked": "2026-12-01T07:26:59.187521+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680715+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -15155,7 +15398,7 @@
    "epss_history": {
     "2026-11-30": 0.29775
    },
-   "last_tracked": "2026-12-01T07:26:59.187521+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680716+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -15211,7 +15454,7 @@
    "epss_history": {
     "2026-11-30": 0.01001
    },
-   "last_tracked": "2026-12-01T07:26:59.187522+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680717+00:00",
    "nvd": {
     "cvss": {
      "score": 7.1,
@@ -15245,7 +15488,7 @@
    "epss_history": {
     "2026-11-30": 0.00947
    },
-   "last_tracked": "2026-12-01T07:26:59.187522+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680718+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -15279,7 +15522,7 @@
    "epss_history": {
     "2026-11-30": 0.01317
    },
-   "last_tracked": "2026-12-01T07:26:59.187523+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680719+00:00",
    "nvd": {
     "cvss": {
      "score": 9.9,
@@ -15314,7 +15557,7 @@
    "epss_history": {
     "2026-11-30": 0.00442
    },
-   "last_tracked": "2026-12-01T07:26:59.187524+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680720+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -15348,7 +15591,7 @@
    "epss_history": {
     "2026-11-30": 0.00151
    },
-   "last_tracked": "2026-12-01T07:26:59.187525+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680721+00:00",
    "nvd": {
     "cvss": {
      "score": 6.8,
@@ -15382,7 +15625,7 @@
    "epss_history": {
     "2026-11-30": 0.00161
    },
-   "last_tracked": "2026-12-01T07:26:59.187526+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680722+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -15416,7 +15659,7 @@
    "epss_history": {
     "2026-11-30": 0.00644
    },
-   "last_tracked": "2026-12-01T07:26:59.187526+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680723+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -15450,7 +15693,7 @@
    "epss_history": {
     "2026-11-30": 0.06551
    },
-   "last_tracked": "2026-12-01T07:26:59.187527+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680724+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -15520,7 +15763,7 @@
    "epss_history": {
     "2026-11-30": 0.37584
    },
-   "last_tracked": "2026-12-01T07:26:59.187528+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680725+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -15605,7 +15848,7 @@
    "epss_history": {
     "2026-11-30": 0.15701
    },
-   "last_tracked": "2026-12-01T07:26:59.187529+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680726+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -15724,7 +15967,7 @@
    "epss_history": {
     "2026-11-30": 0.01097
    },
-   "last_tracked": "2026-12-01T07:26:59.187529+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680727+00:00",
    "nvd": {
     "cvss": {
      "score": 9.0,
@@ -15758,7 +16001,7 @@
    "epss_history": {
     "2026-11-30": 0.01459
    },
-   "last_tracked": "2026-12-01T07:26:59.187530+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680728+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -15791,6 +16034,33 @@
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:58.993734+00:00"
   },
+  "CVE-2026-98232": {
+   "epss": {
+    "date": "2026-11-30",
+    "percentile": 0.03469,
+    "score": 0.00168
+   },
+   "epss_history": {
+    "2026-11-30": 0.00168
+   },
+   "last_tracked": "2026-12-01T09:34:29.680729+00:00",
+   "nvd": {
+    "cvss": null,
+    "cwes": [],
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nscsi: core: Validate MODE SENSE lengths in scsi_cdl_enable()\n\nscsi_cdl_enable() uses length fields returned by MODE SENSE to locate\nthe ATA feature mode page in a 64-byte stack buffer. A target can report\na total length shorter than its mode header and block descriptors. The\nunsigned subtraction used for the MODE SELECT length can wrap, and the\nseparately computed buf_data can point beyond buf.\n\nDuring automatic scan, enable is false, so the read-modify-write of\nbuf_data[4] can clear the low two bits of a target-selected\nout-of-bounds stack byte. scsi_mode_select() can then copy up to 64\nbytes from outside the buffer into the outgoing MODE SELECT payload,\ndisclosing stack contents to the target.\n\nThis is reachable while scanning a USB storage device that identifies as\nan ATA device and advertises CDL support. No filesystem mount or\nuserspace access to the block device is required.\n\nOn upstream commit cee9395acd80 (\"Linux 7.3-rc1\"), a build-specific,\none-vCPU QEMU/Raw Gadget proof using QEMU-only multi-UDC allocator\nsampling executed a fixed proof command inside the guest and created a\nUID-0-owned marker during aut",
+    "products": [
+     {
+      "product": "Linux",
+      "vendor": "Linux"
+     }
+    ],
+    "published": "2026-10-06T09:18:10.703",
+    "status": "Received"
+   },
+   "nvd_fetched": "2026-12-01T09:33:22.637078+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-01T09:34:29.680408+00:00"
+  },
   "CVE-2026-98432": {
    "epss": {
     "date": "2026-11-30",
@@ -15800,7 +16070,7 @@
    "epss_history": {
     "2026-11-30": 0.8484
    },
-   "last_tracked": "2026-12-01T07:26:59.187531+00:00",
+   "last_tracked": "2026-12-01T09:34:29.680730+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,

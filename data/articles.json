@@ -213,22 +213,41 @@
    "collected": "2026-11-30T20:17:33.145606+00:00",
    "extraction": {
     "actors": [],
+    "affected": [
+     {
+      "product": "Java HotSpot JVM (JDK), x86-64",
+      "vendor": "Oracle",
+      "versions": ""
+     }
+    ],
     "countries": [],
     "cves": [
      "CVE-2026-114938"
     ],
     "iocs": [],
     "malware": [],
-    "relevant": true,
-    "sectors": [
-     "manufacturing"
+    "platforms": [
+     "other"
     ],
-    "severity": "medium",
-    "summary": "",
-    "techniques": []
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "high",
+    "summary": "CISA urges immediate patching of CVE-2026-114938 (\"Java4Shell\"), a critical memory-corruption flaw in the Base64 decoder of the x86-64 HotSpot JVM that allows unauthenticated remote code execution via crafted Base64 input. Guidance includes inventorying Java runtimes, prioritizing internet-facing systems, applying compensating controls such as input validation and size limits, and monitoring for rogue runtimes and JVM crashes.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploiting Base64 decoder memory corruption in a JVM for unauthenticated remote code execution"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T12:00:00+00:00",
    "source": "CISA Advisories",
    "title": "Critical Java Vulnerability Requires Immediate Patching",
@@ -480,24 +499,26 @@
    "collected": "2026-11-30T20:17:32.708741+00:00",
    "extraction": {
     "actors": [],
+    "affected": [],
     "countries": [],
     "cves": [],
     "iocs": [],
     "malware": [],
-    "relevant": true,
-    "sectors": [
-     "defense",
-     "energy",
-     "finance",
-     "healthcare",
-     "transportation"
-    ],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
     "severity": "low",
-    "summary": "",
+    "summary": "Microsoft Ignite 2026 announcement of Microsoft Perception, ISOC in Defender and the AI Transparency Initiative; primarily product marketing. It cites context such as PHP RCE disclosures and rising CVE volumes but provides no specific threat campaign, actor or indicators.",
     "techniques": []
    },
    "kind": "research",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T18:14:00+00:00",
    "source": "Microsoft Security",
    "title": "Security for the agentic era, powered by Microsoft Perception",
@@ -1212,6 +1233,46 @@
    "title": "PHP2Shell: What to know about two critical PHP flaws",
    "url": "https://www.welivesecurity.com/en/videos/php2shell-what-know-two-critical-php-flaws/"
   },
+  "1df0688043f64ecf": {
+   "collected": "2026-12-01T09:30:42.876746+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [
+     "Japan"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [
+     "Asia-Pacific"
+    ],
+    "relevant": true,
+    "sectors": [
+     "energy"
+    ],
+    "severity": "medium",
+    "summary": "JERA, Japan's largest power producer, disclosed that hackers accessed a system and exfiltrated more than 400 records, possibly including email addresses and business partner data. Power generation and electricity supply were not affected, and no actor has claimed responsibility.",
+    "techniques": [
+     {
+      "attack_id": "T1567",
+      "behaviour": "Exfiltration of more than 400 records from the compromised system"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-01T09:01:01+00:00",
+   "source": "SecurityWeek",
+   "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+   "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/"
+  },
   "20a4663b755eb863": {
    "collected": "2026-12-01T06:24:18.104205+00:00",
    "extraction": {
@@ -1240,23 +1301,44 @@
    "collected": "2026-11-30T20:17:33.110093+00:00",
    "extraction": {
     "actors": [],
+    "affected": [
+     {
+      "product": "meta-iot2050",
+      "vendor": "Siemens",
+      "versions": ">=01.03.01"
+     }
+    ],
     "countries": [],
     "cves": [
      "CVE-2026-109830"
     ],
     "iocs": [],
     "malware": [],
+    "platforms": [
+     "ICS/OT",
+     "Linux"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "no",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
     "relevant": true,
     "sectors": [
-     "defense",
-     "manufacturing"
+     "industrial control systems"
     ],
     "severity": "medium",
-    "summary": "",
-    "techniques": []
+    "summary": "Siemens meta-iot2050 from V01.03.01 has an OS command injection vulnerability (CVE-2026-109830, CVSS v3 7.3) in its firmware update tool. An attacker able to manipulate a configuration file could run arbitrary commands as root; Siemens is preparing fixes and recommends mitigations.",
+    "techniques": [
+     {
+      "attack_id": "T1059",
+      "behaviour": "Arbitrary command execution as root via command injection in firmware update tool"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T12:00:00+00:00",
    "source": "CISA Advisories",
    "title": "Siemens meta-iot2050",
@@ -1495,18 +1577,34 @@
    "collected": "2026-11-30T20:17:33.186119+00:00",
    "extraction": {
     "actors": [],
+    "affected": [
+     {
+      "product": "InfoScan",
+      "vendor": "Dorsett Controls",
+      "versions": "<=1.45.0"
+     }
+    ],
     "countries": [],
     "cves": [],
     "iocs": [],
     "malware": [],
+    "platforms": [
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "unknown",
+     "user_interaction": "no"
+    },
+    "regions": [],
     "relevant": true,
     "sectors": [],
-    "severity": "low",
-    "summary": "",
+    "severity": "medium",
+    "summary": "Dorsett Controls InfoScan versions up to 1.45.0 return detailed Node.js stack traces when login and password-reset endpoints receive malformed or incomplete requests, disclosing internal filesystem paths, directory names, source file locations and line numbers (CWE-209). The vendor fixed the issue in v1.46, installable via System Maintenance or the customer portal for offline installs.",
     "techniques": []
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T12:00:00+00:00",
    "source": "CISA Advisories",
    "title": "Dorsett Controls InfoScan",
@@ -1667,19 +1765,69 @@
   "2a3576b7db96929b": {
    "collected": "2026-11-30T20:17:32.741551+00:00",
    "extraction": {
-    "actors": [],
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "mentioned",
+      "evidence": "Microsoft has reported device code phishing against accounts in several campaigns, including Storm-2372",
+      "motivation": "unknown",
+      "name": "Storm-2372"
+     }
+    ],
+    "affected": [
+     {
+      "product": "Copilot CLI",
+      "vendor": "GitHub",
+      "versions": ""
+     },
+     {
+      "product": "OAuth device flow",
+      "vendor": "GitHub",
+      "versions": ""
+     }
+    ],
     "countries": [],
     "cves": [],
     "iocs": [],
-    "malware": [],
+    "malware": [
+     "EvilTokens"
+    ],
+    "platforms": [
+     "SaaS",
+     "Microsoft 365"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "yes"
+    },
+    "regions": [],
     "relevant": true,
     "sectors": [],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "medium",
+    "summary": "Microsoft describes a lab proof-of-concept in which a phished GitHub OAuth device code approval lets an attacker-controlled client steer a remote-enabled Copilot CLI session, poison agent memory, read synced sessions and access private repositories. It is not observed in the wild; Microsoft Defender detections for email and Teams delivery and an EMU disruption action are described.",
+    "techniques": [
+     {
+      "attack_id": "T1566",
+      "behaviour": "Phishing victims via email or Microsoft Teams to approve a device code"
+     },
+     {
+      "attack_id": "T1528",
+      "behaviour": "Stealing OAuth application access tokens via approved device code authorization"
+     },
+     {
+      "attack_id": "T1078",
+      "behaviour": "Using the victim's authorized cloud account access to reach repositories and sessions"
+     },
+     {
+      "attack_id": "T1059",
+      "behaviour": "Having the Copilot CLI agent run commands on the user's machine via remote session steering"
+     }
+    ]
    },
    "kind": "research",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T15:00:00+00:00",
    "source": "Microsoft Security",
    "title": "The risks of device code authentication for AI coding agents",
@@ -1912,6 +2060,103 @@
    "title": "The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources",
    "url": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/"
   },
+  "2e7254246ecf87f8": {
+   "collected": "2026-12-01T09:30:48.507958+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": "Azerbaijan",
+      "attribution": "suspected",
+      "evidence": "Researchers believe the intrusions were carried out by someone working on behalf of the Azerbaijani government",
+      "motivation": "espionage",
+      "name": "Unnamed Azerbaijan-linked actor"
+     }
+    ],
+    "affected": [],
+    "countries": [
+     "Azerbaijan",
+     "Czech Republic"
+    ],
+    "cves": [],
+    "iocs": [
+     {
+      "role": "phishing",
+      "type": "email",
+      "value": "Proton Mail account (address not given)"
+     },
+     {
+      "role": "compromised_or_legitimate",
+      "type": "other",
+      "value": "Hacked website of CARE International Caucasus branch"
+     }
+    ],
+    "malware": [
+     "Protopterus"
+    ],
+    "platforms": [
+     "Windows"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "no",
+     "user_interaction": "yes"
+    },
+    "regions": [
+     "Europe",
+     "Caucasus"
+    ],
+    "relevant": true,
+    "sectors": [
+     "civil society",
+     "non-profit",
+     "human rights",
+     "journalism"
+    ],
+    "severity": "medium",
+    "summary": "Access Now, with confirmation from Citizen Lab, reported that spouses of Azerbaijani political prisoners and staff of the Czech-based KharCenter were spearphished with novel Windows spyware called Protopterus. Lures impersonated CPJ and the European Endowment for Democracy and redirected victims to a hacked CARE International Caucasus website that delivered the malware; researchers believe the intrusions were carried out on behalf of the Azerbaijani government.",
+    "techniques": [
+     {
+      "attack_id": "T1566.002",
+      "behaviour": "Spearphishing messages with malicious links posing as CPJ and the European Endowment for Democracy"
+     },
+     {
+      "attack_id": "T1566.001",
+      "behaviour": "Malicious file attached to emails offering help"
+     },
+     {
+      "attack_id": "T1584.006",
+      "behaviour": "Hacked CARE International Caucasus website used to redirect victims and host files"
+     },
+     {
+      "attack_id": "T1113",
+      "behaviour": "Malware records screenshots"
+     },
+     {
+      "attack_id": "T1056.001",
+      "behaviour": "Malware records keystrokes"
+     },
+     {
+      "attack_id": "T1123",
+      "behaviour": "Malware makes audio recordings without victims' knowledge"
+     },
+     {
+      "attack_id": "T1204.001",
+      "behaviour": "Victims lured into clicking malicious links"
+     },
+     {
+      "attack_id": "T1585.001",
+      "behaviour": "Attacker approached victims via Facebook and WhatsApp posing as a CPJ staff member"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-01T09:00:00+00:00",
+   "source": "The Record",
+   "title": "Azerbaijani civil society figures targeted with novel Windows malware made for spying",
+   "url": "https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities"
+  },
   "2f015bd83c610e4b": {
    "collected": "2026-12-01T06:24:17.157744+00:00",
    "extraction": {
@@ -1963,22 +2208,155 @@
    "collected": "2026-11-30T20:17:33.587399+00:00",
    "extraction": {
     "actors": [],
-    "countries": [],
+    "affected": [
+     {
+      "product": "MeshCentral Agent",
+      "vendor": "MeshCentral",
+      "versions": ""
+     },
+     {
+      "product": "SharePoint",
+      "vendor": "Microsoft",
+      "versions": ""
+     },
+     {
+      "product": "GitHub",
+      "vendor": "GitHub",
+      "versions": ""
+     },
+     {
+      "product": "Ably",
+      "vendor": "Ably",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "Taiwan"
+    ],
     "cves": [],
-    "iocs": [],
-    "malware": [],
+    "iocs": [
+     {
+      "role": "c2",
+      "type": "url",
+      "value": "wss://27.102.66[.]162:443/agent.ashx"
+     },
+     {
+      "role": "c2",
+      "type": "ip",
+      "value": "27.102.66[.]162"
+     },
+     {
+      "role": "payload_delivery",
+      "type": "hash",
+      "value": "74b025084026d8d9a64661bf995d835b"
+     },
+     {
+      "role": "payload_delivery",
+      "type": "hash",
+      "value": "14ec33ea808e697870d00c5e434c2952"
+     },
+     {
+      "role": "payload_delivery",
+      "type": "hash",
+      "value": "552f0a9cc5fc3755721fa49be05e8035"
+     },
+     {
+      "role": "payload_delivery",
+      "type": "hash",
+      "value": "e9d4081fac4a5111e6856f333d490439"
+     },
+     {
+      "role": "payload_delivery",
+      "type": "hash",
+      "value": "3896d44bc6d517291c60ee3f70543a31"
+     },
+     {
+      "role": "payload_delivery",
+      "type": "hash",
+      "value": "b930fb3ab14fe45b378d5acfa6e0a763"
+     },
+     {
+      "role": "payload_delivery",
+      "type": "hash",
+      "value": "6a54f8008ee659b6923abf5dba2b2cc1"
+     },
+     {
+      "role": "c2",
+      "type": "url",
+      "value": "/repos/LatonyCharnleyaW/Havo"
+     },
+     {
+      "role": "c2",
+      "type": "url",
+      "value": "/repos/LatonyCharnleyaW/Trix"
+     }
+    ],
+    "malware": [
+     "GitDoor",
+     "GraphDoor",
+     "MeshAgent",
+     "Erfrp"
+    ],
+    "platforms": [
+     "Windows",
+     "SaaS"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [
+     "Asia",
+     "Africa"
+    ],
     "relevant": true,
     "sectors": [
-     "defense",
-     "energy",
      "government"
     ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "high",
+    "summary": "Kaspersky describes Operation ShadowCloud, an active campaign that abuses MeshAgent/MeshCentral to deploy the GitDoor and GraphDoor backdoors, which use GitHub, SharePoint and Ably for C2. Victims are mainly government organizations in Asia and Africa, with DLL sideloading loaders, in-memory shellcode and plug-ins; Part 2 reportedly points to Chinese-speaking groups.",
+    "techniques": [
+     {
+      "attack_id": "T1574.002",
+      "behaviour": "DLL sideloading via legitimate binaries (Sandboxie start.exe, python, javaw, zoomit)"
+     },
+     {
+      "attack_id": "T1102",
+      "behaviour": "C2 over legitimate web services (GitHub, SharePoint, Ably)"
+     },
+     {
+      "attack_id": "T1219",
+      "behaviour": "Abuse of MeshCentral remote access agent"
+     },
+     {
+      "attack_id": "T1055",
+      "behaviour": "In-memory shellcode injection and reflective loading of backdoor"
+     },
+     {
+      "attack_id": "T1027",
+      "behaviour": "Encrypted payloads (RC4/XOR/Base64), control flow flattening, API hashing"
+     },
+     {
+      "attack_id": "T1105",
+      "behaviour": "Agent drops loader, legitimate binary and encrypted payload"
+     },
+     {
+      "attack_id": "T1543.003",
+      "behaviour": "Legitimate binary started as a Windows service"
+     },
+     {
+      "attack_id": "T1082",
+      "behaviour": "Collects victim system information"
+     },
+     {
+      "attack_id": "T1090",
+      "behaviour": "Modified Erfrp proxy and Ably channel proxy plug-ins"
+     }
+    ]
    },
    "kind": "research",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T08:00:37+00:00",
    "source": "Securelist",
    "title": "Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 1",
@@ -2746,6 +3124,7 @@
    "published": "2026-11-17T22:34:22+00:00",
    "source": "Dark Reading",
    "title": "Optimizely Malware Attacks Highlight Third-Party Vendor Risks",
+   "too_short": true,
    "url": "https://www.darkreading.com/cyber-risk/optimizely-malware-attacks-third-party-vendor-risks"
   },
   "46f2978c7d8e8db0": {
@@ -2767,6 +3146,7 @@
    "published": "2026-11-17T13:12:56+00:00",
    "source": "Dark Reading",
    "title": "Grok Bots Attempt to Access Corporate Data Without User Approval",
+   "too_short": true,
    "url": "https://www.darkreading.com/application-security/grok-bots-corporate-data-without-user-approval"
   },
   "47ba8e3fb16d19ce": {
@@ -3264,23 +3644,112 @@
   "510cee7774af189c": {
    "collected": "2026-11-30T20:17:31.693427+00:00",
    "extraction": {
-    "actors": [],
-    "countries": [],
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "confirmed",
+      "evidence": "Analysis indicates OpsAgent was used by AuditTeam.",
+      "motivation": "financial",
+      "name": "AuditTeam"
+     }
+    ],
+    "affected": [],
+    "countries": [
+     "Russia",
+     "Italy",
+     "Philippines",
+     "Hong Kong",
+     "Senegal",
+     "Finland",
+     "China"
+    ],
     "cves": [],
-    "iocs": [],
+    "iocs": [
+     {
+      "role": "compromised_or_legitimate",
+      "type": "url",
+      "value": "hxxps://github[.]com/RonaldCMalcolm1983/staticPage"
+     }
+    ],
     "malware": [
-     "Cobalt Strike"
+     "OpsAgent",
+     "Mimikatz"
     ],
+    "platforms": [
+     "Windows"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
     "relevant": true,
-    "sectors": [
-     "energy"
-    ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "sectors": [],
+    "severity": "high",
+    "summary": "Securelist details AuditTeam, a group active since January 2026 that uses the OpsAgent framework (C++ then Rust) with an AV/EDR killer driver and a cryptor module to compromise organizations in at least seven countries. Victims receive a ransom note demanding an \"Audit & Consulting fee\" in exchange for a vulnerability report instead of a data leak.",
+    "techniques": [
+     {
+      "attack_id": "T1055",
+      "behaviour": "Shellcode injection into msiexec.exe and notepad.exe via loaders and named pipes"
+     },
+     {
+      "attack_id": "T1562.001",
+      "behaviour": "AV/EDR killer module uses a signed Jiangmin driver to terminate security products"
+     },
+     {
+      "attack_id": "T1486",
+      "behaviour": "Cryptor module encrypts files with AES-CBC or ChaCha20"
+     },
+     {
+      "attack_id": "T1056.001",
+      "behaviour": "Keylogging via monitor command"
+     },
+     {
+      "attack_id": "T1113",
+      "behaviour": "Screenshot capture"
+     },
+     {
+      "attack_id": "T1003",
+      "behaviour": "Credential dumping via mimikatz_spawn"
+     },
+     {
+      "attack_id": "T1550.002",
+      "behaviour": "Pass-the-hash via pth_spawn"
+     },
+     {
+      "attack_id": "T1134",
+      "behaviour": "Token creation and theft (make_token, steal_token)"
+     },
+     {
+      "attack_id": "T1090",
+      "behaviour": "SOCKS proxy and network pivoting through linked agents"
+     },
+     {
+      "attack_id": "T1102",
+      "behaviour": "C2 address retrieved from public GitHub repository"
+     },
+     {
+      "attack_id": "T1568",
+      "behaviour": "C2 uses Amazon CloudFront subdomains"
+     },
+     {
+      "attack_id": "T1027",
+      "behaviour": "OLLVM obfuscation and API hashing"
+     },
+     {
+      "attack_id": "T1657",
+      "behaviour": "Extortion demanding an Audit & Consulting fee under threat of data leak"
+     },
+     {
+      "attack_id": "T1569",
+      "behaviour": "Remote service-less execution via shell and run commands"
+     }
+    ]
    },
    "kind": "research",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-18T07:00:07+00:00",
    "source": "Securelist",
    "title": "The forced audit: how AuditTeam’s OpsAgent framework masks ransomware as consulting",
@@ -3290,23 +3759,38 @@
    "collected": "2026-11-30T20:17:33.088177+00:00",
    "extraction": {
     "actors": [],
+    "affected": [
+     {
+      "product": "Simcenter Femap",
+      "vendor": "Siemens",
+      "versions": "<2606.0002"
+     }
+    ],
     "countries": [],
     "cves": [
      "CVE-2026-64629"
     ],
     "iocs": [],
     "malware": [],
+    "platforms": [
+     "Windows"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "no",
+     "user_interaction": "yes"
+    },
+    "regions": [],
     "relevant": true,
     "sectors": [
-     "defense",
-     "manufacturing"
+     "critical manufacturing"
     ],
     "severity": "medium",
-    "summary": "",
+    "summary": "Siemens Simcenter Femap versions below 2606.0002 contain an out-of-bounds read (CVE-2026-64629, CVSS v3 7.8) triggered when parsing X_T files, which could cause a crash or arbitrary code execution. Siemens has released a fixed version and recommends updating; no exploitation in the wild is reported.",
     "techniques": []
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T12:00:00+00:00",
    "source": "CISA Advisories",
    "title": "Siemens Simcenter Femap",
@@ -4518,23 +5002,120 @@
    "collected": "2026-11-30T20:17:33.198055+00:00",
    "extraction": {
     "actors": [],
+    "affected": [
+     {
+      "product": "COMOS Walkinside",
+      "vendor": "Siemens",
+      "versions": "all versions"
+     },
+     {
+      "product": "gDAP (gPROMS Digital Application Platform)",
+      "vendor": "Siemens",
+      "versions": "all versions"
+     },
+     {
+      "product": "Project Server Web Administration Tool",
+      "vendor": "Siemens",
+      "versions": "all versions"
+     },
+     {
+      "product": "SIMATIC BRAUMAT",
+      "vendor": "Siemens",
+      "versions": ">=8.2.0.1 and <8.2.0.5"
+     },
+     {
+      "product": "SIMATIC Profiling Tool",
+      "vendor": "Siemens",
+      "versions": "all versions"
+     },
+     {
+      "product": "SIMATIC SISTAR",
+      "vendor": "Siemens",
+      "versions": ">=8.2.0.1 and <8.2.0.5"
+     },
+     {
+      "product": "SIMATIC WinCC Companion",
+      "vendor": "Siemens",
+      "versions": "all versions"
+     },
+     {
+      "product": "SIMATIC WinCC OA V3.20",
+      "vendor": "Siemens",
+      "versions": "<3.20.17.1"
+     },
+     {
+      "product": "SIMATIC WinCC OA V3.21",
+      "vendor": "Siemens",
+      "versions": "all versions"
+     },
+     {
+      "product": "SIMATIC WinCC Runtime Professional",
+      "vendor": "Siemens",
+      "versions": "all versions"
+     },
+     {
+      "product": "SIMATIC WinCC Unified for Industrial Edge",
+      "vendor": "Siemens",
+      "versions": "all versions"
+     },
+     {
+      "product": "SIMATIC WinCC Unified PC Runtime",
+      "vendor": "Siemens",
+      "versions": "all versions"
+     },
+     {
+      "product": "SIMATIC WinCC Unified SIQENCE",
+      "vendor": "Siemens",
+      "versions": "all versions"
+     },
+     {
+      "product": "SIMATIC WinCC V7/V8",
+      "vendor": "Siemens",
+      "versions": "all versions"
+     },
+     {
+      "product": "TIA Administrator",
+      "vendor": "Siemens",
+      "versions": "all versions"
+     },
+     {
+      "product": "User Management Component (UMC)",
+      "vendor": "Siemens",
+      "versions": "all versions"
+     },
+     {
+      "product": "Node.js Brotli decoder",
+      "vendor": "Node.js",
+      "versions": ""
+     }
+    ],
     "countries": [],
     "cves": [
      "CVE-2026-111497"
     ],
     "iocs": [],
     "malware": [],
+    "platforms": [
+     "ICS/OT",
+     "Windows"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
     "relevant": true,
     "sectors": [
-     "defense",
+     "industrial control systems",
      "manufacturing"
     ],
-    "severity": "medium",
-    "summary": "",
+    "severity": "high",
+    "summary": "Siemens ProductCERT advisory SSA-242944, republished by CISA, covers CVE-2026-111497 (\"Node2Shell\"), a critical out-of-bounds write in the Brotli decoder bundled with Node.js that could allow remote memory corruption and potentially arbitrary code execution. Many Siemens industrial automation products (COMOS Walkinside, SIMATIC WinCC variants, TIA Administrator, UMC and others) are affected; some have fixes and others need mitigations.",
     "techniques": []
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T12:00:00+00:00",
    "source": "CISA Advisories",
    "title": "Siemens Industrial Automation Software Products",
@@ -5417,25 +5998,168 @@
    "collected": "2026-11-30T20:17:33.122523+00:00",
    "extraction": {
     "actors": [],
+    "affected": [
+     {
+      "product": "HyperLynx",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "Innexis Architecture Native Acceleration 2026",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "Insights Hub",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "Opcenter Connect Electronics",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "Opcenter Connect MOM",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "Opcenter Execution Core",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "Opcenter Execution Discrete",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "Opcenter Execution Foundation",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "Opcenter Execution Pharma",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "Opcenter Execution Process",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "Opcenter Intelligence",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "Opcenter Intra Plant Logistics",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "Opcenter Quality",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "Opcenter RDnL",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "Opcenter X",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "PADS Pro Essentials",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "PADS Pro Student Edition",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "PADS Professional",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "PAVE360 Automotive 2026",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "Process Preparation X",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "Simcenter Executable Digital Twin",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "Simcenter Studio",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "Teamcenter",
+      "vendor": "Siemens",
+      "versions": "V2412, V2506, V2512, V2606 (all)"
+     },
+     {
+      "product": "Xpedition Designer",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "Xpedition Enterprise",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "Node.js (Brotli decoder)",
+      "vendor": "Node.js",
+      "versions": ""
+     }
+    ],
     "countries": [],
     "cves": [
      "CVE-2026-111497"
     ],
     "iocs": [],
     "malware": [],
+    "platforms": [
+     "ICS/OT",
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
     "relevant": true,
     "sectors": [
-     "defense",
-     "healthcare",
      "manufacturing",
-     "transportation"
+     "industrial control systems",
+     "electronics design",
+     "automotive",
+     "pharmaceutical"
     ],
-    "severity": "medium",
-    "summary": "",
+    "severity": "high",
+    "summary": "CISA republished Siemens ProductCERT advisory SSA-678870 on CVE-2026-111497 (\"Node2Shell\"), a critical out-of-bounds write in the Brotli decoder bundled with Node.js that could allow remote memory corruption and arbitrary code execution. Many Siemens industrial software products (Teamcenter, Opcenter, PADS, Simcenter, Xpedition and others) are affected in all versions, with fixes being prepared and mitigations recommended.",
     "techniques": []
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T12:00:00+00:00",
    "source": "CISA Advisories",
    "title": "Siemens Industrial Software Products",
@@ -5804,21 +6528,68 @@
    "collected": "2026-11-30T20:17:32.417505+00:00",
    "extraction": {
     "actors": [],
+    "affected": [
+     {
+      "product": "Web Experimentation",
+      "vendor": "Optimizely",
+      "versions": ""
+     }
+    ],
     "countries": [],
     "cves": [],
     "iocs": [],
-    "malware": [],
+    "malware": [
+     "Coruna",
+     "DarkSword"
+    ],
+    "platforms": [
+     "web application",
+     "SaaS",
+     "iOS"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "yes",
+     "user_interaction": "yes"
+    },
+    "regions": [],
     "relevant": true,
     "sectors": [
-     "defense",
+     "media",
+     "technology",
      "finance"
     ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "high",
+    "summary": "On Nov. 16, 2026, an unattributed actor exploited a vulnerability in Optimizely's Web Experimentation platform to inject malicious JavaScript into customer Project JavaScript fields, which was served from the vendor's legitimate CDN to visitors of at least 178 organizations. The code swapped cryptocurrency wallet addresses, skimmed payment cards and tried to deliver the Coruna and DarkSword exploit kits to iPhones and iPads; Optimizely patched and cleaned up on Nov. 17.",
+    "techniques": [
+     {
+      "attack_id": "T1195.002",
+      "behaviour": "Compromised a trusted vendor platform to deliver malicious JavaScript to downstream customer sites"
+     },
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploited a vulnerability in Optimizely's Web Experimentation platform"
+     },
+     {
+      "attack_id": "T1059.007",
+      "behaviour": "Injected malicious JavaScript via the Project JavaScript field"
+     },
+     {
+      "attack_id": "T1185",
+      "behaviour": "Browser-side code replaced copied cryptocurrency wallet addresses"
+     },
+     {
+      "attack_id": "T1056.003",
+      "behaviour": "Skimmed payment card details from checkout forms"
+     },
+     {
+      "attack_id": "T1189",
+      "behaviour": "Delivered exploit kits to visitors' iPhones and iPads via compromised websites"
+     }
+    ]
    },
    "kind": "research",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T20:43:14+00:00",
    "source": "Unit 42",
    "title": "Borrowed Code, Real Consequences: What OPTIMJACK Teaches Us",
@@ -5828,6 +6599,18 @@
    "collected": "2026-11-30T20:17:33.161208+00:00",
    "extraction": {
     "actors": [],
+    "affected": [
+     {
+      "product": "Mendix Studio Pro 11",
+      "vendor": "Siemens",
+      "versions": ">=11.15.0 <11.16.0"
+     },
+     {
+      "product": "Mendix Studio Pro 11.12",
+      "vendor": "Siemens",
+      "versions": ">=11.12.6 <11.12.7"
+     }
+    ],
     "countries": [],
     "cves": [
      "CVE-2026-112136",
@@ -5835,18 +6618,28 @@
     ],
     "iocs": [],
     "malware": [],
+    "platforms": [
+     "Windows"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [
+     "Worldwide"
+    ],
     "relevant": true,
     "sectors": [
-     "defense",
-     "energy",
-     "manufacturing"
+     "Critical Manufacturing",
+     "Energy"
     ],
-    "severity": "medium",
-    "summary": "",
+    "severity": "high",
+    "summary": "Siemens Mendix Studio Pro 11 contains two MCP Server vulnerabilities: the HTTP listener is not restricted to loopback (CVE-2026-112136) and missing Content-Type/Origin validation allows CSRF (CVE-2026-112137). Exploitation could lead to unauthorized data access, tool execution or system compromise; fixes are in V11.16.0 and V11.12.7.",
     "techniques": []
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T12:00:00+00:00",
    "source": "CISA Advisories",
    "title": "Siemens Mendix Studio Pro",
@@ -6593,23 +7386,110 @@
    "collected": "2026-11-30T20:17:33.060875+00:00",
    "extraction": {
     "actors": [],
+    "affected": [
+     {
+      "product": "SIMATIC BATCH V9.1",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "SIMATIC Information Server 2020",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "SIMATIC Information Server 2022",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "SIMATIC PCS 7 V9.1",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "SIMATIC Process Historian 2020",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "SIMATIC Process Historian 2022",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "SIMATIC WinCC Runtime Professional V17",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "SIMATIC WinCC Runtime Professional V18",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "SIMATIC WinCC Runtime Professional V19",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "SIMATIC WinCC Runtime Professional V20",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "SIMATIC WinCC Runtime Professional V21",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "SIMATIC WinCC V7.5",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "SIMATIC WinCC V8.0",
+      "vendor": "Siemens",
+      "versions": "all"
+     },
+     {
+      "product": "SIMATIC WinCC V8.1",
+      "vendor": "Siemens",
+      "versions": "all"
+     }
+    ],
     "countries": [],
     "cves": [
      "CVE-2026-58114"
     ],
     "iocs": [],
     "malware": [],
+    "platforms": [
+     "ICS/OT",
+     "Windows"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
     "relevant": true,
     "sectors": [
-     "defense",
+     "industrial control systems",
      "manufacturing"
     ],
-    "severity": "medium",
-    "summary": "",
-    "techniques": []
+    "severity": "high",
+    "summary": "Siemens ProductCERT SSA-970803, republished by CISA, describes an authentication bypass vulnerability (CVE-2026-58114, CVSS v3 7.5) in multiple SIMATIC products that lets an on-path attacker hijack a legitimate user's session and execute arbitrary code with that user's privileges. All versions of the listed products are affected; Siemens is preparing fixes and recommends mitigations where none are available.",
+    "techniques": [
+     {
+      "attack_id": "T1557",
+      "behaviour": "On-path attacker takes over a legitimate user's session"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T12:00:00+00:00",
    "source": "CISA Advisories",
    "title": "Siemens SIMATIC",
@@ -6724,23 +7604,36 @@
    "collected": "2026-11-30T20:17:33.077309+00:00",
    "extraction": {
     "actors": [],
+    "affected": [
+     {
+      "product": "ROS#",
+      "vendor": "Siemens",
+      "versions": "before 2.3.1"
+     }
+    ],
     "countries": [],
     "cves": [
      "CVE-2026-109097"
     ],
     "iocs": [],
     "malware": [],
-    "relevant": true,
-    "sectors": [
-     "defense",
-     "manufacturing"
+    "platforms": [
+     "other"
     ],
-    "severity": "medium",
-    "summary": "",
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "no",
+     "user_interaction": "yes"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "high",
+    "summary": "Siemens ROS# before version 2.3.1 has a code injection vulnerability (CVE-2026-109097, CVSS v3 8.2) that lets an attacker who can get a crafted message definition file to a user inject arbitrary code into the generated program. Siemens has released a fixed version and recommends updating to the latest release.",
     "techniques": []
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T12:00:00+00:00",
    "source": "CISA Advisories",
    "title": "Siemens ROS#",
@@ -6919,22 +7812,38 @@
    "collected": "2026-11-30T20:17:31.667383+00:00",
    "extraction": {
     "actors": [],
-    "countries": [],
+    "affected": [],
+    "countries": [
+     "United States",
+     "United Kingdom"
+    ],
     "cves": [],
     "iocs": [],
     "malware": [],
+    "platforms": [
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "no",
+     "user_interaction": "yes"
+    },
+    "regions": [],
     "relevant": true,
     "sectors": [
-     "finance",
-     "manufacturing",
      "telecommunications"
     ],
     "severity": "low",
-    "summary": "",
-    "techniques": []
+    "summary": "Wangiri (one-ring) phone scams use spoofed or international numbers to hang up after one ring and lure victims into calling back premium-rate numbers, with scammers earning a revenue share. The GLF reports 45% of carriers saw high volumes of this fraud, up from 38% in 2021, with the US and UK the most targeted countries.",
+    "techniques": [
+     {
+      "attack_id": "T1656",
+      "behaviour": "Caller ID spoofing to make international calls appear local and persuade callback"
+     }
+    ]
    },
    "kind": "research",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-18T10:00:00+00:00",
    "source": "ESET WeLiveSecurity",
    "title": "Who was that trying to phone me just now? How one-ring phone scams work",
@@ -7154,6 +8063,64 @@
    "title": "SlippyNunchucks hijacks Sogou Input Method’s brand promotion mechanism to distribute malware",
    "url": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/"
   },
+  "a9d6daf829dcd9a0": {
+   "collected": "2026-12-01T09:30:55.225717+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Linux kernel (SCSI core, usb-storage/uas)",
+      "vendor": "Linux",
+      "versions": "6.5 onward until fix applied"
+     },
+     {
+      "product": "Android kernel",
+      "vendor": "Google",
+      "versions": "6.6 and newer (memory leak only, not root)"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-98232"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "Linux",
+     "Android"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "no",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "Drivesec researchers disclosed USB2Shell (CVE-2026-98232), a Linux kernel SCSI core flaw in Command Duration Limits handling that lets a crafted USB device run commands as root during the automatic device scan, without login or user interaction. The bug affects kernels from 6.5 onward until patched (fixed in September), was demonstrated on one Debian test machine, and no in-the-wild exploitation has been found.",
+    "techniques": [
+     {
+      "attack_id": "T1200",
+      "behaviour": "Malicious USB hardware device plugged into a machine to gain code execution"
+     },
+     {
+      "attack_id": "T1068",
+      "behaviour": "Exploiting kernel stack buffer flaw for privilege escalation to root"
+     },
+     {
+      "attack_id": "T1211",
+      "behaviour": "Defeating KASLR and bypassing locked-screen and USB mount protections"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-01T07:38:25+00:00",
+   "source": "The Hacker News",
+   "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+   "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
+  },
   "a9f059b692d22f15": {
    "collected": "2026-11-30T20:17:40.503938+00:00",
    "extraction": {
@@ -7208,35 +8175,64 @@
      {
       "aliases": [],
       "attributed_country": null,
-      "evidence": "",
-      "motivation": "unknown",
+      "attribution": "confirmed",
+      "evidence": "Qilin remained on top with The Gentlemen still close by.",
+      "motivation": "financial",
+      "name": "Qilin"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "confirmed",
+      "evidence": "before being overtaken yet again by The Gentlemen in September",
+      "motivation": "financial",
       "name": "The Gentlemen"
      },
      {
       "aliases": [],
       "attributed_country": null,
-      "evidence": "",
-      "motivation": "unknown",
+      "attribution": "confirmed",
+      "evidence": "LockBit recorded fewer victims in each successive quarter and fell out of the top ten altogether in Q3.",
+      "motivation": "financial",
+      "name": "LockBit"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "mentioned",
+      "evidence": "ShinyHunters reportedly breached and defaced Clop's leak site and demanded a public apology alongside payment",
+      "motivation": "financial",
       "name": "ShinyHunters"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "mentioned",
+      "evidence": "ShinyHunters reportedly breached and defaced Clop's leak site",
+      "motivation": "financial",
+      "name": "Clop"
      }
     ],
+    "affected": [],
     "countries": [],
     "cves": [],
     "iocs": [],
-    "malware": [
-     "Qilin"
-    ],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
     "relevant": true,
-    "sectors": [
-     "government",
-     "transportation"
-    ],
-    "severity": "low",
-    "summary": "",
+    "sectors": [],
+    "severity": "high",
+    "summary": "Check Point Research reports Q3 2026 as the highest-volume ransomware quarter on record, with 2,830 victims posted on leak sites and 117 active brands, while the top 10 groups' share fell to 49%. Qilin and The Gentlemen remain the leading groups, LockBit dropped out of the top ten, and several organizations publicly refused ransom demands.",
     "techniques": []
    },
    "kind": "research",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T22:01:28+00:00",
    "source": "Check Point Research",
    "title": "The State of Ransomware Q3 2026",
@@ -7614,7 +8610,30 @@
    "published": "2026-11-17T20:58:13+00:00",
    "source": "Dark Reading",
    "title": "'TheMailer' Phishing Kit Puts AI in the Driver's Seat",
+   "too_short": true,
    "url": "https://www.darkreading.com/perimeter/themailer-phishing-kit-ai-drivers-seat"
+  },
+  "baac7fb13ae45756": {
+   "collected": "2026-12-01T09:31:00.367903+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-11-30T23:02:20+00:00",
+   "source": "Dark Reading",
+   "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+   "too_short": true,
+   "url": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents"
   },
   "bb08ed3a2f59d244": {
    "collected": "2026-11-30T20:17:29.639564+00:00",
@@ -8173,21 +9192,74 @@
    "collected": "2026-11-30T20:17:31.736240+00:00",
    "extraction": {
     "actors": [],
+    "affected": [
+     {
+      "product": "Experimentation",
+      "vendor": "Optimizely",
+      "versions": ""
+     },
+     {
+      "product": "iPhone and iPad (older, outdated devices)",
+      "vendor": "Apple",
+      "versions": ""
+     }
+    ],
     "countries": [],
     "cves": [],
     "iocs": [],
-    "malware": [],
+    "malware": [
+     "DarkSword",
+     "Coruna"
+    ],
+    "platforms": [
+     "web application",
+     "iOS",
+     "SaaS"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
     "relevant": true,
     "sectors": [
+     "media",
      "finance",
-     "retail"
+     "technology",
+     "e-commerce"
     ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "high",
+    "summary": "On November 16, an unauthorized party exploited a vulnerability in Optimizely Experimentation to inject malicious JavaScript into customer projects, so 178 top websites served a data-stealing malware kit and iOS exploit kits to visitors. Report URI estimates about $7,500 in cryptocurrency was stolen plus an unknown number of payment card records; Optimizely says it has remediated the flaw.",
+    "techniques": [
+     {
+      "attack_id": "T1195.002",
+      "behaviour": "Compromised third-party vendor platform (Optimizely) to push malicious JavaScript to downstream websites"
+     },
+     {
+      "attack_id": "T1189",
+      "behaviour": "Visitors infected by drive-by malicious JavaScript served on legitimate websites"
+     },
+     {
+      "attack_id": "T1059.007",
+      "behaviour": "Malicious JavaScript executed in visitors' browsers"
+     },
+     {
+      "attack_id": "T1185",
+      "behaviour": "Malware kit stole payment card data, cookies and screenshots from the browser"
+     },
+     {
+      "attack_id": "T1565.001",
+      "behaviour": "Swapped cryptocurrency payment addresses with attacker's addresses"
+     },
+     {
+      "attack_id": "T1027",
+      "behaviour": "Payload rebuilt 26 times during the day"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-18T02:52:04+00:00",
    "source": "Krebs on Security",
    "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
@@ -8833,23 +9905,45 @@
    "collected": "2026-11-30T20:17:33.098596+00:00",
    "extraction": {
     "actors": [],
+    "affected": [
+     {
+      "product": "RUGGEDCOM APE1808",
+      "vendor": "Siemens",
+      "versions": "all versions"
+     },
+     {
+      "product": "FortiOS",
+      "vendor": "Fortinet",
+      "versions": "before 7.6.9"
+     }
+    ],
     "countries": [],
     "cves": [
      "CVE-2026-106175"
     ],
     "iocs": [],
     "malware": [],
+    "platforms": [
+     "ICS/OT",
+     "network appliance"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
     "relevant": true,
     "sectors": [
-     "defense",
-     "manufacturing"
+     "industrial control systems",
+     "critical manufacturing"
     ],
-    "severity": "medium",
-    "summary": "",
+    "severity": "low",
+    "summary": "Siemens ProductCERT advisory SSA-651988, republished by CISA, covers a Double Free vulnerability in FortiOS (CVE-2026-106175) that affects all versions of the Siemens RUGGEDCOM APE1808. Siemens recommends updating the Fortigate NGFW to V7.6.9 or later; the CVSS v3 score is 2.3 and no exploitation is reported.",
     "techniques": []
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T12:00:00+00:00",
    "source": "CISA Advisories",
    "title": "Siemens RUGGEDCOM APE1808",
@@ -9168,20 +10262,44 @@
    "collected": "2026-11-30T20:17:31.760374+00:00",
    "extraction": {
     "actors": [],
+    "affected": [
+     {
+      "product": "Java",
+      "vendor": "OpenJDK",
+      "versions": "17.0.6 and later on x86-64 CPUs with AVX-512 VBMI"
+     }
+    ],
     "countries": [],
     "cves": [
      "CVE-2026-114938"
     ],
     "iocs": [],
     "malware": [],
+    "platforms": [
+     "Windows",
+     "Linux",
+     "macOS",
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
     "relevant": true,
     "sectors": [],
-    "severity": "medium",
-    "summary": "",
-    "techniques": []
+    "severity": "high",
+    "summary": "Cisco Talos is tracking CVE-2026-114938 (\"Java4Shell\"), a critical OpenJDK flaw (CVSS 4.0 9.2) where malformed Base64 input can lead to unauthenticated RCE on JVMs running on x86-64 CPUs with AVX-512 VBMI. No in-the-wild exploitation has been observed yet, but probing is expected after disclosure; mitigations include patching or starting the JVM with AVX-512 disabled.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploiting malformed Base64 input to achieve unauthenticated RCE in Java applications"
+     }
+    ]
    },
    "kind": "research",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-18T01:53:03+00:00",
    "source": "Cisco Talos",
    "title": "CVE-2026-114938: Critical vulnerability in OpenJDK Java",
@@ -9212,23 +10330,39 @@
    "collected": "2026-11-30T20:17:33.136772+00:00",
    "extraction": {
     "actors": [],
+    "affected": [
+     {
+      "product": "SIMATIC WinCC",
+      "vendor": "Siemens",
+      "versions": "V7.5 all versions, V8.0 all versions, V8.1 all versions (before V8.2)"
+     }
+    ],
     "countries": [],
     "cves": [
      "CVE-2026-59082"
     ],
     "iocs": [],
     "malware": [],
+    "platforms": [
+     "Windows",
+     "ICS/OT"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "no",
+     "user_interaction": "yes"
+    },
+    "regions": [],
     "relevant": true,
     "sectors": [
-     "defense",
-     "manufacturing"
+     "industrial control systems"
     ],
     "severity": "medium",
-    "summary": "",
+    "summary": "Siemens SIMATIC WinCC Graphics Designer (V7.5, V8.0, V8.1; fixed in V8.2) has an implicit active content execution flaw triggered when opening files, allowing arbitrary code execution (CVSS v3 7.8). Siemens is preparing fixes and recommends mitigations; CISA republished the Siemens ProductCERT advisory SSA-979641.",
     "techniques": []
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T12:00:00+00:00",
    "source": "CISA Advisories",
    "title": "Siemens SIMATIC WinCC",
@@ -9468,54 +10602,146 @@
     "actors": [
      {
       "aliases": [],
-      "attributed_country": null,
-      "evidence": "",
-      "motivation": "unknown",
-      "name": "Daggerfly"
+      "attributed_country": "China",
+      "attribution": "confirmed",
+      "evidence": "RedFoxtrot, linked to the People's Liberation Army (PLA), notably targeted three Indian aerospace and defense contractors",
+      "motivation": "espionage",
+      "name": "RedFoxtrot"
      },
      {
       "aliases": [],
-      "attributed_country": null,
-      "evidence": "",
-      "motivation": "unknown",
+      "attributed_country": "India",
+      "attribution": "suspected",
+      "evidence": "a suspected India-origin group, tracked as Young Elephant, had conducted intelligence-theft operations against Chinese institutions",
+      "motivation": "espionage",
+      "name": "Young Elephant"
+     },
+     {
+      "aliases": [
+       "TAG-112"
+      ],
+      "attributed_country": "China",
+      "attribution": "suspected",
+      "evidence": "Insikt Group tracks this activity as TAG-112, which overlaps with the China-nexus intrusion set Evasive Panda",
+      "motivation": "espionage",
+      "name": "Evasive Panda"
+     },
+     {
+      "aliases": [
+       "Redfly"
+      ],
+      "attributed_country": "China",
+      "attribution": "confirmed",
+      "evidence": "RedEcho (aka Redfly), attributed to the People's Liberation Army (PLA), targeted at least four of the country's five Regional Load Despatch Centres",
+      "motivation": "espionage",
+      "name": "RedEcho"
+     },
+     {
+      "aliases": [],
+      "attributed_country": "India",
+      "attribution": "confirmed",
+      "evidence": "BitterAPT was observed to have targeted Chinese energy assets in cyber espionage campaigns",
+      "motivation": "espionage",
+      "name": "BitterAPT"
+     },
+     {
+      "aliases": [],
+      "attributed_country": "China",
+      "attribution": "confirmed",
+      "evidence": "Mustang Panda conducted espionage campaigns against the Indian government and hydropower-related targets.",
+      "motivation": "espionage",
       "name": "Mustang Panda"
      },
      {
       "aliases": [],
-      "attributed_country": null,
-      "evidence": "",
-      "motivation": "unknown",
-      "name": "menuPass"
+      "attributed_country": "China",
+      "attribution": "confirmed",
+      "evidence": "APT10 was reported to have conducted a cyber espionage campaign against the Serum Institute of India (SII) in 2021",
+      "motivation": "espionage",
+      "name": "APT10"
      },
      {
       "aliases": [],
-      "attributed_country": null,
-      "evidence": "",
-      "motivation": "unknown",
+      "attributed_country": "China",
+      "attribution": "suspected",
+      "evidence": "ransomware campaign suspected to be linked to ChamelGang, a dual-purpose intrusion set likely based in China",
+      "motivation": "espionage",
+      "name": "ChamelGang"
+     },
+     {
+      "aliases": [],
+      "attributed_country": "India",
+      "attribution": "confirmed",
+      "evidence": "university-themed lures were a recurring feature of India-nexus cyber espionage campaigns against China, particularly leveraged by the intrusion set Patchwork",
+      "motivation": "espionage",
       "name": "Patchwork"
      }
     ],
-    "countries": [],
+    "affected": [],
+    "countries": [
+     "India",
+     "China"
+    ],
     "cves": [],
-    "iocs": [],
+    "iocs": [
+     {
+      "role": "compromised_or_legitimate",
+      "type": "domain",
+      "value": "tibetpost[.]net"
+     }
+    ],
     "malware": [],
+    "platforms": [
+     "web application",
+     "Windows"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "yes",
+     "user_interaction": "yes"
+    },
+    "regions": [
+     "Indo-Pacific",
+     "South Asia"
+    ],
     "relevant": true,
     "sectors": [
-     "defense",
-     "education",
-     "energy",
-     "finance",
      "government",
+     "defense",
+     "aerospace",
+     "telecommunications",
+     "energy",
+     "power",
+     "hydropower",
+     "ports",
+     "pharmaceutical",
      "healthcare",
-     "manufacturing",
-     "telecommunications"
+     "research and academia",
+     "Tibetan community"
     ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "medium",
+    "summary": "Sekoia reviews the India-China cyber espionage landscape, linking China-nexus and India-nexus intrusion sets to border disputes, the Tibet issue, energy/hydropower and economic competition. It describes campaigns against defense, power, government, Tibetan and pharmaceutical targets, and against Chinese institutions and energy assets.",
+    "techniques": [
+     {
+      "attack_id": "T1189",
+      "behaviour": "Watering hole compromise of Tibet Post and Gyudmed Tantric University websites"
+     },
+     {
+      "attack_id": "T1574.002",
+      "behaviour": "Legitimate software C64 Forever used to side-load a malicious DLL"
+     },
+     {
+      "attack_id": "T1566",
+      "behaviour": "Themed lures (hydropower, university) used in espionage campaigns"
+     },
+     {
+      "attack_id": "T1486",
+      "behaviour": "Ransomware campaign against AIIMS Delhi"
+     }
+    ]
    },
    "kind": "research",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T09:00:00+00:00",
    "source": "Sekoia",
    "title": "A Glimpse Into The India-China Cyber Espionage Landscape",
@@ -9596,6 +10822,13 @@
    "collected": "2026-11-30T20:17:33.151600+00:00",
    "extraction": {
     "actors": [],
+    "affected": [
+     {
+      "product": ".NET Client Library for SIMATIC S7 Webserver API",
+      "vendor": "Siemens",
+      "versions": "<3.3.61, <3.3.62"
+     }
+    ],
     "countries": [],
     "cves": [
      "CVE-2026-85114",
@@ -9603,17 +10836,25 @@
     ],
     "iocs": [],
     "malware": [],
+    "platforms": [
+     "ICS/OT"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
     "relevant": true,
     "sectors": [
-     "defense",
-     "manufacturing"
+     "industrial control systems"
     ],
-    "severity": "medium",
-    "summary": "",
+    "severity": "high",
+    "summary": "Siemens' .NET Client Library for SIMATIC S7 Webserver API has two vulnerabilities (CVE-2026-85114, CVE-2026-85115) enabling path traversal with arbitrary file writes outside the download directory, and sensitive information disclosure via error messages. Siemens released a fixed version and recommends updating; CISA republished the advisory (CVSS v3 7.5).",
     "techniques": []
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T12:00:00+00:00",
    "source": "CISA Advisories",
    "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
@@ -9828,29 +11069,92 @@
      {
       "aliases": [],
       "attributed_country": null,
-      "evidence": "",
-      "motivation": "unknown",
-      "name": "Contagious Interview"
+      "attribution": "confirmed",
+      "evidence": "financially motivated threat actor group tracked as UNC5142 and reported by researchers in October 2025, widely associated with the ClearFake distribution campaign",
+      "motivation": "financial",
+      "name": "UNC5142"
+     },
+     {
+      "aliases": [
+       "Contagious Interview"
+      ],
+      "attributed_country": "North Korea",
+      "attribution": "confirmed",
+      "evidence": "the North Korean state-sponsored threat cluster UNC5342 (linked to social engineering campaigns known as Contagious Interview) adopted EtherHiding",
+      "motivation": "espionage",
+      "name": "UNC5342"
+     }
+    ],
+    "affected": [
+     {
+      "product": "Smart contracts",
+      "vendor": "Ethereum",
+      "versions": ""
+     },
+     {
+      "product": "BNB Smart Chain",
+      "vendor": "BNB Chain",
+      "versions": ""
+     },
+     {
+      "product": "Bitcoin blockchain",
+      "vendor": "Bitcoin",
+      "versions": ""
      }
     ],
     "countries": [],
     "cves": [],
     "iocs": [],
-    "malware": [],
+    "malware": [
+     "Glupteba",
+     "Cerber",
+     "ClearFake",
+     "EtherHiding"
+    ],
+    "platforms": [
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "unknown",
+     "user_interaction": "yes"
+    },
+    "regions": [],
     "relevant": true,
     "sectors": [
-     "defense",
-     "finance",
-     "technology",
-     "telecommunications",
-     "transportation"
+     "cryptocurrency"
     ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "medium",
+    "summary": "Talos explains how threat actors use public blockchains (Bitcoin transactions, Ethereum/BNB Smart Chain smart contracts via EtherHiding) as takedown-resistant dead drop resolvers for C2 configuration. It cites Glupteba, UNC5142/ClearFake and North Korean UNC5342 (Contagious Interview) as examples and covers the history of C2 resilience techniques.",
+    "techniques": [
+     {
+      "attack_id": "T1102",
+      "behaviour": "Dead drop resolvers on public web services and blockchains to retrieve C2 addresses"
+     },
+     {
+      "attack_id": "T1568.002",
+      "behaviour": "Domain generation algorithms for C2 resolution"
+     },
+     {
+      "attack_id": "T1090.004",
+      "behaviour": "Domain fronting via CDN to mask C2 traffic"
+     },
+     {
+      "attack_id": "T1573",
+      "behaviour": "AES-encrypted C2 configuration payloads retrieved from blockchain"
+     },
+     {
+      "attack_id": "T1189",
+      "behaviour": "Drive-by download lures and fake browser updates (ClearFake)"
+     },
+     {
+      "attack_id": "T1566",
+      "behaviour": "Social engineering of cryptocurrency developers (Contagious Interview)"
+     }
+    ]
    },
    "kind": "research",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-18T11:00:00+00:00",
    "source": "Cisco Talos",
    "title": "The challenge of defending against bulletproof dead drops on public blockchains",
@@ -9905,6 +11209,7 @@
    "published": "2026-11-17T18:38:37+00:00",
    "source": "Dark Reading",
    "title": "Cursor Traces Malicious Claude Code Extensions to Third-Party Breach",
+   "too_short": true,
    "url": "https://www.darkreading.com/application-security/cursor-malicious-claude-code-extension-third-party-breach"
   },
   "e8786a8927fc2dd3": {
@@ -9959,20 +11264,111 @@
    "collected": "2026-11-30T20:17:33.520965+00:00",
    "extraction": {
     "actors": [],
+    "affected": [
+     {
+      "product": "SharePoint",
+      "vendor": "Microsoft",
+      "versions": ""
+     },
+     {
+      "product": "Microsoft Graph API",
+      "vendor": "Microsoft",
+      "versions": ""
+     }
+    ],
     "countries": [],
     "cves": [],
-    "iocs": [],
-    "malware": [],
+    "iocs": [
+     {
+      "role": "c2",
+      "type": "domain",
+      "value": "buildersemp.sharepoint[.]com"
+     },
+     {
+      "role": "unknown",
+      "type": "other",
+      "value": "C:\\ProgramData\\Intel_Log\\<random-GUID>"
+     },
+     {
+      "role": "unknown",
+      "type": "other",
+      "value": "%APPDATA%\\Microsoft\\SystemCertificates\\Cache\\logs.dat"
+     }
+    ],
+    "malware": [
+     "GraphDoor",
+     "GitDoor",
+     "Erfrp",
+     "Ably proxy plug-in"
+    ],
+    "platforms": [
+     "Windows",
+     "Microsoft 365"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [
+     "Asia",
+     "Africa"
+    ],
     "relevant": true,
     "sectors": [
      "government"
     ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "high",
+    "summary": "Part 2 of Kaspersky's Operation ShadowCloud analysis details the GraphDoor backdoor, which uses Microsoft Graph API and SharePoint as C2 to upload victim data, fetch plug-ins (screenshot, process listing, keylogger) and receive commands. The campaign targets government networks in Asia and Africa and is tied to Chinese-speaking threat groups through attribution clues.",
+    "techniques": [
+     {
+      "attack_id": "T1102",
+      "behaviour": "Uses Microsoft Graph API and SharePoint as C2 channel"
+     },
+     {
+      "attack_id": "T1056.001",
+      "behaviour": "Keylogger plug-in with low-level keyboard hooks"
+     },
+     {
+      "attack_id": "T1113",
+      "behaviour": "Screenshot capturing plug-in"
+     },
+     {
+      "attack_id": "T1057",
+      "behaviour": "Process listing plug-in and collection of running processes"
+     },
+     {
+      "attack_id": "T1082",
+      "behaviour": "Collects OS version, host name, adapters and IPs"
+     },
+     {
+      "attack_id": "T1027",
+      "behaviour": "DJB2 API hashing and AES-encrypted configuration and strings"
+     },
+     {
+      "attack_id": "T1573",
+      "behaviour": "AES-encrypted, Base64-encoded C2 data over TLS"
+     },
+     {
+      "attack_id": "T1036",
+      "behaviour": "Uploads victim data as fake main.*.js.map source map file"
+     },
+     {
+      "attack_id": "T1106",
+      "behaviour": "Calls APIs indirectly via vectored exception handler"
+     },
+     {
+      "attack_id": "T1559",
+      "behaviour": "Named pipe used for plug-in status reporting"
+     },
+     {
+      "attack_id": "T1105",
+      "behaviour": "Downloads plug-ins and command files from SharePoint"
+     }
+    ]
    },
    "kind": "research",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T08:00:43+00:00",
    "source": "Securelist",
    "title": "Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 2",
@@ -10503,28 +11899,105 @@
    "extraction": {
     "actors": [
      {
-      "aliases": [],
-      "attributed_country": null,
-      "evidence": "",
-      "motivation": "unknown",
-      "name": "Star Blizzard"
+      "aliases": [
+       "COLDRIVER",
+       "UNC4057",
+       "Star Blizzard",
+       "Callisto",
+       "Gossamer Bear"
+      ],
+      "attributed_country": "Russia",
+      "attribution": "confirmed",
+      "evidence": "COLD RELIC is a Russian state-sponsored threat group that the US Department of Justice (DOJ) has assessed operates within Russia's Federal Security Service (FSB).",
+      "motivation": "espionage",
+      "name": "COLD RELIC"
      }
     ],
-    "countries": [],
+    "affected": [
+     {
+      "product": "Workspace",
+      "vendor": "Google",
+      "versions": ""
+     },
+     {
+      "product": "Entra ID",
+      "vendor": "Microsoft",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "United States"
+    ],
     "cves": [],
     "iocs": [],
     "malware": [],
+    "platforms": [
+     "Google Cloud",
+     "Microsoft 365",
+     "SaaS"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "yes"
+    },
+    "regions": [
+     "North America",
+     "Europe"
+    ],
     "relevant": true,
     "sectors": [
+     "government",
      "defense",
-     "government"
+     "NGO"
     ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "severity": "high",
+    "summary": "Mandiant/GTIG describe linked intrusions by Russian FSB-linked COLD RELIC (COLDRIVER) in which cloud compromise at one US organization yielded data and identities used to impersonate contacts and compromise a second US organization. The group used residential proxies, MFA fatigue, rogue MFA devices and passkeys for persistence, and Google Workspace Customer Takeout and bulk downloads for mass data theft.",
+    "techniques": [
+     {
+      "attack_id": "T1566.002",
+      "behaviour": "Phishing links delivered via messaging app and redirectors on compromised websites to steal credentials and tokens"
+     },
+     {
+      "attack_id": "T1621",
+      "behaviour": "MFA push notification fatigue attack against Super Admin account"
+     },
+     {
+      "attack_id": "T1078.004",
+      "behaviour": "Used stolen credentials to access cloud accounts (Google Workspace, Entra ID)"
+     },
+     {
+      "attack_id": "T1098.005",
+      "behaviour": "Registered rogue MFA devices, passkeys and backup codes for persistence"
+     },
+     {
+      "attack_id": "T1090",
+      "behaviour": "Residential proxy networks geolocated near victims"
+     },
+     {
+      "attack_id": "T1530",
+      "behaviour": "Mass download of cloud storage drive contents"
+     },
+     {
+      "attack_id": "T1114",
+      "behaviour": "Email inbox sync via OAuth to external clients and collection of email archives"
+     },
+     {
+      "attack_id": "T1070",
+      "behaviour": "Viewed, modified and deleted Alert Center notifications to remove evidence"
+     },
+     {
+      "attack_id": "T1656",
+      "behaviour": "Impersonated employees and known contacts to build pretexts"
+     },
+     {
+      "attack_id": "T1087.004",
+      "behaviour": "Exported full employee lists from cloud directory"
+     }
+    ]
    },
    "kind": "research",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T14:00:00+00:00",
    "source": "Google Threat Intelligence",
    "title": "COLD RELIC: A Case Study in Impersonation and Compromise",
@@ -10570,18 +12043,30 @@
    "collected": "2026-11-30T20:17:33.181733+00:00",
    "extraction": {
     "actors": [],
-    "countries": [],
+    "affected": [],
+    "countries": [
+     "United States"
+    ],
     "cves": [],
     "iocs": [],
     "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
     "relevant": true,
-    "sectors": [],
-    "severity": "low",
-    "summary": "",
+    "sectors": [
+     "government"
+    ],
+    "severity": "medium",
+    "summary": "CISA added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog based on evidence of active exploitation, but the article does not name the CVE or the affected product. It also describes BOD 26-04, which requires FCEB agencies to prioritize rapid remediation of KEV-listed CVEs on publicly exposed assets that grant total control after exploitation.",
     "techniques": []
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-11-17T12:00:00+00:00",
    "source": "CISA Advisories",
    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
@@ -11530,6 +13015,22 @@
     "calls": 5,
     "input_tokens": 8938,
     "output_tokens": 2589
+   }
+  },
+  {
+   "at": "2026-12-01T09:30:39.581232+00:00",
+   "seconds": 781.7,
+   "stats": {
+    "ai": 29,
+    "heuristic": 5,
+    "left_for_next_run": 80,
+    "too_short": 5
+   },
+   "usage": {
+    "cache_read_input_tokens": 101752,
+    "calls": 30,
+    "input_tokens": 64135,
+    "output_tokens": 17882
    }
   }
  ]

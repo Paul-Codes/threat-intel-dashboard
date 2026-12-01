@@ -1,0 +1,322 @@
+{
+"Ably|Ably": {
+"vendor": "Ably",
+"product": "Ably"
+},
+"Apple|iPhone and iPad (older, outdated devices)": {
+"vendor": "Apple",
+"product": "iPhone and iPad"
+},
+"BNB Chain|BNB Smart Chain": {
+"vendor": "BNB Chain",
+"product": "BNB Smart Chain"
+},
+"Bitcoin|Bitcoin blockchain": {
+"vendor": "Bitcoin",
+"product": "Bitcoin blockchain"
+},
+"Dorsett Controls|InfoScan": {
+"vendor": "Dorsett Controls",
+"product": "InfoScan"
+},
+"Ethereum|Smart contracts": {
+"vendor": "Ethereum",
+"product": "Smart contracts"
+},
+"GitHub|Copilot CLI": {
+"vendor": "GitHub",
+"product": "Copilot CLI"
+},
+"GitHub|GitHub": {
+"vendor": "GitHub",
+"product": "GitHub"
+},
+"GitHub|OAuth device flow": {
+"vendor": "GitHub",
+"product": "OAuth device flow"
+},
+"Google|Workspace": {
+"vendor": "Google",
+"product": "Workspace"
+},
+"MeshCentral|MeshCentral Agent": {
+"vendor": "MeshCentral",
+"product": "MeshCentral Agent"
+},
+"Microsoft|Microsoft Graph API": {
+"vendor": "Microsoft",
+"product": "Microsoft Graph API"
+},
+"Node.js|Node.js (Brotli decoder)": {
+"vendor": "Node.js",
+"product": "Node.js"
+},
+"Node.js|Node.js Brotli decoder": {
+"vendor": "Node.js",
+"product": "Node.js"
+},
+"OpenJDK|Java": {
+"vendor": "OpenJDK",
+"product": "Java"
+},
+"Optimizely|Experimentation": {
+"vendor": "Optimizely",
+"product": "Experimentation"
+},
+"Oracle|Java HotSpot JVM (JDK), x86-64": {
+"vendor": "Oracle",
+"product": "Java HotSpot JVM"
+},
+"Siemens|.NET Client Library for SIMATIC S7 Webserver API": {
+"vendor": "Siemens",
+"product": ".NET Client Library for SIMATIC S7 Webserver API"
+},
+"Siemens|COMOS Walkinside": {
+"vendor": "Siemens",
+"product": "COMOS Walkinside"
+},
+"Siemens|HyperLynx": {
+"vendor": "Siemens",
+"product": "HyperLynx"
+},
+"Siemens|Innexis Architecture Native Acceleration 2026": {
+"vendor": "Siemens",
+"product": "Innexis Architecture Native Acceleration"
+},
+"Siemens|Insights Hub": {
+"vendor": "Siemens",
+"product": "Insights Hub"
+},
+"Siemens|Mendix Studio Pro 11": {
+"vendor": "Siemens",
+"product": "Mendix Studio Pro"
+},
+"Siemens|Mendix Studio Pro 11.12": {
+"vendor": "Siemens",
+"product": "Mendix Studio Pro"
+},
+"Siemens|Opcenter Connect Electronics": {
+"vendor": "Siemens",
+"product": "Opcenter Connect Electronics"
+},
+"Siemens|Opcenter Connect MOM": {
+"vendor": "Siemens",
+"product": "Opcenter Connect MOM"
+},
+"Siemens|Opcenter Execution Core": {
+"vendor": "Siemens",
+"product": "Opcenter Execution Core"
+},
+"Siemens|Opcenter Execution Discrete": {
+"vendor": "Siemens",
+"product": "Opcenter Execution Discrete"
+},
+"Siemens|Opcenter Execution Foundation": {
+"vendor": "Siemens",
+"product": "Opcenter Execution Foundation"
+},
+"Siemens|Opcenter Execution Pharma": {
+"vendor": "Siemens",
+"product": "Opcenter Execution Pharma"
+},
+"Siemens|Opcenter Execution Process": {
+"vendor": "Siemens",
+"product": "Opcenter Execution Process"
+},
+"Siemens|Opcenter Intelligence": {
+"vendor": "Siemens",
+"product": "Opcenter Intelligence"
+},
+"Siemens|Opcenter Intra Plant Logistics": {
+"vendor": "Siemens",
+"product": "Opcenter Intra Plant Logistics"
+},
+"Siemens|Opcenter Quality": {
+"vendor": "Siemens",
+"product": "Opcenter Quality"
+},
+"Siemens|Opcenter RDnL": {
+"vendor": "Siemens",
+"product": "Opcenter RDnL"
+},
+"Siemens|Opcenter X": {
+"vendor": "Siemens",
+"product": "Opcenter X"
+},
+"Siemens|PADS Pro Essentials": {
+"vendor": "Siemens",
+"product": "PADS Pro Essentials"
+},
+"Siemens|PADS Pro Student Edition": {
+"vendor": "Siemens",
+"product": "PADS Pro Student Edition"
+},
+"Siemens|PADS Professional": {
+"vendor": "Siemens",
+"product": "PADS Professional"
+},
+"Siemens|PAVE360 Automotive 2026": {
+"vendor": "Siemens",
+"product": "PAVE360 Automotive"
+},
+"Siemens|Process Preparation X": {
+"vendor": "Siemens",
+"product": "Process Preparation X"
+},
+"Siemens|Project Server Web Administration Tool": {
+"vendor": "Siemens",
+"product": "Project Server Web Administration Tool"
+},
+"Siemens|ROS#": {
+"vendor": "Siemens",
+"product": "ROS#"
+},
+"Siemens|RUGGEDCOM APE1808": {
+"vendor": "Siemens",
+"product": "RUGGEDCOM APE1808"
+},
+"Siemens|SIMATIC BATCH V9.1": {
+"vendor": "Siemens",
+"product": "SIMATIC BATCH"
+},
+"Siemens|SIMATIC BRAUMAT": {
+"vendor": "Siemens",
+"product": "SIMATIC BRAUMAT"
+},
+"Siemens|SIMATIC Information Server 2020": {
+"vendor": "Siemens",
+"product": "SIMATIC Information Server"
+},
+"Siemens|SIMATIC Information Server 2022": {
+"vendor": "Siemens",
+"product": "SIMATIC Information Server"
+},
+"Siemens|SIMATIC PCS 7 V9.1": {
+"vendor": "Siemens",
+"product": "SIMATIC PCS 7"
+},
+"Siemens|SIMATIC Process Historian 2020": {
+"vendor": "Siemens",
+"product": "SIMATIC Process Historian"
+},
+"Siemens|SIMATIC Process Historian 2022": {
+"vendor": "Siemens",
+"product": "SIMATIC Process Historian"
+},
+"Siemens|SIMATIC Profiling Tool": {
+"vendor": "Siemens",
+"product": "SIMATIC Profiling Tool"
+},
+"Siemens|SIMATIC SISTAR": {
+"vendor": "Siemens",
+"product": "SIMATIC SISTAR"
+},
+"Siemens|SIMATIC WinCC": {
+"vendor": "Siemens",
+"product": "SIMATIC WinCC"
+},
+"Siemens|SIMATIC WinCC Companion": {
+"vendor": "Siemens",
+"product": "SIMATIC WinCC Companion"
+},
+"Siemens|SIMATIC WinCC OA V3.20": {
+"vendor": "Siemens",
+"product": "SIMATIC WinCC OA"
+},
+"Siemens|SIMATIC WinCC OA V3.21": {
+"vendor": "Siemens",
+"product": "SIMATIC WinCC OA"
+},
+"Siemens|SIMATIC WinCC Runtime Professional": {
+"vendor": "Siemens",
+"product": "SIMATIC WinCC Runtime Professional"
+},
+"Siemens|SIMATIC WinCC Runtime Professional V17": {
+"vendor": "Siemens",
+"product": "SIMATIC WinCC Runtime Professional"
+},
+"Siemens|SIMATIC WinCC Runtime Professional V18": {
+"vendor": "Siemens",
+"product": "SIMATIC WinCC Runtime Professional"
+},
+"Siemens|SIMATIC WinCC Runtime Professional V19": {
+"vendor": "Siemens",
+"product": "SIMATIC WinCC Runtime Professional"
+},
+"Siemens|SIMATIC WinCC Runtime Professional V20": {
+"vendor": "Siemens",
+"product": "SIMATIC WinCC Runtime Professional"
+},
+"Siemens|SIMATIC WinCC Runtime Professional V21": {
+"vendor": "Siemens",
+"product": "SIMATIC WinCC Runtime Professional"
+},
+"Siemens|SIMATIC WinCC Unified PC Runtime": {
+"vendor": "Siemens",
+"product": "SIMATIC WinCC Unified PC Runtime"
+},
+"Siemens|SIMATIC WinCC Unified SIQENCE": {
+"vendor": "Siemens",
+"product": "SIMATIC WinCC Unified SIQENCE"
+},
+"Siemens|SIMATIC WinCC Unified for Industrial Edge": {
+"vendor": "Siemens",
+"product": "SIMATIC WinCC Unified for Industrial Edge"
+},
+"Siemens|SIMATIC WinCC V7.5": {
+"vendor": "Siemens",
+"product": "SIMATIC WinCC"
+},
+"Siemens|SIMATIC WinCC V7/V8": {
+"vendor": "Siemens",
+"product": "SIMATIC WinCC"
+},
+"Siemens|SIMATIC WinCC V8.0": {
+"vendor": "Siemens",
+"product": "SIMATIC WinCC"
+},
+"Siemens|SIMATIC WinCC V8.1": {
+"vendor": "Siemens",
+"product": "SIMATIC WinCC"
+},
+"Siemens|Simcenter Executable Digital Twin": {
+"vendor": "Siemens",
+"product": "Simcenter Executable Digital Twin"
+},
+"Siemens|Simcenter Femap": {
+"vendor": "Siemens",
+"product": "Simcenter Femap"
+},
+"Siemens|Simcenter Studio": {
+"vendor": "Siemens",
+"product": "Simcenter Studio"
+},
+"Siemens|TIA Administrator": {
+"vendor": "Siemens",
+"product": "TIA Administrator"
+},
+"Siemens|Teamcenter": {
+"vendor": "Siemens",
+"product": "Teamcenter"
+},
+"Siemens|User Management Component (UMC)": {
+"vendor": "Siemens",
+"product": "User Management Component"
+},
+"Siemens|Xpedition Designer": {
+"vendor": "Siemens",
+"product": "Xpedition Designer"
+},
+"Siemens|Xpedition Enterprise": {
+"vendor": "Siemens",
+"product": "Xpedition Enterprise"
+},
+"Siemens|gDAP (gPROMS Digital Application Platform)": {
+"vendor": "Siemens",
+"product": "gPROMS Digital Application Platform"
+},
+"Siemens|meta-iot2050": {
+"vendor": "Siemens",
+"product": "meta-iot2050"
+}
+}
