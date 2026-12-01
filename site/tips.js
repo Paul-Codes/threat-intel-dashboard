@@ -1,7 +1,7 @@
 // Explanatory tooltips. Labels, badges and headings whose text matches the glossary
 // get a dotted underline and a tooltip on hover, keyboard focus (where the element
 // can take focus) or a tap on touch screens. New content is picked up automatically.
-import { GLOSSARY, lookup } from "./glossary.js?v=20261201v";
+import { GLOSSARY, lookup } from "./glossary.js?v=20261201w";
 
 // Where to look for terms: short labels only, never body text.
 const SELECTORS = [

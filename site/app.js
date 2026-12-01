@@ -3,11 +3,11 @@
 // is only ever inserted with textContent (never innerHTML), and links are
 // restricted to http(s).
 // The ?v= query keeps these modules in step with app.js after a deploy (Pages caches for 10 minutes).
-import { startStreams } from "./streams.js?v=20261201v";
-import { initTips } from "./tips.js?v=20261201v";
-import { GLOSSARY } from "./glossary.js?v=20261201v";
-import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261201v";
-import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261201v";
+import { startStreams } from "./streams.js?v=20261201w";
+import { initTips } from "./tips.js?v=20261201w";
+import { GLOSSARY } from "./glossary.js?v=20261201w";
+import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261201w";
+import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261201w";
 
 const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", technique: "#6fd6ff" };
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
@@ -1337,7 +1337,7 @@ function resumeAnims() {
 }
 function startCoreOnce() {
   if (core || state.lite) return;
-  import("./core.js?v=20261201v").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
+  import("./core.js?v=20261201w").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
 }
 // Lite mode hides the 3D map: default on small screens and with reduced motion; remembered per browser.
 function initLite() {
@@ -2705,6 +2705,12 @@ function viewAbout() {
         "signing in is optional. If you sign in with GitHub, the site's Supabase database stores your GitHub user ID, username and the email address GitHub shares, your team memberships, your teams' shared profiles and their audit logs, and your display settings. Only members of a team can read its data. Team profiles are never put in public files or sent to Claude. Use Settings > Delete my account data to remove your memberships and settings; to remove the sign-in itself, ask the site owner.") : null,
       el("p", {}, el("b", {}, "Privacy: "), "your organisation profile (", el("a", { href: "#/profile" }, "Profile"),
         ") is stored only in your browser's local storage. It isn't uploaded, sent to Claude, put in links or shared with anyone, and matching runs in your browser. Delete it from the Profile page at any time. The site sets no cookies and has no analytics."),
+      el("p", {}, el("b", {}, "Sources and licences: "),
+        "headlines link to the original publishers; summaries and extracted details are generated here, and article text is never republished. Contains public sector information from the UK National Cyber Security Centre licensed under the ",
+        el("a", { href: "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/", target: "_blank", rel: "noopener noreferrer" }, "Open Government Licence v3.0"),
+        ". Includes information from CERT-EU (© European Union), reused under ",
+        el("a", { href: "https://creativecommons.org/licenses/by/4.0/", target: "_blank", rel: "noopener noreferrer" }, "CC BY 4.0"),
+        "; summaries are adapted from the original advisories."),
       el("p", {}, el("b", {}, "Indicator confirmation: "),
         "indicators are looked up (never bulk-imported) in abuse.ch ThreatFox, URLhaus and MalwareBazaar, AlienVault OTX, and the ESET and Unit 42 IOC repositories on GitHub. A match raises the confidence score and links to that source; their own indicator lists are not republished here. Thanks to abuse.ch/Spamhaus, LevelBlue OTX, ESET and Palo Alto Networks Unit 42."),
       qualitySection(d),

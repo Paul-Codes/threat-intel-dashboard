@@ -8,7 +8,7 @@
 
 ## What it does
 
-- **Collects** ~450 items from 16 sources: The Hacker News, BleepingComputer, Krebs on Security, SecurityWeek, The Record, Dark Reading, CISA advisories, and threat research from Unit 42, Cisco Talos, Microsoft, Securelist, Google Threat Intelligence, Check Point, ESET, Proofpoint and Sekoia. It also pulls the CISA Known Exploited Vulnerabilities (KEV) catalogue.
+- **Collects** ~500 items from 19 sources: The Hacker News, BleepingComputer, Krebs on Security, SecurityWeek, The Record, Dark Reading, CISA advisories, and threat research from Unit 42, Cisco Talos, Microsoft, Securelist, Google Threat Intelligence, Check Point, ESET, Proofpoint and Sekoia, plus UK and EU sources: the NCSC (Open Government Licence v3.0), CERT-EU advisories (CC BY 4.0) and Bitdefender Labs. It also pulls the CISA Known Exploited Vulnerabilities (KEV) catalogue.
 - **Extracts** structured intel from each article with Claude (structured outputs): actors with aliases and motivation, malware, CVEs, ATT&CK techniques, targeted sectors and countries, IOCs, severity and a two-line summary.
 - **Normalises** names against MITRE ATT&CK, so *Cozy Bear*, *Midnight Blizzard* and *NOBELIUM* all become **APT29**. Technique IDs that don't exist in ATT&CK are dropped, which guards against AI mistakes.
 - **Correlates** reports that share an actor, malware family or CVE across **independent sources** into stories, scores what's trending, and builds a co-occurrence graph. Roundup posts ("Weekly Recap") are excluded from linking so they don't chain unrelated stories together.

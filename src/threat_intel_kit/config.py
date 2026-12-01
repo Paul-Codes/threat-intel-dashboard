@@ -42,7 +42,7 @@ MAX_AI_CALLS_PER_DAY = _limit("TIK_MAX_AI_PER_DAY", 120)
 # Source reliability, used to weight entity and story scores. Original research
 # and government advisories count more than news that re-reports it.
 SOURCE_WEIGHT = {
-    "CISA Advisories": 1.3, "CISA KEV": 1.3,
+    "CISA Advisories": 1.3, "CISA KEV": 1.3, "NCSC (UK)": 1.3, "CERT-EU": 1.25, "Bitdefender Labs": 1.2,
     "Unit 42": 1.25, "Cisco Talos": 1.25, "Microsoft Security": 1.25, "Securelist": 1.25,
     "Google Threat Intelligence": 1.25, "Proofpoint Threat Insight": 1.2, "Sekoia": 1.2, "Check Point Research": 1.2, "ESET WeLiveSecurity": 1.2,
     "The Record": 1.0, "BleepingComputer": 1.0, "SecurityWeek": 1.0, "Krebs on Security": 1.0,
@@ -92,4 +92,11 @@ FEEDS: list[Feed] = [
     Feed("Sekoia", "https://blog.sekoia.io/feed/", "research"),
     Feed("Check Point Research", "https://research.checkpoint.com/feed/", "research"),
     Feed("ESET WeLiveSecurity", "https://www.welivesecurity.com/en/rss/feed/", "research"),
+    # UK and EU sources (terms checked 2026-12-01):
+    #   NCSC: Open Government Licence v3.0 (credit + link to the OGL, on the About page).
+    #   CERT-EU: CC BY 4.0 (credit, on the About page).
+    #   Bitdefender Labs: robots.txt opts in to AI input ("ai-input=yes").
+    Feed("NCSC (UK)", "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml", "research"),
+    Feed("CERT-EU", "https://cert.europa.eu/publications/security-advisories-rss", "research"),
+    Feed("Bitdefender Labs", "https://www.bitdefender.com/blog/api/rss/labs/", "research"),
 ]
