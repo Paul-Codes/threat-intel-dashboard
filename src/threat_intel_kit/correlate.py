@@ -15,7 +15,8 @@ SEVERITY_RANK = {"low": 0, "medium": 1, "high": 2, "critical": 3}
 STORY_LINK_TYPES = ("actor", "malware", "cve")
 ROUNDUP_RE = re.compile(
     r"recap|round-?up|weekly|week in|this week|threat intelligence report|newsletter|"
-    r"digest|wrap-?up|patch tuesday|\bbriefing\b|\bnews in brief\b", re.IGNORECASE)
+    r"digest|wrap-?up|patch tuesday|\bbriefing\b|\bnews in brief\b|threat evolution in|"
+    r"\bstatistics\b|\bin review\b|landscape report", re.IGNORECASE)
 
 
 def _parse_time(value: str | None) -> datetime:

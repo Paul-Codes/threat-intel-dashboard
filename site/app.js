@@ -9,7 +9,7 @@ const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", techn
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-const state = { data: null, ents: {}, arts: {}, stories: {}, related: {}, cves: {}, cveList: [], iocs: [], iocsByArticle: {}, actors: {}, actorList: [], techs: {}, techView: null };
+const state = { data: null, ents: {}, arts: {}, stories: {}, related: {}, cves: {}, cveList: [], iocs: [], iocsByArticle: {}, actors: {}, actorList: [], techs: {}, techView: null, rw: null, rwGroups: {}, rwByEntity: {} };
 const $ = (id) => document.getElementById(id);
 
 // ---------- tiny DOM helpers ----------
@@ -38,7 +38,7 @@ function safeUrl(u) {
   if (typeof u !== "string") return "#";
   if (u.startsWith("#")) return u;
   try {
-    const p = new URL(u);
+    const p = new URL(u, location.href);  // relative paths resolve to this site
     return p.protocol === "https:" || p.protocol === "http:" ? p.href : "#";
   } catch { return "#"; }
 }
@@ -102,6 +102,66 @@ async function load() {
       for (const t of state.techView.techniques) state.techs[t.id] = t;
     }
   } catch { /* technique heatmap is optional */ }
+  try {
+    const rr = await fetch("data/ransomware.json", { cache: "no-cache" });
+    if (rr.ok) {
+      state.rw = await rr.json();
+      for (const g of state.rw.groups) {
+        state.rwGroups[g.name] = g;
+        for (const k of g.entities) (state.rwByEntity[k] ||= []).push(g.name);
+      }
+    }
+  } catch { /* ransomware data is optional */ }
+}
+
+// ---------- ransomware helpers ----------
+const RW_COLORS = ["#ff4fb0", "#a184ff", "#6fd6ff", "#ffc46b", "#7dffb3", "#ff7a6b"];
+function barRows(pairs, onclick) {
+  const max = Math.max(...pairs.map(([, n]) => n), 1);
+  return pairs.map(([name, n]) => el("div", { class: "bar-row", onclick: onclick ? () => onclick(name) : null },
+    el("span", { class: "lbl" }, name),
+    el("span", { class: "track" }, el("i", { style: { width: `${(n / max) * 100}%` } })),
+    el("span", { class: "n" }, n)));
+}
+const rwKey = (name) => `#/e/${encodeURIComponent("ransomware:" + name)}`;
+function trendText(now, prev) {
+  const d = now - prev;
+  return `${d > 0 ? "▲" : d < 0 ? "▼" : "→"} ${Math.abs(d)} vs prior week`;
+}
+function ransomSection(entityKey) {
+  const names = state.rwByEntity[entityKey];
+  if (!names || !names.length) return null;
+  return el("section", {}, el("h4", {}, "Leak-site victims (claimed)"),
+    ...names.map((n) => { const g = state.rwGroups[n];
+      return el("div", { class: "list-row", onclick: () => (location.hash = rwKey(n)) },
+        el("div", { class: "t" }, `${n}: ${g.count_7d} victims in 7 days, ${g.count_30d} in 30`),
+        el("div", { class: "s dim" }, trendText(g.count_7d, g.prev_7d))); }));
+}
+function victimRow(v, showGroup = true) {
+  return el("tr", { title: v.x || "" },
+    el("td", { class: "dim" }, v.d.slice(0, 10)),
+    el("td", {}, v.t, v.w ? el("div", { class: "dim", style: { fontSize: "10.5px" } }, v.w) : null),
+    showGroup ? el("td", {}, el("a", { href: rwKey(v.g) }, v.g)) : null,
+    el("td", { class: "dim" }, v.s),
+    el("td", { class: "dim" }, v.c));
+}
+function stackedDaily(groups, days) {
+  const top = groups.slice(0, 6);
+  const topSet = new Set(top.map((g) => g.name));
+  const other = Array(days).fill(0);
+  for (const g of groups) if (!topSet.has(g.name)) g.activity.forEach((n, i) => (other[i] += n));
+  const series = [...top.map((g, i) => ({ name: g.name, color: RW_COLORS[i], act: g.activity })),
+    { name: "other", color: "rgba(201,184,255,0.25)", act: other }];
+  const totals = Array.from({ length: days }, (_, i) => series.reduce((a, s) => a + s.act[i], 0));
+  const max = Math.max(...totals, 1);
+  const today = new Date();
+  return el("div", {},
+    el("div", { class: "stack" }, ...totals.map((t, i) => {
+      const day = new Date(today.getTime() - (days - 1 - i) * 864e5).toISOString().slice(0, 10);
+      return el("div", { class: "stack-col", style: { height: `${(t / max) * 100}%` }, title: `${day}: ${t} victims` },
+        ...series.filter((s) => s.act[i]).map((s) => el("i", { style: { flexGrow: String(s.act[i]), background: s.color } })));
+    })),
+    el("div", { class: "stack-legend" }, ...series.map((s) => el("span", {}, el("i", { style: { background: s.color } }), s.name))));
 }
 
 // ---------- ATT&CK helpers ----------
@@ -473,6 +533,17 @@ function renderPanels() {
     $("p-tactics").replaceChildren(el("div", { class: "dim" }, "Technique mapping fills in as the Claude engine reads articles."));
   }
 
+  if (state.rw) {
+    const rw = state.rw;
+    $("p-ransom").replaceChildren(
+      el("div", { class: "dim mono", style: { fontSize: "11px", marginBottom: "6px" } },
+        `${rw.victims.filter((v) => Date.now() - Date.parse(v.d) < 7 * 864e5).length} victims claimed in 7 days`),
+      ...barRows(rw.groups.slice(0, 8).map((g) => [g.name, g.count_7d]), (n) => (location.hash = rwKey(n))),
+      el("div", { class: "btnrow", style: { marginTop: "10px" } }, el("a", { class: "btn ghost", href: "#/ransomware" }, "All victims →")));
+  } else {
+    $("p-ransom").replaceChildren(el("div", { class: "dim" }, "Ransomware data appears after the next pipeline run."));
+  }
+
   const feeds = Object.entries(d.feeds);
   $("feeds-n").textContent = `${d.stats.feeds_ok}/${d.stats.feeds_total}`;
   $("p-feeds").replaceChildren(...feeds.map(([name, f]) =>
@@ -522,6 +593,7 @@ function openEntity(key) {
   if (key.startsWith("cve:") && state.cves[key.slice(4)]) return openCve(key.slice(4));
   if (key.startsWith("actor:") && state.actors[key.slice(6)]) return openActor(key.slice(6));
   if (key.startsWith("technique:") && state.techs[key.slice(10)]) return openTechnique(key.slice(10));
+  if (key.startsWith("ransomware:") && state.rwGroups[key.slice(11)]) return openRansomGroup(key.slice(11));
   const e = state.ents[key];
   if (!e) { openDrawer(el("div", { class: "head" }, el("h2", {}, "Not found"))); return; }
   const days = activity(e, 30), peak = Math.max(...days, 1);
@@ -558,6 +630,7 @@ function openEntity(key) {
     related.length ? el("section", {}, el("h4", {}, "Correlated with"), el("div", {}, ...related.map((r) => chip(r.key)))) : null,
     iocs.length ? el("section", {}, el("h4", {}, "Indicators (as published, defanged)"),
       ...iocs.map((i) => el("div", { class: "ioc" }, `${i.type}  ${i.value}`))) : null,
+    ransomSection(key),
     (e.type === "actor" || e.type === "malware") ? sentinelSection(`${TYPE_LABEL[e.type]}: ${e.name}`, {
       cves: [...new Set([
         ...related.filter((r) => r.key.startsWith("cve:")).map((r) => r.key.slice(4)),
@@ -640,6 +713,7 @@ function openActor(name) {
           "application/json") }, "Download Navigator layer"),
         el("a", { class: "btn ghost", href: `#/techniques?actor=${encodeURIComponent(a.name)}` }, "Show on heatmap")),
       el("div", { class: "dim", style: { fontSize: "11px" } }, "Open in the MITRE ATT&CK Navigator: Open Existing Layer → Upload from local.")) : null,
+    ransomSection(a.key),
     sentinelSection(`Actor: ${a.name}`, {
       cves: a.cves.map((c) => c.id),
       iocs: iocsForArticles(a.articles),
@@ -672,6 +746,74 @@ function openTechnique(id) {
     t.actors.length ? el("section", {}, el("h4", {}, "Actors using it (recent reports)"), el("div", {}, ...t.actors.map((n) => chip(`actor:${n}`)))) : null,
     t.malware.length ? el("section", {}, el("h4", {}, "Malware & tools"), el("div", {}, ...t.malware.map((n) => chip(`malware:${n}`)))) : null,
     el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...arts.map(articleRow)));
+}
+
+function openRansomGroup(name) {
+  const g = state.rwGroups[name];
+  if (!g) return;
+  const peak = Math.max(...g.activity, 1);
+  const victims = state.rw.victims.filter((v) => v.g === name);
+  const arts = g.articles.map((a) => state.arts[a]).filter(Boolean);
+  openDrawer(
+    el("div", { class: "head", style: { "--tc": "#ff7a6b" } },
+      el("div", { class: "kind" }, "Ransomware group · leak site"),
+      el("h2", {}, name),
+      el("div", { class: "dim", style: { fontSize: "11.5px" } }, "Victims are claimed by the group on its leak site and are unverified."),
+      el("div", { style: { marginTop: "6px", fontSize: "12px" } },
+        el("a", { href: safeUrl(g.url), target: "_blank", rel: "noopener noreferrer" }, `View on ${state.rw.source} ↗`))),
+    el("section", {},
+      el("div", { class: "kv" },
+        el("div", {}, el("div", { class: "k" }, "7 days"), el("div", { class: "v" }, g.count_7d),
+          el("div", { class: "dim mono", style: { fontSize: "10.5px" } }, trendText(g.count_7d, g.prev_7d))),
+        el("div", {}, el("div", { class: "k" }, "30 days"), el("div", { class: "v" }, g.count_30d)),
+        el("div", {}, el("div", { class: "k" }, "Last post"), el("div", { class: "v", style: { fontSize: "14px" } }, g.last.slice(0, 10)))),
+      el("h4", { style: { marginTop: "12px" } }, "Victims per day · 30 days"),
+      el("div", { class: "spark" }, ...g.activity.map((d) => el("i", { style: { height: `${(d / peak) * 100}%` } })))),
+    g.entities.length || g.cves.length ? el("section", {}, el("h4", {}, "In the news"),
+      el("div", {}, ...g.entities.map(chip), ...g.cves.map((c) => chip(`cve:${c}`)))) : null,
+    el("section", {}, el("h4", {}, "Sectors"), ...barRows(g.sectors)),
+    el("section", {}, el("h4", {}, "Countries"), ...barRows(g.countries)),
+    el("section", {}, el("h4", {}, `Recent victims (${victims.length})`),
+      el("table", { class: "ents" }, el("tbody", {}, ...victims.slice(0, 40).map((v) => victimRow(v, false))))),
+    arts.length ? el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...arts.map(articleRow)) : null);
+}
+
+function viewRansomware() {
+  const rw = state.rw;
+  if (!rw) return [el("h2", {}, "Ransomware"), el("div", { class: "dim" }, "Ransomware data appears after the next pipeline run.")];
+  const v7 = rw.victims.filter((v) => Date.now() - Date.parse(v.d) < 7 * 864e5).length;
+  const opts = (label, values) => [el("option", { value: "" }, label), ...values.map((x) => el("option", { value: x }, x))];
+  const q = el("input", { placeholder: "Search victim, website, description…", "aria-label": "Search victims" });
+  const gSel = el("select", { "aria-label": "Group" }, ...opts("All groups", rw.groups.map((g) => g.name).sort((a, b) => a.localeCompare(b))));
+  const sSel = el("select", { "aria-label": "Sector" }, ...opts("All sectors", rw.sectors.map(([s]) => s)));
+  const cSel = el("select", { "aria-label": "Country" }, ...opts("All countries", rw.countries.map(([c]) => c)));
+  const body = el("tbody");
+  const count = el("div", { class: "dim mono", style: { fontSize: "11px", margin: "4px 0 8px" } });
+  const draw = () => {
+    const term = q.value.toLowerCase();
+    const rows = rw.victims.filter((v) => (!gSel.value || v.g === gSel.value) && (!sSel.value || v.s === sSel.value)
+      && (!cSel.value || v.c === cSel.value) && (!term || `${v.t} ${v.w} ${v.x}`.toLowerCase().includes(term)));
+    count.textContent = `${rows.length} victims${rows.length > 300 ? " (showing the latest 300)" : ""}`;
+    body.replaceChildren(...rows.slice(0, 300).map((v) => victimRow(v)));
+  };
+  [q, gSel, sSel, cSel].forEach((x) => x.addEventListener(x === q ? "input" : "change", draw));
+  draw();
+  const panel = (title, ...kids) => el("article", { class: "panel" }, el("header", {}, el("span", {}, title)), el("div", { class: "body" }, ...kids));
+  return [el("h2", {}, "Ransomware victims"),
+    el("p", { class: "dim", style: { marginTop: "-6px" } },
+      `${rw.victims.length} victims claimed on leak sites in the last ${rw.days} days (${v7} in the last 7), from ${rw.groups.length} groups. `,
+      "Claims are unverified. Data: ", el("a", { href: safeUrl(rw.source_url), target: "_blank", rel: "noopener noreferrer" }, rw.source), "."),
+    el("div", { class: "rw-grid" },
+      panel("Victims per day · top groups", stackedDaily(rw.groups, rw.days)),
+      panel("Most active · 7 days", ...rw.groups.slice(0, 12).map((g) => el("div", { class: "list-row", onclick: () => (location.hash = rwKey(g.name)) },
+        el("div", { class: "t" }, g.name, el("span", { class: "dim" }, `  ${g.count_7d} / ${g.count_30d}`),
+          g.entities.length ? el("span", { class: "badge", style: { marginLeft: "6px" } }, "in news") : null),
+        el("div", { class: "s dim mono" }, trendText(g.count_7d, g.prev_7d))))),
+      panel("Sectors · 30 days", ...barRows(rw.sectors.slice(0, 12), (s) => { sSel.value = s; draw(); })),
+      panel("Countries · 30 days", ...barRows(rw.countries.slice(0, 12), (c) => { cSel.value = c; draw(); }))),
+    el("h3", { style: { marginTop: "18px" } }, "Victims"),
+    el("div", { class: "toolbar" }, q, gSel, sSel, cSel), count,
+    el("table", { class: "ents" }, el("thead", {}, el("tr", {}, ...["Discovered", "Victim", "Group", "Sector", "Country"].map((h) => el("th", {}, h)))), body)];
 }
 
 function viewTechniques() {
@@ -1003,7 +1145,7 @@ function viewAbout() {
 // ---------- routing ----------
 function route(fromNav = true) {
   const h = decodeURIComponent(location.hash || "#/");
-  const views = { "#/stories": viewStories, "#/actors": viewActors, "#/techniques": viewTechniques, "#/cves": viewCves, "#/entities": viewEntities, "#/feed": viewFeed, "#/about": viewAbout };
+  const views = { "#/stories": viewStories, "#/actors": viewActors, "#/techniques": viewTechniques, "#/ransomware": viewRansomware, "#/cves": viewCves, "#/entities": viewEntities, "#/feed": viewFeed, "#/about": viewAbout };
   const detail = h.startsWith("#/e/") || h.startsWith("#/s/");
   if (!detail) {
     state.returnTo = h;
