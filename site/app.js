@@ -3,11 +3,11 @@
 // is only ever inserted with textContent (never innerHTML), and links are
 // restricted to http(s).
 // The ?v= query keeps these modules in step with app.js after a deploy (Pages caches for 10 minutes).
-import { startStreams } from "./streams.js?v=20261201u";
-import { initTips } from "./tips.js?v=20261201u";
-import { GLOSSARY } from "./glossary.js?v=20261201u";
-import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261201u";
-import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261201u";
+import { startStreams } from "./streams.js?v=20261201v";
+import { initTips } from "./tips.js?v=20261201v";
+import { GLOSSARY } from "./glossary.js?v=20261201v";
+import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261201v";
+import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261201v";
 
 const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", technique: "#6fd6ff" };
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
@@ -1337,7 +1337,7 @@ function resumeAnims() {
 }
 function startCoreOnce() {
   if (core || state.lite) return;
-  import("./core.js?v=20261201u").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
+  import("./core.js?v=20261201v").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
 }
 // Lite mode hides the 3D map: default on small screens and with reduced motion; remembered per browser.
 function initLite() {
@@ -1782,14 +1782,39 @@ function openTarget(spec) {
   if (!filters.length) return;
   const d = state.data;
   const fieldOf = (f) => (f.kind === "sector" ? "sectors" : "countries");
-  // A report must match every filter (UK *and* government).
-  const arts = d.articles.filter((a) => filters.every((f) => (a[fieldOf(f)] || []).some((x) => matchOne(f, x))))
-    .sort((a, b) => b.published.localeCompare(a.published));
+  // A report must match every filter (UK *and* government). When sectors and countries are
+  // combined, one victim must have both: "defence + UK" means a UK defence organisation was hit,
+  // not a Canadian defence breach that mentions the UK. Weekly roundups are set aside.
+  const sectorF = filters.filter((f) => f.kind === "sector"), countryF = filters.filter((f) => f.kind === "country");
+  const mixed = sectorF.length > 0 && countryF.length > 0;
+  const listMatch = (a) => filters.every((f) => (a[fieldOf(f)] || []).some((x) => matchOne(f, x)));
+  const victimMatch = (a) => (a.victims || []).some((v) =>
+    sectorF.every((f) => sectorMatch(v.s, f.name)) && countryF.every((f) => countryMatch(v.c, f.name)));
+  const approx = new Set();
+  const roundups = [];
+  const arts = [];
+  for (const a of d.articles) {
+    const hit = mixed && Array.isArray(a.victims) ? victimMatch(a) : listMatch(a);
+    if (!hit) continue;
+    if (filters.length > 1 && a.roundup) { roundups.push(a); continue; }
+    if (mixed && !Array.isArray(a.victims)) approx.add(a.id);  // read before victims were recorded
+    arts.push(a);
+  }
+  arts.sort((a, b) => b.published.localeCompare(a.published));
+  roundups.sort((a, b) => b.published.localeCompare(a.published));
   const artIds = new Set(arts.map((a) => a.id));
   const stories = d.stories.filter((st) => st.articles.some((id) => artIds.has(id)));
-  const actors = state.actorList.map((a) => [a, Math.min(...filters.map((f) =>
-      a[fieldOf(f)].filter(([x]) => matchOne(f, x)).reduce((n, [, c]) => n + c, 0)))])
-    .filter(([, n]) => n > 0).sort((x, y) => y[1] - x[1]);
+  // One filter: actors whose profiles target it. Combined: only actors named in the matching reports
+  // (profile sector and country counts aren't linked to each other, so they'd over-match).
+  const actors = filters.length === 1
+    ? state.actorList.map((a) => [a, Math.min(...filters.map((f) =>
+        a[fieldOf(f)].filter(([x]) => matchOne(f, x)).reduce((n, [, c]) => n + c, 0)))])
+      .filter(([, n]) => n > 0).sort((x, y) => y[1] - x[1])
+    : (() => {
+        const c = new Map();
+        for (const a of arts) for (const k of a.entities) if (k.startsWith("actor:") && (!a.attribution || a.attribution[k.slice(6)] !== "mentioned")) c.set(k, (c.get(k) || 0) + 1);
+        return [...c.entries()].sort((x, y) => y[1] - x[1]).map(([k, n]) => [state.actors[k.slice(6)] || { key: k, name: k.slice(6) }, n]);
+      })();
   const tally = (prefix) => {
     const c = new Map();
     for (const a of arts) for (const k of a.entities) if (k.startsWith(prefix)) c.set(k, (c.get(k) || 0) + 1);
@@ -1810,7 +1835,10 @@ function openTarget(spec) {
     const label = kind === "country" ? ((countryOf(name) || {}).name || name) : name.toLowerCase();
     narrow[kind].set(label, (narrow[kind].get(label) || 0) + 1);
   };
-  for (const a of arts) { (a.sectors || []).forEach((x) => bump("sector", x)); (a.countries || []).forEach((x) => bump("country", x)); }
+  for (const a of arts) {
+    if (Array.isArray(a.victims) && a.victims.length) a.victims.forEach((v) => { bump("sector", v.s); bump("country", v.c); });
+    else { (a.sectors || []).forEach((x) => bump("sector", x)); (a.countries || []).forEach((x) => bump("country", x)); }
+  }
   for (const v of victims) { bump("sector", v.s); bump("country", v.c); }
   const narrowChips = (kind) => [...narrow[kind].entries()].sort((x, y) => y[1] - x[1]).slice(0, 14)
     .map(([n, c]) => el("a", { class: "chip", style: { "--tc": kind === "sector" ? "#c9b8ff" : "#6fd6ff" },
@@ -1843,7 +1871,14 @@ function openTarget(spec) {
       el("div", { style: { marginTop: "8px" } }, ...listFilter("Filter victims…", victims, (v) => victimRow(v), (v) => [v.t, v.w, v.g, v.s, v.c, v.x], "table"))) : null,
     (cves.length || arts.length) ? sentinelSection(`Targeting: ${title}`, {
       cves: cves.map((k) => k.slice(4)), iocs: iocsForArticles(arts.map((a) => a.id)) }, `target-${title.replace(/[^A-Za-z0-9]+/g, "_")}`) : null,
-    el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...(arts.length ? reportList(arts) : [el("div", { class: "dim" }, "No reports match all of these in the last 30 days.")])));
+    el("section", {}, el("h4", {}, `Reports (${arts.length})`),
+      approx.size ? el("div", { class: "warn", style: { marginBottom: "8px" } },
+        `${approx.size} of these were read before victims were recorded, so they're matched on separate sector and country lists and may be looser. They're tightened as earlier reports are re-checked.`) : null,
+      ...(arts.length ? arts.map((a) => approx.has(a.id) ? el("div", { class: "approx" }, el("span", { class: "badge", title: "Matched on separate sector and country lists" }, "approximate"), articleRow(a)) : articleRow(a))
+        : [el("div", { class: "dim" }, "No reports match all of these in the last 30 days.")])),
+    roundups.length ? el("section", {}, el("details", {},
+      el("summary", { class: "dim" }, `Also mentioned in ${roundups.length} weekly roundup${roundups.length > 1 ? "s" : ""} (not counted above)`),
+      ...roundups.map(articleRow))) : null);
 }
 
 function openActor(name) {

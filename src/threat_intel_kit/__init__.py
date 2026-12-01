@@ -234,6 +234,11 @@ def build_dashboard(store: dict, feed_status: dict, kev: list[dict], resolver: R
             "platforms": ext.get("platforms", [])[:8], "regions": ext.get("regions", [])[:6],
             "preconditions": ext.get("preconditions"),
             "attribution": {n: info.get("attribution") for n, info in norm["actor"].items()},
+            # Weekly roundups mention many unrelated sectors and countries; the site keeps them out of combined filters.
+            "roundup": bool(ROUNDUP_RE.search(art["title"])),
+            # Victims of this incident as (organisation, sector, country) pairs; None = not extracted yet.
+            "victims": [{"o": (v.get("organisation") or "")[:80], "s": (v.get("sector") or "")[:40], "c": (v.get("country") or "")[:40]}
+                        for v in ext["victims"][:10]] if isinstance(ext.get("victims"), list) else None,
         })
         if len(articles_out) >= MAX_ARTICLES:
             break
@@ -330,6 +335,9 @@ def run(use_ai: bool, refresh_attack: bool = False) -> None:
         except Exception as exc:  # checks are a bonus; never fail the run for them
             print(f"[verify] collecting results failed: {exc}")
     downgraded = verify.apply_attribution(store, vstate)
+    filled = verify.apply_victims(store, vstate)
+    if filled:
+        print(f"[verify] victims backfilled for {filled} earlier report(s)")
     if downgraded:
         print(f"[verify] {downgraded} actor link(s) downgraded to mentions after Claude checks")
     dashboard, extras = build_dashboard(store, feed_status, kev, resolver, kev_all=kev_all, products=products,

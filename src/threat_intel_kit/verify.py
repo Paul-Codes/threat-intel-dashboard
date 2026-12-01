@@ -55,7 +55,17 @@ class IocCheck(BaseModel):
     reason: str = Field(description="One short sentence.")
 
 
-SCHEMAS = {"story": StoryCheck, "attribution": AttributionCheck, "spot": SpotCheck, "ioc": IocCheck}
+class VictimItem(BaseModel):
+    organisation: str = Field(description="The organisation or group hit or targeted.")
+    sector: str = Field(description="Its sector, e.g. 'government', 'defense'.")
+    country: str = Field(description="Where it is. Empty string if not stated.")
+
+
+class VictimList(BaseModel):
+    victims: list[VictimItem] = Field(description="Victims or targets of THIS incident only; leave out places or organisations mentioned for comparison or background. Empty if none.")
+
+
+SCHEMAS = {"story": StoryCheck, "attribution": AttributionCheck, "spot": SpotCheck, "ioc": IocCheck, "victims": VictimList}
 IOC_CHECKS_PER_RUN = 15
 
 
@@ -72,7 +82,7 @@ def load_state() -> dict:
         state = json.loads(STATE_FILE.read_text())
     except (OSError, ValueError):
         state = {}
-    for k, v in (("pending", None), ("stories", {}), ("attribution", {}), ("spot", []), ("daily", {}), ("iocs", {}),
+    for k, v in (("pending", None), ("stories", {}), ("attribution", {}), ("spot", []), ("daily", {}), ("iocs", {}), ("victims", {}),
                  ("usage", {"input_tokens": 0, "output_tokens": 0, "requests": 0})):
         state.setdefault(k, v)
     return state
@@ -101,6 +111,18 @@ def apply_attribution(store: dict, state: dict) -> int:
                 a["verified"] = False
                 changed += 1
     return changed
+
+
+def apply_victims(store: dict, state: dict) -> int:
+    """Backfill victims (organisation, sector, country) into reports extracted before the field existed."""
+    filled = 0
+    for art_id, victims in list(state["victims"].items()):
+        ext = (store["articles"].get(art_id) or {}).get("extraction")
+        if ext is not None and not isinstance(ext.get("victims"), list):
+            ext["victims"] = victims
+            filled += 1
+        state["victims"].pop(art_id, None)  # applied (or the article has gone); no need to keep it
+    return filled
 
 
 def apply_stories(stories: list[dict], sources_by_article: dict[str, str], state: dict) -> list[dict]:
@@ -225,6 +247,19 @@ def plan_requests(state: dict, stories: list[dict], items: list, texts: dict[str
         if not add("spot", {"article": art["id"], "title": art["title"], "found": found}, content):
             break
         done_today += 1
+    # 5. Backfill victims for earlier Claude-read reports (newest first), from title and summary.
+    #    Uses whatever is left of today's check budget, so it never crowds out the checks above.
+    for art, ext, _published, _norm in sorted(items, key=lambda x: x[2], reverse=True):
+        if art.get("method") != "ai" or isinstance(ext.get("victims"), list) or art["id"] in state["victims"]:
+            continue
+        if not (ext.get("sectors") or ext.get("countries")):
+            continue  # nothing about targets to pair up
+        content = (f"<title>{art['title']}</title>\n<summary>{ext.get('summary', '')}</summary>\n"
+                   f"Sectors noted: {json.dumps(ext.get('sectors', []))}. Countries noted: {json.dumps(ext.get('countries', []))}.\n\n"
+                   "List the organisations or groups hit or targeted in this incident, each with its sector and country.")
+        if not add("victims", {"article": art["id"]}, content):
+            break
+
     return reqs, meta
 
 
@@ -273,6 +308,10 @@ def collect(client: anthropic.Anthropic, state: dict) -> bool:
             state["attribution"][meta["key"]] = {**verdict, "checked_at": today}
         elif meta["kind"] == "ioc":
             state["iocs"][meta["key"]] = {**verdict, "checked_at": today}
+        elif meta["kind"] == "victims":
+            state["victims"][meta["article"]] = [
+                {"organisation": v["organisation"][:80], "sector": v["sector"][:40], "country": v["country"][:40]}
+                for v in verdict["victims"][:10]]
         else:
             found = {f.lower() for f in meta["found"]}
             state["spot"].append({

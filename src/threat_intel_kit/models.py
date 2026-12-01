@@ -46,6 +46,12 @@ class Affected(BaseModel):
     versions: str = Field(description="Affected versions as stated, e.g. '7.0.0 to 7.0.13'. Empty string if not stated.")
 
 
+class Victim(BaseModel):
+    organisation: str = Field(description="The organisation or group hit or targeted, e.g. 'Global Affairs Canada', or a description such as 'UK local councils' if unnamed.")
+    sector: str = Field(description="Its sector, e.g. 'government', 'defense', 'healthcare'.")
+    country: str = Field(description="Where it is, e.g. 'Canada'. Empty string if not stated.")
+
+
 class Preconditions(BaseModel):
     internet_facing: Literal["yes", "no", "unknown"] = Field(description="Is exploitation or the attack aimed at internet-facing systems?")
     auth_required: Literal["yes", "no", "unknown"] = Field(description="Does exploitation need valid credentials or an authenticated session?")
@@ -63,7 +69,8 @@ class Extraction(BaseModel):
     cves: list[str] = Field(description="CVE IDs mentioned, e.g. 'CVE-2026-12345'.")
     techniques: list[Technique]
     sectors: list[str] = Field(description="Targeted industry sectors, e.g. 'healthcare', 'government', 'finance'.")
-    countries: list[str] = Field(description="Targeted or victim countries (not the attacker's).")
+    countries: list[str] = Field(description="Countries where the victims or targets of THIS activity are (not the attacker's, and not countries only mentioned for comparison or context).")
+    victims: list[Victim] = Field(description="The organisations or groups hit or targeted in THIS activity, each with its own sector and country. Leave out ones only mentioned for comparison. Empty if none are described.")
     iocs: list[Ioc] = Field(description="Indicators of compromise listed in the article. Empty if none.")
     affected: list[Affected] = Field(description="Products or services that are vulnerable, exploited or targeted. Empty if none are named.")
     platforms: list[str] = Field(description="Affected platforms, from: Windows, macOS, Linux, Android, iOS, network appliance, ICS/OT, web application, Microsoft 365, Azure, AWS, Google Cloud, SaaS, other.")

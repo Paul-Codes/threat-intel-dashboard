@@ -648,3 +648,5 @@ a.has-tip, .tb-nav nav a.has-tip { cursor: pointer; text-decoration: none; }  /*
 .gloss dt { font: 600 12px var(--mono); color: var(--text); }
 .gloss dd { margin: 0; color: var(--dim); font-size: 13px; }
 @media (max-width: 720px) { .gloss { grid-template-columns: 1fr; } .gloss dd { margin-bottom: 6px; } }
+.approx > .badge { margin: 6px 0 -2px; font-size: 10px; color: var(--amber); }
+details > summary { cursor: pointer; padding: 4px 0; }
