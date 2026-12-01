@@ -134,6 +134,262 @@ async function load() {
   } catch { /* what's-new data is optional */ }
 }
 
+// ---------- search ----------
+// Built in the browser from data already loaded: no server, no third-party code.
+const KIND_LABEL = { actor: "Actors", malware: "Malware & tools", cve: "CVEs", technique: "ATT&CK techniques",
+  story: "Stories", report: "Reports", group: "Ransomware groups", victim: "Ransomware victims", ioc: "Indicators" };
+const KIND_ONE = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique", story: "Story",
+  report: "Report", group: "Group", victim: "Victim", ioc: "IOC" };
+const KIND_ALIASES = { actor: "actor", actors: "actor", apt: "actor", malware: "malware", tool: "malware", cve: "cve",
+  ttp: "technique", technique: "technique", tech: "technique", attack: "technique", story: "story", stories: "story",
+  report: "report", article: "report", news: "report", group: "group", ransomware: "group", gang: "group",
+  victim: "victim", victims: "victim", ioc: "ioc", indicator: "ioc" };
+const refangText = (t) => String(t || "").replace(/\[\.\]|\(\.\)|\{\.\}/g, ".").replace(/hxxp/gi, "http").replace(/\[:\]/g, ":");
+const normText = (t) => refangText(t).toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "");
+const tokens = (t) => normText(t).split(/[^a-z0-9.@_-]+/).flatMap((w) => [w, ...(/[.@_-]/.test(w) ? w.split(/[.@_-]+/) : [])]).filter((w) => w.length > 0);
+
+function editWithin1(a, b) {
+  if (Math.abs(a.length - b.length) > 1) return false;
+  let i = 0, j = 0, edits = 0;
+  while (i < a.length && j < b.length) {
+    if (a[i] === b[j]) { i++; j++; continue; }
+    if (++edits > 1) return false;
+    if (a.length > b.length) i++; else if (b.length > a.length) j++; else { i++; j++; }
+  }
+  return edits + (a.length - i) + (b.length - j) <= 1;
+}
+
+let searchDocs = null;
+function buildSearchIndex() {
+  const docs = [];
+  const add = (kind, title, sub, fields, go, date) => {
+    const f = fields.map(([text, w]) => ({ w, toks: [...new Set(tokens(text))], text: normText(text) }));
+    docs.push({ kind, title, sub, fields: f, all: f.map((x) => x.text).join(" "), go, date });
+  };
+  const d = state.data;
+  const actorNames = new Set();
+  for (const a of state.actorList) {
+    actorNames.add(a.name);
+    add("actor", a.name, [a.attack_id, a.attributed_country, a.motivation, `${a.count_30d} reports in 30d`].filter(Boolean).join(" · "),
+      [[a.name, 6], [a.attack_id || "", 6], [a.aliases.join(" "), 5], [a.description, 1], [a.sectors.map((x) => x[0]).join(" "), 1]],
+      `#/e/${encodeURIComponent(a.key)}`, a.last_seen);
+  }
+  for (const e of d.entities) {
+    if (e.type === "actor" && actorNames.has(e.name)) continue;
+    if (e.type === "actor" || e.type === "malware") {
+      add(e.type, e.name, `${e.count_30d} reports in 30d`, [[e.name, 6], [e.attack_id || "", 6], [e.aliases.join(" "), 5]],
+        `#/e/${encodeURIComponent(e.key)}`, e.last_seen);
+    }
+  }
+  const cveSeen = new Set();
+  for (const c of state.cveList) {
+    cveSeen.add(c.id);
+    const product = c.kev ? `${c.kev.vendor} ${c.kev.product}` : c.products.length ? `${c.products[0].vendor} ${c.products[0].product}` : "";
+    add("cve", c.id, [product, c.kev ? "KEV" : "", c.epss != null ? `EPSS ${pct(c.epss)}` : ""].filter(Boolean).join(" · "),
+      [[c.id, 6], [product, 4], [c.products.map((p) => `${p.vendor} ${p.product}`).join(" "), 3],
+       [[...c.actors, ...c.malware].join(" "), 2], [c.description, 1]],
+      `#/e/${encodeURIComponent("cve:" + c.id)}`, c.timeline && c.timeline.disclosed);
+  }
+  for (const e of d.entities) if (e.type === "cve" && !cveSeen.has(e.name)) {
+    add("cve", e.name, e.detail.product || "", [[e.name, 6], [e.detail.product || "", 4]], `#/e/${encodeURIComponent(e.key)}`, e.last_seen);
+  }
+  for (const t of (state.techView ? state.techView.techniques : [])) {
+    add("technique", `${t.id} ${t.name}`, `${t.tactics.join(", ")} · ${t.count_30d} reports in 30d`,
+      [[t.id, 6], [t.name, 5], [t.tactics.join(" "), 2], [t.description, 1]], `#/e/${encodeURIComponent("technique:" + t.id)}`);
+  }
+  for (const st of d.stories) {
+    add("story", st.title, `${st.articles.length} reports · ${st.sources.slice(0, 3).join(", ")}`,
+      [[st.title, 4], [st.summary || "", 1], [st.sources.join(" "), 1], [st.entities.map((k) => k.split(":").slice(1).join(":")).join(" "), 2]],
+      `#/s/${st.id}`, st.last_seen);
+  }
+  for (const a of d.articles) {
+    add("report", a.title, `${a.source} · ${fmtDate(a.published)}`,
+      [[a.title, 4], [a.summary || "", 1], [a.source, 1], [(a.entities || []).map((k) => k.split(":").slice(1).join(":")).join(" "), 2]],
+      () => openArticle(a.id), a.published);
+  }
+  if (state.rw) {
+    for (const g of state.rw.groups) {
+      add("group", g.name, `${g.count_7d} victims in 7d · ${g.count_30d} in 30d`, [[g.name, 6]], rwKey(g.name), g.last);
+    }
+    for (const v of state.rw.victims) {
+      add("victim", v.t, `${v.g} · ${v.s} · ${v.c} · ${v.d.slice(0, 10)}`,
+        [[v.t, 5], [v.w, 5], [v.g, 2], [`${v.s} ${v.c}`, 1], [v.x, 1]], rwKey(v.g), v.d);
+    }
+  }
+  for (const i of state.iocs) {
+    add("ioc", i.display, `${i.subtype} · ${i.sources.join(", ")}`,
+      [[i.value, 6], [[...i.actors, ...i.malware].join(" "), 2]],
+      () => openArticle(i.articles[0]), i.last_seen);
+  }
+  searchDocs = docs;
+}
+
+function parseQuery(raw) {
+  let kind = null;
+  const phrases = [];
+  let rest = String(raw || "").replace(/"([^"]+)"/g, (_, p) => { phrases.push(normText(p)); return " "; });
+  rest = rest.replace(/(^|\s)([a-z]+):(?=\S|$)/gi, (m, sp, k) => {
+    const kk = KIND_ALIASES[k.toLowerCase()];
+    if (kk && !kind) { kind = kk; return sp; }
+    return m;
+  });
+  // "cve:CVE-2026-1" style prefixes leave the id in place
+  return { kind, phrases, toks: tokens(rest), raw: raw.trim() };
+}
+
+function searchAll(raw, limit = 200) {
+  if (!searchDocs) buildSearchIndex();
+  const q = parseQuery(raw);
+  if (!q.toks.length && !q.phrases.length) {
+    return { q, results: q.kind ? searchDocs.filter((x) => x.kind === q.kind).slice(0, limit).map((doc) => ({ doc, score: 1 })) : [] };
+  }
+  const results = [];
+  for (const doc of searchDocs) {
+    if (q.kind && doc.kind !== q.kind) continue;
+    if (q.phrases.some((p) => !doc.all.includes(p))) continue;
+    let score = q.phrases.length * 5, ok = true;
+    for (const qt of q.toks) {
+      let best = 0;
+      for (const f of doc.fields) {
+        for (const t of f.toks) {
+          let m = 0;
+          if (t === qt) m = 3;
+          else if (t.startsWith(qt)) m = 2;
+          else if (qt.length >= 4 && !/\d/.test(qt) && t.includes(qt)) m = 1;
+          else if (qt.length >= 5 && !/\d/.test(qt) && editWithin1(qt, t)) m = 0.8;  // typos, but never in IDs
+          if (m * f.w > best) best = m * f.w;
+        }
+      }
+      if (!best) { ok = false; break; }
+      score += best;
+    }
+    if (ok) results.push({ doc, score });
+  }
+  results.sort((a, b) => b.score - a.score || String(b.doc.date || "").localeCompare(String(a.doc.date || "")));
+  return { q, results: results.slice(0, limit) };
+}
+
+function highlight(text, q) {
+  const words = [...q.toks.filter((t) => t.length > 1), ...q.phrases].sort((a, b) => b.length - a.length);
+  if (!words.length) return [text];
+  const esc = words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+  const re = new RegExp(`(${esc.join("|")})`, "gi");
+  return String(text).split(re).map((part, i) => (i % 2 ? el("mark", {}, part) : part));
+}
+function goResult(doc) {
+  if (typeof doc.go === "function") doc.go(); else location.hash = doc.go;
+}
+function resultRow(r, q, extra = {}) {
+  return el("div", { class: "sr-row", role: "option", ...extra, onclick: () => { closeSearchPop(); goResult(r.doc); } },
+    el("div", { class: "t" }, el("span", { class: `sr-kind k-${r.doc.kind}` }, KIND_ONE[r.doc.kind]), " ", ...highlight(r.doc.title, q)),
+    r.doc.sub ? el("div", { class: "s" }, r.doc.sub) : null);
+}
+
+let searchSel = -1;
+function closeSearchPop() { const p = $("search-pop"); if (p) p.hidden = true; searchSel = -1; }
+function initSearch() {
+  const input = $("q"), pop = $("search-pop");
+  const draw = () => {
+    const v = input.value.trim();
+    if (!v) { closeSearchPop(); return; }
+    const { q, results } = searchAll(v, 400);
+    const byKind = new Map();
+    for (const r of results) { if (!byKind.has(r.doc.kind)) byKind.set(r.doc.kind, []); byKind.get(r.doc.kind).push(r); }
+    const groups = [...byKind.entries()].sort((a, b) => b[1][0].score - a[1][0].score);
+    let idx = 0;
+    pop.replaceChildren(...(results.length ? groups.flatMap(([kind, rs]) => [
+      el("div", { class: "sr-head" }, `${KIND_LABEL[kind]} (${rs.length})`),
+      ...rs.slice(0, 4).map((r) => resultRow(r, q, { "data-i": String(idx++) })),
+    ]) : [el("div", { class: "dim", style: { padding: "10px" } }, "No matches.")]),
+    el("a", { class: "sr-all", href: `#/search?q=${encodeURIComponent(v)}`, onclick: closeSearchPop },
+      `See all ${results.length >= 400 ? "400+" : results.length} results →`));
+    pop.hidden = false;
+    searchSel = -1;
+  };
+  input.addEventListener("input", draw);
+  input.addEventListener("focus", () => input.value.trim() && draw());
+  input.addEventListener("keydown", (e) => {
+    const rows = [...pop.querySelectorAll(".sr-row")];
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+      e.preventDefault();
+      if (!rows.length) return;
+      searchSel = (searchSel + (e.key === "ArrowDown" ? 1 : -1) + rows.length) % rows.length;
+      rows.forEach((r, i) => r.classList.toggle("sel", i === searchSel));
+      rows[searchSel].scrollIntoView({ block: "nearest" });
+    } else if (e.key === "Enter") {
+      e.preventDefault();
+      if (searchSel >= 0 && rows[searchSel]) rows[searchSel].click();
+      else if (input.value.trim()) { location.hash = `#/search?q=${encodeURIComponent(input.value.trim())}`; closeSearchPop(); input.blur(); }
+    } else if (e.key === "Escape") { closeSearchPop(); input.blur(); }
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "/" && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) { e.preventDefault(); input.focus(); input.select(); }
+  });
+  document.addEventListener("click", (e) => { if (!e.target.closest(".search")) closeSearchPop(); });
+}
+
+function viewSearch() {
+  const params = new URLSearchParams((location.hash.split("?")[1]) || "");
+  const input = el("input", { value: params.get("q") || "", placeholder: "Search everything… (try actor:, cve:, ttp:, victim:, ioc:, \"phrases\")", "aria-label": "Search" });
+  const kinds = el("div", { class: "sr-kinds" });
+  const list = el("div", {});
+  let kindFilter = params.get("k") || "";
+  const draw = () => {
+    const { q, results } = searchAll(input.value, 2000);
+    const counts = new Map();
+    for (const r of results) counts.set(r.doc.kind, (counts.get(r.doc.kind) || 0) + 1);
+    if (kindFilter && !counts.has(kindFilter)) kindFilter = "";
+    kinds.replaceChildren(
+      el("button", { type: "button", class: `btn ghost${kindFilter ? "" : " on"}`, onclick: () => { kindFilter = ""; draw(); } }, `All ${results.length}`),
+      ...Object.keys(KIND_LABEL).filter((k) => counts.has(k)).map((k) =>
+        el("button", { type: "button", class: `btn ghost${kindFilter === k ? " on" : ""}`, onclick: () => { kindFilter = k; draw(); } }, `${KIND_LABEL[k]} ${counts.get(k)}`)));
+    const shown = results.filter((r) => !kindFilter || r.doc.kind === kindFilter);
+    list.replaceChildren(...(input.value.trim()
+      ? shown.length ? shown.slice(0, 300).map((r) => resultRow(r, q)) : [el("div", { class: "dim" }, "No matches.")]
+      : [el("div", { class: "dim" }, "Type to search across reports, stories, actors, malware, CVEs, techniques, ransomware groups and victims, and indicators.")]));
+    if (shown.length > 300) list.append(el("div", { class: "dim", style: { marginTop: "8px" } }, `Showing the top 300 of ${shown.length}. Narrow the search to see more.`));
+    history.replaceState(null, "", `#/search?q=${encodeURIComponent(input.value)}${kindFilter ? `&k=${kindFilter}` : ""}`);
+  };
+  input.addEventListener("input", draw);
+  draw();
+  setTimeout(() => input.focus(), 0);
+  return [el("h2", {}, "Search"), el("div", { class: "toolbar" }, input), kinds, list];
+}
+
+// Small inline filter for list panels: filters the panel's full data, not just the visible rows.
+const matchesAll = (q, ...fields) => {
+  const toks = tokens(q);
+  if (!toks.length) return true;
+  const hay = normText(fields.flat().filter(Boolean).join(" "));
+  return toks.every((t) => hay.includes(t));
+};
+function panelFilter(bodyId, placeholder, draw) {
+  const body = $(bodyId);
+  const header = body.parentElement.querySelector("header");
+  let input = header.querySelector("input.pf");
+  if (!input) {
+    input = el("input", { class: "pf", type: "search", placeholder, "aria-label": placeholder });
+    const tail = header.children[1];
+    if (tail) header.insertBefore(input, tail); else header.append(input);
+    input.addEventListener("input", () => draw(input.value));
+    input.addEventListener("click", (e) => e.stopPropagation());
+  }
+  draw(input.value);
+}
+function reportList(arts) {
+  return arts.length > 8
+    ? listFilter("Filter reports…", arts, articleRow, (a) => [a.title, a.summary, a.source])
+    : arts.map(articleRow);
+}
+function listFilter(placeholder, items, render, hay, as = "div") {
+  const box = as === "table" ? el("tbody") : el("div", {});
+  const input = el("input", { class: "lf", type: "search", placeholder, "aria-label": placeholder });
+  const draw = () => box.replaceChildren(...items.filter((x) => matchesAll(input.value, hay(x))).map(render));
+  input.addEventListener("input", draw);
+  draw();
+  return [input, as === "table" ? el("table", { class: "ents" }, box) : box];
+}
+
 // ---------- what's new helpers ----------
 const newBadge = (key) => (state.isNew.has(key) ? el("span", { class: "new-badge", title: "New since the previous day's run" }, "NEW") : null);
 
@@ -492,18 +748,19 @@ function renderBriefing() {
 
 function renderPanels() {
   const d = state.data;
-  const actors = d.entities.filter((e) => e.type === "actor").slice(0, 12);
-  const malware = d.entities.filter((e) => e.type === "malware").slice(0, 12);
-  barList($("p-actors"), actors, (e) => e.count_30d);
-  barList($("p-malware"), malware, (e) => e.count_30d);
+  const entFilter = (type, id) => (q) => barList($(id),
+    d.entities.filter((e) => e.type === type && matchesAll(q, e.name, e.aliases, e.attack_id)).slice(0, 12), (e) => e.count_30d);
+  panelFilter("p-actors", "Filter actors", entFilter("actor", "p-actors"));
+  panelFilter("p-malware", "Filter malware", entFilter("malware", "p-malware"));
   $("actors-n").textContent = d.stats.actors_7d;
   $("malware-n").textContent = d.stats.malware_7d;
 
   $("stories-n").textContent = d.stories.length;
-  $("p-stories").replaceChildren(...d.stories.slice(0, 10).map((s) =>
+  panelFilter("p-stories", "Filter stories", (q) => $("p-stories").replaceChildren(...d.stories
+    .filter((s) => matchesAll(q, s.title, s.summary, s.sources, s.entities)).slice(0, q ? 30 : 10).map((s) =>
     el("div", { class: "list-row", onclick: () => (location.hash = `#/s/${s.id}`) },
       el("div", { class: "t" }, sev(s.severity), s.title, newBadge(`s:${s.id}`)),
-      el("div", { class: "s" }, `${s.articles.length} reports · ${s.sources.slice(0, 3).join(", ")} · ${ago(s.last_seen)}`))));
+      el("div", { class: "s" }, `${s.articles.length} reports · ${s.sources.slice(0, 3).join(", ")} · ${ago(s.last_seen)}`)))));
 
   // Exports panel (Sentinel)
   const ex = d.exports || { total: 0, by_kind: {} };
@@ -524,17 +781,19 @@ function renderPanels() {
 
   const vendors = d.vendors || [];
   const vmax = Math.max(...vendors.map((v) => v.cves.length), 1);
-  $("p-vendors").replaceChildren(...(vendors.length ? vendors.slice(0, 12).map((v) =>
+  panelFilter("p-vendors", "Filter vendors", (q) => $("p-vendors").replaceChildren(...(vendors.length ? vendors
+    .filter((v) => matchesAll(q, v.vendor, v.products)).slice(0, 12).map((v) =>
     el("div", { class: "bar-row", title: v.products.join(", "), onclick: () => { location.hash = "#/cves"; } },
       el("span", { class: "lbl" }, v.vendor, v.exploited_7d ? el("span", { class: "badge kev", style: { marginLeft: "6px" } }, `+${v.exploited_7d} 7d`) : null),
       el("span", { class: "track" }, el("i", { style: { width: `${(v.cves.length / vmax) * 100}%` } })),
-      el("span", { class: "n" }, v.cves.length))) : [el("div", { class: "dim" }, "Vendor trends appear after the next pipeline run.")]));
+      el("span", { class: "n" }, v.cves.length))) : [el("div", { class: "dim" }, "Vendor trends appear after the next pipeline run.")])));
   $("kev-n").textContent = d.kev.length;
-  $("p-kev").replaceChildren(...d.kev.slice(0, 14).map((k) =>
+  panelFilter("p-kev", "Filter KEV", (q) => $("p-kev").replaceChildren(...d.kev
+    .filter((k) => matchesAll(q, k.cve, k.vendor, k.product, k.name)).slice(0, q ? 30 : 14).map((k) =>
     el("div", { class: "list-row", onclick: () => (location.hash = `#/e/${encodeURIComponent("cve:" + k.cve)}`) },
       el("div", { class: "t mono" }, k.ransomware ? el("span", { class: "sev critical" }, "ransomware") : null, k.cve,
         state.cves[k.cve] && state.cves[k.cve].epss != null ? el("span", { class: "dim" }, `  EPSS ${pct(state.cves[k.cve].epss)}`) : null),
-      el("div", { class: "s" }, `${k.vendor} ${k.product} · added ${k.added}`))));
+      el("div", { class: "s" }, `${k.vendor} ${k.product} · added ${k.added}`)))));
 
   const tv = state.techView;
   if (tv && tv.techniques.length) {
@@ -573,6 +832,7 @@ function renderPanels() {
       el("div", { class: "dim mono", style: { fontSize: "11px", marginBottom: "6px" } },
         `${rw.victims.filter((v) => Date.now() - Date.parse(v.d) < 7 * 864e5).length} victims claimed in 7 days`),
       ...barRows(rw.groups.slice(0, 8).map((g) => [g.name, g.count_7d]), (n) => (location.hash = rwKey(n))),
+      el("div", { class: "dim", style: { fontSize: "11px", marginTop: "6px" } }, "Search victims or groups from the top bar, e.g. victim:hospital"),
       el("div", { class: "btnrow", style: { marginTop: "10px" } }, el("a", { class: "btn ghost", href: "#/ransomware" }, "All victims →")));
   } else {
     $("p-ransom").replaceChildren(el("div", { class: "dim" }, "Ransomware data appears after the next pipeline run."));
@@ -586,10 +846,12 @@ function renderPanels() {
       el("span", { class: "dim" }, f.ok ? f.items : "down"))));
 
   const wire = [...d.articles].sort((a, b) => b.published.localeCompare(a.published)).slice(0, 40);
-  $("p-wire").replaceChildren(...wire.map((a) =>
+  panelFilter("p-wire", "Filter wire", (q) => $("p-wire").replaceChildren(...(q
+    ? [...d.articles].sort((a, b) => b.published.localeCompare(a.published)).filter((a) => matchesAll(q, a.title, a.source, a.summary)).slice(0, 60)
+    : wire).map((a) =>
     el("div", { class: "list-row", onclick: () => openArticle(a.id) },
       el("span", { class: "ts" }, `[${new Date(a.published).toISOString().slice(5, 16).replace("T", " ")}] `),
-      el("span", { class: "src" }, `${a.source.toUpperCase()} `), a.title)));
+      el("span", { class: "src" }, `${a.source.toUpperCase()} `), a.title))));
 
   const sectors = Object.entries(d.sectors), countries = Object.entries(d.countries);
   const mk = (pairs) => pairs.map(([n, c]) => el("span", { class: "chip", style: { "--tc": "#c9b8ff" } }, `${n} ${c}`));
@@ -672,7 +934,7 @@ function openEntity(key) {
       ])],
       iocs: iocsForArticles(e.articles),
     }, e.name.replace(/[^A-Za-z0-9_-]+/g, "_")) : null,
-    el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...arts.map(articleRow)),
+    el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...reportList(arts)),
   );
 }
 
@@ -752,7 +1014,7 @@ function openActor(name) {
       cves: a.cves.map((c) => c.id),
       iocs: iocsForArticles(a.articles),
     }, a.name.replace(/[^A-Za-z0-9_-]+/g, "_")),
-    el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...arts.map(articleRow)),
+    el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...reportList(arts)),
   );
 }
 
@@ -779,7 +1041,7 @@ function openTechnique(id) {
       el("div", { class: "spark" }, ...t.activity.map((d) => el("i", { style: { height: `${(d / peak) * 100}%` } })))),
     t.actors.length ? el("section", {}, el("h4", {}, "Actors using it (recent reports)"), el("div", {}, ...t.actors.map((n) => chip(`actor:${n}`)))) : null,
     t.malware.length ? el("section", {}, el("h4", {}, "Malware & tools"), el("div", {}, ...t.malware.map((n) => chip(`malware:${n}`)))) : null,
-    el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...arts.map(articleRow)));
+    el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...reportList(arts)));
 }
 
 function openRansomGroup(name) {
@@ -808,8 +1070,10 @@ function openRansomGroup(name) {
     el("section", {}, el("h4", {}, "Sectors"), ...barRows(g.sectors)),
     el("section", {}, el("h4", {}, "Countries"), ...barRows(g.countries)),
     el("section", {}, el("h4", {}, `Recent victims (${victims.length})`),
-      el("table", { class: "ents" }, el("tbody", {}, ...victims.slice(0, 40).map((v) => victimRow(v, false))))),
-    arts.length ? el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...arts.map(articleRow)) : null);
+      ...(victims.length > 8
+        ? listFilter("Filter victims…", victims, (v) => victimRow(v, false), (v) => [v.t, v.w, v.s, v.c, v.x], "table")
+        : [el("table", { class: "ents" }, el("tbody", {}, ...victims.map((v) => victimRow(v, false))))])),
+    arts.length ? el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...reportList(arts)) : null);
 }
 
 function viewRansomware() {
@@ -1082,7 +1346,7 @@ function openCve(id) {
       el("div", { class: "dim", style: { fontSize: "11px", marginTop: "6px" } },
         "PoC repositories are unvetted third-party code. Review before running anything.")) : null,
     sentinelSection(c.id, { cves: [c.id], iocs: iocsForArticles(c.articles) }, c.id),
-    arts.length ? el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...arts.map(articleRow)) : null,
+    arts.length ? el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...reportList(arts)) : null,
   );
 }
 
@@ -1102,7 +1366,7 @@ function openStory(id) {
       cves: s.entities.filter((k) => k.startsWith("cve:")).map((k) => k.slice(4)),
       iocs: iocsForArticles(s.articles),
     }, `story-${s.id}`),
-    el("section", {}, el("h4", {}, "Reports"), ...arts.map(articleRow)));
+    el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...reportList(arts)));
 }
 
 function openArticle(id) {
@@ -1238,7 +1502,7 @@ function viewAbout() {
 // ---------- routing ----------
 function route(fromNav = true) {
   const h = decodeURIComponent(location.hash || "#/");
-  const views = { "#/stories": viewStories, "#/actors": viewActors, "#/techniques": viewTechniques, "#/ransomware": viewRansomware, "#/new": viewNew, "#/cves": viewCves, "#/entities": viewEntities, "#/feed": viewFeed, "#/about": viewAbout };
+  const views = { "#/stories": viewStories, "#/actors": viewActors, "#/techniques": viewTechniques, "#/ransomware": viewRansomware, "#/new": viewNew, "#/search": viewSearch, "#/cves": viewCves, "#/entities": viewEntities, "#/feed": viewFeed, "#/about": viewAbout };
   const detail = h.startsWith("#/e/") || h.startsWith("#/s/");
   if (!detail) {
     state.returnTo = h;
@@ -1274,6 +1538,7 @@ async function boot() {
   import("./core.js").then(({ startCore }) => startCore($("core"), { reduced })).catch(() => {});
   renderStage();
   renderPanels();
+  initSearch();
   renderBriefing();
   route();
   let t;
