@@ -39,9 +39,17 @@
 "vendor": "Google",
 "product": "Workspace"
 },
+"Linux|Linux kernel (SCSI core, usb-storage/uas)": {
+"vendor": "Linux",
+"product": "Linux kernel"
+},
 "MeshCentral|MeshCentral Agent": {
 "vendor": "MeshCentral",
 "product": "MeshCentral Agent"
+},
+"Microsoft|Entra ID": {
+"vendor": "Microsoft",
+"product": "Entra ID"
 },
 "Microsoft|Microsoft Graph API": {
 "vendor": "Microsoft",

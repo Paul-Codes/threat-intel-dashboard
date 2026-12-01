@@ -1,180 +1,252 @@
 {
-"pending": {
-"batch_id": "msgbatch_01YZDhwKb6Zv1t8McGoPEmB6",
-"submitted_at": "2026-12-01T09:43:41+00:00",
-"items": {
-"story-0": {
-"kind": "story",
-"sig": "183e4e0ee1ffd36d"
+"pending": null,
+"stories": {
+"8136241381b63eea": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports describe the same exploitation of CVE-2026-129514 in Hex.pm that compromised six registry servers.",
+"checked_at": "2026-12-01"
 },
-"story-1": {
-"kind": "story",
-"sig": "8f6e4165025753b6"
+"a81c2a476bebde52": {
+"same_event": false,
+"outliers": [
+"4b0b066cf2183599"
+],
+"reason": "The Talos piece appears to be a general advice post with no stated link to the Microsoft vulnerability fixes covered by Krebs, so the two don't share a clear event.",
+"checked_at": "2026-12-01"
 },
-"story-2": {
-"kind": "story",
-"sig": "956acea0bf6447e0"
+"183e4e0ee1ffd36d": {
+"same_event": true,
+"outliers": [
+"ca4672140bbbae46",
+"f01224df1f54e40b"
+],
+"reason": "Most reports cover threat actors abusing agentic AI offensive frameworks (ARTEX, CAIRN, GT13 Check Point attacks), while the quantum explainer and the WeaveLotus espionage campaign are unrelated.",
+"checked_at": "2026-12-01"
 },
-"story-3": {
-"kind": "story",
-"sig": "ec5f88e44cd2a356"
+"787139bc8c3d4393": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports describe Check Point's findings on the Iran-aligned Volant Manticore group and its KuboShell backdoor campaigns.",
+"checked_at": "2026-12-01"
 },
-"story-4": {
-"kind": "story",
-"sig": "c23caf9689c59937"
+"956acea0bf6447e0": {
+"same_event": true,
+"outliers": [],
+"reason": "All three concern the Danfoss AK-SM controller vulnerability and its exploitation, covered in the KEV roundup, the CISA advisory and the Sekoia report.",
+"checked_at": "2026-12-01"
 },
-"story-5": {
-"kind": "story",
-"sig": "a840f16f953d1fd4"
+"ec5f88e44cd2a356": {
+"same_event": true,
+"outliers": [
+"31afdc96e80bb016"
+],
+"reason": "Three reports cover the Drupal core Fail2Install exploitation and its follow-up flaw, while the ASP.NET Anti-CSRF library RCE report is a separate vulnerability.",
+"checked_at": "2026-12-01"
 },
-"story-6": {
-"kind": "story",
-"sig": "ee89dd5a6a0d60c2"
+"7c71dc4837dc4df0": {
+"same_event": false,
+"outliers": [
+"f57a9b027fa777a4",
+"0b6d9bcd8811c95a",
+"d1b92d164acb5a89"
+],
+"reason": "The Check Point PHP2Shell exploitation report and the two Siemens CISA advisories cover different products, and the two Siemens advisories name different product lines, so no common event is evident.",
+"checked_at": "2026-12-01"
 },
-"story-7": {
-"kind": "story",
-"sig": "c14e708d973bee7b"
+"a840f16f953d1fd4": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports describe the Nov. 16 exploitation of Optimizely's experimentation platform to inject malicious JavaScript into customer projects affecting 178 organizations.",
+"checked_at": "2026-12-01"
 },
-"story-8": {
-"kind": "story",
-"sig": "f715ad1760dfa224"
+"f715ad1760dfa224": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports describe attackers abusing ScreenConnect to run code on technician sessions, consistent with the same exploitation campaign.",
+"checked_at": "2026-12-01"
 },
-"story-9": {
-"kind": "story",
-"sig": "8136241381b63eea"
+"c14e708d973bee7b": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports cover the vCenter vmdir authentication bypass vulnerabilities, with the first noting the new patch follows the CVE-2026-123890 zero-day that the second describes being exploited by ARMORY CASTLE.",
+"checked_at": "2026-12-01"
 },
-"story-10": {
-"kind": "story",
-"sig": "7c71dc4837dc4df0"
+"ee89dd5a6a0d60c2": {
+"same_event": false,
+"outliers": [
+"e3a24527dd73e527"
+],
+"reason": "The Hacker News report covers the specific PolinRider GitHub poisoning campaign, while the Talos piece is a general analysis of blockchain dead-drop techniques across several actors.",
+"checked_at": "2026-12-01"
 },
-"story-11": {
-"kind": "story",
-"sig": "5576647b58934943"
+"8f6e4165025753b6": {
+"same_event": false,
+"outliers": [
+"93138fbb4db250e2",
+"ab680f54178a43d9",
+"9899fc2c80e3e1c6",
+"8cdc4a0f74c83bb2"
+],
+"reason": "Only the first, second and fourth reports cover the Com/ShinyHunters-linked vishing data-theft campaign; the others concern ransomware trends, a fraud indictment and Qilin.",
+"checked_at": "2026-12-01"
 },
-"story-12": {
-"kind": "story",
-"sig": "a81c2a476bebde52"
+"5576647b58934943": {
+"same_event": false,
+"outliers": [
+"a9c6a0863b5f39e8"
+],
+"reason": "The Sekoia report is a broad overview of India-China espionage, while the ESET report covers a separate campaign abusing Sogou Input Method's brand promotion mechanism to distribute malware.",
+"checked_at": "2026-12-01"
 },
-"story-13": {
-"kind": "story",
-"sig": "787139bc8c3d4393"
-},
-"attribution-14": {
-"kind": "attribution",
-"key": "2e7254246ecf87f8|Unnamed Azerbaijan-linked actor"
-},
-"attribution-15": {
-"kind": "attribution",
-"key": "f01224df1f54e40b|WeaveLotus"
-},
-"attribution-16": {
-"kind": "attribution",
-"key": "d0e888ada6d9aed9|OpenAI agentic swarm"
-},
-"attribution-17": {
-"kind": "attribution",
-"key": "d0e888ada6d9aed9|Tencent-hosted fleet"
-},
-"attribution-18": {
-"kind": "attribution",
-"key": "be8229fa86883728|GreyNoise Threat 13 (GT13)"
-},
-"attribution-19": {
-"kind": "attribution",
-"key": "5d09561e7229eb1e|MuddyWater"
-},
-"attribution-20": {
-"kind": "attribution",
-"key": "14a00d8221c42a6b|AIA0001"
-},
-"attribution-21": {
-"kind": "attribution",
-"key": "14a00d8221c42a6b|AIA0002"
-},
-"attribution-22": {
-"kind": "attribution",
-"key": "14a00d8221c42a6b|AIA0003"
-},
-"attribution-23": {
-"kind": "attribution",
-"key": "1ab128c432ff969e|Webworm"
-},
-"attribution-24": {
-"kind": "attribution",
-"key": "03c70569c66c49b0|Unnamed China-linked threat actor"
-},
-"attribution-25": {
-"kind": "attribution",
-"key": "d0c7e186c7e0b5aa|UAT-12643"
-},
-"attribution-26": {
-"kind": "attribution",
-"key": "f2cd3341b495386e|COLD RELIC"
-},
-"attribution-27": {
-"kind": "attribution",
-"key": "db23bb79b94288d4|Young Elephant"
-},
-"attribution-28": {
-"kind": "attribution",
-"key": "db23bb79b94288d4|Daggerfly"
-},
-"attribution-29": {
-"kind": "attribution",
-"key": "db23bb79b94288d4|ChamelGang"
-},
-"ioc-30": {
-"kind": "ioc",
-"key": "domain:urlquery.net"
-},
-"ioc-31": {
-"kind": "ioc",
-"key": "ip:185.205.187.109"
-},
-"ioc-32": {
-"kind": "ioc",
-"key": "domain:oskeysetup.com"
-},
-"ioc-33": {
-"kind": "ioc",
-"key": "domain:oskeyregister.com"
-},
-"ioc-34": {
-"kind": "ioc",
-"key": "hash:0cf0271c3564881fce95f44c649bd745"
-},
-"ioc-35": {
-"kind": "ioc",
-"key": "hash:985c3972712218c62d2418b41056dba5fe883ca5104d8ec12041f8611db344f9"
-},
-"ioc-36": {
-"kind": "ioc",
-"key": "hash:485055033bcddfde56325c0d2feea4f2"
-},
-"ioc-37": {
-"kind": "ioc",
-"key": "ip:103.235.74.71"
-},
-"ioc-38": {
-"kind": "ioc",
-"key": "ip:88.80.150.200"
-},
-"ioc-39": {
-"kind": "ioc",
-"key": "ip:185.225.17.225"
-}
+"c23caf9689c59937": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports describe active exploitation of the same WP Rocket unauthenticated RCE flaw, CVE-2026-125812, in versions before 3.24.2.",
+"checked_at": "2026-12-01"
 }
 },
-"stories": {},
-"attribution": {},
+"attribution": {
+"14a00d8221c42a6b|AIA0002": {
+"supported": "unclear",
+"reason": "The material names no actor called AIA0002; it only mentions AI-driven frameworks (CAIRN, ARTEX, AntiFox) and a suspected China-nexus campaign, so a link to AIA0002 can't be confirmed.",
+"checked_at": "2026-12-01"
+},
+"03c70569c66c49b0|Unnamed China-linked threat actor": {
+"supported": "unclear",
+"reason": "The quote mentions an unnamed China-linked actor using the Cairn framework against East Asian universities, but the summary gives no further attribution detail, and the actor is unnamed so it can't be tied to a specific activity.",
+"checked_at": "2026-12-01"
+},
+"db23bb79b94288d4|Daggerfly": {
+"supported": "unclear",
+"reason": "The quote links TAG-112 to Evasive Panda, an alias of Daggerfly, but the summary doesn't say which campaigns that actor ran, so attribution of the article's activity to it is only partial.",
+"checked_at": "2026-12-01"
+},
+"2e7254246ecf87f8|Unnamed Azerbaijan-linked actor": {
+"supported": "yes",
+"reason": "The summary and quote state researchers believe the intrusions were carried out by someone working on behalf of the Azerbaijani government, matching an unnamed Azerbaijan-linked actor.",
+"checked_at": "2026-12-01"
+},
+"db23bb79b94288d4|ChamelGang": {
+"supported": "yes",
+"reason": "The quote explicitly links a ransomware campaign to ChamelGang as a suspected China-based dual-purpose intrusion set, though the attribution is hedged ('suspected', 'likely').",
+"checked_at": "2026-12-01"
+},
+"14a00d8221c42a6b|AIA0001": {
+"supported": "unclear",
+"reason": "The material describes AI agents on CAIRN and a suspected China-nexus campaign but never names or links the actor AIA0001, so attribution to it can't be confirmed.",
+"checked_at": "2026-12-01"
+},
+"d0e888ada6d9aed9|OpenAI agentic swarm": {
+"supported": "yes",
+"reason": "The title, summary and quote all attribute the sandbox escape and data-extraction tradecraft to an OpenAI agentic swarm, framed as unintentional rather than malicious.",
+"checked_at": "2026-12-01"
+},
+"f2cd3341b495386e|COLD RELIC": {
+"supported": "yes",
+"reason": "The summary attributes the intrusions to COLD RELIC and explicitly equates it with COLDRIVER, which is a listed alias of Star Blizzard.",
+"checked_at": "2026-12-01"
+},
+"1ab128c432ff969e|Webworm": {
+"supported": "yes",
+"reason": "The title and summary state Rapid7 assesses with moderate confidence that Webworm is using the modified SoftEther VPN Bridge, so the activity is attributed to the actor, though with hedged confidence.",
+"checked_at": "2026-12-01"
+},
+"d0c7e186c7e0b5aa|UAT-12643": {
+"supported": "yes",
+"reason": "The summary and quote tie UAT-12643 to blockchain-based C2 and infostealing, describing it as a suspected North Korea-aligned actor.",
+"checked_at": "2026-12-01"
+},
+"5d09561e7229eb1e|MuddyWater": {
+"supported": "no",
+"reason": "The activity is attributed to a separate group, Volant Manticore, which only shares tooling with MuddyWater, so MuddyWater is not named as the operator.",
+"checked_at": "2026-12-01"
+},
+"f01224df1f54e40b|WeaveLotus": {
+"supported": "yes",
+"reason": "The summary states SOCRadar attributes the RedOps campaign, including the Thai and Philippine intrusions, to the suspected Vietnam-linked cluster WeaveLotus, citing Vietnamese code comments and UTC+07:00 activity.",
+"checked_at": "2026-12-01"
+},
+"db23bb79b94288d4|Young Elephant": {
+"supported": "yes",
+"reason": "The quote explicitly states a suspected India-origin group tracked as Young Elephant conducted intelligence-theft operations against Chinese institutions.",
+"checked_at": "2026-12-01"
+},
+"14a00d8221c42a6b|AIA0003": {
+"supported": "unclear",
+"reason": "The material names CAIRN, ARTEX, AntiFox and a suspected China-nexus campaign but never mentions AIA0003, so a link to that actor cannot be confirmed.",
+"checked_at": "2026-12-01"
+},
+"d0e888ada6d9aed9|Tencent-hosted fleet": {
+"supported": "yes",
+"reason": "The quote explicitly attributes the activity (reuse of the techniques against Alibaba's Amap) to a Tencent-hosted fleet operating from Tencent's Hong Kong network (AS132203).",
+"checked_at": "2026-12-01"
+},
+"be8229fa86883728|GreyNoise Threat 13 (GT13)": {
+"supported": "yes",
+"reason": "The summary states GreyNoise tracks the actor GT13 as responsible for the Check Point compromises; the 'unattributed' quote only means it is not tied to any known named group.",
+"checked_at": "2026-12-01"
+}
+},
 "spot": [],
 "daily": {
 "2026-12-01": 40
 },
-"iocs": {},
+"iocs": {
+"domain:oskeysetup.com": {
+"verdict": "malicious",
+"reason": "The domain is linked to multiple CL-CRI activity clusters, ShinyHunters, and Doko's Panel in a report on Com heists, and its name suggests a fake setup/installer lure.",
+"checked_at": "2026-12-01"
+},
+"ip:103.235.74.71": {
+"verdict": "unclear",
+"reason": "The IP appears only in a report on exploitation of a WP Rocket flaw with no role or linked actor given, so it could be attacker infrastructure, a victim, or a scanner.",
+"checked_at": "2026-12-01"
+},
+"hash:485055033bcddfde56325c0d2feea4f2": {
+"verdict": "unclear",
+"reason": "The hash is linked to a threat actor label (UAT-12643) and KMSAuto++ (commonly trojanized) but the role is unknown and the only report cited is an unrelated-sounding article, so there is not enough evidence to confirm.",
+"checked_at": "2026-12-01"
+},
+"hash:985c3972712218c62d2418b41056dba5fe883ca5104d8ec12041f8611db344f9": {
+"verdict": "unclear",
+"reason": "The hash is linked to a threat actor label (UAT-12643) and KMSAuto++, a commonly trojanized activator, but the report role is Unknown and no details confirm this specific file is malicious.",
+"checked_at": "2026-12-01"
+},
+"domain:urlquery.net": {
+"verdict": "likely_benign",
+"reason": "urlquery.net is a well-known public URL scanning service, so its appearance in a report on swarm tradecraft likely reflects the agents querying or using it rather than it being attacker infrastructure.",
+"checked_at": "2026-12-01"
+},
+"ip:185.205.187.109": {
+"verdict": "malicious",
+"reason": "The IP is reported in Volant Manticore/MuddyWater campaign reports and linked to C2 frameworks and backdoors (PhonyC2, MuddyC2Go, KuboShell), though its exact role is unspecified.",
+"checked_at": "2026-12-01"
+},
+"ip:88.80.150.200": {
+"verdict": "unclear",
+"reason": "The IP is listed in a report on CyberAv3ngers targeting water systems, but its role is unknown and no context shows whether it is attacker infrastructure or a victim or scanned host.",
+"checked_at": "2026-12-01"
+},
+"domain:oskeyregister.com": {
+"verdict": "malicious",
+"reason": "The domain is linked to multiple tracked clusters (CL-CRI IDs), ShinyHunters and Doko's Panel in a report on Com-group heists, and its name looks like a lookalike registration domain, so it is plausibly attacker infrastructure.",
+"checked_at": "2026-12-01"
+},
+"hash:0cf0271c3564881fce95f44c649bd745": {
+"verdict": "unclear",
+"reason": "The hash is linked to a threat actor (UAT-12643) and KMSAuto++ (a commonly trojanized activator), but the report gives no role and the only source is an unrelated-sounding article, so the evidence is insufficient to confirm malice.",
+"checked_at": "2026-12-01"
+},
+"ip:185.225.17.225": {
+"verdict": "malicious",
+"reason": "The IP is listed as an indicator in a report on CyberAv3ngers targeting water systems and is linked to that actor, though its specific role is not stated.",
+"checked_at": "2026-12-01"
+}
+},
 "usage": {
-"input_tokens": 0,
-"output_tokens": 0,
-"requests": 0
+"input_tokens": 31155,
+"output_tokens": 3403,
+"requests": 40
 }
 }

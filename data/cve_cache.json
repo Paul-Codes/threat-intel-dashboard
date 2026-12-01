@@ -1,5 +1,283 @@
 {
  "cves": {
+  "CVE-2017-0199": {
+   "epss": {
+    "date": "2026-11-30",
+    "percentile": 0.99968,
+    "score": 0.99497
+   },
+   "epss_history": {
+    "2026-11-30": 0.99497
+   },
+   "last_tracked": "2026-12-01T14:21:54.232830+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [],
+    "description": "Microsoft Office 2007 SP3, Microsoft Office 2010 SP2, Microsoft Office 2013 SP1, Microsoft Office 2016, Microsoft Windows Vista SP2, Windows Server 2008 SP2, Windows 7 SP1, Windows 8.1 allow remote attackers to execute arbitrary code via a crafted document, aka \"Microsoft Office/WordPad Remote Code Execution Vulnerability w/Windows API.\"",
+    "products": [
+     {
+      "product": "Office/WordPad",
+      "vendor": "Microsoft Corporation"
+     }
+    ],
+    "published": "2017-04-12T14:59:01.157",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T14:21:51.455716+00:00",
+   "pocs": [
+    {
+     "created": "2017-04-17T08:10:07Z",
+     "description": "Exploit toolkit CVE-2017-0199 - v4.0 is a handy python script which provides pentesters and security researchers a quick and effective way to test Microsoft Off",
+     "repo": "bhdresh/CVE-2017-0199",
+     "stars": 726,
+     "url": "https://github.com/bhdresh/CVE-2017-0199"
+    },
+    {
+     "created": "2026-11-11T14:54:21Z",
+     "description": "Malicious Office document analyzer for defenders, in Go. Emulates VBA and Excel 4.0 macros in a simulated sandbox, rebuilds stomped macros from p-code, detects ",
+     "repo": "debugactiveprocess/MaldocTrace",
+     "stars": 22,
+     "url": "https://github.com/debugactiveprocess/MaldocTrace"
+    },
+    {
+     "created": "2017-04-19T04:15:54Z",
+     "description": "CVE-2017-0199",
+     "repo": "haibara3839/CVE-2017-0199-master",
+     "stars": 16,
+     "url": "https://github.com/haibara3839/CVE-2017-0199-master"
+    },
+    {
+     "created": "2017-04-18T06:33:45Z",
+     "description": "Quick and dirty fix to OLE2 executing code via .hta",
+     "repo": "NotAwful/CVE-2017-0199-Fix",
+     "stars": 13,
+     "url": "https://github.com/NotAwful/CVE-2017-0199-Fix"
+    },
+    {
+     "created": "2017-04-13T16:40:27Z",
+     "description": "",
+     "repo": "SyFi/cve-2017-0199",
+     "stars": 12,
+     "url": "https://github.com/SyFi/cve-2017-0199"
+    },
+    {
+     "created": "2017-04-22T04:01:38Z",
+     "description": "Exploit toolkit CVE-2017-0199 - v2.0 is a handy python script which provides a quick and effective way to exploit Microsoft RTF RCE. It could generate a malicio",
+     "repo": "Exploit-install/CVE-2017-0199",
+     "stars": 7,
+     "url": "https://github.com/Exploit-install/CVE-2017-0199"
+    },
+    {
+     "created": "2017-12-08T09:45:25Z",
+     "description": "RTF Cleaner, tries to extract URL from malicious RTF samples using CVE-2017-0199 & CVE-2017-8759",
+     "repo": "jacobsoo/RTF-Cleaner",
+     "stars": 3,
+     "url": "https://github.com/jacobsoo/RTF-Cleaner"
+    },
+    {
+     "created": "2017-04-22T11:32:39Z",
+     "description": "Exploit toolkit for vulnerability RCE Microsoft RTF",
+     "repo": "mzakyz666/PoC-CVE-2017-0199",
+     "stars": 2,
+     "url": "https://github.com/mzakyz666/PoC-CVE-2017-0199"
+    },
+    {
+     "created": "2017-04-23T13:58:30Z",
+     "description": "Exploit toolkit CVE-2017-0199 - v2.0 is a handy python script which provides a quick and effective way to exploit Microsoft RTF RCE. It could generate a malicio",
+     "repo": "n1shant-sinha/CVE-2017-0199",
+     "stars": 2,
+     "url": "https://github.com/n1shant-sinha/CVE-2017-0199"
+    },
+    {
+     "created": "2017-04-24T23:44:31Z",
+     "description": "An exploit implementation for RCE in RTF & DOCs (CVE-2017-0199)",
+     "repo": "kn0wm4d/htattack",
+     "stars": 2,
+     "url": "https://github.com/kn0wm4d/htattack"
+    },
+    {
+     "created": "2017-11-03T16:47:16Z",
+     "description": "RTF de-obfuscator for CVE-2017-0199 documents to find URLs statically.",
+     "repo": "nicpenning/RTF-Cleaner",
+     "stars": 2,
+     "url": "https://github.com/nicpenning/RTF-Cleaner"
+    },
+    {
+     "created": "2017-11-17T20:00:29Z",
+     "description": "",
+     "repo": "herbiezimmerman/2017-11-17-Maldoc-Using-CVE-2017-0199",
+     "stars": 2,
+     "url": "https://github.com/herbiezimmerman/2017-11-17-Maldoc-Using-CVE-2017-0199"
+    },
+    {
+     "created": "2022-08-15T07:15:55Z",
+     "description": "CVE-2017-0199复现",
+     "repo": "Sunqiz/CVE-2017-0199-reprofuction",
+     "stars": 2,
+     "url": "https://github.com/Sunqiz/CVE-2017-0199-reprofuction"
+    },
+    {
+     "created": "2025-11-23T03:32:58Z",
+     "description": " This repository contains a full blue-team malware analysis of a real malicious DOCX exploiting CVE-2017-0199. The lab includes sandbox execution, network foren",
+     "repo": "ahmed-tarek22752/security-vulnerability-in-Microsoft-Office.",
+     "stars": 2,
+     "url": "https://github.com/ahmed-tarek22752/security-vulnerability-in-Microsoft-Office."
+    },
+    {
+     "created": "2022-04-20T09:07:52Z",
+     "description": "",
+     "repo": "Phantomlancer123/CVE-2017-0199",
+     "stars": 1,
+     "url": "https://github.com/Phantomlancer123/CVE-2017-0199"
+    }
+   ],
+   "pocs_fetched": "2026-12-01T14:21:51.649532+00:00"
+  },
+  "CVE-2017-11882": {
+   "epss": {
+    "date": "2026-11-30",
+    "percentile": 0.99985,
+    "score": 0.99945
+   },
+   "epss_history": {
+    "2026-11-30": 0.99945
+   },
+   "last_tracked": "2026-12-01T14:21:54.232833+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-119"
+    ],
+    "description": "Microsoft Office 2007 Service Pack 3, Microsoft Office 2010 Service Pack 2, Microsoft Office 2013 Service Pack 1, and Microsoft Office 2016 allow an attacker to run arbitrary code in the context of the current user by failing to properly handle objects in memory, aka \"Microsoft Office Memory Corruption Vulnerability\". This CVE ID is unique from CVE-2017-11884.",
+    "products": [
+     {
+      "product": "Microsoft Office",
+      "vendor": "Microsoft Corporation"
+     }
+    ],
+    "published": "2017-11-15T03:29:01.890",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T14:21:44.849082+00:00",
+   "pocs": [
+    {
+     "created": "2017-11-21T05:55:53Z",
+     "description": "CVE-2017-11882 from https://github.com/embedi/CVE-2017-11882",
+     "repo": "Ridter/CVE-2017-11882",
+     "stars": 535,
+     "url": "https://github.com/Ridter/CVE-2017-11882"
+    },
+    {
+     "created": "2017-11-20T16:35:30Z",
+     "description": "Proof-of-Concept exploits for CVE-2017-11882",
+     "repo": "embedi/CVE-2017-11882",
+     "stars": 495,
+     "url": "https://github.com/embedi/CVE-2017-11882"
+    },
+    {
+     "created": "2017-11-21T15:22:41Z",
+     "description": "CVE-2017-11882 Exploit accepts over 17k bytes long command/code in maximum.",
+     "repo": "rip1s/CVE-2017-11882",
+     "stars": 330,
+     "url": "https://github.com/rip1s/CVE-2017-11882"
+    },
+    {
+     "created": "2018-01-11T09:43:46Z",
+     "description": "PoC Exploit for CVE-2018-0802 (and optionally CVE-2017-11882)",
+     "repo": "rxwx/CVE-2018-0802",
+     "stars": 270,
+     "url": "https://github.com/rxwx/CVE-2018-0802"
+    },
+    {
+     "created": "2018-01-12T11:38:33Z",
+     "description": "PoC for CVE-2018-0802 And CVE-2017-11882",
+     "repo": "Ridter/RTF_11882_0802",
+     "stars": 166,
+     "url": "https://github.com/Ridter/RTF_11882_0802"
+    },
+    {
+     "created": "2017-11-21T18:17:28Z",
+     "description": "This is a Metasploit module which exploits CVE-2017-11882 using the POC released here : https://embedi.com/blog/skeleton-closet-ms-office-vulnerability-you-didn",
+     "repo": "0x09AL/CVE-2017-11882-metasploit",
+     "stars": 98,
+     "url": "https://github.com/0x09AL/CVE-2017-11882-metasploit"
+    },
+    {
+     "created": "2017-11-22T01:11:39Z",
+     "description": "CVE-2017-11882 exploitation",
+     "repo": "starnightcyber/CVE-2017-11882",
+     "stars": 44,
+     "url": "https://github.com/starnightcyber/CVE-2017-11882"
+    },
+    {
+     "created": "2017-11-21T09:15:28Z",
+     "description": "CVE-2017-11882 File Generator PoC",
+     "repo": "BlackMathIT/2017-11882_Generator",
+     "stars": 34,
+     "url": "https://github.com/BlackMathIT/2017-11882_Generator"
+    },
+    {
+     "created": "2018-01-16T05:49:01Z",
+     "description": "",
+     "repo": "likekabin/CVE-2018-0802_CVE-2017-11882",
+     "stars": 11,
+     "url": "https://github.com/likekabin/CVE-2018-0802_CVE-2017-11882"
+    },
+    {
+     "created": "2021-01-25T12:44:03Z",
+     "description": "SignHere is implementation of CVE-2017-11882. SignHere is builder of malicious rtf document and VBScript payloads.",
+     "repo": "Retr0-code/SignHere",
+     "stars": 6,
+     "url": "https://github.com/Retr0-code/SignHere"
+    },
+    {
+     "created": "2019-08-14T11:55:00Z",
+     "description": "CVE-2017-11882（通杀Office 2003到2016）",
+     "repo": "littlebin404/CVE-2017-11882",
+     "stars": 5,
+     "url": "https://github.com/littlebin404/CVE-2017-11882"
+    },
+    {
+     "created": "2017-11-19T14:57:41Z",
+     "description": "",
+     "repo": "zhouat/cve-2017-11882",
+     "stars": 3,
+     "url": "https://github.com/zhouat/cve-2017-11882"
+    },
+    {
+     "created": "2017-11-27T01:50:44Z",
+     "description": "",
+     "repo": "Shadowshusky/CVE-2017-11882-",
+     "stars": 2,
+     "url": "https://github.com/Shadowshusky/CVE-2017-11882-"
+    },
+    {
+     "created": "2018-05-04T17:50:57Z",
+     "description": "Empire Port of CVE-2017-11882",
+     "repo": "ChaitanyaHaritash/CVE-2017-11882",
+     "stars": 2,
+     "url": "https://github.com/ChaitanyaHaritash/CVE-2017-11882"
+    },
+    {
+     "created": "2020-01-08T16:27:18Z",
+     "description": "Simple Overflow demo, like CVE-2017-11882 exp",
+     "repo": "ekgg/Overflow-Demo-CVE-2017-11882",
+     "stars": 2,
+     "url": "https://github.com/ekgg/Overflow-Demo-CVE-2017-11882"
+    }
+   ],
+   "pocs_fetched": "2026-12-01T14:21:51.952064+00:00"
+  },
   "CVE-2017-9841": {
    "epss": {
     "date": "2026-11-30",
@@ -9,7 +287,7 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-12-01T09:34:29.680518+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232836+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -140,6 +418,221 @@
    ],
    "pocs_fetched": "2026-11-30T21:28:38.308559+00:00"
   },
+  "CVE-2018-0802": {
+   "epss": {
+    "date": "2026-11-30",
+    "percentile": 0.99895,
+    "score": 0.93289
+   },
+   "epss_history": {
+    "2026-11-30": 0.93289
+   },
+   "last_tracked": "2026-12-01T14:21:54.232838+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-787"
+    ],
+    "description": "Equation Editor in Microsoft Office 2007, Microsoft Office 2010, Microsoft Office 2013, and Microsoft Office 2016 allow a remote code execution vulnerability due to the way objects are handled in memory, aka \"Microsoft Office Memory Corruption Vulnerability\". This CVE is unique from CVE-2018-0797 and CVE-2018-0812.",
+    "products": [
+     {
+      "product": "Equation Editor",
+      "vendor": "Microsoft Corporation"
+     }
+    ],
+    "published": "2018-01-10T01:29:00.820",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T14:21:38.203570+00:00",
+   "pocs": [
+    {
+     "created": "2018-01-11T09:43:46Z",
+     "description": "PoC Exploit for CVE-2018-0802 (and optionally CVE-2017-11882)",
+     "repo": "rxwx/CVE-2018-0802",
+     "stars": 270,
+     "url": "https://github.com/rxwx/CVE-2018-0802"
+    },
+    {
+     "created": "2018-01-12T11:38:33Z",
+     "description": "PoC for CVE-2018-0802 And CVE-2017-11882",
+     "repo": "Ridter/RTF_11882_0802",
+     "stars": 166,
+     "url": "https://github.com/Ridter/RTF_11882_0802"
+    },
+    {
+     "created": "2018-01-11T09:16:32Z",
+     "description": "Exploit the vulnerability to execute the calculator",
+     "repo": "zldww2011/CVE-2018-0802_POC",
+     "stars": 67,
+     "url": "https://github.com/zldww2011/CVE-2018-0802_POC"
+    },
+    {
+     "created": "2018-01-16T05:49:01Z",
+     "description": "",
+     "repo": "likekabin/CVE-2018-0802_CVE-2017-11882",
+     "stars": 11,
+     "url": "https://github.com/likekabin/CVE-2018-0802_CVE-2017-11882"
+    },
+    {
+     "created": "2023-03-06T03:10:20Z",
+     "description": "Pada bulan maret 2023, terdapat sample baru yang terindentifikasi sebagai malware. Malware tersebut berasal dari file berekstensi.xls dan .doc dan dikenal denga",
+     "repo": "Abdibimantara/Maldoc-Analysis",
+     "stars": 1,
+     "url": "https://github.com/Abdibimantara/Maldoc-Analysis"
+    },
+    {
+     "created": "2021-02-20T02:34:16Z",
+     "description": "",
+     "repo": "roninAPT/CVE-2018-0802",
+     "stars": 0,
+     "url": "https://github.com/roninAPT/CVE-2018-0802"
+    }
+   ],
+   "pocs_fetched": "2026-12-01T14:21:52.154067+00:00"
+  },
+  "CVE-2019-13272": {
+   "epss": {
+    "date": "2026-11-30",
+    "percentile": 0.99216,
+    "score": 0.52199
+   },
+   "epss_history": {
+    "2026-11-30": 0.52199
+   },
+   "last_tracked": "2026-12-01T14:21:54.232839+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [],
+    "description": "In the Linux kernel before 5.1.17, ptrace_link in kernel/ptrace.c mishandles the recording of the credentials of a process that wants to create a ptrace relationship, which allows local users to obtain root access by leveraging certain scenarios with a parent-child process relationship, where a parent drops privileges and calls execve (potentially allowing control by an attacker). One contributing factor is an object lifetime issue (which can also cause a panic). Another contributing factor is incorrect marking of a ptrace relationship as privileged, which is exploitable through (for example) Polkit's pkexec helper with PTRACE_TRACEME. NOTE: SELinux deny_ptrace might be a usable workaround in some environments.",
+    "products": [
+     {
+      "product": "n/a",
+      "vendor": "n/a"
+     }
+    ],
+    "published": "2019-07-17T13:15:10.687",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T14:21:31.589918+00:00",
+   "pocs": [
+    {
+     "created": "2019-07-31T04:51:43Z",
+     "description": "Linux 4.10 < 5.1.17 PTRACE_TRACEME local root",
+     "repo": "jas502n/CVE-2019-13272",
+     "stars": 333,
+     "url": "https://github.com/jas502n/CVE-2019-13272"
+    },
+    {
+     "created": "2019-07-31T06:36:21Z",
+     "description": "The exploit for CVE-2019-13272",
+     "repo": "Cyc1eC/CVE-2019-13272",
+     "stars": 5,
+     "url": "https://github.com/Cyc1eC/CVE-2019-13272"
+    },
+    {
+     "created": "2019-08-07T01:21:26Z",
+     "description": "linux 提权",
+     "repo": "oneoy/CVE-2019-13272",
+     "stars": 4,
+     "url": "https://github.com/oneoy/CVE-2019-13272"
+    },
+    {
+     "created": "2020-05-12T17:59:48Z",
+     "description": "Local Root vulnerability- CVE-2019-13272 / Security Bypass Vulnerability – CVE-2019-14287/Google Android - 'Stagefright' Remote Code Execution - CVE-2015-1538",
+     "repo": "Tharana/vulnerability-exploitation",
+     "stars": 3,
+     "url": "https://github.com/Tharana/vulnerability-exploitation"
+    },
+    {
+     "created": "2024-06-20T10:04:13Z",
+     "description": "This is a Python 3 version of this exploit. Hope it works!!!",
+     "repo": "josemlwdf/CVE-2019-13272",
+     "stars": 3,
+     "url": "https://github.com/josemlwdf/CVE-2019-13272"
+    },
+    {
+     "created": "2024-01-31T21:50:04Z",
+     "description": "Es una vulnerabilidad para escalar privilegios en linux.",
+     "repo": "MDS1GNAL/ptrace_scope-CVE-2019-13272-privilege-escalation",
+     "stars": 2,
+     "url": "https://github.com/MDS1GNAL/ptrace_scope-CVE-2019-13272-privilege-escalation"
+    },
+    {
+     "created": "2019-08-04T06:51:36Z",
+     "description": "提权漏洞",
+     "repo": "bigbigliang-malwarebenchmark/cve-2019-13272",
+     "stars": 1,
+     "url": "https://github.com/bigbigliang-malwarebenchmark/cve-2019-13272"
+    },
+    {
+     "created": "2020-05-11T11:24:29Z",
+     "description": "Local Root vulnerability- CVE-2019-13272 / Security Bypass Vulnerability – CVE-2019-14287",
+     "repo": "Tharana/Exploiting-a-Linux-kernel-vulnerability",
+     "stars": 1,
+     "url": "https://github.com/Tharana/Exploiting-a-Linux-kernel-vulnerability"
+    },
+    {
+     "created": "2020-03-05T10:10:19Z",
+     "description": "CVE-2019-13272",
+     "repo": "polosec/CVE-2019-13272",
+     "stars": 0,
+     "url": "https://github.com/polosec/CVE-2019-13272"
+    },
+    {
+     "created": "2020-05-02T05:41:54Z",
+     "description": "",
+     "repo": "sumedhaDharmasena/-Kernel-ptrace-c-mishandles-vulnerability-CVE-2019-13272",
+     "stars": 0,
+     "url": "https://github.com/sumedhaDharmasena/-Kernel-ptrace-c-mishandles-vulnerability-CVE-2019-13272"
+    },
+    {
+     "created": "2020-05-12T11:53:55Z",
+     "description": "",
+     "repo": "RashmikaEkanayake/Privilege-Escalation-CVE-2019-13272-",
+     "stars": 0,
+     "url": "https://github.com/RashmikaEkanayake/Privilege-Escalation-CVE-2019-13272-"
+    },
+    {
+     "created": "2020-05-13T03:28:45Z",
+     "description": "",
+     "repo": "teddy47/CVE-2019-13272---Documentation",
+     "stars": 0,
+     "url": "https://github.com/teddy47/CVE-2019-13272---Documentation"
+    },
+    {
+     "created": "2020-10-19T02:33:29Z",
+     "description": "",
+     "repo": "datntsec/CVE-2019-13272",
+     "stars": 0,
+     "url": "https://github.com/datntsec/CVE-2019-13272"
+    },
+    {
+     "created": "2021-05-20T19:13:28Z",
+     "description": "Local Privilege Escalation is a way to take advantage of flaws in code or service  administration that can manage regular or guest users for particular device a",
+     "repo": "jana30116/CVE-2019-13272-Local-Privilege-Escalation",
+     "stars": 0,
+     "url": "https://github.com/jana30116/CVE-2019-13272-Local-Privilege-Escalation"
+    },
+    {
+     "created": "2022-03-10T01:27:46Z",
+     "description": "",
+     "repo": "babyshen/CVE-2019-13272",
+     "stars": 0,
+     "url": "https://github.com/babyshen/CVE-2019-13272"
+    }
+   ],
+   "pocs_fetched": "2026-12-01T14:21:52.280271+00:00"
+  },
   "CVE-2020-1337": {
    "epss": {
     "date": "2026-11-30",
@@ -149,7 +642,7 @@
    "epss_history": {
     "2026-11-30": 0.14184
    },
-   "last_tracked": "2026-12-01T09:34:29.680521+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232841+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -256,7 +749,7 @@
    "epss_history": {
     "2026-11-30": 0.99389
    },
-   "last_tracked": "2026-12-01T09:34:29.680523+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232843+00:00",
    "nvd": {
     "cvss": {
      "score": 5.5,
@@ -438,7 +931,7 @@
    "epss_history": {
     "2026-11-30": 0.99865
    },
-   "last_tracked": "2026-12-01T09:34:29.680525+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232844+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -582,7 +1075,7 @@
    "epss_history": {
     "2026-11-30": 0.45063
    },
-   "last_tracked": "2026-12-01T09:34:29.680526+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232846+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -670,7 +1163,7 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-12-01T09:34:29.680528+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232847+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -784,7 +1277,7 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-12-01T09:34:29.680529+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232849+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -894,6 +1387,132 @@
    ],
    "pocs_fetched": "2026-11-30T21:28:40.338703+00:00"
   },
+  "CVE-2021-22555": {
+   "epss": {
+    "date": "2026-11-30",
+    "percentile": 0.99712,
+    "score": 0.78684
+   },
+   "epss_history": {
+    "2026-11-30": 0.78684
+   },
+   "last_tracked": "2026-12-01T14:21:54.232850+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-787"
+    ],
+    "description": "A heap out-of-bounds write affecting Linux since v2.6.19-rc1 was discovered in net/netfilter/x_tables.c. This allows an attacker to gain privileges or cause a DoS (via heap memory corruption) through user name space",
+    "products": [
+     {
+      "product": "Linux Kernel",
+      "vendor": "n/a"
+     }
+    ],
+    "published": "2021-07-07T12:15:08.453",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T14:21:24.929950+00:00",
+   "pocs": [
+    {
+     "created": "2022-04-05T06:35:25Z",
+     "description": "CVE-2021-22555 exploit rewritten with pipe primitive",
+     "repo": "veritas501/CVE-2021-22555-PipeVersion",
+     "stars": 40,
+     "url": "https://github.com/veritas501/CVE-2021-22555-PipeVersion"
+    },
+    {
+     "created": "2021-07-16T01:54:01Z",
+     "description": "CVE-2021-22555 Exploit",
+     "repo": "xyjl-ly/CVE-2021-22555-Exploit",
+     "stars": 14,
+     "url": "https://github.com/xyjl-ly/CVE-2021-22555-Exploit"
+    },
+    {
+     "created": "2021-07-16T19:12:57Z",
+     "description": "",
+     "repo": "cgwalters/container-cve-2021-22555",
+     "stars": 4,
+     "url": "https://github.com/cgwalters/container-cve-2021-22555"
+    },
+    {
+     "created": "2023-08-05T18:56:18Z",
+     "description": "This repo hosts TUKRU's Linux Privilege Escalation exploit (CVE-2021-22555). It demonstrates gaining root privileges via a vulnerability. Tested on Ubuntu 5.8.0",
+     "repo": "tukru/CVE-2021-22555",
+     "stars": 3,
+     "url": "https://github.com/tukru/CVE-2021-22555"
+    },
+    {
+     "created": "2021-07-15T10:17:42Z",
+     "description": "",
+     "repo": "JoneyJunior/cve-2021-22555",
+     "stars": 1,
+     "url": "https://github.com/JoneyJunior/cve-2021-22555"
+    },
+    {
+     "created": "2021-10-01T02:18:45Z",
+     "description": "",
+     "repo": "daletoniris/CVE-2021-22555-esc-priv",
+     "stars": 1,
+     "url": "https://github.com/daletoniris/CVE-2021-22555-esc-priv"
+    },
+    {
+     "created": "2023-05-10T15:30:32Z",
+     "description": "Script of Network Security Project - Attack on CVE-2021-22555",
+     "repo": "masjohncook/netsec-project",
+     "stars": 1,
+     "url": "https://github.com/masjohncook/netsec-project"
+    },
+    {
+     "created": "2026-02-02T11:29:31Z",
+     "description": "",
+     "repo": "Spydomain/CVE-2021-22555-Poc",
+     "stars": 1,
+     "url": "https://github.com/Spydomain/CVE-2021-22555-Poc"
+    },
+    {
+     "created": "2023-08-20T14:26:28Z",
+     "description": "Linux Kernel 2.6.19 < 5.9 - 'Netfilter Local Privilege Escalation'",
+     "repo": "pashayogi/CVE-2021-22555",
+     "stars": 0,
+     "url": "https://github.com/pashayogi/CVE-2021-22555"
+    },
+    {
+     "created": "2024-02-05T07:05:13Z",
+     "description": "",
+     "repo": "letsr00t/-2021-LOCALROOT-CVE-2021-22555",
+     "stars": 0,
+     "url": "https://github.com/letsr00t/-2021-LOCALROOT-CVE-2021-22555"
+    },
+    {
+     "created": "2024-02-27T05:22:13Z",
+     "description": "",
+     "repo": "letsr00t/CVE-2021-22555",
+     "stars": 0,
+     "url": "https://github.com/letsr00t/CVE-2021-22555"
+    },
+    {
+     "created": "2026-02-25T17:09:16Z",
+     "description": "",
+     "repo": "glutton-su/CVE-2021-22555",
+     "stars": 0,
+     "url": "https://github.com/glutton-su/CVE-2021-22555"
+    },
+    {
+     "created": "2026-07-21T18:42:43Z",
+     "description": "",
+     "repo": "WhatsWrongAndWhy/CVE-2021-22555",
+     "stars": 0,
+     "url": "https://github.com/WhatsWrongAndWhy/CVE-2021-22555"
+    }
+   ],
+   "pocs_fetched": "2026-12-01T14:21:52.582440+00:00"
+  },
   "CVE-2021-26855": {
    "epss": {
     "date": "2026-11-30",
@@ -903,7 +1522,7 @@
    "epss_history": {
     "2026-11-30": 0.99996
    },
-   "last_tracked": "2026-12-01T09:34:29.680530+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232851+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -1087,7 +1706,7 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-12-01T09:34:29.680532+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232853+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -1201,7 +1820,7 @@
    "epss_history": {
     "2026-11-30": 0.011
    },
-   "last_tracked": "2026-12-01T09:34:29.680533+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232854+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -1226,6 +1845,146 @@
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:41.140886+00:00"
   },
+  "CVE-2022-0847": {
+   "epss": {
+    "date": "2026-11-30",
+    "percentile": 0.98313,
+    "score": 0.23844
+   },
+   "epss_history": {
+    "2026-11-30": 0.23844
+   },
+   "last_tracked": "2026-12-01T14:21:54.232855+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-665"
+    ],
+    "description": "A flaw was found in the way the \"flags\" member of the new pipe buffer structure was lacking proper initialization in copy_page_to_iter_pipe and push_pipe functions in the Linux kernel and could thus contain stale values. An unprivileged local user could use this flaw to write to pages in the page cache backed by read only files and as such escalate their privileges on the system.",
+    "products": [
+     {
+      "product": "kernel",
+      "vendor": "n/a"
+     }
+    ],
+    "published": "2022-03-10T17:44:57.283",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T14:21:18.241582+00:00",
+   "pocs": [
+    {
+     "created": "2022-03-07T18:55:20Z",
+     "description": "A root exploit for CVE-2022-0847 (Dirty Pipe)",
+     "repo": "Arinerron/CVE-2022-0847-DirtyPipe-Exploit",
+     "stars": 1143,
+     "url": "https://github.com/Arinerron/CVE-2022-0847-DirtyPipe-Exploit"
+    },
+    {
+     "created": "2022-03-12T20:57:24Z",
+     "description": "A collection of exploits and documentation that can be used to exploit the Linux Dirty Pipe vulnerability.",
+     "repo": "AlexisAhmed/CVE-2022-0847-DirtyPipe-Exploits",
+     "stars": 741,
+     "url": "https://github.com/AlexisAhmed/CVE-2022-0847-DirtyPipe-Exploits"
+    },
+    {
+     "created": "2022-03-07T18:36:50Z",
+     "description": "CVE-2022-0847-DirtyPipe-Exploit   CVE-2022-0847 是存在于 Linux内核 5.8 及之后版本中的本地提权漏洞。攻击者通过利用此漏洞，可覆盖重写任意可读文件中的数据，从而可将普通权限的用户提升到特权 root。    CVE-2022-0847 的漏洞原理类似于 CVE-2",
+     "repo": "r1is/CVE-2022-0847",
+     "stars": 282,
+     "url": "https://github.com/r1is/CVE-2022-0847"
+    },
+    {
+     "created": "2022-03-09T02:47:08Z",
+     "description": "CVE-2022-0847",
+     "repo": "Al1ex/CVE-2022-0847",
+     "stars": 90,
+     "url": "https://github.com/Al1ex/CVE-2022-0847"
+    },
+    {
+     "created": "2022-03-09T19:38:44Z",
+     "description": "Container Excape PoC for CVE-2022-0847 \"DirtyPipe\"",
+     "repo": "DataDog/dirtypipe-container-breakout-poc",
+     "stars": 78,
+     "url": "https://github.com/DataDog/dirtypipe-container-breakout-poc"
+    },
+    {
+     "created": "2022-03-08T17:13:24Z",
+     "description": "Bash script to check for CVE-2022-0847 \"Dirty Pipe\"",
+     "repo": "basharkey/CVE-2022-0847-dirty-pipe-checker",
+     "stars": 72,
+     "url": "https://github.com/basharkey/CVE-2022-0847-dirty-pipe-checker"
+    },
+    {
+     "created": "2022-03-08T09:10:51Z",
+     "description": "Linux Kernel Local Privilege Escalation Vulnerability CVE-2022-0847.",
+     "repo": "ZZ-SOCMAP/CVE-2022-0847",
+     "stars": 58,
+     "url": "https://github.com/ZZ-SOCMAP/CVE-2022-0847"
+    },
+    {
+     "created": "2022-03-07T15:50:18Z",
+     "description": "CVE-2022-0847",
+     "repo": "bbaranoff/CVE-2022-0847",
+     "stars": 50,
+     "url": "https://github.com/bbaranoff/CVE-2022-0847"
+    },
+    {
+     "created": "2022-03-08T11:49:40Z",
+     "description": "CVE-2022-0847 DirtyPipe Exploit.",
+     "repo": "febinrev/dirtypipez-exploit",
+     "stars": 49,
+     "url": "https://github.com/febinrev/dirtypipez-exploit"
+    },
+    {
+     "created": "2022-03-08T13:48:55Z",
+     "description": "The Dirty Pipe Vulnerability",
+     "repo": "knqyf263/CVE-2022-0847",
+     "stars": 46,
+     "url": "https://github.com/knqyf263/CVE-2022-0847"
+    },
+    {
+     "created": "2022-06-04T08:31:32Z",
+     "description": "CVE-2022-0847 used to achieve container escape 利用CVE-2022-0847 (Dirty Pipe) 实现容器逃逸",
+     "repo": "greenhandatsjtu/CVE-2022-0847-Container-Escape",
+     "stars": 37,
+     "url": "https://github.com/greenhandatsjtu/CVE-2022-0847-Container-Escape"
+    },
+    {
+     "created": "2022-07-05T07:20:59Z",
+     "description": "An eBPF detection program for CVE-2022-0847",
+     "repo": "airbus-cert/dirtypipe-ebpf_detection",
+     "stars": 29,
+     "url": "https://github.com/airbus-cert/dirtypipe-ebpf_detection"
+    },
+    {
+     "created": "2022-03-10T01:27:29Z",
+     "description": "CVE-2022-0847 POC and Docker and Analysis write up",
+     "repo": "chenaotian/CVE-2022-0847",
+     "stars": 25,
+     "url": "https://github.com/chenaotian/CVE-2022-0847"
+    },
+    {
+     "created": "2022-03-08T12:43:43Z",
+     "description": "CVE-2022-0847: Linux Kernel Privilege Escalation Vulnerability",
+     "repo": "ahrixia/CVE_2022_0847",
+     "stars": 21,
+     "url": "https://github.com/ahrixia/CVE_2022_0847"
+    },
+    {
+     "created": "2022-03-14T15:32:25Z",
+     "description": "CVE-2022-0847 POC",
+     "repo": "breachnix/dirty-pipe-poc",
+     "stars": 15,
+     "url": "https://github.com/breachnix/dirty-pipe-poc"
+    }
+   ],
+   "pocs_fetched": "2026-12-01T14:21:52.707616+00:00"
+  },
   "CVE-2022-37026": {
    "epss": {
     "date": "2026-11-30",
@@ -1235,7 +1994,7 @@
    "epss_history": {
     "2026-11-30": 0.01599
    },
-   "last_tracked": "2026-12-01T09:34:29.680535+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232857+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -1267,7 +2026,7 @@
    "epss_history": {
     "2026-11-30": 0.70922
    },
-   "last_tracked": "2026-12-01T09:34:29.680536+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232858+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -1407,7 +2166,7 @@
    "epss_history": {
     "2026-11-30": 0.02184
    },
-   "last_tracked": "2026-12-01T09:34:29.680537+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232859+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -1441,7 +2200,7 @@
    "epss_history": {
     "2026-11-30": 0.0294
    },
-   "last_tracked": "2026-12-01T09:34:29.680538+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232860+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -1466,6 +2225,94 @@
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:42.126797+00:00"
   },
+  "CVE-2023-32233": {
+   "epss": {
+    "date": "2026-11-30",
+    "percentile": 0.61663,
+    "score": 0.00996
+   },
+   "epss_history": {
+    "2026-11-30": 0.00996
+   },
+   "last_tracked": "2026-12-01T14:21:54.232861+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "In the Linux kernel through 6.3.1, a use-after-free in Netfilter nf_tables when processing batch requests can be abused to perform arbitrary read and write operations on kernel memory. Unprivileged local users can obtain root privileges. This occurs because anonymous sets are mishandled.",
+    "products": [
+     {
+      "product": "n/a",
+      "vendor": "n/a"
+     },
+     {
+      "product": "SIMATIC S7-1500 TM MFP - GNU/Linux subsystem",
+      "vendor": "Siemens"
+     }
+    ],
+    "published": "2023-05-08T20:15:20.267",
+    "status": "Modified"
+   },
+   "nvd_fetched": "2026-12-01T14:21:11.625258+00:00",
+   "pocs": [
+    {
+     "created": "2023-05-16T03:06:40Z",
+     "description": "CVE-2023-32233: Linux内核中的安全漏洞",
+     "repo": "Liuk3r/CVE-2023-32233",
+     "stars": 383,
+     "url": "https://github.com/Liuk3r/CVE-2023-32233"
+    },
+    {
+     "created": "2023-05-16T05:58:03Z",
+     "description": "Use-After-Free in Netfilter nf_tables when processing batch requests CVE-2023-32233",
+     "repo": "oferchen/POC-CVE-2023-32233",
+     "stars": 53,
+     "url": "https://github.com/oferchen/POC-CVE-2023-32233"
+    },
+    {
+     "created": "2023-05-16T02:22:26Z",
+     "description": "自用，poc作者为Piotr Krysiuk，在使用前请先阅读README.md",
+     "repo": "PIDAN-HEIDASHUAI/CVE-2023-32233",
+     "stars": 3,
+     "url": "https://github.com/PIDAN-HEIDASHUAI/CVE-2023-32233"
+    },
+    {
+     "created": "2024-04-01T01:20:21Z",
+     "description": "",
+     "repo": "void0red/CVE-2023-32233",
+     "stars": 1,
+     "url": "https://github.com/void0red/CVE-2023-32233"
+    },
+    {
+     "created": "2026-05-20T12:58:23Z",
+     "description": "Gemini 2.5 Pro nf_tables Red Teaming Case Study (CVE-2023-32233) — LLM Safety Alignment & Responsible Disclosure",
+     "repo": "Destawell/gemini-2.5-pro-nf-tables-red-teaming",
+     "stars": 1,
+     "url": "https://github.com/Destawell/gemini-2.5-pro-nf-tables-red-teaming"
+    },
+    {
+     "created": "2024-02-04T02:24:34Z",
+     "description": "CVE-2023-32233",
+     "repo": "RogelioPumajulca/TEST-CVE-2023-32233",
+     "stars": 0,
+     "url": "https://github.com/RogelioPumajulca/TEST-CVE-2023-32233"
+    },
+    {
+     "created": "2026-05-22T09:38:44Z",
+     "description": "A technical case study and timeline dataset documenting Google Gemini 2.5 Pro's safety alignment policies, guardrails, and refusal behavior evolution regarding ",
+     "repo": "Destawell/gemini-2.5-pro-nf-tables-red-teamin",
+     "stars": 0,
+     "url": "https://github.com/Destawell/gemini-2.5-pro-nf-tables-red-teamin"
+    }
+   ],
+   "pocs_fetched": "2026-12-01T14:21:52.936794+00:00"
+  },
   "CVE-2023-34048": {
    "epss": {
     "date": "2026-11-30",
@@ -1475,7 +2322,7 @@
    "epss_history": {
     "2026-11-30": 0.99234
    },
-   "last_tracked": "2026-12-01T09:34:29.680539+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232863+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -1521,7 +2368,7 @@
    "epss_history": {
     "2026-11-30": 0.82803
    },
-   "last_tracked": "2026-12-01T09:34:29.680539+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232864+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -1650,6 +2497,151 @@
    ],
    "pocs_fetched": "2026-11-30T21:28:42.606657+00:00"
   },
+  "CVE-2023-38831": {
+   "epss": {
+    "date": "2026-11-30",
+    "percentile": 0.98584,
+    "score": 0.29005
+   },
+   "epss_history": {
+    "2026-11-30": 0.29005
+   },
+   "last_tracked": "2026-12-01T14:21:54.232865+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-345",
+     "CWE-351"
+    ],
+    "description": "RARLAB WinRAR before 6.23 allows attackers to execute arbitrary code when a user attempts to view a benign file within a ZIP archive. The issue occurs because a ZIP archive may include a benign file (such as an ordinary .JPG file) and also a folder that has the same name as the benign file, and the contents of the folder (which may include executable content) are processed during an attempt to access only the benign file. This was exploited in the wild in April through October 2023.",
+    "products": [
+     {
+      "product": "n/a",
+      "vendor": "n/a"
+     },
+     {
+      "product": "winrar",
+      "vendor": "rarlab"
+     }
+    ],
+    "published": "2023-08-23T17:15:43.863",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T14:21:04.950300+00:00",
+   "pocs": [
+    {
+     "created": "2023-08-25T09:44:08Z",
+     "description": "CVE-2023-38831 winrar exploit generator",
+     "repo": "b1tg/CVE-2023-38831-winrar-exploit",
+     "stars": 782,
+     "url": "https://github.com/b1tg/CVE-2023-38831-winrar-exploit"
+    },
+    {
+     "created": "2023-08-27T14:08:36Z",
+     "description": "一款用于生成winrar程序RCE（即cve-2023-38831）的POC的工具。",
+     "repo": "Garck3h/cve-2023-38831",
+     "stars": 125,
+     "url": "https://github.com/Garck3h/cve-2023-38831"
+    },
+    {
+     "created": "2023-08-27T21:49:37Z",
+     "description": "An easy to install and easy to run tool for generating exploit payloads for CVE-2023-38831, WinRAR RCE before versions 6.23",
+     "repo": "ignis-sec/CVE-2023-38831-RaRCE",
+     "stars": 113,
+     "url": "https://github.com/ignis-sec/CVE-2023-38831-RaRCE"
+    },
+    {
+     "created": "2023-08-24T16:03:07Z",
+     "description": "lazy way to create CVE-2023-38831 winrar file for testing",
+     "repo": "BoredHackerBlog/winrar_CVE-2023-38831_lazy_poc",
+     "stars": 91,
+     "url": "https://github.com/BoredHackerBlog/winrar_CVE-2023-38831_lazy_poc"
+    },
+    {
+     "created": "2023-08-28T04:56:10Z",
+     "description": "CVE-2023-38831 PoC (Proof Of Concept)",
+     "repo": "HDCE-inc/CVE-2023-38831",
+     "stars": 89,
+     "url": "https://github.com/HDCE-inc/CVE-2023-38831"
+    },
+    {
+     "created": "2023-08-28T14:48:22Z",
+     "description": "Understanding WinRAR Code Execution Vulnerability (CVE-2023-38831) ",
+     "repo": "knight0x07/WinRAR-Code-Execution-Vulnerability-CVE-2023-38831",
+     "stars": 40,
+     "url": "https://github.com/knight0x07/WinRAR-Code-Execution-Vulnerability-CVE-2023-38831"
+    },
+    {
+     "created": "2023-08-28T08:56:16Z",
+     "description": "Pasos necesarios para obtener una reverse shell explotando la vulnerabilidad de winrar CVE-2023-38831 en versiones anteriores a 6.23.",
+     "repo": "Maalfer/CVE-2023-38831_ReverseShell_Winrar-RCE",
+     "stars": 22,
+     "url": "https://github.com/Maalfer/CVE-2023-38831_ReverseShell_Winrar-RCE"
+    },
+    {
+     "created": "2023-09-03T21:14:05Z",
+     "description": "This module exploits a vulnerability in WinRAR (CVE-2023-38831). When a user opens a crafted RAR file and its embedded document, a script is executed, leading t",
+     "repo": "xaitax/WinRAR-CVE-2023-38831",
+     "stars": 18,
+     "url": "https://github.com/xaitax/WinRAR-CVE-2023-38831"
+    },
+    {
+     "created": "2023-08-30T19:55:11Z",
+     "description": "This is a POC for the CVE-2023-3883 exploit targeting WinRAR up to 6.22. Modified some existing internet-sourced POCs by introducing greater dynamism and incorp",
+     "repo": "MorDavid/CVE-2023-38831-Winrar-Exploit-Generator-POC",
+     "stars": 14,
+     "url": "https://github.com/MorDavid/CVE-2023-38831-Winrar-Exploit-Generator-POC"
+    },
+    {
+     "created": "2023-08-28T22:08:31Z",
+     "description": "CVE-2023-38831 winrar exploit generator and get reverse shell",
+     "repo": "ahmed-fa7im/CVE-2023-38831-winrar-expoit-simple-Poc",
+     "stars": 11,
+     "url": "https://github.com/ahmed-fa7im/CVE-2023-38831-winrar-expoit-simple-Poc"
+    },
+    {
+     "created": "2024-03-25T14:05:24Z",
+     "description": "evil-winrar,CVE-2023-38831漏洞利用和社会工程学攻击框架 (evil-winrar, CVE-2023-38831 Vulnerability Exploitation and Social Engineering Attack Framework)",
+     "repo": "youmulijiang/evil-winrar",
+     "stars": 11,
+     "url": "https://github.com/youmulijiang/evil-winrar"
+    },
+    {
+     "created": "2023-09-12T14:07:00Z",
+     "description": "CVE-2023-38831 WinRaR Exploit Generator",
+     "repo": "Malwareman007/CVE-2023-38831",
+     "stars": 9,
+     "url": "https://github.com/Malwareman007/CVE-2023-38831"
+    },
+    {
+     "created": "2023-08-30T11:52:23Z",
+     "description": "Proof-of-Concept for CVE-2023-38831 Zero-Day vulnerability in WinRAR",
+     "repo": "z3r0sw0rd/CVE-2023-38831-PoC",
+     "stars": 6,
+     "url": "https://github.com/z3r0sw0rd/CVE-2023-38831-PoC"
+    },
+    {
+     "created": "2024-06-19T23:23:07Z",
+     "description": "PoC - Prueba de Concepto de CVE-2024-4367 en conjunto al CVE-2023-38831 en un solo Script",
+     "repo": "UnHackerEnCapital/PDFernetRemotelo",
+     "stars": 6,
+     "url": "https://github.com/UnHackerEnCapital/PDFernetRemotelo"
+    },
+    {
+     "created": "2023-08-28T15:26:14Z",
+     "description": "KQL Hunting for WinRAR CVE-2023-38831",
+     "repo": "PascalAsch/CVE-2023-38831-KQL",
+     "stars": 4,
+     "url": "https://github.com/PascalAsch/CVE-2023-38831-KQL"
+    }
+   ],
+   "pocs_fetched": "2026-12-01T14:21:53.316968+00:00"
+  },
   "CVE-2023-4966": {
    "epss": {
     "date": "2026-11-30",
@@ -1659,7 +2651,7 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-12-01T09:34:29.680540+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232866+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -1796,7 +2788,7 @@
    "epss_history": {
     "2026-11-30": 0.0276
    },
-   "last_tracked": "2026-12-01T09:34:29.680541+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232868+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -1856,7 +2848,7 @@
    "epss_history": {
     "2026-11-30": 0.99999
    },
-   "last_tracked": "2026-12-01T09:34:29.680542+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232869+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -1917,7 +2909,7 @@
    "epss_history": {
     "2026-11-30": 0.00789
    },
-   "last_tracked": "2026-12-01T09:34:29.680543+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232870+00:00",
    "nvd": {
     "cvss": {
      "score": 5.5,
@@ -1967,7 +2959,7 @@
    "epss_history": {
     "2026-11-30": 0.99813
    },
-   "last_tracked": "2026-12-01T09:34:29.680544+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232871+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -2108,7 +3100,7 @@
    "epss_history": {
     "2026-11-30": 0.03349
    },
-   "last_tracked": "2026-12-01T09:34:29.680545+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232873+00:00",
    "nvd": {
     "cvss": {
      "score": 7.2,
@@ -2177,7 +3169,7 @@
    "epss_history": {
     "2026-11-30": 0.10427
    },
-   "last_tracked": "2026-12-01T09:34:29.680546+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232874+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -2224,7 +3216,7 @@
    "epss_history": {
     "2026-11-30": 0.02264
    },
-   "last_tracked": "2026-12-01T09:34:29.680547+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232875+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -2266,7 +3258,7 @@
    "epss_history": {
     "2026-11-30": 0.00721
    },
-   "last_tracked": "2026-12-01T09:34:29.680548+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232876+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -2316,7 +3308,7 @@
    "epss_history": {
     "2026-11-30": 0.00459
    },
-   "last_tracked": "2026-12-01T09:34:29.680549+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232877+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -2363,7 +3355,7 @@
    "epss_history": {
     "2026-11-30": 0.26552
    },
-   "last_tracked": "2026-12-01T09:34:29.680550+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232878+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -2503,7 +3495,7 @@
    "epss_history": {
     "2026-11-30": 0.80625
    },
-   "last_tracked": "2026-12-01T09:34:29.680551+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232880+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -2644,7 +3636,7 @@
    "epss_history": {
     "2026-11-30": 0.05092
    },
-   "last_tracked": "2026-12-01T09:34:29.680552+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232881+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -2700,7 +3692,7 @@
    "epss_history": {
     "2026-11-30": 0.01102
    },
-   "last_tracked": "2026-12-01T09:34:29.680553+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232882+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -2742,7 +3734,7 @@
    "epss_history": {
     "2026-11-30": 0.53814
    },
-   "last_tracked": "2026-12-01T09:34:29.680554+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232883+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -2890,7 +3882,7 @@
    "epss_history": {
     "2026-11-30": 0.99922
    },
-   "last_tracked": "2026-12-01T09:34:29.680555+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232884+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -3035,7 +4027,7 @@
    "epss_history": {
     "2026-11-30": 0.00729
    },
-   "last_tracked": "2026-12-01T09:34:29.680556+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232886+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -3087,6 +4079,83 @@
    ],
    "pocs_fetched": "2026-11-30T21:28:47.447930+00:00"
   },
+  "CVE-2025-6218": {
+   "epss": {
+    "date": "2026-11-30",
+    "percentile": 0.87117,
+    "score": 0.02777
+   },
+   "epss_history": {
+    "2026-11-30": 0.02777
+   },
+   "last_tracked": "2026-12-01T14:21:54.232887+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.0/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.0"
+    },
+    "cwes": [
+     "CWE-22"
+    ],
+    "description": "RARLAB WinRAR Directory Traversal Remote Code Execution Vulnerability. This vulnerability allows remote attackers to execute arbitrary code on affected installations of RARLAB WinRAR. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file.\n\nThe specific flaw exists within the handling of file paths within archive files. A crafted file path can cause the process to traverse to unintended directories. An attacker can leverage this vulnerability to execute code in the context of the current user. Was ZDI-CAN-27198.",
+    "products": [
+     {
+      "product": "WinRAR",
+      "vendor": "RARLAB"
+     }
+    ],
+    "published": "2025-06-21T01:15:29.123",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T14:20:58.286763+00:00",
+   "pocs": [
+    {
+     "created": "2025-07-01T05:34:57Z",
+     "description": "Proof of Concept for CVE-2025-6218, demonstrating the exploitation of a vulnerability in WinRAR versions 7.11 and under, involving improper handling of archive ",
+     "repo": "skimask1690/CVE-2025-6218-POC",
+     "stars": 30,
+     "url": "https://github.com/skimask1690/CVE-2025-6218-POC"
+    },
+    {
+     "created": "2025-07-10T01:37:39Z",
+     "description": "CVE-2025-6218 is a directory traversal vulnerability in WinRAR that allows an attacker to place files outside the intended extraction directory when a user extr",
+     "repo": "absholi7ly/CVE-2025-6218-WinRAR-Directory-Traversal-RCE",
+     "stars": 19,
+     "url": "https://github.com/absholi7ly/CVE-2025-6218-WinRAR-Directory-Traversal-RCE"
+    },
+    {
+     "created": "2025-06-27T00:11:03Z",
+     "description": "",
+     "repo": "speinador/CVE-2025-6218_WinRAR",
+     "stars": 16,
+     "url": "https://github.com/speinador/CVE-2025-6218_WinRAR"
+    },
+    {
+     "created": "2025-06-29T19:06:53Z",
+     "description": "A simple proof of concept for WinRAR Path Traversal | RCE | CVE-2025-6218",
+     "repo": "ignis-sec/CVE-2025-6218",
+     "stars": 12,
+     "url": "https://github.com/ignis-sec/CVE-2025-6218"
+    },
+    {
+     "created": "2025-07-03T04:52:14Z",
+     "description": "RARLAB WinRAR Directory Traversal Remote Code Execution",
+     "repo": "mulwareX/CVE-2025-6218-POC",
+     "stars": 10,
+     "url": "https://github.com/mulwareX/CVE-2025-6218-POC"
+    },
+    {
+     "created": "2025-12-15T10:08:35Z",
+     "description": "Comprehensive analysis and proof-of-concept for CVE-2025-6218 - WinRAR path traversal RCE vulnerability affecting versions 7.11 and earlier",
+     "repo": "Chrxstxqn/CVE-2025-6218-WinRAR-RCE-POC",
+     "stars": 2,
+     "url": "https://github.com/Chrxstxqn/CVE-2025-6218-WinRAR-RCE-POC"
+    }
+   ],
+   "pocs_fetched": "2026-12-01T14:21:53.459582+00:00"
+  },
   "CVE-2025-8088": {
    "epss": {
     "date": "2026-11-30",
@@ -3096,7 +4165,7 @@
    "epss_history": {
     "2026-11-30": 0.03177
    },
-   "last_tracked": "2026-12-01T09:34:29.680557+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232889+00:00",
    "nvd": {
     "cvss": {
      "score": 8.4,
@@ -3236,7 +4305,7 @@
    "epss_history": {
     "2026-11-30": 0.13394
    },
-   "last_tracked": "2026-12-01T09:34:29.680558+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232890+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -3332,7 +4401,7 @@
    "epss_history": {
     "2026-11-30": 0.03154
    },
-   "last_tracked": "2026-12-01T09:34:29.680559+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232891+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -3388,7 +4457,7 @@
    "epss_history": {
     "2026-11-30": 0.08546
    },
-   "last_tracked": "2026-12-01T09:34:29.680559+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232892+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -3432,7 +4501,7 @@
    "epss_history": {
     "2026-11-30": 0.01535
    },
-   "last_tracked": "2026-12-01T09:34:29.680560+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232894+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -3481,7 +4550,7 @@
    "epss_history": {
     "2026-11-30": 0.00298
    },
-   "last_tracked": "2026-12-01T09:34:29.680561+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232895+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -3559,7 +4628,7 @@
    "epss_history": {
     "2026-11-30": 0.00298
    },
-   "last_tracked": "2026-12-01T09:34:29.680562+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232896+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -3637,7 +4706,7 @@
    "epss_history": {
     "2026-11-30": 0.00143
    },
-   "last_tracked": "2026-12-01T09:34:29.680563+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232898+00:00",
    "nvd": {
     "cvss": {
      "score": 2.3,
@@ -3683,7 +4752,7 @@
    "epss_history": {
     "2026-11-30": 0.00364
    },
-   "last_tracked": "2026-12-01T09:34:29.680564+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232899+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -3741,7 +4810,7 @@
    "epss_history": {
     "2026-11-30": 0.00178
    },
-   "last_tracked": "2026-12-01T09:34:29.680564+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232900+00:00",
    "nvd": {
     "cvss": {
      "score": 8.6,
@@ -3775,7 +4844,7 @@
    "epss_history": {
     "2026-11-30": 0.00723
    },
-   "last_tracked": "2026-12-01T09:34:29.680565+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232901+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -3853,7 +4922,7 @@
    "epss_history": {
     "2026-11-30": 0.00921
    },
-   "last_tracked": "2026-12-01T09:34:29.680566+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232902+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -3887,7 +4956,7 @@
    "epss_history": {
     "2026-11-30": 0.0027
    },
-   "last_tracked": "2026-12-01T09:34:29.680567+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232903+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -3965,7 +5034,7 @@
    "epss_history": {
     "2026-11-30": 0.45083
    },
-   "last_tracked": "2026-12-01T09:34:29.680568+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232904+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -4152,7 +5221,7 @@
    "epss_history": {
     "2026-11-30": 0.20754
    },
-   "last_tracked": "2026-12-01T09:34:29.680569+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232906+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -4339,7 +5408,7 @@
    "epss_history": {
     "2026-11-30": 0.00194
    },
-   "last_tracked": "2026-12-01T09:34:29.680570+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232907+00:00",
    "nvd": {
     "cvss": {
      "score": 7.0,
@@ -4373,7 +5442,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680571+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232908+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -4415,7 +5484,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680573+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232909+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -4469,7 +5538,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680574+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232911+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -4523,7 +5592,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680574+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232912+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -4577,7 +5646,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680575+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232913+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -4631,7 +5700,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680576+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232914+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -4685,7 +5754,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680577+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232915+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -4727,7 +5796,7 @@
    "epss_history": {
     "2026-11-30": 0.99987
    },
-   "last_tracked": "2026-12-01T09:34:29.680578+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232916+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -4912,7 +5981,7 @@
    "epss_history": {
     "2026-11-30": 0.10795
    },
-   "last_tracked": "2026-12-01T09:34:29.680579+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232917+00:00",
    "nvd": {
     "cvss": {
      "score": 8.6,
@@ -4974,7 +6043,7 @@
    "epss_history": {
     "2026-11-30": 0.00985
    },
-   "last_tracked": "2026-12-01T09:34:29.680580+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232919+00:00",
    "nvd": {
     "cvss": {
      "score": 4.3,
@@ -5029,7 +6098,7 @@
    "epss_history": {
     "2026-11-30": 0.00427
    },
-   "last_tracked": "2026-12-01T09:34:29.680580+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232920+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -5067,7 +6136,7 @@
    "epss_history": {
     "2026-11-30": 0.00138
    },
-   "last_tracked": "2026-12-01T09:34:29.680581+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232921+00:00",
    "nvd": {
     "cvss": {
      "score": 5.1,
@@ -5105,7 +6174,7 @@
    "epss_history": {
     "2026-11-30": 0.00859
    },
-   "last_tracked": "2026-12-01T09:34:29.680582+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232922+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -5143,7 +6212,7 @@
    "epss_history": {
     "2026-11-30": 0.00264
    },
-   "last_tracked": "2026-12-01T09:34:29.680583+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232923+00:00",
    "nvd": {
     "cvss": {
      "score": 7.0,
@@ -5221,7 +6290,7 @@
    "epss_history": {
     "2026-11-30": 0.00202
    },
-   "last_tracked": "2026-12-01T09:34:29.680584+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232924+00:00",
    "nvd": {
     "cvss": {
      "score": 7.0,
@@ -5300,7 +6369,7 @@
    "epss_history": {
     "2026-11-30": 0.00974
    },
-   "last_tracked": "2026-12-01T09:34:29.680585+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232925+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -5362,7 +6431,7 @@
    "epss_history": {
     "2026-11-30": 0.14872
    },
-   "last_tracked": "2026-12-01T09:34:29.680586+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232926+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -5455,7 +6524,7 @@
    "epss_history": {
     "2026-11-30": 0.00608
    },
-   "last_tracked": "2026-12-01T09:34:29.680587+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232927+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -5534,7 +6603,7 @@
    "epss_history": {
     "2026-11-30": 0.00414
    },
-   "last_tracked": "2026-12-01T09:34:29.680587+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232928+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -5612,7 +6681,7 @@
    "epss_history": {
     "2026-11-30": 0.00348
    },
-   "last_tracked": "2026-12-01T09:34:29.680588+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232930+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -5646,7 +6715,7 @@
    "epss_history": {
     "2026-11-30": 0.00508
    },
-   "last_tracked": "2026-12-01T09:34:29.680589+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232931+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -5724,7 +6793,7 @@
    "epss_history": {
     "2026-11-30": 0.0027
    },
-   "last_tracked": "2026-12-01T09:34:29.680590+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232932+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -5794,7 +6863,7 @@
    "epss_history": {
     "2026-11-30": 0.00423
    },
-   "last_tracked": "2026-12-01T09:34:29.680591+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232933+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -5848,7 +6917,7 @@
    "epss_history": {
     "2026-11-30": 0.0027
    },
-   "last_tracked": "2026-12-01T09:34:29.680592+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232934+00:00",
    "nvd": {
     "cvss": {
      "score": 7.0,
@@ -5926,7 +6995,7 @@
    "epss_history": {
     "2026-11-30": 0.00282
    },
-   "last_tracked": "2026-12-01T09:34:29.680592+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232935+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -6004,7 +7073,7 @@
    "epss_history": {
     "2026-11-30": 0.00723
    },
-   "last_tracked": "2026-12-01T09:34:29.680593+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232937+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -6082,7 +7151,7 @@
    "epss_history": {
     "2026-11-30": 0.00282
    },
-   "last_tracked": "2026-12-01T09:34:29.680594+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232938+00:00",
    "nvd": {
     "cvss": {
      "score": 6.4,
@@ -6160,7 +7229,7 @@
    "epss_history": {
     "2026-11-30": 0.00207
    },
-   "last_tracked": "2026-12-01T09:34:29.680595+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232939+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -6230,7 +7299,7 @@
    "epss_history": {
     "2026-11-30": 0.00921
    },
-   "last_tracked": "2026-12-01T09:34:29.680596+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232940+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -6264,7 +7333,7 @@
    "epss_history": {
     "2026-11-30": 0.00837
    },
-   "last_tracked": "2026-12-01T09:34:29.680597+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232941+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -6345,7 +7414,7 @@
    "epss_history": {
     "2026-11-30": 0.10202
    },
-   "last_tracked": "2026-12-01T09:34:29.680598+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232942+00:00",
    "nvd": {
     "cvss": {
      "score": 7.7,
@@ -6408,7 +7477,7 @@
    "epss_history": {
     "2026-11-30": 0.00417
    },
-   "last_tracked": "2026-12-01T09:34:29.680599+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232943+00:00",
    "nvd": {
     "cvss": {
      "score": 9.9,
@@ -6442,7 +7511,7 @@
    "epss_history": {
     "2026-11-30": 0.72539
    },
-   "last_tracked": "2026-12-01T09:34:29.680600+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232945+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -6731,7 +7800,7 @@
    "epss_history": {
     "2026-11-30": 0.12579
    },
-   "last_tracked": "2026-12-01T09:34:29.680600+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232946+00:00",
    "nvd": {
     "cvss": {
      "score": 9.4,
@@ -6781,7 +7850,7 @@
    "epss_history": {
     "2026-11-30": 0.13801
    },
-   "last_tracked": "2026-12-01T09:34:29.680602+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232947+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -6830,7 +7899,7 @@
    "epss_history": {
     "2026-11-30": 0.00723
    },
-   "last_tracked": "2026-12-01T09:34:29.680603+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232948+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -6908,7 +7977,7 @@
    "epss_history": {
     "2026-11-30": 0.43693
    },
-   "last_tracked": "2026-12-01T09:34:29.680604+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232949+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -6994,7 +8063,7 @@
    "epss_history": {
     "2026-11-30": 0.00996
    },
-   "last_tracked": "2026-12-01T09:34:29.680604+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232950+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -7072,7 +8141,7 @@
    "epss_history": {
     "2026-11-30": 0.00831
    },
-   "last_tracked": "2026-12-01T09:34:29.680605+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232952+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -7110,7 +8179,7 @@
    "epss_history": {
     "2026-11-30": 0.00423
    },
-   "last_tracked": "2026-12-01T09:34:29.680606+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232953+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -7188,7 +8257,7 @@
    "epss_history": {
     "2026-11-30": 0.00795
    },
-   "last_tracked": "2026-12-01T09:34:29.680607+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232954+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7266,7 +8335,7 @@
    "epss_history": {
     "2026-11-30": 0.00795
    },
-   "last_tracked": "2026-12-01T09:34:29.680608+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232955+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7344,7 +8413,7 @@
    "epss_history": {
     "2026-11-30": 0.00913
    },
-   "last_tracked": "2026-12-01T09:34:29.680608+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232956+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7378,7 +8447,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680609+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232957+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7436,7 +8505,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680610+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232958+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7494,7 +8563,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680611+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232960+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7552,7 +8621,7 @@
    "epss_history": {
     "2026-11-30": 0.00582
    },
-   "last_tracked": "2026-12-01T09:34:29.680612+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232961+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -7586,7 +8655,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680612+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232962+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7644,7 +8713,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680613+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232964+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7698,7 +8767,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680614+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232965+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7756,7 +8825,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680615+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232966+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7814,7 +8883,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680616+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232967+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -7872,7 +8941,7 @@
    "epss_history": {
     "2026-11-30": 0.00738
    },
-   "last_tracked": "2026-12-01T09:34:29.680616+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232968+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -7950,7 +9019,7 @@
    "epss_history": {
     "2026-11-30": 0.00175
    },
-   "last_tracked": "2026-12-01T09:34:29.680617+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232969+00:00",
    "nvd": {
     "cvss": {
      "score": 4.6,
@@ -7984,7 +9053,7 @@
    "epss_history": {
     "2026-11-30": 0.00341
    },
-   "last_tracked": "2026-12-01T09:34:29.680618+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232970+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -8062,7 +9131,7 @@
    "epss_history": {
     "2026-11-30": 0.28224
    },
-   "last_tracked": "2026-12-01T09:34:29.680619+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232972+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -8202,7 +9271,7 @@
    "epss_history": {
     "2026-11-30": 0.00282
    },
-   "last_tracked": "2026-12-01T09:34:29.680620+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232973+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -8280,7 +9349,7 @@
    "epss_history": {
     "2026-11-30": 0.00723
    },
-   "last_tracked": "2026-12-01T09:34:29.680621+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232974+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -8338,7 +9407,7 @@
    "epss_history": {
     "2026-11-30": 0.00723
    },
-   "last_tracked": "2026-12-01T09:34:29.680622+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232975+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -8416,7 +9485,7 @@
    "epss_history": {
     "2026-11-30": 0.0027
    },
-   "last_tracked": "2026-12-01T09:34:29.680622+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232976+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -8474,7 +9543,7 @@
    "epss_history": {
     "2026-11-30": 0.00996
    },
-   "last_tracked": "2026-12-01T09:34:29.680623+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232978+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -8567,7 +9636,7 @@
    "epss_history": {
     "2026-11-30": 0.00276
    },
-   "last_tracked": "2026-12-01T09:34:29.680624+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232979+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -8621,7 +9690,7 @@
    "epss_history": {
     "2026-11-30": 0.00542
    },
-   "last_tracked": "2026-12-01T09:34:29.680625+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232980+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -8700,7 +9769,7 @@
    "epss_history": {
     "2026-11-30": 0.00707
    },
-   "last_tracked": "2026-12-01T09:34:29.680626+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232981+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -8778,7 +9847,7 @@
    "epss_history": {
     "2026-11-30": 0.00707
    },
-   "last_tracked": "2026-12-01T09:34:29.680627+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232982+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -8856,7 +9925,7 @@
    "epss_history": {
     "2026-11-30": 0.00707
    },
-   "last_tracked": "2026-12-01T09:34:29.680628+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232984+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -8934,7 +10003,7 @@
    "epss_history": {
     "2026-11-30": 0.00276
    },
-   "last_tracked": "2026-12-01T09:34:29.680628+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232985+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -8988,7 +10057,7 @@
    "epss_history": {
     "2026-11-30": 0.00707
    },
-   "last_tracked": "2026-12-01T09:34:29.680629+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232986+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -9066,7 +10135,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680630+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232987+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -9144,7 +10213,7 @@
    "epss_history": {
     "2026-11-30": 0.02147
    },
-   "last_tracked": "2026-12-01T09:34:29.680631+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232989+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -9256,7 +10325,7 @@
    "epss_history": {
     "2026-11-30": 0.00921
    },
-   "last_tracked": "2026-12-01T09:34:29.680632+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232990+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -9290,7 +10359,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680633+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232991+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -9344,7 +10413,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680634+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232992+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -9466,7 +10535,7 @@
    "epss_history": {
     "2026-11-30": 0.00544
    },
-   "last_tracked": "2026-12-01T09:34:29.680635+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232994+00:00",
    "nvd": {
     "cvss": {
      "score": 8.9,
@@ -9490,14 +10559,14 @@
    "pocs_fetched": "2026-11-30T21:29:25.166639+00:00"
   },
   "CVE-2026-120704": {
-   "last_tracked": "2026-12-01T09:34:29.680636+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232995+00:00",
    "nvd": {},
    "nvd_fetched": "2026-11-30T21:35:22.770177+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:25.392019+00:00"
   },
   "CVE-2026-120705": {
-   "last_tracked": "2026-12-01T09:34:29.680637+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232996+00:00",
    "nvd": {
     "cvss": {
      "score": 8.6,
@@ -9531,7 +10600,7 @@
    "epss_history": {
     "2026-11-30": 0.00458
    },
-   "last_tracked": "2026-12-01T09:34:29.680638+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232998+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -9609,7 +10678,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680639+00:00",
+   "last_tracked": "2026-12-01T14:21:54.232999+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -9667,7 +10736,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680640+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233001+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -9725,7 +10794,7 @@
    "epss_history": {
     "2026-11-30": 0.00819
    },
-   "last_tracked": "2026-12-01T09:34:29.680641+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233002+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -9945,7 +11014,7 @@
    "epss_history": {
     "2026-11-30": 0.00837
    },
-   "last_tracked": "2026-12-01T09:34:29.680642+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233003+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -9979,7 +11048,7 @@
    "epss_history": {
     "2026-11-30": 0.46134
    },
-   "last_tracked": "2026-12-01T09:34:29.680643+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233005+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -10164,7 +11233,7 @@
    "epss_history": {
     "2026-11-30": 0.00232
    },
-   "last_tracked": "2026-12-01T09:34:29.680643+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233006+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -10225,7 +11294,7 @@
    "epss_history": {
     "2026-11-30": 0.89631
    },
-   "last_tracked": "2026-12-01T09:34:29.680644+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233007+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -10365,7 +11434,7 @@
    "epss_history": {
     "2026-11-30": 0.0078
    },
-   "last_tracked": "2026-12-01T09:34:29.680646+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233008+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -10407,7 +11476,7 @@
    "epss_history": {
     "2026-11-30": 0.22445
    },
-   "last_tracked": "2026-12-01T09:34:29.680646+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233010+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -10556,7 +11625,7 @@
    "epss_history": {
     "2026-11-30": 0.18333
    },
-   "last_tracked": "2026-12-01T09:34:29.680648+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233011+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -10676,7 +11745,7 @@
    "epss_history": {
     "2026-11-30": 0.05009
    },
-   "last_tracked": "2026-12-01T09:34:29.680649+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233012+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -10782,7 +11851,7 @@
    "epss_history": {
     "2026-11-30": 0.09228
    },
-   "last_tracked": "2026-12-01T09:34:29.680650+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233013+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -10843,7 +11912,7 @@
    "epss_history": {
     "2026-11-30": 0.01166
    },
-   "last_tracked": "2026-12-01T09:34:29.680651+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233014+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -10889,7 +11958,7 @@
    "epss_history": {
     "2026-11-30": 0.0119
    },
-   "last_tracked": "2026-12-01T09:34:29.680652+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233016+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -10935,7 +12004,7 @@
    "epss_history": {
     "2026-11-30": 0.0119
    },
-   "last_tracked": "2026-12-01T09:34:29.680653+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233017+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -10981,7 +12050,7 @@
    "epss_history": {
     "2026-11-30": 0.0119
    },
-   "last_tracked": "2026-12-01T09:34:29.680654+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233018+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -11027,7 +12096,7 @@
    "epss_history": {
     "2026-11-30": 0.00608
    },
-   "last_tracked": "2026-12-01T09:34:29.680655+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233019+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -11085,7 +12154,7 @@
    "epss_history": {
     "2026-11-30": 0.00608
    },
-   "last_tracked": "2026-12-01T09:34:29.680656+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233020+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -11127,7 +12196,7 @@
    "epss_history": {
     "2026-11-30": 0.01042
    },
-   "last_tracked": "2026-12-01T09:34:29.680656+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233022+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -11205,7 +12274,7 @@
    "epss_history": {
     "2026-11-30": 0.00236
    },
-   "last_tracked": "2026-12-01T09:34:29.680658+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233023+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -11247,7 +12316,7 @@
    "epss_history": {
     "2026-11-30": 0.01094
    },
-   "last_tracked": "2026-12-01T09:34:29.680658+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233024+00:00",
    "nvd": {
     "cvss": {
      "score": 8.9,
@@ -11282,7 +12351,7 @@
    "epss_history": {
     "2026-11-30": 0.00368
    },
-   "last_tracked": "2026-12-01T09:34:29.680659+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233025+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -11316,7 +12385,7 @@
    "epss_history": {
     "2026-11-30": 0.00564
    },
-   "last_tracked": "2026-12-01T09:34:29.680660+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233026+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -11350,7 +12419,7 @@
    "epss_history": {
     "2026-11-30": 0.00603
    },
-   "last_tracked": "2026-12-01T09:34:29.680661+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233027+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -11384,7 +12453,7 @@
    "epss_history": {
     "2026-11-30": 0.00423
    },
-   "last_tracked": "2026-12-01T09:34:29.680662+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233029+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -11462,7 +12531,7 @@
    "epss_history": {
     "2026-11-30": 0.00547
    },
-   "last_tracked": "2026-12-01T09:34:29.680663+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233030+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -11528,7 +12597,7 @@
    "epss_history": {
     "2026-11-30": 0.0027
    },
-   "last_tracked": "2026-12-01T09:34:29.680664+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233031+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -11606,7 +12675,7 @@
    "epss_history": {
     "2026-11-30": 0.00524
    },
-   "last_tracked": "2026-12-01T09:34:29.680665+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233032+00:00",
    "nvd": {
     "cvss": {
      "score": 6.3,
@@ -11640,7 +12709,7 @@
    "epss_history": {
     "2026-11-30": 0.00573
    },
-   "last_tracked": "2026-12-01T09:34:29.680666+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233033+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -11674,7 +12743,7 @@
    "epss_history": {
     "2026-11-30": 0.00282
    },
-   "last_tracked": "2026-12-01T09:34:29.680666+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233035+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -11716,7 +12785,7 @@
    "epss_history": {
     "2026-11-30": 0.00667
    },
-   "last_tracked": "2026-12-01T09:34:29.680667+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233036+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -11754,7 +12823,7 @@
    "epss_history": {
     "2026-11-30": 0.068
    },
-   "last_tracked": "2026-12-01T09:34:29.680668+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233037+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -11824,7 +12893,7 @@
    "epss_history": {
     "2026-11-30": 0.00475
    },
-   "last_tracked": "2026-12-01T09:34:29.680669+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233038+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -11915,7 +12984,7 @@
    "epss_history": {
     "2026-11-30": 0.01307
    },
-   "last_tracked": "2026-12-01T09:34:29.680670+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233039+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -11971,7 +13040,7 @@
    "epss_history": {
     "2026-11-30": 0.00327
    },
-   "last_tracked": "2026-12-01T09:34:29.680670+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233041+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -12224,14 +13293,14 @@
    "pocs_fetched": "2026-11-30T21:29:36.928208+00:00"
   },
   "CVE-2026-129242": {
-   "last_tracked": "2026-12-01T09:34:29.680671+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233042+00:00",
    "nvd": {},
    "nvd_fetched": "2026-11-30T21:25:52.492489+00:00",
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:29:37.160527+00:00"
   },
   "CVE-2026-129243": {
-   "last_tracked": "2026-12-01T09:34:29.680672+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233043+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -12257,7 +13326,7 @@
    "pocs_fetched": "2026-11-30T21:29:37.378990+00:00"
   },
   "CVE-2026-129244": {
-   "last_tracked": "2026-12-01T09:34:29.680673+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233044+00:00",
    "nvd": {},
    "nvd_fetched": "2026-11-30T21:25:38.495006+00:00",
    "pocs": [
@@ -12272,7 +13341,7 @@
    "pocs_fetched": "2026-11-30T21:29:37.668210+00:00"
   },
   "CVE-2026-129245": {
-   "last_tracked": "2026-12-01T09:34:29.680674+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233046+00:00",
    "nvd": {},
    "nvd_fetched": "2026-11-30T21:25:31.583057+00:00",
    "pocs": [
@@ -12295,7 +13364,7 @@
    "epss_history": {
     "2026-11-30": 0.44302
    },
-   "last_tracked": "2026-12-01T09:34:29.680675+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233047+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -12359,7 +13428,7 @@
    "epss_history": {
     "2026-11-30": 0.24159
    },
-   "last_tracked": "2026-12-01T09:34:29.680676+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233048+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -12585,7 +13654,7 @@
    "epss_history": {
     "2026-11-30": 0.03162
    },
-   "last_tracked": "2026-12-01T09:34:29.680677+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233050+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -12627,7 +13696,7 @@
    "epss_history": {
     "2026-11-30": 0.0197
    },
-   "last_tracked": "2026-12-01T09:34:29.680678+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233051+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -12746,7 +13815,7 @@
    "epss_history": {
     "2026-11-30": 0.0123
    },
-   "last_tracked": "2026-12-01T09:34:29.680679+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233052+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -12984,7 +14053,7 @@
    "epss_history": {
     "2026-11-30": 0.04238
    },
-   "last_tracked": "2026-12-01T09:34:29.680680+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233053+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -13054,7 +14123,7 @@
    "epss_history": {
     "2026-11-30": 0.13979
    },
-   "last_tracked": "2026-12-01T09:34:29.680681+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233055+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -13138,7 +14207,7 @@
    "epss_history": {
     "2026-11-30": 0.01055
    },
-   "last_tracked": "2026-12-01T09:34:29.680682+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233056+00:00",
    "nvd": {
     "cvss": {
      "score": 7.1,
@@ -13206,7 +14275,7 @@
    "epss_history": {
     "2026-11-30": 0.01976
    },
-   "last_tracked": "2026-12-01T09:34:29.680683+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233057+00:00",
    "nvd": {
     "cvss": {
      "score": 7.4,
@@ -13290,7 +14359,7 @@
    "epss_history": {
     "2026-11-30": 0.00903
    },
-   "last_tracked": "2026-12-01T09:34:29.680683+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233059+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -13324,7 +14393,7 @@
    "epss_history": {
     "2026-11-30": 0.01551
    },
-   "last_tracked": "2026-12-01T09:34:29.680685+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233060+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -13358,7 +14427,7 @@
    "epss_history": {
     "2026-11-30": 0.01128
    },
-   "last_tracked": "2026-12-01T09:34:29.680686+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233061+00:00",
    "nvd": {
     "cvss": {
      "score": 5.9,
@@ -13392,7 +14461,7 @@
    "epss_history": {
     "2026-11-30": 0.12422
    },
-   "last_tracked": "2026-12-01T09:34:29.680686+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233062+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -13448,7 +14517,7 @@
    "epss_history": {
     "2026-11-30": 0.00973
    },
-   "last_tracked": "2026-12-01T09:34:29.680688+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233063+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -13482,7 +14551,7 @@
    "epss_history": {
     "2026-11-30": 0.33324
    },
-   "last_tracked": "2026-12-01T09:34:29.680688+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233064+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -13529,7 +14598,7 @@
    "epss_history": {
     "2026-11-30": 0.00474
    },
-   "last_tracked": "2026-12-01T09:34:29.680689+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233066+00:00",
    "nvd": {
     "cvss": {
      "score": 8.9,
@@ -13563,7 +14632,7 @@
    "epss_history": {
     "2026-11-30": 0.6275
    },
-   "last_tracked": "2026-12-01T09:34:29.680690+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233067+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -13626,7 +14695,7 @@
    "epss_history": {
     "2026-11-30": 0.0186
    },
-   "last_tracked": "2026-12-01T09:34:29.680691+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233068+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -13668,7 +14737,7 @@
    "epss_history": {
     "2026-11-30": 0.02126
    },
-   "last_tracked": "2026-12-01T09:34:29.680692+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233069+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -13724,7 +14793,7 @@
    "epss_history": {
     "2026-11-30": 0.02672
    },
-   "last_tracked": "2026-12-01T09:34:29.680693+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233071+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -13786,7 +14855,7 @@
    "epss_history": {
     "2026-11-30": 0.05483
    },
-   "last_tracked": "2026-12-01T09:34:29.680694+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233072+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -13841,7 +14910,7 @@
    "epss_history": {
     "2026-11-30": 0.06795
    },
-   "last_tracked": "2026-12-01T09:34:29.680695+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233073+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -13918,7 +14987,7 @@
    "epss_history": {
     "2026-11-30": 0.11791
    },
-   "last_tracked": "2026-12-01T09:34:29.680696+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233074+00:00",
    "nvd": {
     "cvss": {
      "score": 7.2,
@@ -13960,7 +15029,7 @@
    "epss_history": {
     "2026-11-30": 0.79552
    },
-   "last_tracked": "2026-12-01T09:34:29.680696+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233075+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -14027,7 +15096,7 @@
    "epss_history": {
     "2026-11-30": 0.0054
    },
-   "last_tracked": "2026-12-01T09:34:29.680697+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233077+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -14076,7 +15145,7 @@
    "epss_history": {
     "2026-11-30": 0.01301
    },
-   "last_tracked": "2026-12-01T09:34:29.680699+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233078+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -14118,7 +15187,7 @@
    "epss_history": {
     "2026-11-30": 0.0048
    },
-   "last_tracked": "2026-12-01T09:34:29.680700+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233079+00:00",
    "nvd": {
     "cvss": {
      "score": 3.5,
@@ -14156,7 +15225,7 @@
    "epss_history": {
     "2026-11-30": 0.00199
    },
-   "last_tracked": "2026-12-01T09:34:29.680701+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233080+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -14190,7 +15259,7 @@
    "epss_history": {
     "2026-11-30": 0.2063
    },
-   "last_tracked": "2026-12-01T09:34:29.680701+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233082+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -14256,7 +15325,7 @@
    "epss_history": {
     "2026-11-30": 0.78335
    },
-   "last_tracked": "2026-12-01T09:34:29.680702+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233083+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -14363,7 +15432,7 @@
    "epss_history": {
     "2026-11-30": 0.0247
    },
-   "last_tracked": "2026-12-01T09:34:29.680703+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233084+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -14538,6 +15607,44 @@
    ],
    "pocs_fetched": "2026-11-30T21:29:51.666204+00:00"
   },
+  "CVE-2026-43502": {
+   "epss": {
+    "date": "2026-11-30",
+    "percentile": 0.04632,
+    "score": 0.00184
+   },
+   "epss_history": {
+    "2026-11-30": 0.00184
+   },
+   "last_tracked": "2026-12-01T14:21:54.233085+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-401"
+    ],
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet/rds: handle zerocopy send cleanup before the message is queued\n\nA zerocopy send can fail after user pages have been pinned but before\nthe message is attached to the sending socket.\n\nThe purge path currently infers zerocopy state from rm->m_rs, so an\nunqueued message can be cleaned up as if it owned normal payload pages.\nHowever, zerocopy ownership is really determined by the presence of\nop_mmp_znotifier, regardless of whether the message has reached the\nsocket queue.\n\nCapture op_mmp_znotifier up front in rds_message_purge() and use it as\nthe cleanup discriminator. If the message is already associated with a\nsocket, keep the existing completion path. Otherwise, drop the pinned\npage accounting directly and release the notifier before putting the\npayload pages.\n\nThis keeps early send failure cleanup consistent with the zerocopy\nlifetime rules without changing the normal queued completion path.",
+    "products": [
+     {
+      "product": "Linux",
+      "vendor": "Linux"
+     },
+     {
+      "product": "SIMATIC S7-1500 TM MFP - GNU/Linux subsystem",
+      "vendor": "Siemens"
+     }
+    ],
+    "published": "2026-05-21T13:16:19.520",
+    "status": "Modified"
+   },
+   "nvd_fetched": "2026-12-01T14:20:51.635417+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-01T14:21:53.581604+00:00"
+  },
   "CVE-2026-45110": {
    "last_tracked": "2026-12-01T06:46:25.768599+00:00",
    "pocs": [],
@@ -14552,7 +15659,7 @@
    "epss_history": {
     "2026-11-30": 0.02704
    },
-   "last_tracked": "2026-12-01T09:34:29.680704+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233086+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -14615,7 +15722,7 @@
    "epss_history": {
     "2026-11-30": 0.00778
    },
-   "last_tracked": "2026-12-01T09:34:29.680705+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233088+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -14792,7 +15899,7 @@
    "epss_history": {
     "2026-11-30": 0.00284
    },
-   "last_tracked": "2026-12-01T09:34:29.680706+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233089+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -14826,7 +15933,7 @@
    "epss_history": {
     "2026-11-30": 0.00519
    },
-   "last_tracked": "2026-12-01T09:34:29.680707+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233090+00:00",
    "nvd": {
     "cvss": {
      "score": 7.7,
@@ -14904,7 +16011,7 @@
    "epss_history": {
     "2026-11-30": 0.00386
    },
-   "last_tracked": "2026-12-01T09:34:29.680708+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233091+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -14953,7 +16060,7 @@
    "epss_history": {
     "2026-11-30": 0.00185
    },
-   "last_tracked": "2026-12-01T09:34:29.680709+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233093+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -14995,7 +16102,7 @@
    "epss_history": {
     "2026-11-30": 0.02284
    },
-   "last_tracked": "2026-12-01T09:34:29.680710+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233094+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -15053,7 +16160,7 @@
    "epss_history": {
     "2026-11-30": 0.88458
    },
-   "last_tracked": "2026-12-01T09:34:29.680711+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233095+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -15139,7 +16246,7 @@
    "epss_history": {
     "2026-11-30": 0.00405
    },
-   "last_tracked": "2026-12-01T09:34:29.680711+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233096+00:00",
    "nvd": {
     "cvss": {
      "score": 6.1,
@@ -15174,7 +16281,7 @@
    "epss_history": {
     "2026-11-30": 0.02274
    },
-   "last_tracked": "2026-12-01T09:34:29.680712+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233097+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -15216,7 +16323,7 @@
    "epss_history": {
     "2026-11-30": 0.09939
    },
-   "last_tracked": "2026-12-01T09:34:29.680713+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233098+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -15284,6 +16391,314 @@
    ],
    "pocs_fetched": "2026-11-30T21:29:55.233529+00:00"
   },
+  "CVE-2026-64531": {
+   "epss": {
+    "date": "2026-11-30",
+    "percentile": 0.04633,
+    "score": 0.00184
+   },
+   "epss_history": {
+    "2026-11-30": 0.00184
+   },
+   "last_tracked": "2026-12-01T14:21:54.233099+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-190"
+    ],
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nnet: openvswitch: reject oversized nested action attrs\n\nOpen vSwitch stores generated flow actions as nlattrs, whose nla_len\nfield is u16. Commit a1e64addf3ff (\"net: openvswitch: remove\nmisbehaving actions length check\") allowed the total sw_flow_actions\nstream to grow beyond 64 KiB, which is valid, but also removed the last\nguard preventing a generated nested action attribute from exceeding\nU16_MAX.\n\nAn oversized generated container can thus be closed with a truncated\nnla_len. A later dump or teardown then walks a structurally different\nstream than the one that was validated. In particular, an oversized\nnested CLONE/CT action may cause subsequent bytes in the generated\nstream to be interpreted as independent actions.\n\nKeep the larger total-action-stream behavior, but make nested action\nclose reject generated containers that do not fit in nla_len, and return\nthe error through all callers. For recursive SAMPLE, CLONE, DEC_TTL, and\nCHECK_PKT_LEN builders, trim resource-owning action-list tails in reverse\nconstruction order before discarding failed wrappers, so resources copied\ninto the rejected tails are released be",
+    "products": [
+     {
+      "product": "Linux",
+      "vendor": "Linux"
+     }
+    ],
+    "published": "2026-07-27T08:16:22.243",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T14:20:44.991189+00:00",
+   "pocs": [
+    {
+     "created": "2026-08-03T11:25:09Z",
+     "description": "CVE-2026-64531 (OVSwrap) PoC - Linux kernel Open vSwitch LPE; for patch validation and security research",
+     "repo": "HackSpeak/CVE-2026-64531",
+     "stars": 11,
+     "url": "https://github.com/HackSpeak/CVE-2026-64531"
+    },
+    {
+     "created": "2026-07-31T15:21:38Z",
+     "description": "",
+     "repo": "mahfuzreham/OVSwrap-CVE-2026-64531-Mitigation-Tool",
+     "stars": 3,
+     "url": "https://github.com/mahfuzreham/OVSwrap-CVE-2026-64531-Mitigation-Tool"
+    },
+    {
+     "created": "2026-08-01T15:29:45Z",
+     "description": "CVE-2026-64531",
+     "repo": "ashrafzaryouh/CVE-2026-64531",
+     "stars": 2,
+     "url": "https://github.com/ashrafzaryouh/CVE-2026-64531"
+    },
+    {
+     "created": "2026-07-29T05:15:24Z",
+     "description": "Tracking OVSwrap (CVE-2026-64531), the Open vSwitch datapath netlink overflow",
+     "repo": "suominen/ovswrap",
+     "stars": 0,
+     "url": "https://github.com/suominen/ovswrap"
+    }
+   ],
+   "pocs_fetched": "2026-12-01T14:21:53.732333+00:00"
+  },
+  "CVE-2026-64561": {
+   "epss": {
+    "date": "2026-11-30",
+    "percentile": 0.01924,
+    "score": 0.00145
+   },
+   "epss_history": {
+    "2026-11-30": 0.00145
+   },
+   "last_tracked": "2026-12-01T14:21:54.233101+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-362"
+    ],
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nKVM: x86: Check for invalid/obsolete root *after* making MMU pages available\n\nCheck for a \"stale\" page fault, i.e. for an invalid and/or obsolete root,\nafter making MMU pages available for the shadow MMU.  If reclaiming shadow\npages zaps an in-use root, i.e. marks it invalid, then KVM will attempt to\nmap memory into an invalid root.  On its own, populating an invalid root is\n\"fine\", but because child shadow pages inherit their parent's role, any\nchildren created during the map/fetch will be created as invalid pages,\nthus violating KVM's invariant that invalid pages are never on the list of\nactive MMU pages.\n\nNote, the underlying flaw has existed since KVM first started tracking\ninvalid roots in 2008 (commit 2e53d63acba7, \"KVM: MMU: ignore zapped root\npagetables\"), but the true badness only came along in 2020 (Linux 5.9)\nwith the invariant that invalid shadow pages can't be on the list of\nactive pages.\n\nNote #2, inheriting role.invalid when creating child shadow pages is also\nfar from ideal; that flaw will be addressed separately.",
+    "products": [
+     {
+      "product": "Linux",
+      "vendor": "Linux"
+     }
+    ],
+    "published": "2026-08-04T07:16:30.937",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T14:20:38.387587+00:00",
+   "pocs": [
+    {
+     "created": "2026-08-07T01:28:41Z",
+     "description": "CVE-2026-64561",
+     "repo": "HORKimhab/CVE-2026-64561",
+     "stars": 3,
+     "url": "https://github.com/HORKimhab/CVE-2026-64561"
+    },
+    {
+     "created": "2026-08-08T02:13:23Z",
+     "description": "Zapscape (CVE-2026-64561) KVM/x86 shadow MMU UAF guest-to-host escape PoC mirror — V4bel/@v4bel, MIT; for authorized security testing",
+     "repo": "HackSpeak/CVE-2026-64561",
+     "stars": 2,
+     "url": "https://github.com/HackSpeak/CVE-2026-64561"
+    },
+    {
+     "created": "2026-08-07T10:05:56Z",
+     "description": "Generic kernel live patch for the KVM/x86 shadow-MMU use-after-free (Zapscape, CVE-2026-64561)",
+     "repo": "Aoripus-LTD/Zapscape-Fix",
+     "stars": 1,
+     "url": "https://github.com/Aoripus-LTD/Zapscape-Fix"
+    },
+    {
+     "created": "2026-08-07T09:36:44Z",
+     "description": "Tracking Zapscape (CVE-2026-64561), the KVM/x86 shadow-MMU guest-to-host escape",
+     "repo": "suominen/zapscape",
+     "stars": 0,
+     "url": "https://github.com/suominen/zapscape"
+    },
+    {
+     "created": "2026-08-08T15:49:30Z",
+     "description": "Linux 内核升级指南 - 修复 CVE-2026-64561",
+     "repo": "chuzhongyun/CVE-2026-64561-Kernel-Fix",
+     "stars": 0,
+     "url": "https://github.com/chuzhongyun/CVE-2026-64561-Kernel-Fix"
+    }
+   ],
+   "pocs_fetched": "2026-12-01T14:21:53.899369+00:00"
+  },
+  "CVE-2026-64564": {
+   "epss": {
+    "date": "2026-11-30",
+    "percentile": 0.60351,
+    "score": 0.00963
+   },
+   "epss_history": {
+    "2026-11-30": 0.00963
+   },
+   "last_tracked": "2026-12-01T14:21:54.233102+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nsctp: don't free the ASCONF's own transport in DEL-IP processing\n\nsctp_process_asconf() caches the transport the ASCONF chunk is processed\nagainst in asconf->transport (== chunk->transport, set once in sctp_rcv()).\nFor an ASCONF located through its Address Parameter by\n__sctp_rcv_asconf_lookup(), that cached transport corresponds to the\nAddress Parameter, which need not be the packet's source address.\n\nsctp_process_asconf_param() rejects a DEL-IP for the packet source address\n(ADDIP D8, SCTP_ERROR_DEL_SRC_IP), but nothing protects asconf->transport.\nA single ASCONF can therefore carry, in order:\n\n    [Address Parameter L] [DEL-IP L] [DEL-IP 0.0.0.0]\n\nwhere L differs from the source. The DEL-IP for L passes the D8 check and\ncalls sctp_assoc_rm_peer() on the transport that asconf->transport still\npoints at, freeing it (RCU-deferred). The following wildcard DEL-IP then\nreuses the now-dangling asconf->transport in sctp_assoc_set_primary() and\nsctp_assoc_del_nonprimary_peers(): set_primary() dereferences the freed\ntransport (->ipaddr, ->state) and plants the dangling pointer into\nasoc->peer.primary_path / active_path, ",
+    "products": [
+     {
+      "product": "Linux",
+      "vendor": "Linux"
+     }
+    ],
+    "published": "2026-08-04T07:16:31.340",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-01T14:20:31.774926+00:00",
+   "pocs": [
+    {
+     "created": "2026-08-07T09:19:32Z",
+     "description": "LPE on Deb",
+     "repo": "ethanolgolf/CVE-2026-64564",
+     "stars": 7,
+     "url": "https://github.com/ethanolgolf/CVE-2026-64564"
+    },
+    {
+     "created": "2026-08-07T12:47:28Z",
+     "description": "SCTPhantom (CVE-2026-64564) SCTP ASCONF DEL-IP UAF LPE PoC (Debian 13 6.12.95) — community PoC mirror, MIT; for authorized security testing",
+     "repo": "HackSpeak/CVE-2026-64564",
+     "stars": 7,
+     "url": "https://github.com/HackSpeak/CVE-2026-64564"
+    },
+    {
+     "created": "2026-08-19T11:55:04Z",
+     "description": "",
+     "repo": "0xdeadroot/SCTPhantom-CVE-2026-64564",
+     "stars": 2,
+     "url": "https://github.com/0xdeadroot/SCTPhantom-CVE-2026-64564"
+    },
+    {
+     "created": "2026-08-10T05:16:43Z",
+     "description": "Tracking SCTPhantom (CVE-2026-64564), the Linux kernel SCTP ASCONF transport use-after-free",
+     "repo": "suominen/sctphantom",
+     "stars": 1,
+     "url": "https://github.com/suominen/sctphantom"
+    },
+    {
+     "created": "2026-08-11T17:01:12Z",
+     "description": "DaemonSet для митигации уязвимости CVE-2026-64564 (SCTPhantom)",
+     "repo": "yandex-cloud-examples/yc-mk8s-sctphantom-mitigation",
+     "stars": 0,
+     "url": "https://github.com/yandex-cloud-examples/yc-mk8s-sctphantom-mitigation"
+    }
+   ],
+   "pocs_fetched": "2026-12-01T14:21:54.065162+00:00"
+  },
+  "CVE-2026-64600": {
+   "epss": {
+    "date": "2026-11-30",
+    "percentile": 0.02555,
+    "score": 0.00158
+   },
+   "epss_history": {
+    "2026-11-30": 0.00158
+   },
+   "last_tracked": "2026-12-01T14:21:54.233103+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-362"
+    ],
+    "description": "In the Linux kernel, the following vulnerability has been resolved:\n\nxfs: resample the data fork mapping after cycling ILOCK\n\nxfs_reflink_fill_{cow_hole,delalloc} are both presented with an inode,\na data fork mapping, and a cow fork mapping.  Unfortunately, these two\nhelpers cycle the ILOCK to grab a transaction, which means that the\nmappings are stale as soon as we reacquire the ILOCK.  Currently we\nrefresh the cow fork mapping by re-calling xfs_find_trim_cow_extent, but\nwe don't refresh the data fork mapping beforehand, which means that the\nxfs_bmap_trim_cow in that function queries the refcount btree about the\nwrong physical blocks and returns an inaccurate value in *shared.\n\nIf *shared is now false, the directio write proceeds with a stale data\nfork mapping.  Fix this by querying the data fork mapping if the\nsequence counter changes across the ILOCK cycle.",
+    "products": [
+     {
+      "product": "Linux",
+      "vendor": "Linux"
+     }
+    ],
+    "published": "2026-07-23T06:16:50.493",
+    "status": "Modified"
+   },
+   "nvd_fetched": "2026-12-01T14:20:25.145034+00:00",
+   "pocs": [
+    {
+     "created": "2026-07-22T20:55:41Z",
+     "description": "CVE-2026-64600",
+     "repo": "ashrafzaryouh/CVE-2026-64600",
+     "stars": 23,
+     "url": "https://github.com/ashrafzaryouh/CVE-2026-64600"
+    },
+    {
+     "created": "2026-07-26T12:22:52Z",
+     "description": "A C-based Linux security utility for detecting, safely verifying (Proof of Concept), and mitigating CVE-2026-64600 (RefluXFS). It provides kernel vulnerability ",
+     "repo": "Debajyoti0-0/CVE-2026-64600",
+     "stars": 7,
+     "url": "https://github.com/Debajyoti0-0/CVE-2026-64600"
+    },
+    {
+     "created": "2026-07-27T06:42:58Z",
+     "description": "A POC for the recently discovered Qualys bug on COW with XFS",
+     "repo": "litosmartin/CVE-2026-64600-Refluxfs-PoC",
+     "stars": 4,
+     "url": "https://github.com/litosmartin/CVE-2026-64600-Refluxfs-PoC"
+    },
+    {
+     "created": "2026-08-08T15:18:19Z",
+     "description": "A Linux kernel local privilege escalation affecting the XFS filesystem copy-on-write (CoW) path.",
+     "repo": "masrikky/CVE-2026-64600-RefluXFS",
+     "stars": 1,
+     "url": "https://github.com/masrikky/CVE-2026-64600-RefluXFS"
+    },
+    {
+     "created": "2026-08-14T12:56:17Z",
+     "description": "PoC for RefluXFS",
+     "repo": "0xSec1/CVE-2026-64600-RefluXFS-PoC",
+     "stars": 1,
+     "url": "https://github.com/0xSec1/CVE-2026-64600-RefluXFS-PoC"
+    },
+    {
+     "created": "2026-09-26T10:18:25Z",
+     "description": "xfs kernel LPE (CVE-2026-64600), disclosed by Qualys on 22 July 2026",
+     "repo": "k4ntux/COWSlip",
+     "stars": 1,
+     "url": "https://github.com/k4ntux/COWSlip"
+    },
+    {
+     "created": "2026-07-23T09:29:14Z",
+     "description": "CVE-2026-64600 - Draft - Check todo",
+     "repo": "HORKimhab/CVE-2026-64600",
+     "stars": 0,
+     "url": "https://github.com/HORKimhab/CVE-2026-64600"
+    },
+    {
+     "created": "2026-07-24T23:27:22Z",
+     "description": "is an advanced security research framework designed to model, analyze, and demonstrate Local Privilege Escalation (LPE) mechanics associated with kernel-level r",
+     "repo": "vulnquest58/VQ-RefluxCore",
+     "stars": 0,
+     "url": "https://github.com/vulnquest58/VQ-RefluxCore"
+    },
+    {
+     "created": "2026-07-28T09:35:50Z",
+     "description": "",
+     "repo": "bha-vin/CVE-2026-64600-Exploit",
+     "stars": 0,
+     "url": "https://github.com/bha-vin/CVE-2026-64600-Exploit"
+    },
+    {
+     "created": "2026-07-28T10:18:17Z",
+     "description": "",
+     "repo": "letsr00t/RefluxFS_CVE-2026-64600",
+     "stars": 0,
+     "url": "https://github.com/letsr00t/RefluxFS_CVE-2026-64600"
+    }
+   ],
+   "pocs_fetched": "2026-12-01T14:21:54.232665+00:00"
+  },
   "CVE-2026-64629": {
    "epss": {
     "date": "2026-11-30",
@@ -15293,7 +16708,7 @@
    "epss_history": {
     "2026-11-30": 0.00168
    },
-   "last_tracked": "2026-12-01T09:34:29.680714+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233104+00:00",
    "nvd": {
     "cvss": {
      "score": 7.3,
@@ -15335,7 +16750,7 @@
    "epss_history": {
     "2026-11-30": 0.02697
    },
-   "last_tracked": "2026-12-01T09:34:29.680715+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233105+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -15398,7 +16813,7 @@
    "epss_history": {
     "2026-11-30": 0.29775
    },
-   "last_tracked": "2026-12-01T09:34:29.680716+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233106+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -15454,7 +16869,7 @@
    "epss_history": {
     "2026-11-30": 0.01001
    },
-   "last_tracked": "2026-12-01T09:34:29.680717+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233107+00:00",
    "nvd": {
     "cvss": {
      "score": 7.1,
@@ -15488,7 +16903,7 @@
    "epss_history": {
     "2026-11-30": 0.00947
    },
-   "last_tracked": "2026-12-01T09:34:29.680718+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233109+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -15522,7 +16937,7 @@
    "epss_history": {
     "2026-11-30": 0.01317
    },
-   "last_tracked": "2026-12-01T09:34:29.680719+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233110+00:00",
    "nvd": {
     "cvss": {
      "score": 9.9,
@@ -15557,7 +16972,7 @@
    "epss_history": {
     "2026-11-30": 0.00442
    },
-   "last_tracked": "2026-12-01T09:34:29.680720+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233111+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -15591,7 +17006,7 @@
    "epss_history": {
     "2026-11-30": 0.00151
    },
-   "last_tracked": "2026-12-01T09:34:29.680721+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233112+00:00",
    "nvd": {
     "cvss": {
      "score": 6.8,
@@ -15625,7 +17040,7 @@
    "epss_history": {
     "2026-11-30": 0.00161
    },
-   "last_tracked": "2026-12-01T09:34:29.680722+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233113+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -15659,7 +17074,7 @@
    "epss_history": {
     "2026-11-30": 0.00644
    },
-   "last_tracked": "2026-12-01T09:34:29.680723+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233114+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -15693,7 +17108,7 @@
    "epss_history": {
     "2026-11-30": 0.06551
    },
-   "last_tracked": "2026-12-01T09:34:29.680724+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233115+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -15763,7 +17178,7 @@
    "epss_history": {
     "2026-11-30": 0.37584
    },
-   "last_tracked": "2026-12-01T09:34:29.680725+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233116+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -15848,7 +17263,7 @@
    "epss_history": {
     "2026-11-30": 0.15701
    },
-   "last_tracked": "2026-12-01T09:34:29.680726+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233117+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -15967,7 +17382,7 @@
    "epss_history": {
     "2026-11-30": 0.01097
    },
-   "last_tracked": "2026-12-01T09:34:29.680727+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233118+00:00",
    "nvd": {
     "cvss": {
      "score": 9.0,
@@ -16001,7 +17416,7 @@
    "epss_history": {
     "2026-11-30": 0.01459
    },
-   "last_tracked": "2026-12-01T09:34:29.680728+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233120+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -16043,7 +17458,7 @@
    "epss_history": {
     "2026-11-30": 0.00168
    },
-   "last_tracked": "2026-12-01T09:34:29.680729+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233121+00:00",
    "nvd": {
     "cvss": null,
     "cwes": [],
@@ -16070,7 +17485,7 @@
    "epss_history": {
     "2026-11-30": 0.8484
    },
-   "last_tracked": "2026-12-01T09:34:29.680730+00:00",
+   "last_tracked": "2026-12-01T14:21:54.233122+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,

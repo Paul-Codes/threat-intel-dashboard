@@ -131,14 +131,24 @@
 "threatfox": null,
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-01T09:35:25.315727+00:00"
+"abuse_checked": "2026-12-01T09:35:25.315727+00:00",
+"otx": {
+"pulses": 1,
+"url": "https://otx.alienvault.com/indicator/ipv4/51.79.199.209"
+},
+"otx_checked": "2026-12-01T14:22:08.042435+00:00"
 },
 "domain:nip.io": {
 "vendor": null,
 "threatfox": null,
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-01T09:35:57.130132+00:00"
+"abuse_checked": "2026-12-01T09:35:57.130132+00:00",
+"otx": {
+"pulses": 4,
+"url": "https://otx.alienvault.com/indicator/domain/nip.io"
+},
+"otx_checked": "2026-12-01T14:22:08.564662+00:00"
 },
 "domain:trycloudflare.com": {
 "vendor": null,
@@ -217,7 +227,12 @@
 "threatfox": null,
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-01T09:37:09.472766+00:00"
+"abuse_checked": "2026-12-01T09:37:09.472766+00:00",
+"otx": {
+"pulses": 22,
+"url": "https://otx.alienvault.com/indicator/ipv4/185.82.73.168"
+},
+"otx_checked": "2026-12-01T14:22:12.155106+00:00"
 },
 "ip:185.82.73.170": {
 "vendor": null,
@@ -360,7 +375,12 @@
 "threatfox": null,
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-01T09:38:48.689987+00:00"
+"abuse_checked": "2026-12-01T09:38:48.689987+00:00",
+"otx": {
+"pulses": 4,
+"url": "https://otx.alienvault.com/indicator/domain/setup-assistant.com"
+},
+"otx_checked": "2026-12-01T14:22:12.666095+00:00"
 },
 "domain:roblx.codes-team.com": {
 "vendor": null,
@@ -398,13 +418,6 @@
 "otx": null,
 "otx_checked": "2026-12-01T09:39:25.846689+00:00"
 },
-"domain:snipping-tool.exe": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T09:39:27.380847+00:00"
-},
 "domain:mail.c1a2.top": {
 "vendor": null,
 "threatfox": null,
@@ -425,13 +438,6 @@
 "url": "https://otx.alienvault.com/indicator/ipv4/8.210.69.51"
 },
 "otx_checked": "2026-12-01T09:40:08.401858+00:00"
-},
-"domain:7zr.exe": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T09:40:10.411337+00:00"
 },
 "domain:accurasofthire.com": {
 "vendor": null,
@@ -627,20 +633,6 @@
 "url": "https://otx.alienvault.com/indicator/ipv4/91.211.251.112"
 },
 "otx_checked": "2026-12-01T09:40:45.732118+00:00"
-},
-"domain:winui.button": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T09:40:47.287186+00:00"
-},
-"domain:happyone.msbuildanalyzer": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T09:40:48.493524+00:00"
 },
 "hash:9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507": {
 "vendor": null,
@@ -867,13 +859,6 @@
 },
 "otx_checked": "2026-12-01T09:41:53.600239+00:00"
 },
-"domain:militaryheritageproposal.doc": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T09:41:55.131792+00:00"
-},
 "url:https://remote.medochomie.com/api/ClientDownloads/WindowsInstaller/0f3db892-22d4-4479-a7ec-e54a375bd19c": {
 "vendor": null,
 "threatfox": null,
@@ -1036,20 +1021,6 @@
 },
 "otx_checked": "2026-12-01T09:42:37.687422+00:00"
 },
-"domain:netcapa.exe": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T09:42:39.299537+00:00"
-},
-"domain:setting.conf": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T09:43:10.848640+00:00"
-},
 "domain:masterdarky.com": {
 "vendor": null,
 "threatfox": null,
@@ -1091,27 +1062,6 @@
 "url": "https://otx.alienvault.com/indicator/ipv4/74.208.158.106"
 },
 "otx_checked": "2026-12-01T09:43:18.007141+00:00"
-},
-"domain:windowsupdate.msi": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T09:43:19.579310+00:00"
-},
-"domain:marker.txt": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T09:43:20.849306+00:00"
-},
-"domain:sync.bat": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T09:43:22.084104+00:00"
 },
 "domain:oskeysetup.com": {
 "vendor": null,
@@ -1174,57 +1124,195 @@
 "otx_checked": "2026-12-01T09:43:36.732336+00:00"
 },
 "hash:0cf0271c3564881fce95f44c649bd745": {
-"vendor": null
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-01T14:22:14.765769+00:00",
+"otx": {
+"pulses": 4,
+"url": "https://otx.alienvault.com/indicator/file/0cf0271c3564881fce95f44c649bd745"
+},
+"otx_checked": "2026-12-01T14:22:14.891515+00:00"
 },
 "hash:985c3972712218c62d2418b41056dba5fe883ca5104d8ec12041f8611db344f9": {
-"vendor": null
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-01T14:22:16.886540+00:00",
+"otx": {
+"pulses": 4,
+"url": "https://otx.alienvault.com/indicator/file/985c3972712218c62d2418b41056dba5fe883ca5104d8ec12041f8611db344f9"
+},
+"otx_checked": "2026-12-01T14:22:17.020264+00:00"
 },
 "hash:485055033bcddfde56325c0d2feea4f2": {
-"vendor": null
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-01T14:22:18.979768+00:00",
+"otx": {
+"pulses": 4,
+"url": "https://otx.alienvault.com/indicator/file/485055033bcddfde56325c0d2feea4f2"
 },
-"domain:activeser.jsp": {
-"vendor": null
-},
-"domain:u.jsp": {
-"vendor": null
-},
-"domain:123.rar": {
-"vendor": null
+"otx_checked": "2026-12-01T14:22:19.112646+00:00"
 },
 "ip:41.216.188.11": {
-"vendor": null
+"vendor": null,
+"threatfox": {
+"id": "1886220",
+"confidence": 75,
+"malware": "Overlord RAT",
+"threat": "botnet_cc",
+"first_seen": "2026-08-24 13:22:51 UTC",
+"url": "https://threatfox.abuse.ch/ioc/1886220/"
+},
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-01T14:22:21.254117+00:00",
+"otx": {
+"pulses": 15,
+"url": "https://otx.alienvault.com/indicator/ipv4/41.216.188.11"
+},
+"otx_checked": "2026-12-01T14:22:22.498295+00:00"
 },
 "domain:gofile.io": {
-"vendor": null
+"vendor": {
+"url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/f3d2ef8803c6dbc31f37b4b02dd2fdb961809d10/2026-11-05-Site-impersonating-rodecaster-distributes-Santa-Stealer.txt"
+},
+"threatfox": null,
+"urlhaus": {
+"url": "https://urlhaus.abuse.ch/host/gofile.io/",
+"threat": null,
+"status": null,
+"url_count": "20",
+"first_seen": "2022-04-08 06:16:04 UTC"
+},
+"bazaar": null,
+"abuse_checked": "2026-12-01T14:22:24.468243+00:00",
+"otx": {
+"pulses": 26,
+"url": "https://otx.alienvault.com/indicator/domain/gofile.io"
+},
+"otx_checked": "2026-12-01T14:22:27.822423+00:00"
 },
 "domain:tibetpost.net": {
-"vendor": null
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-01T14:22:29.808584+00:00",
+"otx": {
+"pulses": 19,
+"url": "https://otx.alienvault.com/indicator/domain/tibetpost.net"
+},
+"otx_checked": "2026-12-01T14:22:32.115668+00:00"
 },
 "domain:buildersemp.sharepoint.com": {
-"vendor": null
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-01T14:22:33.979525+00:00",
+"otx": null,
+"otx_checked": "2026-12-01T14:22:34.082120+00:00"
 },
 "ip:27.102.66.162": {
-"vendor": null
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-01T14:22:35.852926+00:00",
+"otx": {
+"pulses": 9,
+"url": "https://otx.alienvault.com/indicator/ipv4/27.102.66.162"
+},
+"otx_checked": "2026-12-01T14:22:36.954589+00:00"
 },
 "hash:74b025084026d8d9a64661bf995d835b": {
-"vendor": null
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-01T14:22:38.949434+00:00",
+"otx": {
+"pulses": 6,
+"url": "https://otx.alienvault.com/indicator/file/74b025084026d8d9a64661bf995d835b"
+},
+"otx_checked": "2026-12-01T14:22:40.023589+00:00"
 },
 "hash:14ec33ea808e697870d00c5e434c2952": {
-"vendor": null
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-01T14:22:42.007488+00:00",
+"otx": {
+"pulses": 10,
+"url": "https://otx.alienvault.com/indicator/file/14ec33ea808e697870d00c5e434c2952"
+},
+"otx_checked": "2026-12-01T14:22:42.831302+00:00"
 },
 "hash:552f0a9cc5fc3755721fa49be05e8035": {
-"vendor": null
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-01T14:22:44.778969+00:00",
+"otx": {
+"pulses": 5,
+"url": "https://otx.alienvault.com/indicator/file/552f0a9cc5fc3755721fa49be05e8035"
+},
+"otx_checked": "2026-12-01T14:22:46.010549+00:00"
 },
 "hash:e9d4081fac4a5111e6856f333d490439": {
-"vendor": null
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-01T14:22:47.971570+00:00",
+"otx": {
+"pulses": 8,
+"url": "https://otx.alienvault.com/indicator/file/e9d4081fac4a5111e6856f333d490439"
+},
+"otx_checked": "2026-12-01T14:22:49.198973+00:00"
 },
 "hash:3896d44bc6d517291c60ee3f70543a31": {
-"vendor": null
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-01T14:22:51.155890+00:00",
+"otx": {
+"pulses": 5,
+"url": "https://otx.alienvault.com/indicator/file/3896d44bc6d517291c60ee3f70543a31"
+},
+"otx_checked": "2026-12-01T14:22:52.376811+00:00"
 },
 "hash:b930fb3ab14fe45b378d5acfa6e0a763": {
-"vendor": null
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-01T14:22:54.290317+00:00",
+"otx": {
+"pulses": 5,
+"url": "https://otx.alienvault.com/indicator/file/b930fb3ab14fe45b378d5acfa6e0a763"
+},
+"otx_checked": "2026-12-01T14:22:55.227992+00:00"
 },
 "hash:6a54f8008ee659b6923abf5dba2b2cc1": {
-"vendor": null
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-01T14:22:57.210265+00:00",
+"otx": {
+"pulses": 5,
+"url": "https://otx.alienvault.com/indicator/file/6a54f8008ee659b6923abf5dba2b2cc1"
+},
+"otx_checked": "2026-12-01T14:22:57.983120+00:00"
 }
 }
