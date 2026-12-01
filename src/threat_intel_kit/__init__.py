@@ -15,7 +15,7 @@ warnings.filterwarnings("ignore", category=Warning, module="urllib3")
 from . import config  # noqa: E402
 from .attack import Resolver, load_index  # noqa: E402
 from .collect import fetch_all_feeds, fetch_full_text, fetch_kev  # noqa: E402
-from . import actors, cve_intel, exports, ransomware, techniques  # noqa: E402
+from . import actors, changes, cve_intel, exports, ransomware, techniques  # noqa: E402
 from .correlate import ROUNDUP_RE, correlate  # noqa: E402
 from .heuristic import HeuristicExtractor  # noqa: E402
 
@@ -250,7 +250,7 @@ def build_dashboard(store: dict, feed_status: dict, kev: list[dict], resolver: R
         "sectors": dict(sector_counts.most_common(12)),
         "countries": dict(country_counts.most_common(12)),
     }, {"cves": cve_view, "iocs": ioc_export["iocs"], "actors": profiles, "techniques": tech_view,
-         "ransomware": rw_view}
+         "ransomware": rw_view, "result": result}
 
 
 def run(use_ai: bool, refresh_attack: bool = False) -> None:
@@ -296,6 +296,8 @@ def run(use_ai: bool, refresh_attack: bool = False) -> None:
     dashboard["last_run"] = store["runs"][-1]
     save_store(store)
     config.SITE_DATA_FILE.parent.mkdir(parents=True, exist_ok=True)
+    changes.build(started, dashboard, extras["result"], extras["cves"], extras["actors"], extras["ransomware"],
+                  {tid: t["name"] for tid, t in resolver.techniques.items()})
     config.SITE_DATA_FILE.write_text(json.dumps(dashboard, ensure_ascii=False, separators=(",", ":")))
     def side_file(name: str, payload: dict) -> None:
         (config.SITE_DATA_FILE.parent / name).write_text(

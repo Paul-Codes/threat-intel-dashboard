@@ -329,3 +329,13 @@ footer { padding: 18px; text-align: center; font: 10.5px var(--mono); color: var
 .stack-col i { display: block; min-height: 1px; }
 .stack-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 8px; font: 11px var(--mono); color: var(--dim); }
 .stack-legend i { display: inline-block; width: 9px; height: 9px; margin-right: 5px; vertical-align: -1px; }
+
+/* ---------- what's new ---------- */
+.new-badge { display: inline-block; margin-left: 6px; padding: 0 5px; font: 9.5px var(--mono); letter-spacing: .08em;
+  color: #1a0d22; background: #7dffb3; border-radius: 3px; vertical-align: 1px; }
+.new-sec { margin: 18px 0; }
+.new-sec h3 { font-size: 13px; margin-bottom: 6px; }
+.new-kv { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 8px; }
+.new-kv > div { border: 1px solid var(--line); padding: 6px 8px; }
+.new-kv .k { font: 9px var(--mono); color: var(--faint); letter-spacing: 0.15em; text-transform: uppercase; }
+.new-kv .v { font: 18px var(--mono); color: var(--pink); }

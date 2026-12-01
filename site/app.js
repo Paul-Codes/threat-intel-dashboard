@@ -9,7 +9,7 @@ const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", techn
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-const state = { data: null, ents: {}, arts: {}, stories: {}, related: {}, cves: {}, cveList: [], iocs: [], iocsByArticle: {}, actors: {}, actorList: [], techs: {}, techView: null, rw: null, rwGroups: {}, rwByEntity: {} };
+const state = { data: null, ents: {}, arts: {}, stories: {}, related: {}, cves: {}, cveList: [], iocs: [], iocsByArticle: {}, actors: {}, actorList: [], techs: {}, techView: null, rw: null, rwGroups: {}, rwByEntity: {}, changes: null, isNew: new Set() };
 const $ = (id) => document.getElementById(id);
 
 // ---------- tiny DOM helpers ----------
@@ -112,7 +112,30 @@ async function load() {
       }
     }
   } catch { /* ransomware data is optional */ }
+  try {
+    const cr = await fetch("data/changes.json", { cache: "no-cache" });
+    if (cr.ok) {
+      state.changes = await cr.json();
+      const w = state.changes.windows["1d"];
+      if (w) {
+        const add = (x) => state.isNew.add(x);
+        w.articles.forEach((a) => add(`a:${a}`));
+        w.stories_new.forEach((x) => add(`s:${x.id}`));
+        w.stories_grown.forEach((x) => add(`s:${x.id}`));
+        w.entities_new.forEach((x) => add(x.key));
+        [...w.cves.kev_added, ...w.cves.ransomware, ...w.cves.epss_jumps.map((x) => x.id), ...w.cves.poc_new.map((x) => x.id)]
+          .forEach((id) => add(`cve:${id}`));
+        if (w.ransomware) {
+          w.ransomware.victims.forEach((v) => add(`v:${v.g}|${v.t}`));
+          [...w.ransomware.groups_new, ...w.ransomware.surges.map((x) => x.name)].forEach((g) => add(`rw:${g}`));
+        }
+      }
+    }
+  } catch { /* what's-new data is optional */ }
 }
+
+// ---------- what's new helpers ----------
+const newBadge = (key) => (state.isNew.has(key) ? el("span", { class: "new-badge", title: "New since the previous day's run" }, "NEW") : null);
 
 // ---------- ransomware helpers ----------
 const RW_COLORS = ["#ff4fb0", "#a184ff", "#6fd6ff", "#ffc46b", "#7dffb3", "#ff7a6b"];
@@ -140,7 +163,7 @@ function ransomSection(entityKey) {
 function victimRow(v, showGroup = true) {
   return el("tr", { title: v.x || "" },
     el("td", { class: "dim" }, v.d.slice(0, 10)),
-    el("td", {}, v.t, v.w ? el("div", { class: "dim", style: { fontSize: "10.5px" } }, v.w) : null),
+    el("td", {}, v.t, newBadge(`v:${v.g}|${v.t}`), v.w ? el("div", { class: "dim", style: { fontSize: "10.5px" } }, v.w) : null),
     showGroup ? el("td", {}, el("a", { href: rwKey(v.g) }, v.g)) : null,
     el("td", { class: "dim" }, v.s),
     el("td", { class: "dim" }, v.c));
@@ -384,7 +407,7 @@ function renderCard(e) {
   const peak = Math.max(...days, 1);
   const card = el("div", { class: "card", style: tc(e.type), role: "button", tabindex: "0", "aria-label": `${TYPE_LABEL[e.type]} ${e.name}` },
     el("div", { class: "tab" }, el("span", {}, `${TYPE_LABEL[e.type]}${e.attack_id && e.type !== "technique" ? " / " + e.attack_id : ""}`), el("span", {}, e.score.toFixed(0))),
-    el("div", { class: "name" }, e.type === "technique" ? `${e.name}` : e.name),
+    el("div", { class: "name" }, e.type === "technique" ? `${e.name}` : e.name, newBadge(e.key)),
     el("div", { class: "meta" }, ...meta.map((m) => el("div", {}, m))),
     e.type === "cve" ? el("div", { class: "badges" }, ...cveBadges(state.cves[e.name])) : null,
     el("div", { class: "bars" }, ...days.map((d) => el("i", { style: { height: `${(d / peak) * 100}%` } }))),
@@ -479,7 +502,7 @@ function renderPanels() {
   $("stories-n").textContent = d.stories.length;
   $("p-stories").replaceChildren(...d.stories.slice(0, 10).map((s) =>
     el("div", { class: "list-row", onclick: () => (location.hash = `#/s/${s.id}`) },
-      el("div", { class: "t" }, sev(s.severity), s.title),
+      el("div", { class: "t" }, sev(s.severity), s.title, newBadge(`s:${s.id}`)),
       el("div", { class: "s" }, `${s.articles.length} reports · ${s.sources.slice(0, 3).join(", ")} · ${ago(s.last_seen)}`))));
 
   // Exports panel (Sentinel)
@@ -533,6 +556,17 @@ function renderPanels() {
     $("p-tactics").replaceChildren(el("div", { class: "dim" }, "Technique mapping fills in as the Claude engine reads articles."));
   }
 
+  const w1 = state.changes && state.changes.windows["1d"];
+  $("p-new").replaceChildren(...(w1 ? [
+    el("div", { class: "dim mono", style: { fontSize: "11px", marginBottom: "6px" } }, `vs run ${Math.round(w1.hours)}h ago`),
+    ...[["New reports", w1.articles_new], ["New stories", w1.stories_new.length], ["Stories with new sources", w1.stories_grown.length],
+      ["New actors & malware", w1.entities_new.filter((e) => e.type !== "cve").length],
+      ["Added to KEV", w1.cves.kev_added.length], ["EPSS jumps", w1.cves.epss_jumps.length],
+      ["Ransomware victims", w1.ransomware ? w1.ransomware.victims_new : "–"]].map(([k, n]) =>
+      el("div", { class: "feed-row" }, el("span", {}, k), el("span", { class: n ? "" : "dim" }, n))),
+    el("div", { class: "btnrow", style: { marginTop: "10px" } }, el("a", { class: "btn ghost", href: "#/new" }, "What's new →"))]
+    : [el("div", { class: "dim" }, "Appears once there's a previous day's run to compare with.")]));
+
   if (state.rw) {
     const rw = state.rw;
     $("p-ransom").replaceChildren(
@@ -584,7 +618,7 @@ function closeDrawer() {
 
 function articleRow(a) {
   return el("div", { class: "list-row" },
-    el("div", { class: "t" }, sev(a.severity), el("a", { href: a.url, target: "_blank", rel: "noopener noreferrer" }, a.title)),
+    el("div", { class: "t" }, sev(a.severity), el("a", { href: a.url, target: "_blank", rel: "noopener noreferrer" }, a.title), newBadge(`a:${a.id}`)),
     el("div", { class: "s" }, `${a.source} · ${fmtDate(a.published)}${a.method === "ai" ? " · AI-extracted" : ""}`),
     a.summary ? el("div", { class: "dim", style: { fontSize: "12.5px", marginTop: "3px" } }, a.summary) : null);
 }
@@ -806,7 +840,7 @@ function viewRansomware() {
     el("div", { class: "rw-grid" },
       panel("Victims per day · top groups", stackedDaily(rw.groups, rw.days)),
       panel("Most active · 7 days", ...rw.groups.slice(0, 12).map((g) => el("div", { class: "list-row", onclick: () => (location.hash = rwKey(g.name)) },
-        el("div", { class: "t" }, g.name, el("span", { class: "dim" }, `  ${g.count_7d} / ${g.count_30d}`),
+        el("div", { class: "t" }, g.name, newBadge(`rw:${g.name}`), el("span", { class: "dim" }, `  ${g.count_7d} / ${g.count_30d}`),
           g.entities.length ? el("span", { class: "badge", style: { marginLeft: "6px" } }, "in news") : null),
         el("div", { class: "s dim mono" }, trendText(g.count_7d, g.prev_7d))))),
       panel("Sectors · 30 days", ...barRows(rw.sectors.slice(0, 12), (s) => { sSel.value = s; draw(); })),
@@ -814,6 +848,65 @@ function viewRansomware() {
     el("h3", { style: { marginTop: "18px" } }, "Victims"),
     el("div", { class: "toolbar" }, q, gSel, sSel, cSel), count,
     el("table", { class: "ents" }, el("thead", {}, el("tr", {}, ...["Discovered", "Victim", "Group", "Sector", "Country"].map((h) => el("th", {}, h)))), body)];
+}
+
+function viewNew() {
+  const ch = state.changes;
+  if (!ch || (!ch.windows["1d"] && !ch.windows["7d"])) {
+    return [el("h2", {}, "What's new"), el("div", { class: "dim" },
+      "Changes appear once there is a previous day's run to compare with. Each run saves a daily snapshot.")];
+  }
+  const sel = el("select", { "aria-label": "Compare with" },
+    el("option", { value: "1d" }, "Since yesterday"), el("option", { value: "7d" }, "Last 7 days"));
+  const params = new URLSearchParams((location.hash.split("?")[1]) || "");
+  if (params.get("w") === "7d") sel.value = "7d";
+  const out = el("div", {});
+  const section = (title, items, render) => items && items.length
+    ? el("section", { class: "new-sec" }, el("h3", {}, `${title} (${items.length})`), ...render(items)) : null;
+  const cveLink = (id) => el("a", { href: `#/e/${encodeURIComponent("cve:" + id)}` }, id);
+  const draw = () => {
+    const w = ch.windows[sel.value];
+    if (!w) { out.replaceChildren(el("div", { class: "dim" }, "No baseline for this window yet.")); return; }
+    const base = new Date(w.baseline_at);
+    const stat = (k, v) => el("div", {}, el("div", { class: "k" }, k), el("div", { class: "v" }, v));
+    const rwNew = w.ransomware ? w.ransomware.victims_new : "–";
+    const cveChanges = w.cves.kev_added.length + w.cves.ransomware.length + w.cves.epss_jumps.length + w.cves.poc_new.length;
+    const ents = (type) => w.entities_new.filter((e) => e.type === type);
+    out.replaceChildren(...[
+      el("div", { class: "dim mono", style: { fontSize: "11px", marginBottom: "10px" } },
+        `Compared with the run at ${base.toISOString().slice(0, 16).replace("T", " ")} UTC (${Math.round(w.hours)} hours earlier).`),
+      el("div", { class: "kv new-kv" }, stat("New reports", w.articles_new), stat("New stories", w.stories_new.length),
+        stat("New entities", w.entities_new.length), stat("CVE changes", cveChanges), stat("Ransomware victims", rwNew)),
+      section("New stories", w.stories_new, (xs) => xs.map((x) => el("div", { class: "list-row", onclick: () => (location.hash = `#/s/${x.id}`) },
+        el("div", { class: "t" }, x.title), el("div", { class: "s" }, x.sources.join(", "))))),
+      section("Stories with new sources", w.stories_grown, (xs) => xs.map((x) => el("div", { class: "list-row", onclick: () => (location.hash = `#/s/${x.id}`) },
+        el("div", { class: "t" }, x.title), el("div", { class: "s" }, `+ ${x.new_sources.join(", ")}`)))),
+      section("New actors", ents("actor"), (xs) => [el("div", {}, ...xs.map((e) => chip(e.key)))]),
+      section("New malware & tools", ents("malware"), (xs) => [el("div", {}, ...xs.map((e) => chip(e.key)))]),
+      section("CVEs in the news for the first time", ents("cve"), (xs) => [el("div", {}, ...xs.map((e) => chip(e.key)))]),
+      section("Added to CISA KEV", w.cves.kev_added, (xs) => [el("div", { class: "mono" }, ...xs.flatMap((id) => [cveLink(id), " "]))]),
+      section("Newly flagged as used by ransomware", w.cves.ransomware, (xs) => [el("div", { class: "mono" }, ...xs.flatMap((id) => [cveLink(id), " "]))]),
+      section("EPSS jumps", w.cves.epss_jumps, (xs) => xs.map((x) => el("div", { class: "list-row mono" },
+        cveLink(x.id), ` ${pct(x.from)} → ${pct(x.to)}`))),
+      section("First public exploit or PoC", w.cves.poc_new, (xs) => xs.map((x) => el("div", { class: "list-row mono" },
+        cveLink(x.id), ` ${x.count} exploit/PoC repo(s)`))),
+      section("Actors using techniques not seen for them before", w.actor_techniques, (xs) => xs.map((x) => el("div", { class: "list-row" },
+        el("div", { class: "t" }, el("a", { href: `#/e/${encodeURIComponent("actor:" + x.name)}` }, x.name)),
+        el("div", {}, ...x.techniques.map((t) => el("a", { class: "chip", style: tc("technique"), href: `#/e/${encodeURIComponent("technique:" + t.id)}` }, `${t.id} ${t.name}`)))))),
+      w.ransomware && w.ransomware.victims_new ? el("section", { class: "new-sec" },
+        el("h3", {}, `Ransomware: ${w.ransomware.victims_new} new victims claimed`),
+        w.ransomware.surges.length ? el("div", { class: "warn" }, "Surging: ",
+          ...w.ransomware.surges.flatMap((g, i) => [i ? ", " : "", el("a", { href: rwKey(g.name) }, g.name), ` ${g.new} new (about ${g.expected} expected)`])) : null,
+        w.ransomware.groups_new.length ? el("div", { class: "dim", style: { margin: "6px 0" } }, "Groups not seen before: ",
+          ...w.ransomware.groups_new.flatMap((g, i) => [i ? ", " : "", el("a", { href: rwKey(g) }, g)])) : null,
+        ...barRows(w.ransomware.by_group, (g) => (location.hash = rwKey(g))),
+        el("table", { class: "ents", style: { marginTop: "10px" } }, el("tbody", {}, ...w.ransomware.victims.slice(0, 25).map((v) => victimRow(v))))) : null,
+      section("New reports", w.articles.map((id) => state.arts[id]).filter(Boolean), (xs) => xs.map(articleRow)),
+    ].filter(Boolean));
+  };
+  sel.addEventListener("change", draw);
+  draw();
+  return [el("h2", {}, "What's new"), el("div", { class: "toolbar" }, sel), out];
 }
 
 function viewTechniques() {
@@ -1034,7 +1127,7 @@ function viewStories() {
       .filter((s) => !term || s.title.toLowerCase().includes(term) || s.entities.some((k) => k.toLowerCase().includes(term)))
       .map((s) => el("div", { class: "story", onclick: () => (location.hash = `#/s/${s.id}`) },
         el("div", { class: "m" }, sev(s.severity), `${s.articles.length} reports · ${s.sources.join(", ")} · ${ago(s.last_seen)}`),
-        el("div", { class: "t" }, s.title),
+        el("div", { class: "t" }, s.title, newBadge(`s:${s.id}`)),
         s.summary ? el("p", {}, s.summary) : null,
         el("div", {}, ...s.shared_entities.map(chip)))));
   };
@@ -1110,7 +1203,7 @@ function viewCves() {
     }).slice(0, 300).map((c) => {
       const product = c.kev ? `${c.kev.vendor} ${c.kev.product}` : c.products.length ? `${c.products[0].vendor} ${c.products[0].product}` : "";
       return el("tr", { onclick: () => (location.hash = `#/e/${encodeURIComponent("cve:" + c.id)}`) },
-        el("td", { style: { color: "var(--c-cve)" } }, c.id),
+        el("td", { style: { color: "var(--c-cve)" } }, c.id, newBadge(`cve:${c.id}`)),
         el("td", { class: "dim" }, product),
         el("td", {}, pct(c.epss)),
         el("td", {}, c.cvss ? `${c.cvss.score}` : "–"),
@@ -1145,7 +1238,7 @@ function viewAbout() {
 // ---------- routing ----------
 function route(fromNav = true) {
   const h = decodeURIComponent(location.hash || "#/");
-  const views = { "#/stories": viewStories, "#/actors": viewActors, "#/techniques": viewTechniques, "#/ransomware": viewRansomware, "#/cves": viewCves, "#/entities": viewEntities, "#/feed": viewFeed, "#/about": viewAbout };
+  const views = { "#/stories": viewStories, "#/actors": viewActors, "#/techniques": viewTechniques, "#/ransomware": viewRansomware, "#/new": viewNew, "#/cves": viewCves, "#/entities": viewEntities, "#/feed": viewFeed, "#/about": viewAbout };
   const detail = h.startsWith("#/e/") || h.startsWith("#/s/");
   if (!detail) {
     state.returnTo = h;
@@ -1153,7 +1246,7 @@ function route(fromNav = true) {
     const page = views[h.split("?")[0]];
     $("overview").classList.toggle("hidden", !!page);
     $("view").classList.toggle("hidden", !page);
-    if (page) { $("view").replaceChildren(...page()); window.scrollTo(0, 0); }
+    if (page) { $("view").replaceChildren(...page().filter(Boolean)); window.scrollTo(0, 0); }
     else if (fromNav) requestAnimationFrame(() => streams && streams.relayout());
     for (const a of document.querySelectorAll(".brand nav a")) {
       a.classList.toggle("active", (a.getAttribute("href") === h.split("?")[0]) || (h === "#/" && a.dataset.view === "overview"));
