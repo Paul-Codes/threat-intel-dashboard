@@ -64,6 +64,30 @@ def ai_calls_today(store: dict) -> int:
     return sum((r.get("usage") or {}).get("calls", 0) for r in store["runs"] if r["at"].startswith(today))
 
 
+def account_problem(exc: Exception) -> str | None:
+    """Why Claude can't be used for the rest of this run, or None for a one-article failure.
+
+    Out of credit, a bad or revoked key, rate limits, outages and network failures are
+    not the article's fault: stop calling Claude, mark nothing, and retry next run.
+    """
+    try:
+        import anthropic
+    except ImportError:
+        return None
+    msg = str(exc).lower()
+    if isinstance(exc, anthropic.BadRequestError) and ("credit balance" in msg or "billing" in msg):
+        return "Claude credit exhausted"
+    if isinstance(exc, (anthropic.AuthenticationError, anthropic.PermissionDeniedError)):
+        return "Claude account or key problem"
+    if isinstance(exc, anthropic.RateLimitError):
+        return "Claude rate or spend limit reached"
+    if isinstance(exc, (anthropic.InternalServerError, anthropic.APIConnectionError)):
+        return "Claude unavailable"
+    if isinstance(exc, anthropic.APIStatusError) and exc.status_code in (402, 529):
+        return "Claude credit exhausted" if exc.status_code == 402 else "Claude unavailable"
+    return None
+
+
 def process_new(store: dict, entries: list[dict], heuristic: HeuristicExtractor, ai) -> dict:
     """Extract intel from new articles; with AI on, also upgrade keyword-only ones.
 
@@ -113,9 +137,17 @@ def process_new(store: dict, entries: list[dict], heuristic: HeuristicExtractor,
             try:
                 extraction, method = ai.extract(entry, text), "ai"
             except Exception as exc:  # one bad article must not stop the run
-                stats["ai_failed"] += 1
-                record["ai_failed"] = True  # don't retry it on every run
-                print(f"[ai] {entry['source']}: {entry['title'][:60]!r}: {exc}")
+                reason = account_problem(exc)
+                if reason:
+                    # Not this article's fault: stop using Claude for the rest of the run and
+                    # mark nothing, so the backlog is picked up once credit/access is back.
+                    print(f"[ai] {reason}: stopping Claude for this run (keyword-only). {type(exc).__name__}: {exc}")
+                    stats["ai_stopped"] = reason
+                    ai_budget = 0
+                else:
+                    stats["ai_failed"] += 1
+                    record["ai_failed"] = True  # don't retry it on every run
+                    print(f"[ai] {entry['source']}: {entry['title'][:60]!r}: {exc}")
         elif ai is not None:
             stats["left_for_next_run"] += 1  # new, keyword-only for now; Claude upgrades it later
         if extraction is None:
@@ -325,6 +357,9 @@ def run(use_ai: bool, refresh_attack: bool = False) -> None:
 
     stats = process_new(store, entries, heuristic, ai)
     print(f"[extract] {stats}")
+    usage = ai.usage if ai else None
+    if stats.get("ai_stopped"):
+        ai = None  # skip the product look-up, quality checks and briefing too; next run retries
     prune(store)
 
     products = ProductNames(kev_all)
@@ -387,7 +422,7 @@ def run(use_ai: bool, refresh_attack: bool = False) -> None:
 
     store["runs"].append({
         "at": started.isoformat(), "seconds": round((_now() - started).total_seconds(), 1),
-        "stats": stats, "usage": ai.usage if ai else None,
+        "stats": stats, "usage": usage,
     })
     dashboard["last_run"] = store["runs"][-1]
     save_store(store)
@@ -411,8 +446,8 @@ def run(use_ai: bool, refresh_attack: bool = False) -> None:
     s = dashboard["stats"]
     print(f"[publish] {s['articles_30d']} articles, {len(dashboard['entities'])} entities, "
           f"{s['stories']} stories -> {config.SITE_DATA_FILE.relative_to(config.ROOT)}")
-    if ai:
-        print(f"[usage] {ai.usage}")
+    if usage:
+        print(f"[usage] {usage}")
 
 
 def main() -> None:
