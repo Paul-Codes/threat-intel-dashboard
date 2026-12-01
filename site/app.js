@@ -3,9 +3,9 @@
 // is only ever inserted with textContent (never innerHTML), and links are
 // restricted to http(s).
 // The ?v= query keeps these modules in step with app.js after a deploy (Pages caches for 10 minutes).
-import { startStreams } from "./streams.js?v=20261201h";
-import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261201h";
-import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261201h";
+import { startStreams } from "./streams.js?v=20261201i";
+import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261201i";
+import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261201i";
 
 const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", technique: "#6fd6ff" };
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
@@ -1335,7 +1335,7 @@ function resumeAnims() {
 }
 function startCoreOnce() {
   if (core || state.lite) return;
-  import("./core.js?v=20261201h").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
+  import("./core.js?v=20261201i").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
 }
 // Lite mode hides the 3D map: default on small screens and with reduced motion; remembered per browser.
 function initLite() {
