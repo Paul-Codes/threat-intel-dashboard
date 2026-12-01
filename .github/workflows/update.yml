@@ -1,10 +1,11 @@
 name: Update threat intel
 
 on:
-  # Automatic polling is PAUSED while the dashboard is being developed, to save
-  # Claude credit. Uncomment to re-enable (every 6 hours).
-  # schedule:
-  #   - cron: "17 */6 * * *"
+  # Every 6 hours (00:17, 06:17, 12:17, 18:17 UTC). Claude spend stays within
+  # TIK_MAX_AI_PER_DAY (120 calls/day across all runs) and TIK_MAX_VERIFY_PER_DAY.
+  # To pause, comment these two lines out again.
+  schedule:
+    - cron: "17 */6 * * *"
   workflow_dispatch:          # "Run workflow" button
     inputs:
       max_new:

@@ -621,3 +621,13 @@ body { height: auto; min-height: 100%; }
   /* Wide tables (CVEs, IOCs, victims) scroll sideways inside themselves instead of being cut off. */
   table.ents, .brief-table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
 }
+
+/* ---------- logo ---------- */
+.tb-brand { display: flex; align-items: center; gap: 10px; flex: none; color: var(--text); text-decoration: none; }
+.tb-brand:hover { text-decoration: none; }
+.tb-logo { width: 32px; height: 32px; flex: none; filter: drop-shadow(0 0 6px rgba(255, 79, 176, 0.35)); }
+:root[data-theme="light"] .tb-logo, :root[data-theme="contrast"] .tb-logo { filter: none; }
+@media (max-width: 720px) {
+  .tb-brand { order: 0; gap: 8px; }
+  .tb-logo { width: 26px; height: 26px; }
+}
