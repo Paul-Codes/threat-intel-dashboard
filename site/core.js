@@ -1,6 +1,6 @@
 // The "threat core": a slowly turning faceted crystal inside a ring, with a
 // drifting particle field. Pure decoration, drawn with three.js (WebGL).
-import * as THREE from "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js";
+import * as THREE from "./vendor/three-0.160.0.module.min.js";  // served from this site (see vendor/README.md)
 
 // isActive(): false while the overview is off screen, so the loop stops (saves battery).
 export function startCore(canvas, { reduced = false, isActive = () => true } = {}) {
