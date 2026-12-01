@@ -3,9 +3,9 @@
 // is only ever inserted with textContent (never innerHTML), and links are
 // restricted to http(s).
 // The ?v= query keeps these modules in step with app.js after a deploy (Pages caches for 10 minutes).
-import { startStreams } from "./streams.js?v=20261201k";
-import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261201k";
-import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261201k";
+import { startStreams } from "./streams.js?v=20261201n";
+import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261201n";
+import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261201n";
 
 const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", technique: "#6fd6ff" };
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
@@ -1335,7 +1335,7 @@ function resumeAnims() {
 }
 function startCoreOnce() {
   if (core || state.lite) return;
-  import("./core.js?v=20261201k").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
+  import("./core.js?v=20261201n").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
 }
 // Lite mode hides the 3D map: default on small screens and with reduced motion; remembered per browser.
 function initLite() {
@@ -2692,7 +2692,12 @@ function route(fromNav = true) {
     if (page) { $("view").replaceChildren(...page().filter(Boolean)); window.scrollTo(0, 0); }
     else { if (fromNav) requestAnimationFrame(() => streams && streams.relayout()); resumeAnims(); }
     for (const a of document.querySelectorAll(".brand nav a")) {
-      a.classList.toggle("active", (a.getAttribute("href") === h.split("?")[0]) || (h === "#/" && a.dataset.view === "overview"));
+      const on = (a.getAttribute("href") === h.split("?")[0]) || (h === "#/" && a.dataset.view === "overview");
+      a.classList.toggle("active", on);
+      // On phones the tabs scroll sideways: keep the current one visible.
+      if (on && a.parentElement.scrollWidth > a.parentElement.clientWidth) {
+        a.parentElement.scrollTo({ left: a.offsetLeft - 16, behavior: reduced ? "auto" : "smooth" });
+      }
     }
     return;
   }

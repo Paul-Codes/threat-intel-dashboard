@@ -591,3 +591,33 @@ input[type="search"]::-webkit-search-results-button { -webkit-appearance: none; 
   .topbar .tb-nav { padding: 0 16px; flex-direction: row; align-items: stretch; }
   .tb-nav nav { gap: 0 14px; }
 }
+
+/* ---------- headline numbers stay visible: part of the fixed header ---------- */
+.topbar .stats { border-top: 1px solid var(--line); border-bottom: 0; background: transparent; }
+.topbar .stats .stat { padding: 5px 14px; }
+.topbar .stats .stat .v { font-size: 15px; }
+@media (max-width: 720px) {
+  /* On phones a fixed 3x3 grid would cover half the screen: one compact row you can swipe instead. */
+  .topbar .stats { display: flex; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity; }
+  .topbar .stats::-webkit-scrollbar { display: none; }
+  .topbar .stats .stat { flex: 0 0 auto; min-width: 92px; padding: 4px 10px; scroll-snap-align: start; }
+  .topbar .stats .stat .k { font-size: 10px; }
+  .topbar .stats .stat .v { font-size: 14px; }
+}
+/* overflow-x: hidden on body turns it into a scroll container, which stops the sticky header
+   sticking in Chromium browsers. clip prevents sideways scroll without that side effect. */
+body { overflow-x: clip; }
+/* The body must grow with its content: a sticky header only sticks inside its parent, and a
+   body fixed at 100% of the window let the header scroll away after the first screen. */
+body { height: auto; min-height: 100%; }
+@media (max-width: 720px) {
+  /* Fixed header on phones: tabs become one swipeable row so the header stays small. */
+  .tb-nav nav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .tb-nav nav::-webkit-scrollbar { display: none; }
+  .tb-nav nav a { flex: none; }
+}
+@media (max-width: 720px) {
+  /* Wide tables (CVEs, IOCs, victims) scroll sideways inside themselves instead of being cut off. */
+  table.ents, .brief-table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+}
