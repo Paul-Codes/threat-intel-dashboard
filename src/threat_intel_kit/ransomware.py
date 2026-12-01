@@ -23,7 +23,8 @@ from .correlate import ROUNDUP_RE
 
 RL_URL = "https://data.ransomware.live/victims.json"
 RANSOMLOOK_URL = "https://www.ransomlook.io/api/recent"
-OUT_FILE = SITE_DIR / "data" / "ransomware.json"
+OUT_FILE = SITE_DIR / "data" / "ransomware.json"            # summary: loads with the overview
+VICTIMS_FILE = SITE_DIR / "data" / "ransomware_victims.json"  # the victim list: loaded when needed
 DAYS = 30
 MIN_REFETCH = timedelta(minutes=30)  # ransomware.live asks for at most one download per 30 minutes
 UNKNOWN = {"", "not found", "unknown", "n/a", "none"}
@@ -122,7 +123,7 @@ def _link_entities(groups: list[str], result: dict, resolver: Resolver) -> dict[
 def _recent_copy() -> tuple[list[dict], str, str] | None:
     """The published data, if it was fetched less than MIN_REFETCH ago."""
     try:
-        prev = json.loads(OUT_FILE.read_text())
+        prev = json.loads(VICTIMS_FILE.read_text())
         fetched = datetime.fromisoformat(prev["fetched_at"])
     except (OSError, ValueError, KeyError):
         return None
@@ -207,8 +208,16 @@ def build_view(result: dict, resolver: Resolver, cve_records: list[dict]) -> dic
 
 
 def write(view: dict | None, generated_at: str) -> None:
+    """Two files: a small summary for the overview and the full victim list for the pages that need it."""
     if view is None:
-        return  # keep the last good file
+        return  # keep the last good files
     OUT_FILE.parent.mkdir(parents=True, exist_ok=True)
-    OUT_FILE.write_text(json.dumps({"generated_at": generated_at, **view}, ensure_ascii=False, separators=(",", ":")))
+    victims = view["victims"]
+    summary = {k: v for k, v in view.items() if k != "victims"}
+    summary["victims_total"] = len(victims)
+    summary["victims_7d"] = sum(view["daily"][-7:])  # same calendar-day basis as the charts and trends
+    OUT_FILE.write_text(json.dumps({"generated_at": generated_at, **summary}, ensure_ascii=False, separators=(",", ":")))
+    VICTIMS_FILE.write_text(json.dumps({"generated_at": generated_at, "source": view["source"],
+                                        "fetched_at": view["fetched_at"], "victims": victims},
+                                       ensure_ascii=False, separators=(",", ":")))
 

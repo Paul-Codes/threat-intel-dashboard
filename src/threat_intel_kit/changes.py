@@ -29,6 +29,7 @@ def snapshot(now: datetime, dashboard: dict, result: dict, cve_view: dict | None
              profiles: list[dict], rw_view: dict | None, previous: dict | None) -> dict:
     snap = {
         "at": now.isoformat(timespec="seconds"),
+        "stats": {k: v for k, v in dashboard["stats"].items() if isinstance(v, (int, float))},
         "articles": {a["id"]: a["source"] for a in dashboard["articles"]},
         "entities": {k: len(e["articles"]) for k, e in result["entities"].items()
                      if e["type"] in ("actor", "malware", "cve")},
@@ -128,6 +129,7 @@ def diff(cur: dict, base: dict, dashboard: dict, rw_view: dict | None, tech_name
 
     return {
         "baseline_at": base["at"], "hours": round(hours, 1),
+        "stats_prev": base.get("stats"),  # headline numbers at the baseline run, for the stats-bar deltas
         "articles_new": len(new_articles), "articles": new_articles[:60],
         "articles_by_source": Counter(cur["articles"][a] for a in new_articles).most_common(),
         "stories_new": stories_new, "stories_grown": stories_grown,
