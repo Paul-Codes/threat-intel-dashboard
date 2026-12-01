@@ -9,7 +9,7 @@ const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", techn
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
 const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-const state = { data: null, ents: {}, arts: {}, stories: {}, related: {}, cves: {}, cveList: [], iocs: [], iocsByArticle: {}, actors: {}, actorList: [] };
+const state = { data: null, ents: {}, arts: {}, stories: {}, related: {}, cves: {}, cveList: [], iocs: [], iocsByArticle: {}, actors: {}, actorList: [], techs: {}, techView: null };
 const $ = (id) => document.getElementById(id);
 
 // ---------- tiny DOM helpers ----------
@@ -95,6 +95,39 @@ async function load() {
       for (const a of state.actorList) state.actors[a.name] = a;
     }
   } catch { /* actor profiles are optional */ }
+  try {
+    const tr = await fetch("data/techniques.json", { cache: "no-cache" });
+    if (tr.ok) {
+      state.techView = await tr.json();
+      for (const t of state.techView.techniques) state.techs[t.id] = t;
+    }
+  } catch { /* technique heatmap is optional */ }
+}
+
+// ---------- ATT&CK helpers ----------
+const TACTIC_LABEL = (t) => t.name || t.shortname;
+function navigatorLayer(name, description, scored) {
+  const max = Math.max(...scored.map((t) => t.score), 1);
+  const parents = new Set(scored.filter((t) => t.id.includes(".")).map((t) => t.id.split(".")[0]));
+  const versions = { layer: "4.5", navigator: "5.1.0" };
+  if (state.techView && state.techView.attack_version) versions.attack = String(state.techView.attack_version);
+  return {
+    name, versions, domain: "enterprise-attack", description, sorting: 3,
+    layout: { layout: "side", showName: true, showID: true, aggregateFunction: "max" },
+    hideDisabled: false,
+    techniques: scored.map((t) => ({ techniqueID: t.id, score: t.score, comment: t.comment || "", enabled: true,
+      showSubtechniques: parents.has(t.id) })),
+    gradient: { colors: ["#fbe3f2", "#ff4fb0", "#8a1d5e"], minValue: 0, maxValue: max },
+    legendItems: [],
+    metadata: [{ name: "generated_by", value: "Threat Intel Kit" }, { name: "source", value: location.href.split("#")[0] }],
+    showTacticRowBackground: true, tacticRowBackground: "#2a1838",
+    selectTechniquesAcrossTactics: true, selectSubtechniquesWithParent: false,
+  };
+}
+function heatColor(n, max) {
+  if (!n) return "rgba(255,255,255,0.03)";
+  const a = 0.18 + 0.82 * Math.min(1, n / Math.max(max, 1));
+  return `rgba(255, 79, 176, ${a.toFixed(2)})`;
 }
 
 function iocsForArticles(ids) {
@@ -420,15 +453,25 @@ function renderPanels() {
         state.cves[k.cve] && state.cves[k.cve].epss != null ? el("span", { class: "dim" }, `  EPSS ${pct(state.cves[k.cve].epss)}`) : null),
       el("div", { class: "s" }, `${k.vendor} ${k.product} · added ${k.added}`))));
 
-  const tactics = Object.entries(d.tactics).slice(0, 10).map(([name, n]) => ({ key: "", name, count_30d: n }));
-  const tmax = Math.max(...tactics.map((t) => t.count_30d), 1);
-  $("p-tactics").replaceChildren(
-    ...(tactics.length ? tactics.map((t) => el("div", { class: "bar-row" },
-      el("span", { class: "lbl" }, t.name.replace(/-/g, " ")),
-      el("span", { class: "track" }, el("i", { style: { width: `${(t.count_30d / tmax) * 100}%` } })),
-      el("span", { class: "n" }, t.count_30d))) : [el("div", { class: "dim" }, "Technique mapping fills in as the Claude engine reads articles.")]),
-    ...d.techniques_top.slice(0, 6).map((t) => el("div", { class: "s mono dim", style: { fontSize: "11px", marginTop: "4px" } },
-      el("a", { href: `#/e/${encodeURIComponent("technique:" + t.id)}` }, t.id), ` ${t.name} ×${t.count}`)));
+  const tv = state.techView;
+  if (tv && tv.techniques.length) {
+    const tmax = Math.max(...tv.techniques.map((t) => t.count_30d), 1);
+    const rows = tv.tactics.map((tac) => {
+      const ts = tv.techniques.filter((t) => t.tactics.includes(tac.shortname)).sort((a, b) => b.count_30d - a.count_30d);
+      return el("div", { class: "mini-row" },
+        el("span", { class: "lbl" }, TACTIC_LABEL(tac)),
+        el("span", { class: "mini-cells" }, ...ts.slice(0, 18).map((t) => el("a", { class: "mini-cell",
+          href: `#/e/${encodeURIComponent("technique:" + t.id)}`, title: `${t.id} ${t.name}: ${t.count_30d} report(s) in 30 days`,
+          style: { background: heatColor(t.count_30d, tmax) } }))),
+        el("span", { class: "n" }, ts.length || ""));
+    });
+    $("p-tactics").replaceChildren(...rows,
+      el("div", { class: "btnrow", style: { marginTop: "10px" } },
+        el("a", { class: "btn ghost", href: "#/techniques" }, "Open heatmap →"),
+        el("a", { class: "btn ghost", href: "exports/attack-navigator-layer.json", download: "threat-intel-kit-navigator-layer.json" }, "Navigator layer")));
+  } else {
+    $("p-tactics").replaceChildren(el("div", { class: "dim" }, "Technique mapping fills in as the Claude engine reads articles."));
+  }
 
   const feeds = Object.entries(d.feeds);
   $("feeds-n").textContent = `${d.stats.feeds_ok}/${d.stats.feeds_total}`;
@@ -478,6 +521,7 @@ function articleRow(a) {
 function openEntity(key) {
   if (key.startsWith("cve:") && state.cves[key.slice(4)]) return openCve(key.slice(4));
   if (key.startsWith("actor:") && state.actors[key.slice(6)]) return openActor(key.slice(6));
+  if (key.startsWith("technique:") && state.techs[key.slice(10)]) return openTechnique(key.slice(10));
   const e = state.ents[key];
   if (!e) { openDrawer(el("div", { class: "head" }, el("h2", {}, "Not found"))); return; }
   const days = activity(e, 30), peak = Math.max(...days, 1);
@@ -584,12 +628,124 @@ function openActor(name) {
         `Documented by MITRE: ${a.software_documented.join(", ")}`) : null) : null,
     (a.related.length || related.length) ? el("section", {}, el("h4", {}, "Related actors (co-reported)"),
       el("div", {}, ...a.related.map((r) => chip(`actor:${r.name}`)))) : null,
+    (a.techniques_seen.length || a.techniques_documented.length) ? el("section", {}, el("h4", {}, "ATT&CK Navigator"),
+      el("div", { class: "btnrow" },
+        el("button", { class: "btn ghost", type: "button", onclick: () => download(
+          `navigator_${a.name.replace(/[^A-Za-z0-9_-]+/g, "_")}.json`,
+          JSON.stringify(navigatorLayer(`${a.name}: seen in reports vs MITRE documented`,
+            `Score 2+ = seen in recent public reporting (score = reports + 1); score 1 = documented by MITRE only.`,
+            [...a.techniques_seen.map((t) => ({ id: t.id, score: t.count + 1, comment: `Seen in ${t.count} recent report(s)${t.documented ? "; also documented by MITRE" : "; NOT in MITRE's documented set"}` })),
+             ...a.techniques_documented.filter((d) => !a.techniques_seen.some((t) => t.id === d.id))
+               .map((d) => ({ id: d.id, score: 1, comment: "Documented by MITRE ATT&CK for this group" }))]), null, 1),
+          "application/json") }, "Download Navigator layer"),
+        el("a", { class: "btn ghost", href: `#/techniques?actor=${encodeURIComponent(a.name)}` }, "Show on heatmap")),
+      el("div", { class: "dim", style: { fontSize: "11px" } }, "Open in the MITRE ATT&CK Navigator: Open Existing Layer → Upload from local.")) : null,
     sentinelSection(`Actor: ${a.name}`, {
       cves: a.cves.map((c) => c.id),
       iocs: iocsForArticles(a.articles),
     }, a.name.replace(/[^A-Za-z0-9_-]+/g, "_")),
     el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...arts.map(articleRow)),
   );
+}
+
+function openTechnique(id) {
+  const t = state.techs[id];
+  if (!t) return;
+  const peak = Math.max(...t.activity, 1);
+  const arts = t.articles.map((a) => state.arts[a]).filter(Boolean);
+  const trend = t.count_7d - t.prev_7d;
+  openDrawer(
+    el("div", { class: "head", style: tc("technique") },
+      el("div", { class: "kind" }, "ATT&CK technique · ", t.tactics.join(", ")),
+      el("h2", {}, `${t.id} ${t.name}`),
+      t.description ? el("div", { class: "dim" }, t.description) : null,
+      el("div", { style: { marginTop: "6px", fontSize: "12px" } },
+        el("a", { href: `https://attack.mitre.org/techniques/${t.id.replace(".", "/")}/`, target: "_blank", rel: "noopener noreferrer" }, "MITRE ATT&CK ↗"))),
+    el("section", {},
+      el("div", { class: "kv" },
+        el("div", {}, el("div", { class: "k" }, "7 days"), el("div", { class: "v" }, t.count_7d),
+          el("div", { class: "dim mono", style: { fontSize: "10.5px" } }, `${trend > 0 ? "▲" : trend < 0 ? "▼" : "→"} ${Math.abs(trend)} vs prior week`)),
+        el("div", {}, el("div", { class: "k" }, "30 days"), el("div", { class: "v" }, t.count_30d)),
+        el("div", {}, el("div", { class: "k" }, "Actors"), el("div", { class: "v" }, t.actors.length))),
+      el("h4", { style: { marginTop: "12px" } }, "Activity · 30 days"),
+      el("div", { class: "spark" }, ...t.activity.map((d) => el("i", { style: { height: `${(d / peak) * 100}%` } })))),
+    t.actors.length ? el("section", {}, el("h4", {}, "Actors using it (recent reports)"), el("div", {}, ...t.actors.map((n) => chip(`actor:${n}`)))) : null,
+    t.malware.length ? el("section", {}, el("h4", {}, "Malware & tools"), el("div", {}, ...t.malware.map((n) => chip(`malware:${n}`)))) : null,
+    el("section", {}, el("h4", {}, `Reports (${arts.length})`), ...arts.map(articleRow)));
+}
+
+function viewTechniques() {
+  const tv = state.techView;
+  if (!tv) return [el("h2", {}, "ATT&CK heatmap"), el("div", { class: "dim" }, "Technique data appears after the next pipeline run.")];
+  const params = new URLSearchParams((location.hash.split("?")[1]) || "");
+  const windowSel = el("select", { "aria-label": "Time window" }, el("option", { value: "30" }, "Last 30 days"), el("option", { value: "7" }, "Last 7 days"));
+  const subs = el("select", { "aria-label": "Sub-techniques" }, el("option", { value: "roll" }, "Roll up sub-techniques"), el("option", { value: "show" }, "Show sub-techniques"));
+  const actorSel = el("select", { "aria-label": "Actor overlay" }, el("option", { value: "" }, "No actor overlay"),
+    ...state.actorList.filter((a) => a.techniques_seen.length || a.techniques_documented.length)
+      .map((a) => el("option", { value: a.name }, a.name)));
+  if (params.get("actor")) actorSel.value = params.get("actor");
+  const matrix = el("div", { class: "matrix" });
+  const legend = el("div", { class: "dim mono", style: { fontSize: "11px", margin: "6px 0 10px" } });
+
+  const draw = () => {
+    const days = Number(windowSel.value);
+    const roll = subs.value === "roll";
+    const actor = state.actors[actorSel.value];
+    const seenByActor = new Set(actor ? actor.techniques_seen.map((t) => (roll ? t.id.split(".")[0] : t.id)) : []);
+    const docNames = new Map(actor ? actor.techniques_documented.map((t) => [t.id, t.name]) : []);
+    const docByActor = new Set(actor ? actor.techniques_documented.map((t) => (roll ? t.id.split(".")[0] : t.id)) : []);
+    // aggregate per (possibly rolled-up) technique id
+    const agg = new Map();
+    for (const t of tv.techniques) {
+      const id = roll ? t.id.split(".")[0] : t.id;
+      const n = days === 7 ? t.count_7d : t.count_30d;
+      const cur = agg.get(id) || { id, n: 0, prev: 0, now7: 0, tactics: new Set(), src: t };
+      cur.n += n; cur.now7 += t.count_7d; cur.prev += t.prev_7d;
+      t.tactics.forEach((x) => cur.tactics.add(x));
+      if (id === t.id) cur.src = t;
+      agg.set(id, cur);
+    }
+    if (actor) {  // documented-but-not-seen techniques as ghost cells
+      for (const id of docByActor) {
+        if (!agg.has(id)) {
+          const meta = state.techs[id];
+          agg.set(id, { id, n: 0, prev: 0, now7: 0, tactics: new Set(meta ? meta.tactics : []), src: meta, ghost: true });
+        }
+      }
+    }
+    const cells = [...agg.values()].filter((c) => c.n > 0 || (actor && docByActor.has(c.id)));
+    const max = Math.max(...cells.map((c) => c.n), 1);
+    matrix.replaceChildren(...tv.tactics.map((tac) => {
+      const col = cells.filter((c) => c.tactics.has(tac.shortname)).sort((a, b) => b.n - a.n);
+      return el("div", { class: "mcol" },
+        el("div", { class: "mhead" }, TACTIC_LABEL(tac), el("span", { class: "dim" }, ` ${col.filter((c) => c.n).length}`)),
+        ...col.map((c) => {
+          const name = (state.techs[c.id] || c.src || {}).name || docNames.get(c.id) || c.id;
+          const delta = c.now7 - c.prev;
+          const cls = ["mcell"];
+          if (actor && seenByActor.has(c.id)) cls.push("seen");
+          else if (actor && docByActor.has(c.id)) cls.push("doc");
+          if (actor && !seenByActor.has(c.id) && !docByActor.has(c.id)) cls.push("dimmed");
+          const cell = el("div", { class: cls.join(" "), style: { background: heatColor(c.n, max) }, role: "button", tabindex: "0",
+            title: `${c.id} ${name}: ${c.n} report(s) in ${days} days; last 7d ${c.now7} vs previous 7d ${c.prev}` },
+            el("div", { class: "mid mono" }, c.id, c.n ? el("b", {}, ` ${c.n}`) : null,
+              delta > 0 ? el("span", { class: "up" }, " ▲") : delta < 0 ? el("span", { class: "down" }, " ▼") : null),
+            el("div", { class: "mname" }, name));
+          const open = () => { if (state.techs[c.id]) location.hash = `#/e/${encodeURIComponent("technique:" + c.id)}`; else window.open(`https://attack.mitre.org/techniques/${c.id.replace(".", "/")}/`, "_blank", "noopener"); };
+          cell.addEventListener("click", open);
+          cell.addEventListener("keydown", (e) => { if (e.key === "Enter") open(); });
+          return cell;
+        }));
+    }));
+    legend.textContent = actor
+      ? `Overlay: ${actor.name}. Pink outline = seen in recent reports; dashed = documented by MITRE only; ▲/▼ = 7-day trend.`
+      : `Colour = number of reports in the last ${days} days; ▲/▼ = last 7 days vs the previous 7.`;
+  };
+  [windowSel, subs, actorSel].forEach((x) => x.addEventListener("change", draw));
+  draw();
+  const dl = el("a", { class: "btn", href: "exports/attack-navigator-layer.json", download: "threat-intel-kit-navigator-layer.json" }, "Download Navigator layer (30d)");
+  return [el("h2", {}, "ATT&CK heatmap"),
+    el("div", { class: "toolbar" }, windowSel, subs, actorSel, dl), legend, el("div", { class: "matrix-wrap" }, matrix)];
 }
 
 function viewActors() {
@@ -847,18 +1003,18 @@ function viewAbout() {
 // ---------- routing ----------
 function route(fromNav = true) {
   const h = decodeURIComponent(location.hash || "#/");
-  const views = { "#/stories": viewStories, "#/actors": viewActors, "#/cves": viewCves, "#/entities": viewEntities, "#/feed": viewFeed, "#/about": viewAbout };
+  const views = { "#/stories": viewStories, "#/actors": viewActors, "#/techniques": viewTechniques, "#/cves": viewCves, "#/entities": viewEntities, "#/feed": viewFeed, "#/about": viewAbout };
   const detail = h.startsWith("#/e/") || h.startsWith("#/s/");
   if (!detail) {
     state.returnTo = h;
     closeDrawerSilently();
-    const page = views[h];
+    const page = views[h.split("?")[0]];
     $("overview").classList.toggle("hidden", !!page);
     $("view").classList.toggle("hidden", !page);
     if (page) { $("view").replaceChildren(...page()); window.scrollTo(0, 0); }
     else if (fromNav) requestAnimationFrame(() => streams && streams.relayout());
     for (const a of document.querySelectorAll(".brand nav a")) {
-      a.classList.toggle("active", (a.getAttribute("href") === h) || (h === "#/" && a.dataset.view === "overview"));
+      a.classList.toggle("active", (a.getAttribute("href") === h.split("?")[0]) || (h === "#/" && a.dataset.view === "overview"));
     }
     return;
   }

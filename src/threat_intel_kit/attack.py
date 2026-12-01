@@ -19,7 +19,7 @@ import httpx
 from .config import ATTACK_INDEX_FILE, ATTACK_URL, USER_AGENT
 
 MAX_AGE_SECONDS = 7 * 24 * 3600
-INDEX_VERSION = 2  # bump when the index format changes, to force a rebuild
+INDEX_VERSION = 3  # bump when the index format changes, to force a rebuild
 
 
 def _external_id(obj: dict) -> str | None:
@@ -51,6 +51,15 @@ def build_index() -> dict:
         ext = _external_id(obj)
         if ext and not (obj.get("revoked") or obj.get("x_mitre_deprecated")):
             stix_to_ext[obj["id"]] = (obj["type"], ext, obj.get("name", ""))
+    # Tactic order and names come from the Enterprise matrix itself, so new or
+    # renamed tactics (e.g. "Stealth") are picked up automatically.
+    tactic_by_id = {o["id"]: o for o in bundle["objects"] if o.get("type") == "x-mitre-tactic"}
+    matrix = next((o for o in bundle["objects"] if o.get("type") == "x-mitre-matrix"), {})
+    tactics = [{"id": _external_id(tactic_by_id[t]), "shortname": tactic_by_id[t].get("x_mitre_shortname"),
+                "name": tactic_by_id[t].get("name")}
+               for t in matrix.get("tactic_refs", []) if t in tactic_by_id]
+    collection = next((o for o in bundle["objects"] if o.get("type") == "x-mitre-collection"), {})
+    attack_version = collection.get("x_mitre_version")  # None if the bundle has no collection record
     group_uses: dict[str, dict] = {}
     for obj in bundle["objects"]:
         if obj.get("type") != "relationship" or obj.get("relationship_type") != "uses" or obj.get("revoked"):
@@ -69,9 +78,11 @@ def build_index() -> dict:
         kind = obj.get("type")
         ext_id = _external_id(obj)
         if kind == "attack-pattern" and ext_id:
+            desc = _clean_description(obj.get("description", ""))
             techniques[ext_id] = {
                 "name": obj["name"],
                 "tactics": sorted(p["phase_name"] for p in obj.get("kill_chain_phases", [])),
+                "description": (desc.split(". ")[0] + ".") if desc else "",
             }
         elif kind == "intrusion-set" and ext_id:
             uses = group_uses.get(ext_id, {"techniques": set(), "software": set()})
@@ -89,6 +100,8 @@ def build_index() -> dict:
     return {
         "version": INDEX_VERSION,
         "built": int(time.time()),
+        "attack_version": attack_version,
+        "tactics": tactics,
         "techniques": dict(sorted(techniques.items())),
         "groups": sorted(groups, key=lambda g: g["name"]),
         "software": sorted(software, key=lambda s: s["name"]),
@@ -123,6 +136,7 @@ class Resolver:
     """Maps any known name or alias to a canonical ATT&CK entity."""
 
     def __init__(self, index: dict):
+        self.index = index
         self.techniques: dict[str, dict] = index["techniques"]
         self.groups: dict[str, dict] = {}
         self.software: dict[str, dict] = {}

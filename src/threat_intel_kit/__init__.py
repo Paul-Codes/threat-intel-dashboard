@@ -15,7 +15,7 @@ warnings.filterwarnings("ignore", category=Warning, module="urllib3")
 from . import config  # noqa: E402
 from .attack import Resolver, load_index  # noqa: E402
 from .collect import fetch_all_feeds, fetch_full_text, fetch_kev  # noqa: E402
-from . import actors, cve_intel, exports  # noqa: E402
+from . import actors, cve_intel, exports, techniques  # noqa: E402
 from .correlate import ROUNDUP_RE, correlate  # noqa: E402
 from .heuristic import HeuristicExtractor  # noqa: E402
 
@@ -137,6 +137,9 @@ def build_dashboard(store: dict, feed_status: dict, kev: list[dict], resolver: R
     print(f"[exports] {ioc_export['summary']}")
     profiles = actors.build_profiles(result, resolver, (cve_view or {}).get("cves", []))
     print(f"[actors] {len(profiles)} profiles")
+    tech_view = techniques.build_techniques(result, resolver, resolver.index)
+    techniques.write_layer(tech_view)
+    print(f"[techniques] {len(tech_view['techniques'])} techniques, Navigator layer written")
     if cve_view:
         # Rank CVE cards by the CVE-intel score (EPSS + KEV + mentions + PoCs + CVSS)
         # and give the cards the headline numbers.
@@ -245,7 +248,7 @@ def build_dashboard(store: dict, feed_status: dict, kev: list[dict], resolver: R
         "tactics": dict(tactic_counts.most_common()),
         "sectors": dict(sector_counts.most_common(12)),
         "countries": dict(country_counts.most_common(12)),
-    }, {"cves": cve_view, "iocs": ioc_export["iocs"], "actors": profiles}
+    }, {"cves": cve_view, "iocs": ioc_export["iocs"], "actors": profiles, "techniques": tech_view}
 
 
 def run(use_ai: bool, refresh_attack: bool = False) -> None:
@@ -298,6 +301,7 @@ def run(use_ai: bool, refresh_attack: bool = False) -> None:
 
     side_file("iocs.json", {"iocs": extras["iocs"]})
     side_file("actors.json", {"actors": extras["actors"]})
+    side_file("techniques.json", extras["techniques"])
     if extras["cves"] is not None:
         side_file("cves.json", extras["cves"])
     s = dashboard["stats"]

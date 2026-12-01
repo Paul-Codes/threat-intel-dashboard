@@ -8595,6 +8595,14 @@
     "left_for_next_run": 0
    },
    "usage": null
+  },
+  {
+   "at": "2026-12-01T06:29:33.126128+00:00",
+   "seconds": 6.7,
+   "stats": {
+    "left_for_next_run": 0
+   },
+   "usage": null
   }
  ]
 }

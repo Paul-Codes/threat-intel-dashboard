@@ -1,0 +1,484 @@
+{
+ "name": "Threat Intel Kit: techniques in the news (30 days)",
+ "versions": {
+  "layer": "4.5",
+  "navigator": "5.1.0"
+ },
+ "domain": "enterprise-attack",
+ "description": "Techniques mapped from public threat reporting, generated 2026-12-01. Score = number of reports in the last 30 days.",
+ "sorting": 3,
+ "layout": {
+  "layout": "side",
+  "showName": true,
+  "showID": true,
+  "aggregateFunction": "max"
+ },
+ "hideDisabled": false,
+ "techniques": [
+  {
+   "techniqueID": "T1190",
+   "score": 12,
+   "comment": "12 reports in 30 days, 12 in the last 7 (previous 7: 0). Actors: Storm-3358, Storm-0940, Andariel, Pearl Sleet, Crystal Typhoon.",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1505.003",
+   "score": 4,
+   "comment": "4 reports in 30 days, 4 in the last 7 (previous 7: 0). Actors: Storm-3358, Storm-0940, Andariel, Pearl Sleet, Crystal Typhoon.",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1098",
+   "score": 3,
+   "comment": "3 reports in 30 days, 3 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": true
+  },
+  {
+   "techniqueID": "T1195.002",
+   "score": 3,
+   "comment": "3 reports in 30 days, 3 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1105",
+   "score": 3,
+   "comment": "3 reports in 30 days, 3 in the last 7 (previous 7: 0). Actors: Storm-3358, Storm-0940.",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1078.004",
+   "score": 3,
+   "comment": "3 reports in 30 days, 3 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1078",
+   "score": 3,
+   "comment": "3 reports in 30 days, 3 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": true
+  },
+  {
+   "techniqueID": "T1059",
+   "score": 2,
+   "comment": "2 reports in 30 days, 2 in the last 7 (previous 7: 0). Actors: Storm-3358, Storm-0940, Andariel, Pearl Sleet, Crystal Typhoon.",
+   "enabled": true,
+   "showSubtechniques": true
+  },
+  {
+   "techniqueID": "T1195",
+   "score": 2,
+   "comment": "2 reports in 30 days, 2 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": true
+  },
+  {
+   "techniqueID": "T1498",
+   "score": 2,
+   "comment": "2 reports in 30 days, 2 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1552",
+   "score": 2,
+   "comment": "2 reports in 30 days, 2 in the last 7 (previous 7: 0). Actors: Storm-3358, Storm-0940, Andariel, Pearl Sleet, Crystal Typhoon.",
+   "enabled": true,
+   "showSubtechniques": true
+  },
+  {
+   "techniqueID": "T1491.002",
+   "score": 2,
+   "comment": "2 reports in 30 days, 2 in the last 7 (previous 7: 0). Actors: Goy'Sepiol, Black Spark, APT3.",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1113",
+   "score": 2,
+   "comment": "2 reports in 30 days, 2 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1082",
+   "score": 2,
+   "comment": "2 reports in 30 days, 2 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1566",
+   "score": 2,
+   "comment": "2 reports in 30 days, 2 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": true
+  },
+  {
+   "techniqueID": "T1552.001",
+   "score": 2,
+   "comment": "2 reports in 30 days, 2 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1595",
+   "score": 2,
+   "comment": "2 reports in 30 days, 2 in the last 7 (previous 7: 0). Actors: Storm-3358, Storm-0940, Andariel, Pearl Sleet, Crystal Typhoon.",
+   "enabled": true,
+   "showSubtechniques": true
+  },
+  {
+   "techniqueID": "T1110",
+   "score": 2,
+   "comment": "2 reports in 30 days, 2 in the last 7 (previous 7: 0). Actors: Storm-3358, Storm-0940, Andariel, Pearl Sleet, Crystal Typhoon.",
+   "enabled": true,
+   "showSubtechniques": true
+  },
+  {
+   "techniqueID": "T1530",
+   "score": 2,
+   "comment": "2 reports in 30 days, 2 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1572",
+   "score": 2,
+   "comment": "2 reports in 30 days, 1 in the last 7 (previous 7: 0). Actors: Akira.",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1078.001",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1496",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1036.005",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1090",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1584",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1110.002",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1565.001",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0). Actors: Goy'Sepiol, Black Spark.",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1195.001",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1102",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1059.001",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1189",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1056.001",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1219",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1005",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1486",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1583.008",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1213.003",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1596.003",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1098.004",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1595.002",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1136",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1550.001",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1611",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0). Actors: Storm-3358, Storm-0940, Andariel, Pearl Sleet, Crystal Typhoon.",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1610",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0). Actors: Storm-3358, Storm-0940, Andariel, Pearl Sleet, Crystal Typhoon.",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1014",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0). Actors: Storm-3358, Storm-0940, Andariel, Pearl Sleet, Crystal Typhoon.",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1550",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0). Actors: Storm-3358, Storm-0940, Andariel, Pearl Sleet, Crystal Typhoon.",
+   "enabled": true,
+   "showSubtechniques": true
+  },
+  {
+   "techniqueID": "T1499",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1567.004",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1566.004",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1072",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1213",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": true
+  },
+  {
+   "techniqueID": "T1557",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1110.003",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0). Actors: Storm-3358, Storm-0940.",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1606",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0). Actors: Storm-3358, Storm-0940.",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1199",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1547.001",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1053.005",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1059.006",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1059.003",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1518.001",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1016",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1057",
+   "score": 1,
+   "comment": "1 reports in 30 days, 1 in the last 7 (previous 7: 0).",
+   "enabled": true,
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1543.002",
+   "score": 1,
+   "comment": "1 reports in 30 days, 0 in the last 7 (previous 7: 0). Actors: Akira.",
+   "enabled": true,
+   "showSubtechniques": false
+  }
+ ],
+ "gradient": {
+  "colors": [
+   "#fbe3f2",
+   "#ff4fb0",
+   "#8a1d5e"
+  ],
+  "minValue": 0,
+  "maxValue": 12
+ },
+ "legendItems": [],
+ "metadata": [
+  {
+   "name": "generated_by",
+   "value": "Threat Intel Kit"
+  },
+  {
+   "name": "source",
+   "value": "https://paul-codes.github.io/threat-intel-dashboard/"
+  }
+ ],
+ "showTacticRowBackground": true,
+ "tacticRowBackground": "#2a1838",
+ "selectTechniquesAcrossTactics": true,
+ "selectSubtechniquesWithParent": false
+}

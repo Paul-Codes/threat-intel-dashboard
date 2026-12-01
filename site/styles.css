@@ -299,3 +299,25 @@ footer { padding: 18px; text-align: center; font: 10.5px var(--mono); color: var
 @media (prefers-reduced-motion: reduce) {
   .card { animation: none; opacity: 1; }
 }
+
+/* ---------- ATT&CK heatmap ---------- */
+.matrix-wrap { overflow-x: auto; padding-bottom: 8px; }
+.matrix { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(150px, 1fr); gap: 6px; min-width: min-content; }
+.mcol { display: flex; flex-direction: column; gap: 4px; min-width: 150px; }
+.mhead { font-family: var(--mono, monospace); font-size: 11px; text-transform: uppercase; letter-spacing: .06em;
+  color: var(--pink); padding: 6px 4px; border-bottom: 1px solid rgba(255,79,176,.35); position: sticky; top: 0; }
+.mcell { border: 1px solid rgba(255,255,255,.08); border-radius: 4px; padding: 5px 6px; cursor: pointer; font-size: 11px; line-height: 1.25; }
+.mcell:hover, .mcell:focus { border-color: var(--pink); outline: none; }
+.mcell .mid { font-size: 10.5px; opacity: .9; }
+.mcell .mname { color: #f4e9ff; }
+.mcell .up { color: #ff9ad0; } .mcell .down { color: #8fd3ff; }
+.mcell.seen { box-shadow: 0 0 0 2px var(--pink) inset; }
+.mcell.doc { border: 1px dashed #c9b8ff; }
+.mcell.dimmed { opacity: .3; }
+.mini-row { display: grid; grid-template-columns: 120px 1fr 24px; align-items: center; gap: 6px; margin: 2px 0; font-size: 11px; }
+.mini-row .lbl { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--dim, #b9a6c9); }
+.mini-row .n { text-align: right; opacity: .7; }
+.mini-cells { display: flex; flex-wrap: wrap; gap: 2px; }
+.mini-cell { width: 11px; height: 11px; border-radius: 2px; border: 1px solid rgba(255,255,255,.08); display: inline-block; }
+.mini-cell:hover { border-color: var(--pink); }
+@media (max-width: 600px) { .mini-row { grid-template-columns: 90px 1fr 20px; } }
