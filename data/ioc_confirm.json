@@ -1,16 +1,4 @@
 {
-"domain:arenagroupservice.net": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T09:34:55.298633+00:00",
-"otx": {
-"pulses": 1,
-"url": "https://otx.alienvault.com/indicator/domain/arenagroupservice.net"
-},
-"otx_checked": "2026-12-01T09:34:55.521998+00:00"
-},
 "ip:103.235.74.71": {
 "vendor": null,
 "threatfox": {
@@ -320,15 +308,6 @@
 "abuse_checked": "2026-12-01T09:38:05.459896+00:00",
 "otx": null,
 "otx_checked": "2026-12-01T09:38:05.553388+00:00"
-},
-"domain:passqa1.pcloud.com": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T09:38:07.122852+00:00",
-"otx": null,
-"otx_checked": "2026-12-01T09:38:07.215535+00:00"
 },
 "ip:172.235.245.49": {
 "vendor": null,
@@ -858,24 +837,6 @@
 "url": "https://otx.alienvault.com/indicator/ipv4/185.205.187.109"
 },
 "otx_checked": "2026-12-01T09:41:53.600239+00:00"
-},
-"url:https://remote.medochomie.com/api/ClientDownloads/WindowsInstaller/0f3db892-22d4-4479-a7ec-e54a375bd19c": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T09:41:56.373160+00:00",
-"otx": null,
-"otx_checked": "2026-12-01T09:41:56.461997+00:00"
-},
-"domain:remote.medochomie.com": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T09:41:58.001563+00:00",
-"otx": null,
-"otx_checked": "2026-12-01T09:41:58.098513+00:00"
 },
 "domain:legal-pepsico.com": {
 "vendor": null,
@@ -1963,126 +1924,6 @@
 },
 "otx_checked": "2026-12-01T15:25:38.700349+00:00"
 },
-"ip:130.94.19.204": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:25:40.314620+00:00",
-"otx": {
-"pulses": 7,
-"url": "https://otx.alienvault.com/indicator/ipv4/130.94.19.204"
-},
-"otx_checked": "2026-12-01T15:25:41.537353+00:00"
-},
-"ip:130.94.19.168": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:25:43.506635+00:00",
-"otx": {
-"pulses": 7,
-"url": "https://otx.alienvault.com/indicator/ipv4/130.94.19.168"
-},
-"otx_checked": "2026-12-01T15:25:44.634958+00:00"
-},
-"hash:edb3e92eb7bda7413a09edcc4b1ba3cbed4bcdf42808a8abce63b6e4c3fda2b3": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:25:46.714690+00:00",
-"otx": {
-"pulses": 6,
-"url": "https://otx.alienvault.com/indicator/file/edb3e92eb7bda7413a09edcc4b1ba3cbed4bcdf42808a8abce63b6e4c3fda2b3"
-},
-"otx_checked": "2026-12-01T15:25:47.847878+00:00"
-},
-"hash:4171b521fa6441382aa2fa014a08e18ff9a6e0ab6096c9144072bf46b37a2ec8": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:25:49.826639+00:00",
-"otx": {
-"pulses": 8,
-"url": "https://otx.alienvault.com/indicator/file/4171b521fa6441382aa2fa014a08e18ff9a6e0ab6096c9144072bf46b37a2ec8"
-},
-"otx_checked": "2026-12-01T15:25:51.054551+00:00"
-},
-"hash:d7549671c7189979f0624ec52dad9ea6a707d23146e3585ab8f8c4720eca0c63": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:25:53.115133+00:00",
-"otx": {
-"pulses": 8,
-"url": "https://otx.alienvault.com/indicator/file/d7549671c7189979f0624ec52dad9ea6a707d23146e3585ab8f8c4720eca0c63"
-},
-"otx_checked": "2026-12-01T15:25:53.899709+00:00"
-},
-"hash:3b51080a909023f7d484e2443740b572307ce0054eb9e32d98f0a06bfcd2db90": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:25:55.925989+00:00",
-"otx": {
-"pulses": 7,
-"url": "https://otx.alienvault.com/indicator/file/3b51080a909023f7d484e2443740b572307ce0054eb9e32d98f0a06bfcd2db90"
-},
-"otx_checked": "2026-12-01T15:25:56.791336+00:00"
-},
-"hash:c7d9477309fac6c638a1128442056a242de086996add8cb49cd6496c36003237": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:25:58.831412+00:00",
-"otx": {
-"pulses": 6,
-"url": "https://otx.alienvault.com/indicator/file/c7d9477309fac6c638a1128442056a242de086996add8cb49cd6496c36003237"
-},
-"otx_checked": "2026-12-01T15:25:59.876670+00:00"
-},
-"hash:0522937c0c0337be54fe25493539e5f5f8ceb9742c980aaff1cfc9515f3a96f7": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:26:02.159999+00:00",
-"otx": {
-"pulses": 6,
-"url": "https://otx.alienvault.com/indicator/file/0522937c0c0337be54fe25493539e5f5f8ceb9742c980aaff1cfc9515f3a96f7"
-},
-"otx_checked": "2026-12-01T15:26:03.296578+00:00"
-},
-"hash:ee16e1695711b9d60c62925fcfb2fe1a29c18ae26565bc05410a14e16d2a39d7": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:26:05.340815+00:00",
-"otx": {
-"pulses": 8,
-"url": "https://otx.alienvault.com/indicator/file/ee16e1695711b9d60c62925fcfb2fe1a29c18ae26565bc05410a14e16d2a39d7"
-},
-"otx_checked": "2026-12-01T15:26:06.652234+00:00"
-},
-"hash:fb1a6235eb6bce8c9ec8cd8bb85f17c9c2bde8ecb45b7a243a30ceadf26654da": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:26:08.672780+00:00",
-"otx": {
-"pulses": 8,
-"url": "https://otx.alienvault.com/indicator/file/fb1a6235eb6bce8c9ec8cd8bb85f17c9c2bde8ecb45b7a243a30ceadf26654da"
-},
-"otx_checked": "2026-12-01T15:26:09.832905+00:00"
-},
 "domain:analytics.insightjs.com": {
 "vendor": null,
 "threatfox": null,
@@ -2272,18 +2113,6 @@
 "url": "https://otx.alienvault.com/indicator/domain/yastatic.net"
 },
 "otx_checked": "2026-12-01T15:26:53.461641+00:00"
-},
-"hash:760be920fad07881b8ce9d94e074a35b4f806717": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:26:55.552154+00:00",
-"otx": {
-"pulses": 3,
-"url": "https://otx.alienvault.com/indicator/file/760be920fad07881b8ce9d94e074a35b4f806717"
-},
-"otx_checked": "2026-12-01T15:26:56.864658+00:00"
 },
 "ip:178.83.226.215": {
 "vendor": null,
@@ -2491,27 +2320,6 @@
 "url": "https://otx.alienvault.com/indicator/file/79188c8de2378b437d39e867475c5b4714a0d7c9"
 },
 "otx_checked": "2026-12-01T15:39:01.212323+00:00"
-},
-"url:https://zz.aiapi2025.top": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:39:03.225968+00:00",
-"otx": {
-"pulses": 2,
-"url": "https://otx.alienvault.com/indicator/url/https%3A%2F%2Fzz.aiapi2025.top"
-},
-"otx_checked": "2026-12-01T15:39:04.337418+00:00"
-},
-"domain:zz.aiapi2025.top": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:39:06.035669+00:00",
-"otx": null,
-"otx_checked": "2026-12-01T15:39:06.117608+00:00"
 },
 "domain:com.abc.nexus": {
 "vendor": null,

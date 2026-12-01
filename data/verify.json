@@ -1,614 +1,5 @@
 {
-"pending": {
-"batch_id": "msgbatch_0119gn7Y5DFje7WdRAAE255v",
-"submitted_at": "2026-12-01T15:39:23+00:00",
-"items": {
-"story-0": {
-"kind": "story",
-"sig": "63abcb2db23f5f4b"
-},
-"story-1": {
-"kind": "story",
-"sig": "5dd0b01efcdd9779"
-},
-"story-2": {
-"kind": "story",
-"sig": "3d1cc4f01eb673ba"
-},
-"story-3": {
-"kind": "story",
-"sig": "e2456923fafeb2b1"
-},
-"story-4": {
-"kind": "story",
-"sig": "57129ff5018f50f8"
-},
-"story-5": {
-"kind": "story",
-"sig": "45fc2cbcc053c2f8"
-},
-"story-6": {
-"kind": "story",
-"sig": "247893d8ba1576d2"
-},
-"story-7": {
-"kind": "story",
-"sig": "fafe803b1339746e"
-},
-"story-8": {
-"kind": "story",
-"sig": "79440e86c8a5ea11"
-},
-"attribution-9": {
-"kind": "attribution",
-"key": "73a48b4594df4cbe|Unnamed Azerbaijan-linked actor"
-},
-"attribution-10": {
-"kind": "attribution",
-"key": "d00d18dd54232fee|SYS010"
-},
-"attribution-11": {
-"kind": "attribution",
-"key": "ccf02002c5acae85|TGR-STA-0049"
-},
-"attribution-12": {
-"kind": "attribution",
-"key": "487e61f1d80c82d2|CopperDragon"
-},
-"attribution-13": {
-"kind": "attribution",
-"key": "487e61f1d80c82d2|Shahid Kaveh"
-},
-"attribution-14": {
-"kind": "attribution",
-"key": "b5e1ece521f345a8|PRC-nexus espionage group (unnamed)"
-},
-"attribution-15": {
-"kind": "attribution",
-"key": "3c3eab5ceb3d840c|Unidentified Chinese-speaking threat group"
-},
-"attribution-16": {
-"kind": "attribution",
-"key": "f57a9b027fa777a4|UNC5221"
-},
-"attribution-17": {
-"kind": "attribution",
-"key": "8cf8fd987045dc47|CopperDragon"
-},
-"attribution-18": {
-"kind": "attribution",
-"key": "8cf8fd987045dc47|FamousSparrow"
-},
-"attribution-19": {
-"kind": "attribution",
-"key": "ce2362fa272a2dc2|NoName057(16)"
-},
-"attribution-20": {
-"kind": "attribution",
-"key": "ce2362fa272a2dc2|Z-Pentest"
-},
-"attribution-21": {
-"kind": "attribution",
-"key": "3b6a51103bfae25b|Videostrong Technology Co."
-},
-"attribution-22": {
-"kind": "attribution",
-"key": "882eca92e97cacf2|North Korean group"
-},
-"ioc-23": {
-"kind": "ioc",
-"key": "domain:nimbuskeep.com"
-},
-"ioc-24": {
-"kind": "ioc",
-"key": "ip:192.30.240.26"
-},
-"ioc-25": {
-"kind": "ioc",
-"key": "url:https://reallifeaccounting.com/themelist0.html"
-},
-"ioc-26": {
-"kind": "ioc",
-"key": "url:https://outagerestored.sbs/topics_pxyk/themelist0.html"
-},
-"ioc-27": {
-"kind": "ioc",
-"key": "domain:ads-it-assets.com"
-},
-"ioc-28": {
-"kind": "ioc",
-"key": "domain:wpvortex-mod.com"
-},
-"ioc-29": {
-"kind": "ioc",
-"key": "domain:assets-int.com"
-},
-"ioc-30": {
-"kind": "ioc",
-"key": "url:https://zz.aiapi2025.top"
-},
-"ioc-31": {
-"kind": "ioc",
-"key": "hash:88101c260b855ddfe5b2502d477d8fdc7f6da4f2d2840b97152505d0c4ea005c"
-},
-"ioc-32": {
-"kind": "ioc",
-"key": "hash:14d3ae0736e28aed5e14316677f38fadbf35f69cdfa13dc44743d0cad59c481f"
-},
-"ioc-33": {
-"kind": "ioc",
-"key": "hash:a7da9863573f91c816a716417495fee418a9c3c701efd84a95191d98aa4072d5"
-},
-"ioc-34": {
-"kind": "ioc",
-"key": "ip:185.82.73.175"
-},
-"ioc-35": {
-"kind": "ioc",
-"key": "ip:185.82.73.164"
-},
-"ioc-36": {
-"kind": "ioc",
-"key": "ip:185.82.73.167"
-},
-"ioc-37": {
-"kind": "ioc",
-"key": "ip:185.82.73.168"
-},
-"victims-38": {
-"kind": "victims",
-"article": "1df0688043f64ecf"
-},
-"victims-39": {
-"kind": "victims",
-"article": "2e7254246ecf87f8"
-},
-"victims-40": {
-"kind": "victims",
-"article": "f39a9aa894ea78db"
-},
-"victims-41": {
-"kind": "victims",
-"article": "2319b562f8e886ec"
-},
-"victims-42": {
-"kind": "victims",
-"article": "a514f13b09a4650f"
-},
-"victims-43": {
-"kind": "victims",
-"article": "2f015bd83c610e4b"
-},
-"victims-44": {
-"kind": "victims",
-"article": "6da5018ecf07d4c0"
-},
-"victims-45": {
-"kind": "victims",
-"article": "54d68ac6d42f0f4a"
-},
-"victims-46": {
-"kind": "victims",
-"article": "b4ac4b64127006b2"
-},
-"victims-47": {
-"kind": "victims",
-"article": "673003d00ddaad4f"
-},
-"victims-48": {
-"kind": "victims",
-"article": "a4f4766283a1bc3c"
-},
-"victims-49": {
-"kind": "victims",
-"article": "7813c8af0ad22a07"
-},
-"victims-50": {
-"kind": "victims",
-"article": "b4b4304da4422384"
-},
-"victims-51": {
-"kind": "victims",
-"article": "36ca70b15eec0f2f"
-},
-"victims-52": {
-"kind": "victims",
-"article": "b1fc74a6628a0ef6"
-},
-"victims-53": {
-"kind": "victims",
-"article": "caa96ee1b4812f07"
-},
-"victims-54": {
-"kind": "victims",
-"article": "8ba2d9ec8f472eba"
-},
-"victims-55": {
-"kind": "victims",
-"article": "159ce0fc46d88fb5"
-},
-"victims-56": {
-"kind": "victims",
-"article": "9540e50fd1106204"
-},
-"victims-57": {
-"kind": "victims",
-"article": "85d0f7013ccf06d4"
-},
-"victims-58": {
-"kind": "victims",
-"article": "4de0291cd7ca7ce3"
-},
-"victims-59": {
-"kind": "victims",
-"article": "0715aeece2c5ea77"
-},
-"victims-60": {
-"kind": "victims",
-"article": "a884b4e4362a3b78"
-},
-"victims-61": {
-"kind": "victims",
-"article": "f4a18e057393d37e"
-},
-"victims-62": {
-"kind": "victims",
-"article": "abe2cb94c351aff7"
-},
-"victims-63": {
-"kind": "victims",
-"article": "ca4672140bbbae46"
-},
-"victims-64": {
-"kind": "victims",
-"article": "cf153f4c073b254d"
-},
-"victims-65": {
-"kind": "victims",
-"article": "8447ac01055b9cd8"
-},
-"victims-66": {
-"kind": "victims",
-"article": "1a7aa26c3e9193a4"
-},
-"victims-67": {
-"kind": "victims",
-"article": "a16c980f95350e8f"
-},
-"victims-68": {
-"kind": "victims",
-"article": "4fbf34829f3683df"
-},
-"victims-69": {
-"kind": "victims",
-"article": "5d885b0f565e29e0"
-},
-"victims-70": {
-"kind": "victims",
-"article": "53c93a9854fb470c"
-},
-"victims-71": {
-"kind": "victims",
-"article": "9413ce11cce457bd"
-},
-"victims-72": {
-"kind": "victims",
-"article": "3d5994da4325ada8"
-},
-"victims-73": {
-"kind": "victims",
-"article": "81aea015568fb652"
-},
-"victims-74": {
-"kind": "victims",
-"article": "00939d404edad11c"
-},
-"victims-75": {
-"kind": "victims",
-"article": "8ca8ad8d11133602"
-},
-"victims-76": {
-"kind": "victims",
-"article": "259243c742ec04c6"
-},
-"victims-77": {
-"kind": "victims",
-"article": "2607e0272e790e8e"
-},
-"victims-78": {
-"kind": "victims",
-"article": "ed56aac972a34714"
-},
-"victims-79": {
-"kind": "victims",
-"article": "c33ac200edb1beb1"
-},
-"victims-80": {
-"kind": "victims",
-"article": "f01224df1f54e40b"
-},
-"victims-81": {
-"kind": "victims",
-"article": "e66a2e1c8c17bc39"
-},
-"victims-82": {
-"kind": "victims",
-"article": "db4a5f90bd411011"
-},
-"victims-83": {
-"kind": "victims",
-"article": "564b5565654ac562"
-},
-"victims-84": {
-"kind": "victims",
-"article": "99bc87f8212c6dd2"
-},
-"victims-85": {
-"kind": "victims",
-"article": "c51ad7ce4d32c740"
-},
-"victims-86": {
-"kind": "victims",
-"article": "bdba96d745bb1de4"
-},
-"victims-87": {
-"kind": "victims",
-"article": "2cde4a64c5deb9d2"
-},
-"victims-88": {
-"kind": "victims",
-"article": "f5eee8a53f92f417"
-},
-"victims-89": {
-"kind": "victims",
-"article": "27c41b73faa55f9a"
-},
-"victims-90": {
-"kind": "victims",
-"article": "420627cd7e6f59c1"
-},
-"victims-91": {
-"kind": "victims",
-"article": "1d57aa7ac03a11fd"
-},
-"victims-92": {
-"kind": "victims",
-"article": "98bf0c432201829a"
-},
-"victims-93": {
-"kind": "victims",
-"article": "50b8b790f8a4be80"
-},
-"victims-94": {
-"kind": "victims",
-"article": "92db407f26f0f4fe"
-},
-"victims-95": {
-"kind": "victims",
-"article": "851806c24f2db9ae"
-},
-"victims-96": {
-"kind": "victims",
-"article": "b368c84bce94ed6c"
-},
-"victims-97": {
-"kind": "victims",
-"article": "d52cc031d711c026"
-},
-"victims-98": {
-"kind": "victims",
-"article": "d0e888ada6d9aed9"
-},
-"victims-99": {
-"kind": "victims",
-"article": "3885183f32787fc7"
-},
-"victims-100": {
-"kind": "victims",
-"article": "916629091cfddbe4"
-},
-"victims-101": {
-"kind": "victims",
-"article": "d30b01c02498baa6"
-},
-"victims-102": {
-"kind": "victims",
-"article": "be8229fa86883728"
-},
-"victims-103": {
-"kind": "victims",
-"article": "7a5ea8907df3325d"
-},
-"victims-104": {
-"kind": "victims",
-"article": "d52512d72b3d3b7a"
-},
-"victims-105": {
-"kind": "victims",
-"article": "6b48789d1147d2db"
-},
-"victims-106": {
-"kind": "victims",
-"article": "bef9cf015c5cf062"
-},
-"victims-107": {
-"kind": "victims",
-"article": "5d09561e7229eb1e"
-},
-"victims-108": {
-"kind": "victims",
-"article": "db22ce6bdf496569"
-},
-"victims-109": {
-"kind": "victims",
-"article": "0c4445d4ccaf59f7"
-},
-"victims-110": {
-"kind": "victims",
-"article": "6085ef54790f43b5"
-},
-"victims-111": {
-"kind": "victims",
-"article": "0e0d7bdcc4e24a02"
-},
-"victims-112": {
-"kind": "victims",
-"article": "a0ae3cb09c406305"
-},
-"victims-113": {
-"kind": "victims",
-"article": "e1d950e00d28b4bf"
-},
-"victims-114": {
-"kind": "victims",
-"article": "9436fc5b47f7d00e"
-},
-"victims-115": {
-"kind": "victims",
-"article": "06ddd1a6880766e0"
-},
-"victims-116": {
-"kind": "victims",
-"article": "14a00d8221c42a6b"
-},
-"victims-117": {
-"kind": "victims",
-"article": "1ab128c432ff969e"
-},
-"victims-118": {
-"kind": "victims",
-"article": "03c70569c66c49b0"
-},
-"victims-119": {
-"kind": "victims",
-"article": "ca0d1bdeb307b963"
-},
-"victims-120": {
-"kind": "victims",
-"article": "33d65726f50ee8a4"
-},
-"victims-121": {
-"kind": "victims",
-"article": "759d50b40080dffe"
-},
-"victims-122": {
-"kind": "victims",
-"article": "12b4ad14dd49d8e8"
-},
-"victims-123": {
-"kind": "victims",
-"article": "ca72045b083c31c9"
-},
-"victims-124": {
-"kind": "victims",
-"article": "93138fbb4db250e2"
-},
-"victims-125": {
-"kind": "victims",
-"article": "ec3643e6e571f139"
-},
-"victims-126": {
-"kind": "victims",
-"article": "925f615d574112f7"
-},
-"victims-127": {
-"kind": "victims",
-"article": "d0c7e186c7e0b5aa"
-},
-"victims-128": {
-"kind": "victims",
-"article": "73e981a448216743"
-},
-"victims-129": {
-"kind": "victims",
-"article": "de81157016f8e474"
-},
-"victims-130": {
-"kind": "victims",
-"article": "122413bd849f4f44"
-},
-"victims-131": {
-"kind": "victims",
-"article": "a3cef9df02f8e3a4"
-},
-"victims-132": {
-"kind": "victims",
-"article": "e3a24527dd73e527"
-},
-"victims-133": {
-"kind": "victims",
-"article": "a44ba87e2d30880e"
-},
-"victims-134": {
-"kind": "victims",
-"article": "510cee7774af189c"
-},
-"victims-135": {
-"kind": "victims",
-"article": "c5599644421883df"
-},
-"victims-136": {
-"kind": "victims",
-"article": "918174e4844d2ee2"
-},
-"victims-137": {
-"kind": "victims",
-"article": "f2cd3341b495386e"
-},
-"victims-138": {
-"kind": "victims",
-"article": "21dc163c1f757f4d"
-},
-"victims-139": {
-"kind": "victims",
-"article": "51d812581aa517bc"
-},
-"victims-140": {
-"kind": "victims",
-"article": "72572082204e71dc"
-},
-"victims-141": {
-"kind": "victims",
-"article": "877e907402b91d81"
-},
-"victims-142": {
-"kind": "victims",
-"article": "91c22df4b393758c"
-},
-"victims-143": {
-"kind": "victims",
-"article": "9c3818e954e8d173"
-},
-"victims-144": {
-"kind": "victims",
-"article": "d08071d08cf172f7"
-},
-"victims-145": {
-"kind": "victims",
-"article": "d4620a114430c7d2"
-},
-"victims-146": {
-"kind": "victims",
-"article": "dc2d43865fd43cf0"
-},
-"victims-147": {
-"kind": "victims",
-"article": "f49e9f798bfe645f"
-},
-"victims-148": {
-"kind": "victims",
-"article": "db23bb79b94288d4"
-},
-"victims-149": {
-"kind": "victims",
-"article": "e8de38078ddac041"
-},
-"victims-150": {
-"kind": "victims",
-"article": "319b78cde3f8d11c"
-}
-}
-},
+"pending": null,
 "stories": {
 "8136241381b63eea": {
 "same_event": true,
@@ -713,6 +104,81 @@
 "outliers": [],
 "reason": "Both reports describe active exploitation of the same WP Rocket unauthenticated RCE flaw, CVE-2026-125812, in versions before 3.24.2.",
 "checked_at": "2026-12-01"
+},
+"79440e86c8a5ea11": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports describe the same spear-phishing campaign delivering Protopterus spyware to families of Azerbaijani political prisoners and KharCenter staff.",
+"checked_at": "2026-12-01"
+},
+"45fc2cbcc053c2f8": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports describe CloudSEK's findings on the React2Keys campaign exploiting React2Shell (CVE-2025-55182) to steal credentials from Next.js hosts.",
+"checked_at": "2026-12-01"
+},
+"5dd0b01efcdd9779": {
+"same_event": false,
+"outliers": [
+"b1fc74a6628a0ef6",
+"50b8b790f8a4be80",
+"a3cef9df02f8e3a4",
+"4b0b066cf2183599",
+"9364f9baac682a40",
+"235c91400cfbaf46",
+"3b6a51103bfae25b",
+"045ebd27a6121dcd"
+],
+"reason": "Only the Java4Shell CVE-2026-114938 reports (d0c7e186c7e0b5aa, 92333b5b9c3bfc02, d365ad8c28621b79, 04fced3604e31ac8) form one story; the rest cover unrelated botnets, newsletters, a Patch Tuesday roundup, and a separate actor.",
+"checked_at": "2026-12-01"
+},
+"fafe803b1339746e": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports cover the same set of NGINX vulnerabilities (HTTP/2 use-after-free enabling DoS and possible code execution), differing only in the CVE IDs they highlight.",
+"checked_at": "2026-12-01"
+},
+"3d1cc4f01eb673ba": {
+"same_event": true,
+"outliers": [
+"6da5018ecf07d4c0",
+"1d57aa7ac03a11fd"
+],
+"reason": "Most reports cover the Danfoss AK-SM refrigeration controller flaw and the European cold chain attacks, while the CyberAv3ngers PLC report and the multi-vendor KEV roundup (mainly Mitel) are about other campaigns.",
+"checked_at": "2026-12-01"
+},
+"63abcb2db23f5f4b": {
+"same_event": true,
+"outliers": [
+"ca4672140bbbae46",
+"885d13a5f08b81e4",
+"f01224df1f54e40b",
+"8113a7be409b911f"
+],
+"reason": "Most reports cover malicious use of agentic AI offensive frameworks (ARTEX, CyberStrikeAI) and the related GT13/HFS activity, while the quantum explainer, Kaspersky Q3 roundup, RedOps espionage campaign and Typo3 KEV item are different topics.",
+"checked_at": "2026-12-01"
+},
+"247893d8ba1576d2": {
+"same_event": false,
+"outliers": [
+"e3a24527dd73e527"
+],
+"reason": "Two reports cover distinct GitHub-based malware campaigns that both use Ethereum for C2 lookup, while the Talos piece is a general analysis of blockchain dead drops rather than a specific incident.",
+"checked_at": "2026-12-01"
+},
+"57129ff5018f50f8": {
+"same_event": false,
+"outliers": [
+"0a281e08dc87a208"
+],
+"reason": "Two reports cover the Nov 16 Optimizely compromise (OPTIMJACK), while the Sekoia report describes a separate October APT29 watering hole campaign involving Plerdy.",
+"checked_at": "2026-12-01"
+},
+"e2456923fafeb2b1": {
+"same_event": true,
+"outliers": [],
+"reason": "All three reports describe active exploitation of the same WP Rocket vulnerability, CVE-2026-125812, in the WordPress plugin.",
+"checked_at": "2026-12-01"
 }
 },
 "attribution": {
@@ -795,6 +261,76 @@
 "supported": "yes",
 "reason": "The summary states GreyNoise tracks the actor GT13 as responsible for the Check Point compromises; the 'unattributed' quote only means it is not tied to any known named group.",
 "checked_at": "2026-12-01"
+},
+"3b6a51103bfae25b|Videostrong Technology Co.": {
+"supported": "yes",
+"reason": "The summary and quote explicitly state the devices shipped pre-infected by Videostrong and that Videostrong monetized the backdoor by selling access to criminal affiliates.",
+"checked_at": "2026-12-01"
+},
+"d00d18dd54232fee|SYS010": {
+"supported": "yes",
+"reason": "The article title and summary directly describe the SYS010 malvertising campaign targeting Meta Business accounts, so the activity is attributed to this actor.",
+"checked_at": "2026-12-01"
+},
+"b5e1ece521f345a8|PRC-nexus espionage group (unnamed)": {
+"supported": "yes",
+"reason": "The quote explicitly says a PRC-nexus group was developing its own automated attack framework for likely cyber espionage, matching the unnamed PRC-nexus espionage actor.",
+"checked_at": "2026-12-01"
+},
+"ce2362fa272a2dc2|NoName057(16)": {
+"supported": "yes",
+"reason": "The material says NoName057(16) and Z-Pentest claimed responsibility on Telegram, though the claim is unverified and the attackers are otherwise described as unidentified.",
+"checked_at": "2026-12-01"
+},
+"f57a9b027fa777a4|UNC5221": {
+"supported": "no",
+"reason": "The material only notes tooling overlap with UNC5221 and says the destructive, Israel-focused aspects don't align, so it does not attribute the activity to that actor.",
+"checked_at": "2026-12-01"
+},
+"882eca92e97cacf2|North Korean group": {
+"supported": "yes",
+"reason": "The summary and quote explicitly state the Binance ~$6.3B theft is linked to a North Korean group.",
+"checked_at": "2026-12-01"
+},
+"ce2362fa272a2dc2|Z-Pentest": {
+"supported": "yes",
+"reason": "The material states that Z-Pentest, along with NoName057(16), claimed responsibility for the refrigeration attacks on Telegram, though the claim is unverified.",
+"checked_at": "2026-12-01"
+},
+"ccf02002c5acae85|TGR-STA-0049": {
+"supported": "yes",
+"reason": "The summary explicitly describes the campaign as TGR-STA-0049, the actor named in the question, and attributes the RATs and intrusions to it.",
+"checked_at": "2026-12-01"
+},
+"73a48b4594df4cbe|Unnamed Azerbaijan-linked actor": {
+"supported": "yes",
+"reason": "The summary and quote attribute the Protopterus spear-phishing campaign to a suspected Azerbaijan-linked actor, most likely tied to or directed by the Azerbaijani government.",
+"checked_at": "2026-12-01"
+},
+"487e61f1d80c82d2|CopperDragon": {
+"supported": "yes",
+"reason": "The summary lists an espionage report on CopperDragon and the quote describes it as a suspected digital quartermaster to China-nexus threat actors, so the actor is a featured subject rather than a passing mention.",
+"checked_at": "2026-12-01"
+},
+"487e61f1d80c82d2|Shahid Kaveh": {
+"supported": "yes",
+"reason": "The material describes Shahid Kaveh as an IRGC-affiliated cyber unit that France blamed for the October sabotage of refrigeration controllers, directly attributing that activity to the actor.",
+"checked_at": "2026-12-01"
+},
+"3c3eab5ceb3d840c|Unidentified Chinese-speaking threat group": {
+"supported": "yes",
+"reason": "The quote states Talos assessed with moderate confidence that the actor was Chinese-speaking and financially motivated, matching the unidentified Chinese-speaking group, though the summary also names other actors.",
+"checked_at": "2026-12-01"
+},
+"8cf8fd987045dc47|CopperDragon": {
+"supported": "yes",
+"reason": "The title and summary center on CopperDragon, describing it as a suspected developer/supplier of the Sparrow framework behind the three tracked clusters.",
+"checked_at": "2026-12-01"
+},
+"8cf8fd987045dc47|FamousSparrow": {
+"supported": "unclear",
+"reason": "The material only says FamousSparrow is a threat actor whose main backdoor is SparrowDoor; the activity is attributed to CopperDragon clusters, and SparrowDoor is just one backdoor used in SilentDelivery, with no explicit link to FamousSparrow.",
+"checked_at": "2026-12-01"
 }
 },
 "spot": [],
@@ -851,12 +387,87 @@
 "verdict": "malicious",
 "reason": "The IP is listed as an indicator in a report on CyberAv3ngers targeting water systems and is linked to that actor, though its specific role is not stated.",
 "checked_at": "2026-12-01"
+},
+"ip:185.82.73.167": {
+"verdict": "malicious",
+"reason": "The IP is listed as an indicator in a report on CyberAv3ngers targeting water systems and is linked to that actor, though its specific role is not stated.",
+"checked_at": "2026-12-01"
+},
+"domain:ads-it-assets.com": {
+"verdict": "malicious",
+"reason": "The domain is listed as a payload/download host linked to APT29 watering-hole activity and the DarkSword and UltimateFingerprinter tooling in the cited report.",
+"checked_at": "2026-12-01"
+},
+"ip:185.82.73.175": {
+"verdict": "malicious",
+"reason": "The IP is listed as an indicator in a report on CyberAv3ngers targeting water systems and is linked to that actor, though its specific role is unspecified.",
+"checked_at": "2026-12-01"
+},
+"url:https://outagerestored.sbs/topics_pxyk/themelist0.html": {
+"verdict": "malicious",
+"reason": "The .sbs domain with an outage-themed name is listed as phishing in a report on a Microsoft 365 outage lure campaign, matching typical attacker infrastructure.",
+"checked_at": "2026-12-01"
+},
+"hash:14d3ae0736e28aed5e14316677f38fadbf35f69cdfa13dc44743d0cad59c481f": {
+"verdict": "malicious",
+"reason": "The hash is listed as a payload/download tied to an EtherHiding campaign, a Go-based installer and a Windows information stealer spread via fake game cheat lures.",
+"checked_at": "2026-12-01"
+},
+"domain:nimbuskeep.com": {
+"verdict": "malicious",
+"reason": "The domain is reported as C2 and tied to a fake GTA VI client delivered via ClickFix alongside a Rust-based stealer and suspicious files (GTA6Cloud.exe, PhotoCache.exe, loadperf.dll).",
+"checked_at": "2026-12-01"
+},
+"hash:88101c260b855ddfe5b2502d477d8fdc7f6da4f2d2840b97152505d0c4ea005c": {
+"verdict": "malicious",
+"reason": "The hash is reported as a payload/download tied to an EtherHiding campaign, a Go-based installer and a Windows information stealer spread through fake game cheat lures.",
+"checked_at": "2026-12-01"
+},
+"ip:192.30.240.26": {
+"verdict": "malicious",
+"reason": "The report names this IP as C2 tied to a fake GTA VI client delivered via ClickFix, along with a Rust-based stealer and related malicious files.",
+"checked_at": "2026-12-01"
+},
+"url:https://reallifeaccounting.com/themelist0.html": {
+"verdict": "malicious",
+"reason": "The URL is labeled as phishing in a report on a Microsoft 365 outage lure campaign, and the odd themelist0.html path on an unrelated accounting domain suggests a compromised site hosting phishing content.",
+"checked_at": "2026-12-01"
+},
+"ip:185.82.73.168": {
+"verdict": "malicious",
+"reason": "The IP is listed as an indicator in a report on CyberAv3ngers targeting water systems and is linked to that actor, though its specific role is not stated.",
+"checked_at": "2026-12-01"
+},
+"domain:assets-int.com": {
+"verdict": "malicious",
+"reason": "The reports tie this domain to APT29 watering-hole activity as a payload/download host associated with the DarkSword and UltimateFingerprinter tooling.",
+"checked_at": "2026-12-01"
+},
+"hash:a7da9863573f91c816a716417495fee418a9c3c701efd84a95191d98aa4072d5": {
+"verdict": "malicious",
+"reason": "The hash is labeled as a payload/download tied to EtherHiding, a Go-based installer and a Windows information stealer in a report on fake game cheat malware lures.",
+"checked_at": "2026-12-01"
+},
+"url:https://zz.aiapi2025.top": {
+"verdict": "malicious",
+"reason": "The domain is linked to Cobalt Strike and offensive tools (Ladon, VulnClaw) and appears in a report on prompt adware hidden in jailbreak bundles, though its exact role is not stated.",
+"checked_at": "2026-12-01"
+},
+"ip:185.82.73.164": {
+"verdict": "malicious",
+"reason": "The IP is listed as an indicator linked to CyberAv3ngers in a report on their water and wastewater systems targeting, though its specific role is unstated.",
+"checked_at": "2026-12-01"
+},
+"domain:wpvortex-mod.com": {
+"verdict": "malicious",
+"reason": "The domain is listed as a payload/download host tied to APT29 watering-hole activity targeting mobile devices (DarkSword, UltimateFingerprinter) in the cited report.",
+"checked_at": "2026-12-01"
 }
 },
 "usage": {
-"input_tokens": 31155,
-"output_tokens": 3403,
-"requests": 40
+"input_tokens": 92880,
+"output_tokens": 14161,
+"requests": 191
 },
 "victims": {}
 }
