@@ -52,31 +52,39 @@ def ai_calls_today(store: dict) -> int:
 
 
 def process_new(store: dict, entries: list[dict], heuristic: HeuristicExtractor, ai) -> dict:
-    """Extract intel from new articles; with AI on, also upgrade keyword-only ones."""
+    """Extract intel from new articles; with AI on, also upgrade keyword-only ones.
+
+    The run and daily limits count Claude calls, not articles. New articles
+    beyond the Claude budget are still read by the keyword engine (free) so
+    they show up now, and Claude upgrades them on a later run. Articles whose
+    text is too short for Claude are marked so they are never retried.
+    """
     stats = Counter()
     # Feeds still list posts older than our retention window; skip those, or
     # they would be re-processed (and pruned again) on every run.
     cutoff = (_now() - timedelta(days=config.KEEP_DAYS)).isoformat()
     entries = [e for e in entries if (e.get("published") or "9999") >= cutoff]
     new = [e for e in entries if e["id"] not in store["articles"]]
-    # Articles first seen in keyword-only mode get re-read by Claude when budget allows.
+    upgrades = []
     if ai is not None:
+        # Articles first seen in keyword-only mode get re-read by Claude when budget allows.
         by_id = {e["id"]: e for e in entries}
-        new += [by_id[k] for k, v in store["articles"].items()
-                if v.get("method") == "heuristic" and not v.get("ai_failed") and k in by_id]
-    # Newest first, so a capped run always covers the latest news.
-    new.sort(key=lambda e: e.get("published") or "", reverse=True)
-    if ai is None:
-        cap = len(new)  # keyword-only runs are free, so process them all
-    else:
+        upgrades = [by_id[k] for k, v in store["articles"].items()
+                    if v.get("method") == "heuristic" and not v.get("ai_failed") and not v.get("too_short")
+                    and k in by_id]
         budget_left = max(0, config.MAX_AI_CALLS_PER_DAY - ai_calls_today(store))
-        cap = min(config.MAX_NEW_ARTICLES_PER_RUN, budget_left)
+        ai_budget = min(config.MAX_NEW_ARTICLES_PER_RUN, budget_left)
         if budget_left == 0:
             print(f"[budget] daily cap of {config.MAX_AI_CALLS_PER_DAY} Claude calls reached; keyword-only this run")
-            ai = None
-            cap = len([e for e in new if e["id"] not in store["articles"]])
-            new = [e for e in new if e["id"] not in store["articles"]]
-    for entry in new[:cap]:
+    else:
+        ai_budget = 0
+    # Newest first, so a capped run always covers the latest news.
+    queue = sorted(new + upgrades, key=lambda e: e.get("published") or "", reverse=True)
+    for entry in queue:
+        is_new = entry["id"] not in store["articles"]
+        if not is_new and ai_budget <= 0:
+            stats["left_for_next_run"] += 1  # keep the keyword version until Claude has budget
+            continue
         text = entry["feed_text"]
         if len(text) < 800:
             text = fetch_full_text(entry["url"]) or text
@@ -84,20 +92,28 @@ def process_new(store: dict, entries: list[dict], heuristic: HeuristicExtractor,
         record = {k: entry[k] for k in ("url", "title", "source", "kind", "published")}
         record["collected"] = previous.get("collected") or _now().isoformat()
         extraction, method = None, "heuristic"
-        if ai is not None and len(text) > 200:
+        if ai is not None and len(text) <= 200:
+            record["too_short"] = True  # nothing for Claude to read; don't retry it every run
+            stats["too_short"] += 1
+        elif ai is not None and ai_budget > 0:
+            ai_budget -= 1
             try:
                 extraction, method = ai.extract(entry, text), "ai"
             except Exception as exc:  # one bad article must not stop the run
                 stats["ai_failed"] += 1
                 record["ai_failed"] = True  # don't retry it on every run
                 print(f"[ai] {entry['source']}: {entry['title'][:60]!r}: {exc}")
+        elif ai is not None:
+            stats["left_for_next_run"] += 1  # new, keyword-only for now; Claude upgrades it later
         if extraction is None:
-            extraction = heuristic.extract(entry["title"], text)
+            if not is_new and previous.get("extraction") is not None:
+                extraction = previous["extraction"]  # an upgrade that didn't happen: keep what we had
+            else:
+                extraction = heuristic.extract(entry["title"], text)
         record["extraction"] = extraction
         record["method"] = method
         store["articles"][entry["id"]] = record
         stats[method] += 1
-    stats["left_for_next_run"] = max(0, len(new) - cap)
     return dict(stats)
 
 
