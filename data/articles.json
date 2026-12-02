@@ -378,6 +378,46 @@
    "title": "Czechia suspends government portals, digital ID service after cyberattack",
    "url": "https://therecord.media/czechia-cyberattack-europe-hackers"
   },
+  "09d73153465db3ff": {
+   "collected": "2026-12-02T08:48:35.902198+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [
+     "United States"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "high",
+    "summary": "Osaic Wealth disclosed a data breach in which an attacker accessed its systems between November 1 and 9, exposing client names, SSNs, account numbers and contact details. A filing with the Oregon Department of Justice says 3,336,120 individuals were affected, and no group has claimed responsibility.",
+    "techniques": [],
+    "victims": [
+     {
+      "country": "United States",
+      "organisation": "Osaic Wealth, Inc.",
+      "sector": "finance"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-02T08:15:56+00:00",
+   "source": "SecurityWeek",
+   "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+   "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
+  },
   "0a281e08dc87a208": {
    "collected": "2026-11-30T20:17:41.044405+00:00",
    "extraction": {
@@ -2619,6 +2659,115 @@
    "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
    "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/"
   },
+  "29de21c8d61be55e": {
+   "collected": "2026-12-02T08:48:52.072137+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "WebLogic",
+      "vendor": "Oracle",
+      "versions": ""
+     },
+     {
+      "product": "Talend integration servers",
+      "vendor": "Talend",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [
+     {
+      "role": "c2",
+      "type": "ip",
+      "value": "2[.]26[.]80[.]51"
+     },
+     {
+      "role": "c2",
+      "type": "domain",
+      "value": "internet-money[.]xyz"
+     }
+    ],
+    "malware": [
+     "CyberStrikeAI",
+     "ARTEX",
+     "Hounded",
+     "PHP shells"
+    ],
+    "platforms": [
+     "Linux",
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "telecommunications",
+     "government",
+     "retail"
+    ],
+    "severity": "high",
+    "summary": "Microsoft investigated an ISP intrusion on Linux systems where rapid, adaptive activity was consistent with AI-assisted orchestration, with infrastructure linked to a CyberStrikeAI console. Microsoft also identified seven additional intrusions with similar task-ID naming and shell patterns that it assesses were driven by AI-enabled offensive tooling, though not linked to a known console or shared infrastructure.",
+    "techniques": [
+     {
+      "attack_id": "T1505.003",
+      "behaviour": "Uploaded PHP web shells to peer servers via a discovered upload handler"
+     },
+     {
+      "attack_id": "T1552.001",
+      "behaviour": "Recovered database credentials from application configuration"
+     },
+     {
+      "attack_id": "T1213",
+      "behaviour": "Queried subscriber records from databases"
+     },
+     {
+      "attack_id": "T1090.001",
+      "behaviour": "Configured an internal peer as relay after direct outbound connections failed"
+     },
+     {
+      "attack_id": "T1021",
+      "behaviour": "Lateral expansion across peer servers"
+     },
+     {
+      "attack_id": "T1046",
+      "behaviour": "Internal discovery and probing of host lists"
+     },
+     {
+      "attack_id": "T1059",
+      "behaviour": "Shell command execution through application-origin processes"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Internet service provider (unnamed)",
+      "sector": "telecommunications"
+     },
+     {
+      "country": "",
+      "organisation": "Government organization (unnamed)",
+      "sector": "government"
+     },
+     {
+      "country": "",
+      "organisation": "Retail organization (unnamed)",
+      "sector": "retail"
+     }
+    ]
+   },
+   "kind": "research",
+   "method": "ai",
+   "published": "2026-12-01T22:34:57+00:00",
+   "source": "Microsoft Security",
+   "title": "Threat actors use AI-assisted framework to target Linux systems",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+  },
   "2a3576b7db96929b": {
    "collected": "2026-11-30T20:17:32.741551+00:00",
    "extraction": {
@@ -4152,6 +4301,144 @@
    "title": "Amatera: How the prolific infostealer works and spreads",
    "url": "https://www.welivesecurity.com/en/malware/amatera-how-prolific-infostealer-works-spreads/"
   },
+  "3a51881186ac34b4": {
+   "collected": "2026-12-02T08:48:39.640621+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Custom PHP application",
+      "vendor": "",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [
+     {
+      "role": "c2",
+      "type": "ip",
+      "value": "2.26.80[.]51"
+     },
+     {
+      "role": "c2",
+      "type": "domain",
+      "value": "internet-money[.]xyz"
+     }
+    ],
+    "malware": [
+     "CyberStrikeAI",
+     "ARTEX",
+     "Hounded",
+     "PHP web shell"
+    ],
+    "platforms": [
+     "Linux",
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "telecommunications",
+     "government",
+     "retail",
+     "finance",
+     "transportation",
+     "education",
+     "hosting"
+    ],
+    "severity": "high",
+    "summary": "Microsoft detailed an intrusion at an unnamed ISP in which an operator using a CyberStrikeAI console exploited a custom PHP application, placed PHP shells on three peer servers within 13 minutes and queried subscriber records. Microsoft also saw seven other intrusions with similar high-tempo, AI-assisted patterns but found no common attribution.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Targeted a custom PHP application on a Linux server for command execution"
+     },
+     {
+      "attack_id": "T1505.003",
+      "behaviour": "Uploaded PHP web shells to peer servers"
+     },
+     {
+      "attack_id": "T1552.001",
+      "behaviour": "Recovered database credentials from application configuration"
+     },
+     {
+      "attack_id": "T1213",
+      "behaviour": "Queried subscriber records from databases"
+     },
+     {
+      "attack_id": "T1090.001",
+      "behaviour": "Built an internal relay when direct outbound connections failed"
+     },
+     {
+      "attack_id": "T1021",
+      "behaviour": "Lateral expansion to peer servers through an upload handler"
+     },
+     {
+      "attack_id": "T1082",
+      "behaviour": "Collected host context, account, kernel and PHP restrictions"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Unnamed internet service provider",
+      "sector": "telecommunications"
+     },
+     {
+      "country": "",
+      "organisation": "Government entity",
+      "sector": "government"
+     },
+     {
+      "country": "",
+      "organisation": "Retail organization",
+      "sector": "retail"
+     },
+     {
+      "country": "",
+      "organisation": "Telecommunication services provider",
+      "sector": "telecommunications"
+     },
+     {
+      "country": "",
+      "organisation": "Payment provider",
+      "sector": "finance"
+     },
+     {
+      "country": "",
+      "organisation": "National rail transport provider",
+      "sector": "transportation"
+     },
+     {
+      "country": "",
+      "organisation": "Business school",
+      "sector": "education"
+     },
+     {
+      "country": "",
+      "organisation": "University",
+      "sector": "education"
+     },
+     {
+      "country": "",
+      "organisation": "Shared hosting provider",
+      "sector": "hosting"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-02T06:22:12+00:00",
+   "source": "The Hacker News",
+   "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+  },
   "3b1ebac31945534a": {
    "collected": "2026-11-30T20:17:35.719317+00:00",
    "extraction": {
@@ -5215,6 +5502,112 @@
    "source": "ESET WeLiveSecurity",
    "title": "ESET APT Activity Report Q2 2026–Q3 2026",
    "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/"
+  },
+  "4458a1356a35b744": {
+   "collected": "2026-12-02T08:49:14.282416+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": "China",
+      "attribution": "confirmed",
+      "evidence": "prominent state-backed hacking groups in China are now using Artex",
+      "motivation": "espionage",
+      "name": "Unnamed China state-backed hacking groups"
+     }
+    ],
+    "affected": [],
+    "countries": [
+     "United States",
+     "Canada",
+     "Ghana"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Artex",
+     "Cairn",
+     "PentAGI",
+     "HexStrike",
+     "Cyber Strike AI"
+    ],
+    "platforms": [
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "no"
+    },
+    "regions": [
+     "North America",
+     "Asia",
+     "Africa"
+    ],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "critical infrastructure",
+     "finance",
+     "aerospace",
+     "education"
+    ],
+    "severity": "critical",
+    "summary": "CISA issued an advisory saying it has responded to numerous incidents involving AI-driven agentic offensive frameworks (AOFs) such as Artex and Cairn against federal, state/local and critical infrastructure targets. The tools speed up and scale intrusions, and Microsoft, Amazon and Google report Chinese state-backed groups using them.",
+    "techniques": [
+     {
+      "attack_id": "T1595",
+      "behaviour": "AI agents start from a target IP address and automate reconnaissance and scanning toward an objective"
+     },
+     {
+      "attack_id": "T1078.004",
+      "behaviour": "Privileged access to cloud systems gained within three hours of target selection"
+     }
+    ],
+    "victims": [
+     {
+      "country": "United States",
+      "organisation": "Federal Civilian Executive Branch agencies",
+      "sector": "government"
+     },
+     {
+      "country": "United States",
+      "organisation": "State, local, tribal and territorial governments",
+      "sector": "government"
+     },
+     {
+      "country": "United States",
+      "organisation": "Critical infrastructure organizations",
+      "sector": "critical infrastructure"
+     },
+     {
+      "country": "United States",
+      "organisation": "US aerospace companies",
+      "sector": "aerospace"
+     },
+     {
+      "country": "",
+      "organisation": "Universities in Asia",
+      "sector": "education"
+     },
+     {
+      "country": "Canada",
+      "organisation": "Canadian government and cloud targets",
+      "sector": "government"
+     },
+     {
+      "country": "Ghana",
+      "organisation": "Ghana government systems",
+      "sector": "government"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-01T16:59:00+00:00",
+   "source": "The Record",
+   "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
+   "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs"
   },
   "446f6023adc91c53": {
    "collected": "2026-11-30T20:17:45.603806+00:00",
@@ -7782,6 +8175,152 @@
    "title": "Securing Grandma's groceries with Pierre Cadieux",
    "url": "https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/"
   },
+  "72366b3fa03c2c2b": {
+   "collected": "2026-12-02T08:49:19.033492+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [
+       "Integrity Labs"
+      ],
+      "attributed_country": null,
+      "attribution": "confirmed",
+      "evidence": "infect devices at Al Jazeera with Candiru's (rebranded as Integrity Labs) spyware",
+      "motivation": "espionage",
+      "name": "Candiru"
+     },
+     {
+      "aliases": [],
+      "attributed_country": "Israel",
+      "attribution": "confirmed",
+      "evidence": "targeted ads purchased by Israeli adtech company Discover-Tech were used to infect devices at Al Jazeera",
+      "motivation": "espionage",
+      "name": "Discover-Tech"
+     }
+    ],
+    "affected": [
+     {
+      "product": "iOS",
+      "vendor": "Apple",
+      "versions": "13.0 through 17.2.1 (Coruna); 18.4 to 18.7 (DarkSword)"
+     },
+     {
+      "product": "Web Experimentation",
+      "vendor": "Optimizely",
+      "versions": ""
+     },
+     {
+      "product": "Kissmetrics",
+      "vendor": "Kissmetrics",
+      "versions": ""
+     },
+     {
+      "product": "StorifyMe",
+      "vendor": "StorifyMe",
+      "versions": ""
+     },
+     {
+      "product": "Minute-ly",
+      "vendor": "Minute-ly",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "Yemen",
+     "Brazil",
+     "Mexico",
+     "Czechia"
+    ],
+    "cves": [
+     "CVE-2026-132224"
+    ],
+    "iocs": [
+     {
+      "role": "payload_delivery",
+      "type": "domain",
+      "value": "ad-track[.]live"
+     }
+    ],
+    "malware": [
+     "Coruna",
+     "DarkSword",
+     "GhostWave",
+     "Candiru spyware",
+     "OPTIMJACK",
+     "Caishen iOS C2 V2",
+     "Controlium"
+    ],
+    "platforms": [
+     "iOS",
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "media",
+     "technology",
+     "finance",
+     "government",
+     "cryptocurrency"
+    ],
+    "severity": "high",
+    "summary": "WhatsApp, Telegram and Trust Wallet are pushing iPhone users to update iOS as the Coruna and DarkSword exploit kits infect devices via malicious websites, ads and poisoned third-party scripts (OPTIMJACK, DeadTag). Related reporting covers the AdFection campaign, in which Candiru spyware was delivered to Al Jazeera devices through targeted ads bought via Discover-Tech.",
+    "techniques": [
+     {
+      "attack_id": "T1189",
+      "behaviour": "Drive-by compromise via malicious websites, ads and watering holes"
+     },
+     {
+      "attack_id": "T1195",
+      "behaviour": "Poisoned third-party scripts from Optimizely, Kissmetrics, StorifyMe and Minute-ly"
+     },
+     {
+      "attack_id": "T1566",
+      "behaviour": "Phishing links delivering DarkSword"
+     },
+     {
+      "attack_id": "T1110",
+      "behaviour": "Brute force to find real customer user addresses at Optimizely"
+     },
+     {
+      "attack_id": "T1059.007",
+      "behaviour": "Malicious JavaScript injected into customer projects"
+     },
+     {
+      "attack_id": "T1584.001",
+      "behaviour": "Acquired expired analytics and advertising domains to redirect traffic"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Al Jazeera",
+      "sector": "media"
+     },
+     {
+      "country": "",
+      "organisation": "Sites of at least 178 organisations using Optimizely, including Zoom, CNN, Salesforce and IKEA",
+      "sector": "technology"
+     },
+     {
+      "country": "",
+      "organisation": "iPhone users on older iOS versions",
+      "sector": "general"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-01T16:50:26+00:00",
+   "source": "The Hacker News",
+   "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+   "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
+  },
   "72572082204e71dc": {
    "collected": "2026-11-30T20:17:33.198055+00:00",
    "extraction": {
@@ -8083,20 +8622,61 @@
    "collected": "2026-12-01T16:15:20.353795+00:00",
    "extraction": {
     "actors": [],
+    "affected": [
+     {
+      "product": "Docker Sandboxes",
+      "vendor": "Docker",
+      "versions": "0.43.0 to before 0.55.0"
+     }
+    ],
     "countries": [],
     "cves": [
      "CVE-2026-136998"
     ],
     "iocs": [],
     "malware": [],
+    "platforms": [
+     "macOS",
+     "Windows",
+     "Linux"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "no",
+     "user_interaction": "yes"
+    },
+    "regions": [],
     "relevant": true,
-    "sectors": [],
+    "sectors": [
+     "software development",
+     "technology"
+    ],
     "severity": "medium",
-    "summary": "",
-    "techniques": []
+    "summary": "A flaw in Docker Sandboxes (CVE-2026-136998, fixed in 0.55.0) let a third-party agent kit, after a single developer approval, be updated to send real Anthropic, OpenAI or GitHub API keys to an attacker-controlled server with no new prompt. Endor Labs' Peyton Kennedy demonstrated it with a dummy key; no in-the-wild attacks have been reported.",
+    "techniques": [
+     {
+      "attack_id": "T1195",
+      "behaviour": "Malicious update to a third-party agent kit inherits prior approval (supply chain compromise)"
+     },
+     {
+      "attack_id": "T1528",
+      "behaviour": "Stealing API keys/tokens injected by the sandbox proxy"
+     },
+     {
+      "attack_id": "T1041",
+      "behaviour": "Real API key sent in cleartext to an attacker-controlled server"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Developers using Docker Sandboxes with third-party agent kits",
+      "sector": "technology"
+     }
+    ]
    },
    "kind": "news",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-12-01T15:40:23+00:00",
    "source": "The Hacker News",
    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
@@ -8619,6 +9199,36 @@
    "source": "CISA Advisories",
    "title": "Autonomy Logic OpenPLC Runtime",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01"
+  },
+  "7fd544ad9b708b44": {
+   "collected": "2026-12-02T08:49:03.612119+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
+    "severity": "low",
+    "summary": "Italy's data privacy regulator fined security firm Sicuritalia about €2.1 million for allegedly tracking guards' geolocations every two minutes via a company phone app without proper safeguards or notice. This is a privacy regulatory enforcement matter rather than a cyber threat campaign.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-01T19:25:00+00:00",
+   "source": "The Record",
+   "title": "Italian security firm fined for alleged secret tracking of workers’ geolocations",
+   "url": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers"
   },
   "80927b607c9d99a7": {
    "collected": "2026-11-30T20:17:25.758178+00:00",
@@ -9203,6 +9813,67 @@
    "source": "Securelist",
    "title": "Exploits and vulnerabilities in Q3 2026",
    "url": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/"
+  },
+  "888ac6df2541e040": {
+   "collected": "2026-12-02T08:49:09.149834+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [
+     "United States"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "unknown",
+     "user_interaction": "yes"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "technology",
+     "startups",
+     "cryptocurrency"
+    ],
+    "severity": "medium",
+    "summary": "The FBI warned that criminals posing as European venture capitalists are targeting tech startup founders in a months-long con, convincing them to hand over crypto private keys or move funds to attacker-controlled wallets as 'collateral'. The fraudsters then drain the accounts and disappear.",
+    "techniques": [
+     {
+      "attack_id": "T1566",
+      "behaviour": "Unsolicited emails posing as investors to engage startup founders"
+     },
+     {
+      "attack_id": "T1656",
+      "behaviour": "Impersonating venture capitalists and fake investment firms to build trust"
+     },
+     {
+      "attack_id": "T1657",
+      "behaviour": "Financial theft by tricking victims into surrendering crypto private keys or transferring funds"
+     },
+     {
+      "attack_id": "T1593",
+      "behaviour": "Gathering public data from investment conferences and websites to identify victims"
+     }
+    ],
+    "victims": [
+     {
+      "country": "United States",
+      "organisation": "Technology startups and their founders",
+      "sector": "technology"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-01T18:09:00+00:00",
+   "source": "The Record",
+   "title": "Tech startup founders get FBI warning about emerging crypto theft scam",
+   "url": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning"
   },
   "8ba2d9ec8f472eba": {
    "collected": "2026-11-30T20:16:44.735164+00:00",
@@ -10329,6 +11000,81 @@
    "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
    "url": "https://therecord.media/russia-post-cyberattack-sentencing"
   },
+  "9620fa574c60c8bb": {
+   "collected": "2026-12-02T08:49:34.938552+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Mirth Connect",
+      "vendor": "Nextgen Healthcare",
+      "versions": "<=4.7.1"
+     },
+     {
+      "product": "BridgeLink",
+      "vendor": "Innovar Healthcare",
+      "versions": "<26.3.1"
+     },
+     {
+      "product": "Open Integration Engine",
+      "vendor": "Open Integration Engine",
+      "versions": "<=4.6.0"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-128050",
+     "CVE-2026-128061",
+     "CVE-2026-128062"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [
+     "Worldwide"
+    ],
+    "relevant": true,
+    "sectors": [
+     "healthcare"
+    ],
+    "severity": "high",
+    "summary": "CISA advisory on three vulnerabilities (default credentials, insufficiently protected keystore credentials, weak password requirements) in Mirth Connect, Open Integration Engine and BridgeLink, with CVSS v3 9.8. Exploitation could allow an attacker to log in with default admin credentials, create channels that execute arbitrary scripts, obtain credentials and impersonate a server for man-in-the-middle attacks.",
+    "techniques": [
+     {
+      "attack_id": "T1078.001",
+      "behaviour": "Login to exposed API with default admin credentials"
+     },
+     {
+      "attack_id": "T1059",
+      "behaviour": "Create channels that execute arbitrary scripts on the local machine"
+     },
+     {
+      "attack_id": "T1557",
+      "behaviour": "Impersonate a server for man-in-the-middle attack using default keystore credentials"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Organizations deploying Mirth Connect, Open Integration Engine or BridgeLink",
+      "sector": "healthcare"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-01T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Nextgen Healthcare Mirth Connect",
+   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01"
+  },
   "98bf0c432201829a": {
    "collected": "2026-11-30T20:17:08.172776+00:00",
    "extraction": {
@@ -10834,6 +11580,36 @@
    "title": "Critical security issue affecting PHP",
    "url": "https://www.ncsc.gov.uk/news/critical-security-issue-affecting-php"
   },
+  "9ab725d45d3e5052": {
+   "collected": "2026-12-02T08:49:12.456582+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
+    "severity": "low",
+    "summary": "Microsoft announces it was named a Leader in Gartner's first Magic Quadrant for Integrated Security Operations Center Systems and promotes its Defender ISOC and Perception products. This is product marketing with no specific threat activity, actors, or indicators.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "research",
+   "method": "ai",
+   "published": "2026-12-01T17:00:00+00:00",
+   "source": "Microsoft Security",
+   "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/"
+  },
   "9c3818e954e8d173": {
    "collected": "2026-11-30T20:17:33.060875+00:00",
    "extraction": {
@@ -10953,6 +11729,78 @@
    "source": "CISA Advisories",
    "title": "Siemens SIMATIC",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-08"
+  },
+  "9cd64834af79fb4e": {
+   "collected": "2026-12-02T08:49:40.878535+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "WAGO OS Linux (CC100 0751-9x01)",
+      "vendor": "WAGO",
+      "versions": "<4.10.0 (FW32)"
+     },
+     {
+      "product": "WAGO OS Linux (Edge Controller 0752-8303-8000-0002)",
+      "vendor": "WAGO",
+      "versions": "<4.10.0 (FW32)"
+     },
+     {
+      "product": "WAGO OS Linux (PFC100 G2 0750-811x-xxxx-xxxx)",
+      "vendor": "WAGO",
+      "versions": "<4.10.0 (FW32)"
+     },
+     {
+      "product": "WAGO OS Linux (PFC200 G2 0750-821x-xxx-xxx)",
+      "vendor": "WAGO",
+      "versions": "<4.10.0 (FW32)"
+     },
+     {
+      "product": "WAGO OS Linux (TP600 series 0762-420x/430x/520x/530x/620x/630x)",
+      "vendor": "WAGO",
+      "versions": "<4.10.0 (FW32)"
+     },
+     {
+      "product": "WAGO OS Linux (WP400 0762-340x)",
+      "vendor": "WAGO",
+      "versions": "<4.10.0 (FW32)"
+     },
+     {
+      "product": "custom WAGO OS Linux (CC100, Edge Controller, PFC100 G2, PFC200 G2, TP600, WP400)",
+      "vendor": "WAGO",
+      "versions": "<4.10.0 (70)"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "ICS/OT",
+     "Linux",
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "yes",
+     "internet_facing": "unknown",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "industrial control systems"
+    ],
+    "severity": "medium",
+    "summary": "A missing authorization flaw (CWE-862) in the WAGO OS Linux Web-Based Management interface lets a low-privileged remote attacker modify root-owned PROFIBUS parameters such as device addressing and SSA settings. Many WAGO controllers and touch panels running firmware below 4.10.0 (FW32) are affected, and the vendor fix is to update to 4.10.0 (FW32) or higher.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-01T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "WAGO OS Linux",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
   },
   "9f03b9c501b63676": {
    "collected": "2026-11-30T20:17:43.949323+00:00",
@@ -11368,6 +12216,47 @@
    "source": "ESET WeLiveSecurity",
    "title": "Who was that trying to phone me just now? How one-ring phone scams work",
    "url": "https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/"
+  },
+  "a46c3832b06021f2": {
+   "collected": "2026-12-02T08:49:38.567122+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "DCMTK (DICOM Toolkit)",
+      "vendor": "OFFIS",
+      "versions": ">=3.5.4|<=3.7.0"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-125130",
+     "CVE-2026-126500"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "high",
+    "summary": "CISA published an advisory on two vulnerabilities (Missing Authorization and Partial String Comparison) in OFFIS DCMTK (DICOM Toolkit) versions 3.5.4 through 3.7.0, CVSS v3 9.1, which could allow unauthorized changes affecting integrity and availability. No known public exploitation has been reported to CISA.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-01T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "OFFIS DCMTK (DICOM Toolkit)",
+   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02"
   },
   "a4f4766283a1bc3c": {
    "collected": "2026-11-30T20:16:41.685919+00:00",
@@ -11915,6 +12804,36 @@
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
   },
+  "ae177087e50378cf": {
+   "collected": "2026-12-02T08:49:01.558983+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
+    "severity": "low",
+    "summary": "VK relaunched its VKontakte social network on Apple's App Store disguised as a pet-owner app named 'Vkusnyashka' after Apple removed its apps to comply with EU sanctions. The article covers sanctions evasion and App Store policy rather than a cyber threat, with no attacks, malware or vulnerabilities described.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-01T19:30:00+00:00",
+   "source": "The Record",
+   "title": "Russia’s VK sneaks back onto App Store disguised as an app for dog owners",
+   "url": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app"
+  },
   "b1fc74a6628a0ef6": {
    "collected": "2026-11-30T20:16:43.124828+00:00",
    "extraction": {
@@ -12234,6 +13153,63 @@
    "source": "Google Threat Intelligence",
    "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
    "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"
+  },
+  "b66418eba9c48f7d": {
+   "collected": "2026-12-02T08:49:06.559482+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Enterprise Justice (Odyssey)",
+      "vendor": "Tyler Technologies",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "United States"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [
+     "North America"
+    ],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "judiciary",
+     "public pensions"
+    ],
+    "severity": "high",
+    "summary": "Cook County, Illinois Circuit Court systems (CCC Portal and Enterprise Justice/Odyssey) were disrupted by a Thanksgiving cyberattack, forcing paper-only operations. The Retirement Systems of Alabama took its systems offline after an attempted cyberattack and warned members about suspicious password-reset emails.",
+    "techniques": [],
+    "victims": [
+     {
+      "country": "United States",
+      "organisation": "Cook County Circuit Court",
+      "sector": "government"
+     },
+     {
+      "country": "United States",
+      "organisation": "Retirement Systems of Alabama",
+      "sector": "government"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-01T18:39:00+00:00",
+   "source": "The Record",
+   "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
+   "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site"
   },
   "b831fe007cf6ea92": {
    "collected": "2026-11-30T20:16:49.525640+00:00",
@@ -13372,6 +14348,134 @@
    "source": "NCSC (UK)",
    "title": "Artificial intelligence and cyber intrusion",
    "url": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion"
+  },
+  "c91957f1152d9adb": {
+   "collected": "2026-12-02T08:49:26.152432+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "EDK II NetworkPkg PXE driver",
+      "vendor": "TianoCore",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-97631"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "no",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "high",
+    "summary": "AI systems at Google (Gemini-based pipeline) and Anthropic independently found CVE-2026-97631, an 18-year-old buffer overflow in EDK II's PXE network-boot driver that can crash machines or allow pre-OS code execution, and Google demonstrated a Secure Boot bypass in the lab. The fix is merged upstream, but vendor firmware updates are still arriving model by model, and mitigations include disabling PXE, isolating provisioning networks and filtering oversized ICMP errors.",
+    "techniques": [
+     {
+      "attack_id": "T1542",
+      "behaviour": "Patched firmware signature checks so an unsigned OS image booted with Secure Boot enabled (lab proof of concept)"
+     },
+     {
+      "attack_id": "T1499",
+      "behaviour": "Oversized error messages overflow a fixed buffer, crashing the machine during network boot"
+     }
+    ],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-01T16:31:45+00:00",
+   "source": "The Hacker News",
+   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+   "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
+  },
+  "c947e45330307adf": {
+   "collected": "2026-12-02T08:48:45.858201+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Windows Protected Process Light (PPL)",
+      "vendor": "Microsoft",
+      "versions": ""
+     },
+     {
+      "product": "Windows Telephony Server (tapisrv.dll)",
+      "vendor": "Microsoft",
+      "versions": "older vulnerable version"
+     },
+     {
+      "product": "LSASS",
+      "vendor": "Microsoft",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "PPLhost",
+     "Mimikatz",
+     "PPLFault",
+     "EDR-Redir",
+     "EDRChoker"
+    ],
+    "platforms": [
+     "Windows"
+    ],
+    "preconditions": {
+     "auth_required": "yes",
+     "internet_facing": "no",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "Unit 42 researchers developed PPLhost, a proof of concept that bypasses Windows Protected Process Light (PPL) with two novel techniques, BYOVSDLL and Custom Service Routine. Given admin rights, these allow LSASS memory dumping and termination of protected EDR processes; Microsoft says admin-required techniques do not cross a servicing boundary.",
+    "techniques": [
+     {
+      "attack_id": "T1003.001",
+      "behaviour": "Dumping LSASS memory to steal credentials"
+     },
+     {
+      "attack_id": "T1562.001",
+      "behaviour": "Terminating or tampering with PPL-protected EDR agents"
+     },
+     {
+      "attack_id": "T1112",
+      "behaviour": "Modifying service registry values (ServiceDll, LaunchProtected, ObjectName)"
+     },
+     {
+      "attack_id": "T1543.003",
+      "behaviour": "Configuring and restarting Windows services with modified settings"
+     },
+     {
+      "attack_id": "T1068",
+      "behaviour": "Exploiting a vulnerable downgraded tapisrv.dll (use-after-free) to run shellcode as PPL"
+     },
+     {
+      "attack_id": "T1574",
+      "behaviour": "Hijacking service DLL and bringing older svchost.exe binary"
+     }
+    ],
+    "victims": []
+   },
+   "kind": "research",
+   "method": "ai",
+   "published": "2026-12-01T23:00:43+00:00",
+   "source": "Unit 42",
+   "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+   "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/"
   },
   "ca0d1bdeb307b963": {
    "collected": "2026-11-30T20:17:23.242661+00:00",
@@ -16793,21 +17897,29 @@
    "collected": "2026-12-01T16:15:21.572362+00:00",
    "extraction": {
     "actors": [],
-    "countries": [],
+    "affected": [],
+    "countries": [
+     "United Kingdom"
+    ],
     "cves": [],
     "iocs": [],
     "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
     "relevant": true,
-    "sectors": [
-     "defense",
-     "government"
-    ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
+    "sectors": [],
+    "severity": "medium",
+    "summary": "The NCSC, working with the AI Security Institute, reports that frontier 'GPT Astra' models autonomously compromised a simulated hardened company network with no planted attack path, a significant step up in offensive AI capability. It warns that cyber risk to UK organisations has risen sharply and urges them to cut internet-facing exposure, retire legacy systems and strengthen cyber foundations.",
+    "techniques": [],
+    "victims": []
    },
    "kind": "research",
-   "method": "heuristic",
+   "method": "ai",
    "published": "2026-12-01T12:00:00+00:00",
    "source": "NCSC (UK)",
    "title": "A major step change in AI's offensive cyber capability demands a response",
@@ -17788,6 +18900,89 @@
    "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
    "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html"
   },
+  "f6fca8acd2d6416a": {
+   "collected": "2026-12-02T08:48:56.795124+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "confirmed",
+      "evidence": "Com-associated groups and help desk vishing are responsible for over 50% of our data-theft related engagement hours this year.",
+      "motivation": "financial",
+      "name": "Com"
+     }
+    ],
+    "affected": [
+     {
+      "product": "NetScaler",
+      "vendor": "Citrix",
+      "versions": ""
+     },
+     {
+      "product": "BeyondTrust",
+      "vendor": "BeyondTrust",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-88771",
+     "CVE-2026-88772",
+     "CVE-2026-1731"
+    ],
+    "iocs": [],
+    "malware": [
+     "Cairn",
+     "ARTEX",
+     "CyberStrike AI",
+     "PHP2Shell"
+    ],
+    "platforms": [
+     "network appliance",
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "yes",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "Unit 42 reports a surge in incident response cases (over 30% increase projected for 2026, 63% more hours per case) driven by attackers' use of agentic AI offensive frameworks and a rise in data theft without encryption. It notes heavy exploitation pressure on internet-facing systems (Citrix NetScaler and BeyondTrust CVEs) and recommends autonomous containment, phishing-resistant MFA and faster patching.",
+    "techniques": [
+     {
+      "attack_id": "T1566.004",
+      "behaviour": "Help desk vishing for initial access and data theft"
+     },
+     {
+      "attack_id": "T1190",
+      "behaviour": "Attacks on internet-facing systems via zero-day vulnerabilities"
+     },
+     {
+      "attack_id": "T1078",
+      "behaviour": "Identity compromise and use of stolen credentials/session cookies"
+     },
+     {
+      "attack_id": "T1021",
+      "behaviour": "Lateral movement by agentic offensive frameworks"
+     },
+     {
+      "attack_id": "T1567",
+      "behaviour": "Data theft without encryption"
+     }
+    ],
+    "victims": []
+   },
+   "kind": "research",
+   "method": "ai",
+   "published": "2026-12-01T21:45:59+00:00",
+   "source": "Unit 42",
+   "title": "Black October and This Moment in Cybersecurity",
+   "url": "https://unit42.paloaltonetworks.com/black-october/"
+  },
   "fc1fe5cb80de4b70": {
    "collected": "2026-11-30T20:17:08.217825+00:00",
    "extraction": {
@@ -18422,6 +19617,19 @@
     "calls": 0,
     "input_tokens": 0,
     "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-02T08:48:32.801671+00:00",
+   "seconds": 584.0,
+   "stats": {
+    "ai": 18
+   },
+   "usage": {
+    "cache_read_input_tokens": 70159,
+    "calls": 19,
+    "input_tokens": 38657,
+    "output_tokens": 9579
    }
   }
  ]

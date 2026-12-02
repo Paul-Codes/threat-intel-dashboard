@@ -35,6 +35,14 @@
 "vendor": "Amazon",
 "product": "S3"
 },
+"Amazon|Corretto": {
+"vendor": "Amazon",
+"product": "Corretto"
+},
+"Anthropic|Claude Code": {
+"vendor": "Anthropic",
+"product": "Claude Code"
+},
 "Anthropic|Claude Code (harness)": {
 "vendor": "Anthropic",
 "product": "Claude Code"
@@ -51,6 +59,10 @@
 "vendor": "Apple",
 "product": "iPhone and iPad"
 },
+"Azul|Zulu": {
+"vendor": "Azul",
+"product": "Zulu"
+},
 "BNB Chain|BNB Smart Chain": {
 "vendor": "BNB Chain",
 "product": "BNB Smart Chain"
@@ -62,6 +74,14 @@
 "Barracuda|Email Security Gateway": {
 "vendor": "Barracuda Networks",
 "product": "Email Security Gateway"
+},
+"BellSoft|Liberica": {
+"vendor": "BellSoft",
+"product": "Liberica"
+},
+"BeyondTrust|BeyondTrust": {
+"vendor": "BeyondTrust",
+"product": "BeyondTrust"
 },
 "Bitcoin|Bitcoin blockchain": {
 "vendor": "Bitcoin",
@@ -75,6 +95,26 @@
 "vendor": "Check Point",
 "product": "Security Management Server"
 },
+"Cisco|Secure Endpoint": {
+"vendor": "Cisco",
+"product": "Secure Endpoint"
+},
+"Citrix|NetScaler ADC": {
+"vendor": "Citrix",
+"product": "NetScaler ADC"
+},
+"Citrix|NetScaler ADC FIPS": {
+"vendor": "Citrix",
+"product": "NetScaler ADC FIPS"
+},
+"Citrix|NetScaler ADC FIPS and NDcPP": {
+"vendor": "Citrix",
+"product": "NetScaler ADC FIPS and NDcPP"
+},
+"Citrix|NetScaler Gateway": {
+"vendor": "Citrix",
+"product": "NetScaler Gateway"
+},
 "ConnectWise|ConnectWise application": {
 "vendor": "ConnectWise",
 "product": "ScreenConnect"
@@ -82,6 +122,10 @@
 "ConnectWise|ScreenConnect RMM+ extension": {
 "vendor": "ConnectWise",
 "product": "ScreenConnect"
+},
+"Cursor|Cursor": {
+"vendor": "Anysphere",
+"product": "Cursor"
 },
 "Danfoss|refrigeration controllers (800A web interface / System Manager)": {
 "vendor": "Danfoss",
@@ -91,6 +135,10 @@
 "vendor": "Discord",
 "product": "Discord"
 },
+"Docker|Docker Sandboxes": {
+"vendor": "Docker",
+"product": "Docker Sandboxes"
+},
 "Dorsett Controls|InfoScan": {
 "vendor": "Dorsett Controls",
 "product": "InfoScan"
@@ -99,13 +147,37 @@
 "vendor": "Drupal",
 "product": "Drupal"
 },
+"Eclipse|Temurin": {
+"vendor": "Eclipse Foundation",
+"product": "Temurin"
+},
 "Ethereum|Smart contracts": {
 "vendor": "Ethereum",
 "product": "Smart contracts"
 },
+"F5|NGINX Open Source (mainline)": {
+"vendor": "F5",
+"product": "NGINX Open Source"
+},
+"F5|NGINX Open Source (stable)": {
+"vendor": "F5",
+"product": "NGINX Open Source"
+},
+"F5|NGINX Plus": {
+"vendor": "F5",
+"product": "NGINX Plus"
+},
+"FlowiseAI|Flowise": {
+"vendor": "FlowiseAI",
+"product": "Flowise"
+},
 "GitHub|Actions": {
 "vendor": "GitHub",
 "product": "Actions"
+},
+"GitHub|Copilot": {
+"vendor": "GitHub",
+"product": "Copilot"
 },
 "GitHub|Copilot CLI": {
 "vendor": "GitHub",
@@ -147,6 +219,18 @@
 "vendor": "Infatica",
 "product": "Residential Proxy"
 },
+"Innovar Healthcare|BridgeLink": {
+"vendor": "Innovar Healthcare",
+"product": "BridgeLink"
+},
+"Kissmetrics|Kissmetrics": {
+"vendor": "Kissmetrics",
+"product": "Kissmetrics"
+},
+"Level Infinite / Shift Up|Goddess of Victory: NIKKE PC launcher": {
+"vendor": "Level Infinite",
+"product": "Goddess of Victory: NIKKE PC launcher"
+},
 "Linux|Linux kernel (SCSI core, usb-storage/uas)": {
 "vendor": "Linux",
 "product": "Linux kernel"
@@ -167,6 +251,14 @@
 "vendor": "MeshCentral",
 "product": "MeshCentral Agent"
 },
+"Meta|Facebook / Meta Business accounts": {
+"vendor": "Meta",
+"product": "Facebook / Meta Business accounts"
+},
+"Meta|Facebook and Instagram": {
+"vendor": "Meta",
+"product": "Facebook and Instagram"
+},
 "Meta|React": {
 "vendor": "Meta",
 "product": "React"
@@ -175,13 +267,33 @@
 "vendor": "Microsoft",
 "product": "Active Directory Certificate Services"
 },
+"Microsoft|Active Directory Domain Services": {
+"vendor": "Microsoft",
+"product": "Active Directory Domain Services"
+},
 "Microsoft|Azure Key Vault": {
 "vendor": "Microsoft",
 "product": "Azure Key Vault"
 },
+"Microsoft|Azure Managed Grafana": {
+"vendor": "Microsoft",
+"product": "Azure Managed Grafana"
+},
+"Microsoft|Azure OpenAI": {
+"vendor": "Microsoft",
+"product": "Azure OpenAI Service"
+},
+"Microsoft|Build of OpenJDK": {
+"vendor": "Microsoft",
+"product": "Build of OpenJDK"
+},
 "Microsoft|Entra Agent ID": {
 "vendor": "Microsoft",
 "product": "Entra Agent ID"
+},
+"Microsoft|Entra Device Registration": {
+"vendor": "Microsoft",
+"product": "Entra Device Registration"
 },
 "Microsoft|Entra ID": {
 "vendor": "Microsoft",
@@ -190,6 +302,10 @@
 "Microsoft|Exchange Online": {
 "vendor": "Microsoft",
 "product": "Exchange Online"
+},
+"Microsoft|LSASS": {
+"vendor": "Microsoft",
+"product": "Local Security Authority Subsystem Service"
 },
 "Microsoft|Microsoft 365": {
 "vendor": "Microsoft",
@@ -207,9 +323,25 @@
 "vendor": "Microsoft",
 "product": "Equation Editor"
 },
+"Microsoft|Office Excel": {
+"vendor": "Microsoft",
+"product": "Excel"
+},
+"Microsoft|Office Word": {
+"vendor": "Microsoft",
+"product": "Word"
+},
+"Microsoft|OneDrive": {
+"vendor": "Microsoft",
+"product": "OneDrive"
+},
 "Microsoft|OneDrive/SharePoint": {
 "vendor": "Microsoft",
 "product": "OneDrive/SharePoint"
+},
+"Microsoft|Quick Assist": {
+"vendor": "Microsoft",
+"product": "Quick Assist"
 },
 "Microsoft|Teams": {
 "vendor": "Microsoft",
@@ -219,11 +351,59 @@
 "vendor": "Microsoft",
 "product": "Windows"
 },
+"Microsoft|Windows Defender Application Control": {
+"vendor": "Microsoft",
+"product": "Windows Defender Application Control"
+},
+"Microsoft|Windows Hyper-V": {
+"vendor": "Microsoft",
+"product": "Hyper-V"
+},
+"Microsoft|Windows LDAP": {
+"vendor": "Microsoft",
+"product": "Windows LDAP"
+},
+"Microsoft|Windows Message Queuing": {
+"vendor": "Microsoft",
+"product": "Windows Message Queuing"
+},
+"Microsoft|Windows Network Address Translation (NAT)": {
+"vendor": "Microsoft",
+"product": "Windows Network Address Translation"
+},
+"Microsoft|Windows Protected Process Light (PPL)": {
+"vendor": "Microsoft",
+"product": "Windows Protected Process Light"
+},
+"Microsoft|Windows Schannel": {
+"vendor": "Microsoft",
+"product": "Windows Schannel"
+},
+"Microsoft|Windows Search Component": {
+"vendor": "Microsoft",
+"product": "Windows Search"
+},
+"Microsoft|Windows Telephony Server (tapisrv.dll)": {
+"vendor": "Microsoft",
+"product": "Windows Telephony Server"
+},
+"Minute-ly|Minute-ly": {
+"vendor": "Minute-ly",
+"product": "Minute-ly"
+},
 "NIST standard|ML-DSA": {
 "vendor": "NIST",
 "product": "ML-DSA"
 },
 "NIST standard|ML-KEM": {
+"vendor": "NIST",
+"product": "ML-KEM"
+},
+"NIST|ML-DSA": {
+"vendor": "NIST",
+"product": "ML-DSA"
+},
+"NIST|ML-KEM": {
 "vendor": "NIST",
 "product": "ML-KEM"
 },
@@ -239,9 +419,17 @@
 "vendor": "Node.js",
 "product": "Node.js"
 },
+"OFFIS|DCMTK (DICOM Toolkit)": {
+"vendor": "OFFIS",
+"product": "DCMTK"
+},
 "OPSSHIELD|cPGuard": {
 "vendor": "OPSSHIELD",
 "product": "cPGuard"
+},
+"Open Integration Engine|Open Integration Engine": {
+"vendor": "Open Integration Engine",
+"product": "Open Integration Engine"
 },
 "OpenAI|ChatGPT (HTML preview sandbox, Lockdown Mode, ChatGPT Classic)": {
 "vendor": "OpenAI",
@@ -271,13 +459,41 @@
 "vendor": "Optimizely",
 "product": "Experimentation"
 },
+"Oracle/OpenJDK|Java SE / OpenJDK 17": {
+"vendor": "Oracle",
+"product": "Java SE"
+},
+"Oracle/OpenJDK|Java SE / OpenJDK 21": {
+"vendor": "Oracle",
+"product": "Java SE"
+},
+"Oracle/OpenJDK|Java SE / OpenJDK 25": {
+"vendor": "Oracle",
+"product": "Java SE"
+},
+"Oracle/OpenJDK|Java SE / OpenJDK 27": {
+"vendor": "Oracle",
+"product": "Java SE"
+},
+"Oracle|GraalVM for JDK 17 and 21": {
+"vendor": "Oracle",
+"product": "GraalVM for JDK"
+},
 "Oracle|Java HotSpot JVM (JDK), x86-64": {
 "vendor": "Oracle",
 "product": "Java HotSpot JVM"
 },
+"Oracle|Java SE 8 (performance builds)": {
+"vendor": "Oracle",
+"product": "Java SE"
+},
 "Oracle|MySQL": {
 "vendor": "Oracle",
 "product": "MySQL"
+},
+"Oracle|WebLogic": {
+"vendor": "Oracle",
+"product": "WebLogic Server"
 },
 "PHP Project|PHP": {
 "vendor": "PHP Group",
@@ -295,6 +511,10 @@
 "vendor": "Python Software Foundation",
 "product": "certifi/pip/uv"
 },
+"Red Hat|build of OpenJDK": {
+"vendor": "Red Hat",
+"product": "build of OpenJDK"
+},
 "Rejetto|HFS (HTTP File Server)": {
 "vendor": "Rejetto",
 "product": "HTTP File Server"
@@ -302,6 +522,14 @@
 "Roblox|Roblox": {
 "vendor": "Roblox",
 "product": "Roblox"
+},
+"Rockstar Games|Grand Theft Auto VI": {
+"vendor": "Rockstar Games",
+"product": "Grand Theft Auto VI"
+},
+"SAP|SapMachine": {
+"vendor": "SAP",
+"product": "SapMachine"
 },
 "Siemens|.NET Client Library for SIMATIC S7 Webserver API": {
 "vendor": "Siemens",
@@ -575,6 +803,14 @@
 "vendor": "Skyworth",
 "product": "MECOOL TV box"
 },
+"StorifyMe|StorifyMe": {
+"vendor": "StorifyMe",
+"product": "StorifyMe"
+},
+"Talend|Talend integration servers": {
+"vendor": "Talend",
+"product": "Talend integration servers"
+},
 "Telegram|Telegram": {
 "vendor": "Telegram",
 "product": "Telegram"
@@ -591,6 +827,22 @@
 "vendor": "ThreatBook",
 "product": "Artex Pro"
 },
+"TianoCore|EDK II NetworkPkg PXE driver": {
+"vendor": "TianoCore",
+"product": "EDK II NetworkPkg PXE driver"
+},
+"Tyler Technologies|Enterprise Justice (Odyssey)": {
+"vendor": "Tyler Technologies",
+"product": "Enterprise Justice"
+},
+"Unspecified (manufacturers listed in CERT-FR advisory)|Refrigeration controllers": {
+"vendor": "Unspecified",
+"product": "Refrigeration controllers"
+},
+"VMware|vCenter Server Appliance": {
+"vendor": "VMware",
+"product": "vCenter Server Appliance"
+},
 "Vercel|Next.js": {
 "vendor": "Vercel",
 "product": "Next.js"
@@ -602,6 +854,34 @@
 "Videostrong|Android TV set-top boxes": {
 "vendor": "Videostrong",
 "product": "Android TV set-top boxes"
+},
+"WAGO|WAGO OS Linux (CC100 0751-9x01)": {
+"vendor": "WAGO",
+"product": "WAGO OS Linux"
+},
+"WAGO|WAGO OS Linux (Edge Controller 0752-8303-8000-0002)": {
+"vendor": "WAGO",
+"product": "WAGO OS Linux"
+},
+"WAGO|WAGO OS Linux (PFC100 G2 0750-811x-xxxx-xxxx)": {
+"vendor": "WAGO",
+"product": "WAGO OS Linux"
+},
+"WAGO|WAGO OS Linux (PFC200 G2 0750-821x-xxx-xxx)": {
+"vendor": "WAGO",
+"product": "WAGO OS Linux"
+},
+"WAGO|WAGO OS Linux (TP600 series 0762-420x/430x/520x/530x/620x/630x)": {
+"vendor": "WAGO",
+"product": "WAGO OS Linux"
+},
+"WAGO|WAGO OS Linux (WP400 0762-340x)": {
+"vendor": "WAGO",
+"product": "WAGO OS Linux"
+},
+"WAGO|custom WAGO OS Linux (CC100, Edge Controller, PFC100 G2, PFC200 G2, TP600, WP400)": {
+"vendor": "WAGO",
+"product": "WAGO OS Linux"
 },
 "WP Rocket|WP Rocket WordPress plugin": {
 "vendor": "WP Rocket",
@@ -639,9 +919,33 @@
 "vendor": "easyDNS",
 "product": "easyRoute53"
 },
+"|Cheap Android phones": {
+"vendor": "Google",
+"product": "Android"
+},
+"|Custom PHP application": {
+"vendor": "Unspecified",
+"product": "Custom PHP application"
+},
+"|ML-DSA": {
+"vendor": "NIST",
+"product": "ML-DSA"
+},
+"|ML-KEM": {
+"vendor": "NIST",
+"product": "ML-KEM"
+},
 "|PHP web applications": {
 "vendor": "PHP Group",
 "product": "PHP"
+},
+"|Public password reset pages, exposed APIs and cloud environments": {
+"vendor": "Unspecified",
+"product": "Public password reset pages, exposed APIs and cloud environments"
+},
+"|Supermarket refrigeration controllers": {
+"vendor": "Unspecified",
+"product": "Supermarket refrigeration controllers"
 },
 "|WordPress web applications (e.g., Spectra plugin)": {
 "vendor": "WordPress",

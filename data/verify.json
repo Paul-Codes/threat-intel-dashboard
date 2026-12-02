@@ -1,5 +1,90 @@
 {
-"pending": null,
+"pending": {
+"batch_id": "msgbatch_011BbKG6XtmGHaciontMvky1",
+"submitted_at": "2026-12-02T08:58:16+00:00",
+"items": {
+"story-0": {
+"kind": "story",
+"sig": "8cbbc1b4f58234a6"
+},
+"story-1": {
+"kind": "story",
+"sig": "9afd71998573678b"
+},
+"story-2": {
+"kind": "story",
+"sig": "dc6b8c704f09d40a"
+},
+"story-3": {
+"kind": "story",
+"sig": "4273902d3f0d7149"
+},
+"attribution-4": {
+"kind": "attribution",
+"key": "4458a1356a35b744|Unnamed China state-backed hacking groups"
+},
+"ioc-5": {
+"kind": "ioc",
+"key": "ip:2.26.80.51"
+},
+"ioc-6": {
+"kind": "ioc",
+"key": "domain:ad-track.live"
+},
+"ioc-7": {
+"kind": "ioc",
+"key": "ip:185.82.73.170"
+},
+"ioc-8": {
+"kind": "ioc",
+"key": "ip:185.82.73.171"
+},
+"ioc-9": {
+"kind": "ioc",
+"key": "ip:141.11.164.153"
+},
+"ioc-10": {
+"kind": "ioc",
+"key": "domain:httpbun.com"
+},
+"ioc-11": {
+"kind": "ioc",
+"key": "domain:da.gd"
+},
+"ioc-12": {
+"kind": "ioc",
+"key": "ip:74.208.158.106"
+},
+"ioc-13": {
+"kind": "ioc",
+"key": "domain:moments-notice.com"
+},
+"ioc-14": {
+"kind": "ioc",
+"key": "domain:planetmaison.com"
+},
+"ioc-15": {
+"kind": "ioc",
+"key": "domain:newbooker.com"
+},
+"ioc-16": {
+"kind": "ioc",
+"key": "domain:reallifeaccounting.com"
+},
+"ioc-17": {
+"kind": "ioc",
+"key": "domain:outagefixed.sbs"
+},
+"ioc-18": {
+"kind": "ioc",
+"key": "domain:outagerestored.sbs"
+},
+"ioc-19": {
+"kind": "ioc",
+"key": "url:http://ott.szbboys.com:8000/cpe/file/upload"
+}
+}
+},
 "stories": {
 "8136241381b63eea": {
 "same_event": true,
@@ -335,7 +420,8 @@
 },
 "spot": [],
 "daily": {
-"2026-12-01": 191
+"2026-12-01": 191,
+"2026-12-02": 20
 },
 "iocs": {
 "domain:oskeysetup.com": {

@@ -2392,5 +2392,36 @@
 "url": "https://otx.alienvault.com/indicator/domain/newapi.pro"
 },
 "otx_checked": "2026-12-01T15:39:21.802441+00:00"
+},
+"ip:2.26.80.51": {
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-02T08:57:29.069512+00:00"
+},
+"domain:internet-money.xyz": {
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-02T08:58:01.276784+00:00",
+"otx": {
+"pulses": 3,
+"url": "https://otx.alienvault.com/indicator/domain/internet-money.xyz"
+},
+"otx_checked": "2026-12-02T08:58:01.341354+00:00"
+},
+"domain:ad-track.live": {
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-02T08:58:02.971892+00:00",
+"otx": {
+"pulses": 6,
+"url": "https://otx.alienvault.com/indicator/domain/ad-track.live"
+},
+"otx_checked": "2026-12-02T08:58:12.491320+00:00"
 }
 }
