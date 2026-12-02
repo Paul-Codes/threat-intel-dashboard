@@ -411,7 +411,8 @@ def run(use_ai: bool, refresh_attack: bool = False) -> None:
     if ai is not None and (store.get("briefing") or {}).get("date") != today and dashboard["stories"]:
         from .brief import write_briefing
         try:
-            briefing = write_briefing(dashboard["stories"], {e["key"]: e for e in dashboard["entities"]}, kev)
+            briefing = write_briefing(dashboard["stories"], {e["key"]: e for e in dashboard["entities"]}, kev,
+                                      client=ai.client)  # reuse the run's Claude connection; no second sign-in
             briefing["date"] = today
             briefing["generated_at"] = _now().isoformat()
             store["briefing"] = briefing

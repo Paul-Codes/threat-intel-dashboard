@@ -2,7 +2,7 @@
 
 Each run writes a compact snapshot to data/snapshots/YYYY-MM-DD.json (the
 day's latest run wins; 14 days are kept) and compares the current state with
-the most recent snapshot at least 20 hours old ("since yesterday") and the
+the latest snapshot from an earlier day ("since yesterday") and the
 most recent one at least ~7 days old ("last 7 days"). No Claude calls.
 """
 
@@ -66,6 +66,17 @@ def _load_snapshots() -> list[dict]:
 
 def _pick(snaps: list[dict], now: datetime, min_age: timedelta) -> dict | None:
     old = [s for s in snaps if now - datetime.fromisoformat(s["at"]) >= min_age]
+    return old[-1] if old else None
+
+
+def _pick_yesterday(snaps: list[dict], now: datetime) -> dict | None:
+    """The latest snapshot from an earlier day (at least 6 hours old), whatever time it was taken.
+
+    A fixed 20-hour age missed yesterday whenever its snapshot was taken later in the day
+    than this run; comparing with the previous day's snapshot is what "since yesterday" means.
+    """
+    old = [s for s in snaps if datetime.fromisoformat(s["at"]).date() < now.date()
+           and now - datetime.fromisoformat(s["at"]) >= timedelta(hours=6)]
     return old[-1] if old else None
 
 
@@ -156,8 +167,8 @@ def build(now: datetime, dashboard: dict, result: dict, cve_view: dict | None, p
     snaps = _load_snapshots()
     cur = snapshot(now, dashboard, result, cve_view, profiles, rw_view, snaps[-1] if snaps else None, advisories)
     windows = {}
-    for label, age in (("1d", timedelta(hours=20)), ("7d", timedelta(days=6, hours=12))):
-        base = _pick(snaps, now, age)
+    for label, age in (("1d", None), ("7d", timedelta(days=6, hours=12))):
+        base = _pick_yesterday(snaps, now) if age is None else _pick(snaps, now, age)
         windows[label] = diff(cur, base, dashboard, rw_view, tech_names, advisories) if base else None
     if windows["7d"] is None and snaps:
         # Not a week of history yet: compare with the oldest snapshot we have.
