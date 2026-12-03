@@ -3,11 +3,11 @@
 // is only ever inserted with textContent (never innerHTML), and links are
 // restricted to http(s).
 // The ?v= query keeps these modules in step with app.js after a deploy (Pages caches for 10 minutes).
-import { startStreams } from "./streams.js?v=20261203a";
-import { initTips } from "./tips.js?v=20261203a";
-import { GLOSSARY } from "./glossary.js?v=20261203a";
-import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261203a";
-import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261203a";
+import { startStreams } from "./streams.js?v=20261203b";
+import { initTips } from "./tips.js?v=20261203b";
+import { GLOSSARY } from "./glossary.js?v=20261203b";
+import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261203b";
+import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261203b";
 
 const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", technique: "#6fd6ff" };
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
@@ -1378,7 +1378,7 @@ function resumeAnims() {
 }
 function startCoreOnce() {
   if (core || state.lite) return;
-  import("./core.js?v=20261203a").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
+  import("./core.js?v=20261203b").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
 }
 // Lite mode hides the 3D map: default on small screens and with reduced motion; remembered per browser.
 function initLite() {
@@ -1395,9 +1395,14 @@ function setLite(on, persist = true) {
   if (!on) { startCoreOnce(); requestAnimationFrame(() => { renderStage(); resumeAnims(); }); }
   renderSummary();
 }
+let stageSize = "";  // size the map was last laid out for; "" = needs a redraw
 function renderStage() {
   const stage = $("stage");
   const wrap = $("cards");
+  // Hidden (another page is open, or the map is off): there's no size to lay out against.
+  // The ResizeObserver in boot() redraws the map as soon as it's visible again.
+  if (!stage.clientWidth || !stage.clientHeight) { stageSize = ""; return; }
+  stageSize = `${stage.clientWidth}x${stage.clientHeight}`;
   const small = stage.clientWidth < 720;
   const picks = [];
   const quotas = small ? { actor: 2, malware: 1, cve: 1 } : { actor: 6, malware: 4, cve: 3, technique: 3 };
@@ -1407,25 +1412,21 @@ function renderStage() {
   picks.sort((a, b) => b.score - a.score);
   const maxScore = Math.max(...picks.map((e) => e.score), 1);
 
-  // Lay cards on an ellipse, alternating near/far so they don't collide.
   const W = stage.clientWidth, H = stage.clientHeight;
-  const cardW = small ? 132 : 176, cardH = small ? 70 : 104;
-  const n = picks.length;
   wrap.replaceChildren();
-  const targets = [];
   const cards = picks.map((e, i) => {
     const card = renderCard(e);
     card.style.animationDelay = `${i * 60}ms`;
     wrap.append(card);
     return card;
   });
-  // Measure the real rendered size before laying out.
-  const realH = Math.max(cardH, ...cards.map((c) => c.offsetHeight));
-  const realW = Math.max(cardW, ...cards.map((c) => c.offsetWidth));
-  const boxes = layoutCards(n, W, H, realW, realH);
+  // Measure the real rendered sizes, then place what fits (highest ranked first).
+  const spots = layoutCards(cards.map((c) => ({ w: c.offsetWidth, h: c.offsetHeight })), W, H);
+  const targets = [];
   picks.forEach((e, i) => {
-    cards[i].style.left = `${Math.round(boxes[i].x)}px`;
-    cards[i].style.top = `${Math.round(boxes[i].y)}px`;
+    if (!spots[i]) { cards[i].remove(); return; }
+    cards[i].style.left = `${Math.round(spots[i].x)}px`;
+    cards[i].style.top = `${Math.round(spots[i].y)}px`;
     targets.push({ el: cards[i], key: e.key, color: TYPE_COLOR[e.type], weight: e.score / maxScore });
   });
 
@@ -1439,53 +1440,47 @@ function renderStage() {
     });
   }
 
-  const keys = new Set(picks.map((e) => e.key));
+  const keys = new Set(targets.map((t) => t.key));
   const links = state.data.edges.filter((l) => keys.has(l.a) && keys.has(l.b));
   streams.setTargets(targets, links);
 }
 
-// Start cards on two ellipses around the core, then nudge them apart until
-// nothing overlaps (or we give up), keeping them out of the core's circle.
-function layoutCards(n, W, H, cw, ch) {
-  const cx = W / 2, cy = H / 2;
+// Place cards in columns either side of the core, so they can never overlap. The inner
+// columns follow the core's curve. Returns a position per card, or null if it doesn't fit.
+function layoutCards(sizes, W, H) {
+  const m = 6, gap = 12, cx = W / 2, cy = H / 2;
+  const cw = Math.max(...sizes.map((s) => s.w), 1);
   const coreR = Math.min(H * 0.34, W * 0.3) * 0.95;
-  const boxes = [];
-  for (let i = 0; i < n; i++) {
-    const a = -Math.PI / 2 + (i / n) * Math.PI * 2 + 0.2;
-    const far = i % 2 === 0;
-    const rx = (W / 2 - cw / 2 - 12) * (far ? 0.97 : 0.66);
-    const ry = (H / 2 - ch / 2 - 12) * (far ? 0.95 : 0.72);
-    boxes.push({ x: cx + Math.cos(a) * rx - cw / 2, y: cy + Math.sin(a) * ry - ch / 2 });
-  }
-  const pad = 10;
-  for (let iter = 0; iter < 160; iter++) {
-    let moved = false;
-    for (let i = 0; i < n; i++) {
-      const b = boxes[i];
-      for (let j = i + 1; j < n; j++) {
-        const o = boxes[j];
-        const dx = (b.x + cw / 2) - (o.x + cw / 2), dy = (b.y + ch / 2) - (o.y + ch / 2);
-        const ox = cw + pad - Math.abs(dx), oy = ch + pad - Math.abs(dy);
-        if (ox > 0 && oy > 0) {
-          moved = true;
-          if (ox < oy * 1.4) { const s = (ox / 2) * Math.sign(dx || 1); b.x += s; o.x -= s; }
-          else { const s = (oy / 2) * Math.sign(dy || 1); b.y += s; o.y -= s; }
-        }
+  const sideW = cx - coreR - gap - m;
+  const corners = sideW < cw;  // too narrow to sit beside the core: top and bottom corners only
+  const perSide = corners ? 1 : Math.min(3, Math.floor((sideW + gap) / (cw + gap)));
+  const cols = [];
+  for (let c = 0; c < perSide; c++) for (const side of [-1, 1]) cols.push({ side, c, used: 0, items: [] });
+  sizes.forEach((s, i) => {
+    const open = cols.filter((k) => k.used + s.h <= H - 2 * m && !(corners && k.items.length >= 2));
+    if (!open.length) return;
+    const col = open.reduce((a, b) => (b.used < a.used ? b : a));
+    col.items.push(i);
+    col.used += s.h + gap;
+  });
+  const out = sizes.map(() => null);
+  for (const col of cols) {
+    const spare = H - 2 * m - (col.used - gap);
+    const step = corners ? (col.items.length > 1 ? spare : 0) : spare / (col.items.length + 1);
+    let y = m + (corners ? 0 : step);
+    for (const i of col.items) {
+      const { w, h } = sizes[i];
+      let edge = m + col.c * (cw + gap);  // distance from the stage's side
+      if (!corners && perSide > 1 && col.c === perSide - 1) {
+        const dy = Math.max(0, y - cy, cy - (y + h));  // how far the card is above or below the core's centre
+        const half = dy < coreR ? Math.sqrt(coreR * coreR - dy * dy) : 0;
+        edge = Math.max(edge, Math.min(cx - half - gap - w, cx - coreR * 0.55 - w));
       }
-      // push out of the core circle (nearest point of the box to the centre)
-      const nx = Math.max(b.x, Math.min(cx, b.x + cw)), ny = Math.max(b.y, Math.min(cy, b.y + ch));
-      const d = Math.hypot(nx - cx, ny - cy);
-      if (d < coreR) {
-        moved = true;
-        const ux = (b.x + cw / 2 - cx) || 1, uy = b.y + ch / 2 - cy, ul = Math.hypot(ux, uy);
-        b.x += (ux / ul) * (coreR - d + 2); b.y += (uy / ul) * (coreR - d + 2);
-      }
-      b.x = Math.max(6, Math.min(W - cw - 6, b.x));
-      b.y = Math.max(6, Math.min(H - ch - 6, b.y));
+      out[i] = { x: col.side < 0 ? edge : W - edge - w, y };
+      y += h + gap + step;
     }
-    if (!moved) break;
   }
-  return boxes;
+  return out;
 }
 
 function renderCard(e) {
@@ -2929,8 +2924,15 @@ async function boot() {
   initAccount().then(() => { renderStage(); renderPanels(); renderSummary(); route(false); });
   // Fetch the victim list once the page is idle, so ransomware search and relevance are ready.
   (window.requestIdleCallback || ((f) => setTimeout(f, 1500)))(() => ensureVictims().then(() => { renderSummary(); }));
+  // Redraw the map when its size changes, and straight away when it becomes visible after a skipped redraw.
   let t;
-  window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(renderStage, 200); });
+  new ResizeObserver(() => {
+    const st = $("stage"), size = `${st.clientWidth}x${st.clientHeight}`;
+    clearTimeout(t);
+    if (!st.clientWidth || size === stageSize) return;
+    if (!stageSize) renderStage(); else t = setTimeout(renderStage, 200);
+  }).observe($("stage"));
+  if (document.fonts) document.fonts.ready.then(renderStage);  // the web font changes the cards' heights
   window.addEventListener("hashchange", () => route());
   $("scrim").addEventListener("click", closeDrawer);
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeDrawer(); });
