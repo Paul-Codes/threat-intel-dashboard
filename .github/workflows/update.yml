@@ -7,12 +7,12 @@ on:
   # Claude spend stays within TIK_MAX_AI_PER_DAY (120 calls/day across all runs).
   # To pause, comment out the schedule block.
   schedule:
-    - cron: "7 7 * * *"     # 08:07 UK in summer (BST)
-    - cron: "7 8 * * *"     # 08:07 UK in winter (GMT)
-    - cron: "7 12 * * *"    # 13:07 UK in summer
-    - cron: "7 13 * * *"    # 13:07 UK in winter
-    - cron: "7 17 * * *"    # 18:07 UK in summer
-    - cron: "7 18 * * *"    # 18:07 UK in winter
+    - cron: "23 7 * * *"     # 08:23 UK in summer (BST)
+    - cron: "23 8 * * *"     # 08:23 UK in winter (GMT)
+    - cron: "23 12 * * *"    # 13:23 UK in summer
+    - cron: "23 13 * * *"    # 13:23 UK in winter
+    - cron: "23 17 * * *"    # 18:23 UK in summer
+    - cron: "23 18 * * *"    # 18:23 UK in winter
   workflow_dispatch:          # "Run workflow" button
     inputs:
       max_new:
