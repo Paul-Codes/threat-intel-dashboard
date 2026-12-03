@@ -127,6 +127,10 @@
 "vendor": "Anysphere",
 "product": "Cursor"
 },
+"DTEK|Kyiv Electricity Networks website": {
+"vendor": "DTEK",
+"product": "Kyiv Electricity Networks website"
+},
 "Danfoss|refrigeration controllers (800A web interface / System Manager)": {
 "vendor": "Danfoss",
 "product": "AK-SM 800A System Manager"
@@ -134,6 +138,10 @@
 "Discord|Discord": {
 "vendor": "Discord",
 "product": "Discord"
+},
+"Django|Django (GeoDjango django.contrib.gis RasterField)": {
+"vendor": "Django Software Foundation",
+"product": "Django"
 },
 "Docker|Docker Sandboxes": {
 "vendor": "Docker",
@@ -170,6 +178,10 @@
 "FlowiseAI|Flowise": {
 "vendor": "FlowiseAI",
 "product": "Flowise"
+},
+"Fortinet|FortiGate": {
+"vendor": "Fortinet",
+"product": "FortiGate"
 },
 "GitHub|Actions": {
 "vendor": "GitHub",
@@ -211,17 +223,37 @@
 "vendor": "Google",
 "product": "Workspace"
 },
+"Government of Canada|Online export permit system": {
+"vendor": "Government of Canada",
+"product": "Online export permit system"
+},
+"Hewlett Packard Enterprise|Networking Central On-Premises (COP)": {
+"vendor": "Hewlett Packard Enterprise",
+"product": "Aruba Central On-Premises"
+},
 "Hugging Face|Spaces": {
 "vendor": "Hugging Face",
 "product": "Spaces"
+},
+"IDscan.net|ID scanning and verification cloud platform": {
+"vendor": "IDscan.net",
+"product": "ID scanning and verification cloud platform"
 },
 "Infatica|Infatica residential proxy": {
 "vendor": "Infatica",
 "product": "Residential Proxy"
 },
+"Infotecs|ViPNet": {
+"vendor": "Infotecs",
+"product": "ViPNet"
+},
 "Innovar Healthcare|BridgeLink": {
 "vendor": "Innovar Healthcare",
 "product": "BridgeLink"
+},
+"JetBrains|TeamCity On-Premises": {
+"vendor": "JetBrains",
+"product": "TeamCity On-Premises"
 },
 "Kissmetrics|Kissmetrics": {
 "vendor": "Kissmetrics",
@@ -391,6 +423,10 @@
 "vendor": "Minute-ly",
 "product": "Minute-ly"
 },
+"Multiple|Internet-exposed PLCs, HMIs and SCADA systems": {
+"vendor": "Multiple",
+"product": "Internet-exposed PLCs, HMIs and SCADA systems"
+},
 "NIST standard|ML-DSA": {
 "vendor": "NIST",
 "product": "ML-DSA"
@@ -406,6 +442,14 @@
 "NIST|ML-KEM": {
 "vendor": "NIST",
 "product": "ML-KEM"
+},
+"NIST|ML-KEM (FIPS 203)": {
+"vendor": "NIST",
+"product": "ML-KEM"
+},
+"NSO Group|Pegasus": {
+"vendor": "NSO Group",
+"product": "Pegasus"
 },
 "Node.js|Node.js": {
 "vendor": "OpenJS Foundation",
@@ -426,6 +470,10 @@
 "OPSSHIELD|cPGuard": {
 "vendor": "OPSSHIELD",
 "product": "cPGuard"
+},
+"OSGeo|GDAL (EHdr driver)": {
+"vendor": "OSGeo",
+"product": "GDAL"
 },
 "Open Integration Engine|Open Integration Engine": {
 "vendor": "Open Integration Engine",
@@ -458,6 +506,10 @@
 "Optimizely|Experimentation": {
 "vendor": "Optimizely",
 "product": "Experimentation"
+},
+"Optimizely|Optimizely": {
+"vendor": "Optimizely",
+"product": "Optimizely"
 },
 "Oracle/OpenJDK|Java SE / OpenJDK 17": {
 "vendor": "Oracle",
@@ -803,6 +855,14 @@
 "vendor": "Skyworth",
 "product": "MECOOL TV box"
 },
+"SoftwareOK|DesktopOK": {
+"vendor": "SoftwareOK",
+"product": "DesktopOK"
+},
+"SoftwareOK|Q-Dir": {
+"vendor": "SoftwareOK",
+"product": "Q-Dir"
+},
 "StorifyMe|StorifyMe": {
 "vendor": "StorifyMe",
 "product": "StorifyMe"
@@ -834,6 +894,10 @@
 "Tyler Technologies|Enterprise Justice (Odyssey)": {
 "vendor": "Tyler Technologies",
 "product": "Enterprise Justice"
+},
+"Unknown|Router in AISI Zero Energy cyber range": {
+"vendor": "Unknown",
+"product": "Router in AISI Zero Energy cyber range"
 },
 "Unspecified (manufacturers listed in CERT-FR advisory)|Refrigeration controllers": {
 "vendor": "Unspecified",

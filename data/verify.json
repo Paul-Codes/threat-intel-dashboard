@@ -1,87 +1,103 @@
 {
 "pending": {
-"batch_id": "msgbatch_011BbKG6XtmGHaciontMvky1",
-"submitted_at": "2026-12-02T08:58:16+00:00",
+"batch_id": "msgbatch_01SBhb3t6Smu6PW1XmBUKUeV",
+"submitted_at": "2026-12-03T08:38:51+00:00",
 "items": {
 "story-0": {
 "kind": "story",
-"sig": "8cbbc1b4f58234a6"
+"sig": "8e4edf4ad44368fa"
 },
 "story-1": {
 "kind": "story",
-"sig": "9afd71998573678b"
+"sig": "bfe0ecd32a98f18d"
 },
 "story-2": {
 "kind": "story",
-"sig": "dc6b8c704f09d40a"
+"sig": "fdd28fa3f4305c53"
 },
-"story-3": {
-"kind": "story",
-"sig": "4273902d3f0d7149"
+"attribution-3": {
+"kind": "attribution",
+"key": "85687e72b8a432ea|CoughingDown"
 },
 "attribution-4": {
 "kind": "attribution",
-"key": "4458a1356a35b744|Unnamed China state-backed hacking groups"
+"key": "85687e72b8a432ea|Worok"
 },
-"ioc-5": {
-"kind": "ioc",
-"key": "ip:2.26.80.51"
+"attribution-5": {
+"kind": "attribution",
+"key": "85687e72b8a432ea|Obstinate Mogwai"
 },
-"ioc-6": {
-"kind": "ioc",
-"key": "domain:ad-track.live"
+"attribution-6": {
+"kind": "attribution",
+"key": "7713251e8a62058a|Cyber Av3ngers"
 },
-"ioc-7": {
-"kind": "ioc",
-"key": "ip:185.82.73.170"
+"attribution-7": {
+"kind": "attribution",
+"key": "fe698d9f7d2b0d96|NSO Group"
 },
-"ioc-8": {
-"kind": "ioc",
-"key": "ip:185.82.73.171"
+"attribution-8": {
+"kind": "attribution",
+"key": "c0a83b342145fabb|Payouts King"
 },
 "ioc-9": {
 "kind": "ioc",
-"key": "ip:141.11.164.153"
+"key": "domain:manybot.io"
 },
 "ioc-10": {
 "kind": "ioc",
-"key": "domain:httpbun.com"
+"key": "ip:8.210.203.136"
 },
 "ioc-11": {
 "kind": "ioc",
-"key": "domain:da.gd"
+"key": "ip:47.239.64.37"
 },
 "ioc-12": {
 "kind": "ioc",
-"key": "ip:74.208.158.106"
+"key": "ip:8.210.20.147"
 },
 "ioc-13": {
 "kind": "ioc",
-"key": "domain:moments-notice.com"
+"key": "domain:v3.p9a.xyz"
 },
 "ioc-14": {
 "kind": "ioc",
-"key": "domain:planetmaison.com"
+"key": "domain:v5.p9a.xyz"
 },
 "ioc-15": {
 "kind": "ioc",
-"key": "domain:newbooker.com"
+"key": "domain:top.argshipgis.com"
 },
 "ioc-16": {
 "kind": "ioc",
-"key": "domain:reallifeaccounting.com"
+"key": "domain:accurasofthire.com"
 },
 "ioc-17": {
 "kind": "ioc",
-"key": "domain:outagefixed.sbs"
+"key": "domain:legal-pepsico.com"
 },
 "ioc-18": {
 "kind": "ioc",
-"key": "domain:outagerestored.sbs"
+"key": "domain:legal-paychex.com"
 },
 "ioc-19": {
 "kind": "ioc",
-"key": "url:http://ott.szbboys.com:8000/cpe/file/upload"
+"key": "domain:legal-duolingo.com"
+},
+"ioc-20": {
+"kind": "ioc",
+"key": "domain:activisionblizzard-legal.com"
+},
+"ioc-21": {
+"kind": "ioc",
+"key": "domain:legal-westernunion.com"
+},
+"ioc-22": {
+"kind": "ioc",
+"key": "domain:legal-dropbox.com"
+},
+"ioc-23": {
+"kind": "ioc",
+"key": "domain:legal-indeed.com"
 }
 }
 },
@@ -264,6 +280,40 @@
 "outliers": [],
 "reason": "All three reports describe active exploitation of the same WP Rocket vulnerability, CVE-2026-125812, in the WordPress plugin.",
 "checked_at": "2026-12-01"
+},
+"9afd71998573678b": {
+"same_event": false,
+"outliers": [
+"457c08cf27ea6f55",
+"d52cc031d711c026",
+"31afdc96e80bb016",
+"0a281e08dc87a208"
+],
+"reason": "The core is the Optimizely OPTIMJACK supply-chain injection serving iOS exploit kits (WhatsApp, Krebs, Unit 42, and the CISA KEV entry), while the Drupal flaws, the ASP.NET AntiCsrf flaw and the separate APT29 October watering-hole campaign are different incidents.",
+"checked_at": "2026-12-03"
+},
+"4273902d3f0d7149": {
+"same_event": true,
+"outliers": [],
+"reason": "All three describe the ongoing Com/ShinyHunters-linked vishing and AiTM phishing data-theft and extortion campaign targeting cloud and SaaS accounts.",
+"checked_at": "2026-12-03"
+},
+"8cbbc1b4f58234a6": {
+"same_event": true,
+"outliers": [
+"c947e45330307adf",
+"8113a7be409b911f",
+"885d13a5f08b81e4",
+"ca4672140bbbae46"
+],
+"reason": "Most reports cover threat actors abusing AI agentic offensive frameworks (CyberStrikeAI, ARTEX, Cairn), while the PPLhost research, Typo3 KEV, Kaspersky Q3 vulnerability stats and quantum explainer are about other topics.",
+"checked_at": "2026-12-03"
+},
+"dc6b8c704f09d40a": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports cover active exploitation of the same WP Rocket unauthenticated RCE vulnerability, CVE-2026-125812, following the 3.24.2 patch.",
+"checked_at": "2026-12-03"
 }
 },
 "attribution": {
@@ -416,12 +466,18 @@
 "supported": "unclear",
 "reason": "The material only says FamousSparrow is a threat actor whose main backdoor is SparrowDoor; the activity is attributed to CopperDragon clusters, and SparrowDoor is just one backdoor used in SilentDelivery, with no explicit link to FamousSparrow.",
 "checked_at": "2026-12-01"
+},
+"4458a1356a35b744|Unnamed China state-backed hacking groups": {
+"supported": "yes",
+"reason": "The summary says Microsoft, Amazon and Google report Chinese state-backed groups using these AI frameworks, and the quote says prominent state-backed groups in China are using Artex.",
+"checked_at": "2026-12-03"
 }
 },
 "spot": [],
 "daily": {
 "2026-12-01": 191,
-"2026-12-02": 20
+"2026-12-02": 20,
+"2026-12-03": 24
 },
 "iocs": {
 "domain:oskeysetup.com": {
@@ -548,12 +604,87 @@
 "verdict": "malicious",
 "reason": "The domain is listed as a payload/download host tied to APT29 watering-hole activity targeting mobile devices (DarkSword, UltimateFingerprinter) in the cited report.",
 "checked_at": "2026-12-01"
+},
+"domain:reallifeaccounting.com": {
+"verdict": "malicious",
+"reason": "The reports list this domain in a phishing role within a high-volume Microsoft 365 outage lure campaign, with no sign it is a legitimate service or a victim.",
+"checked_at": "2026-12-03"
+},
+"domain:da.gd": {
+"verdict": "unclear",
+"reason": "The report links da[.]gd to an agentic swarm and Tencent-hosted fleet but gives no role, so it could be attacker infrastructure or a legitimate service (possibly a URL shortener) that was merely contacted.",
+"checked_at": "2026-12-03"
+},
+"ip:141.11.164.153": {
+"verdict": "unclear",
+"reason": "The IP is linked to CyberAv3ngers in a report on water system targeting, but its role is listed as Unknown and no evidence is given to show whether it is attacker infrastructure or a victim or benign host.",
+"checked_at": "2026-12-03"
+},
+"ip:185.82.73.171": {
+"verdict": "malicious",
+"reason": "The IP is listed as an indicator in a report on CyberAv3ngers targeting of water systems and is linked to that threat actor, though its exact role is not given.",
+"checked_at": "2026-12-03"
+},
+"ip:185.82.73.170": {
+"verdict": "malicious",
+"reason": "The IP is listed as an indicator linked to CyberAv3ngers in a report on their water and wastewater targeting, though its specific role is not stated.",
+"checked_at": "2026-12-03"
+},
+"ip:2.26.80.51": {
+"verdict": "malicious",
+"reason": "The IP is labeled as C2 in two reports and is linked to attacker tooling (ARTEX, CyberStrikeAI, Hounded, PHP web shells) in AI-assisted Linux intrusions.",
+"checked_at": "2026-12-03"
+},
+"url:http://ott.szbboys.com:8000/cpe/file/upload": {
+"verdict": "malicious",
+"reason": "The URL is labeled as an exfiltration endpoint in a report on the XCPE botnet and is linked to BadBox-related malware families and packages.",
+"checked_at": "2026-12-03"
+},
+"domain:planetmaison.com": {
+"verdict": "malicious",
+"reason": "The reports list planetmaison[.]com with a phishing role in a high-volume Microsoft 365 outage lure campaign, though no further context is given.",
+"checked_at": "2026-12-03"
+},
+"domain:ad-track.live": {
+"verdict": "malicious",
+"reason": "The domain is listed as a payload/download host and linked to Candiru spyware and iOS exploit-kit campaigns (Coruna, DarkSword, GhostWave) in a report on website-based iPhone malware attacks.",
+"checked_at": "2026-12-03"
+},
+"domain:moments-notice.com": {
+"verdict": "malicious",
+"reason": "The reports label this domain as phishing infrastructure in a high-volume campaign using Microsoft 365 outage lures, and nothing indicates it is a legitimate service or a victim.",
+"checked_at": "2026-12-03"
+},
+"domain:newbooker.com": {
+"verdict": "malicious",
+"reason": "The reports label newbooker[.]com as phishing infrastructure in a Microsoft 365 outage lure campaign, and nothing suggests it is a legitimate service.",
+"checked_at": "2026-12-03"
+},
+"domain:outagerestored.sbs": {
+"verdict": "malicious",
+"reason": "The domain is labeled as phishing in a report on a Microsoft 365 outage lure campaign, and its name and .sbs TLD fit throwaway attacker infrastructure.",
+"checked_at": "2026-12-03"
+},
+"domain:httpbun.com": {
+"verdict": "unclear",
+"reason": "The domain is only linked to an agentic swarm report with an unknown role and no details showing whether it is attacker infrastructure or a benign service.",
+"checked_at": "2026-12-03"
+},
+"domain:outagefixed.sbs": {
+"verdict": "malicious",
+"reason": "The domain is listed as phishing infrastructure in a report on a high-volume Microsoft 365 outage lure campaign, and its name and .sbs TLD fit that lure.",
+"checked_at": "2026-12-03"
+},
+"ip:74.208.158.106": {
+"verdict": "unclear",
+"reason": "The IP is linked to a rogue ScreenConnect client and SCKit in an exploitation report, but its role is listed as Unknown and no supporting detail is given to confirm it as attacker infrastructure.",
+"checked_at": "2026-12-03"
 }
 },
 "usage": {
-"input_tokens": 92880,
-"output_tokens": 14161,
-"requests": 191
+"input_tokens": 108683,
+"output_tokens": 15880,
+"requests": 211
 },
 "victims": {}
 }
