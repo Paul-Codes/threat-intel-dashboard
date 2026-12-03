@@ -1299,6 +1299,44 @@
    "title": "Hackers Exploit N-able MailAssure Flaw While AI Agents Exploit MONAI Label Zero-Day",
    "url": "https://thehackernews.com/2026/11/hackers-exploit-n-able-mailassure-flaw.html"
   },
+  "14c4b966b8dc81e8": {
+   "collected": "2026-12-03T17:00:26.024766+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Android",
+      "vendor": "Google",
+      "versions": "Android 17 QPR2 releases prior to security patch level 2026-12-01"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "Android"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "Google's December 2026 Android security update (Android 17 QPR2, patch level 2026-12-01) fixes 85 vulnerabilities, including one critical flaw in System and 84 high-severity issues, mostly elevation of privilege. Google reports no active exploitation, and the accompanying Android Drop expands Advanced Protection and scam detection features.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T10:32:11+00:00",
+   "source": "SecurityWeek",
+   "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+   "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/"
+  },
   "153407077dbd1977": {
    "collected": "2026-11-30T20:17:19.419428+00:00",
    "extraction": {
@@ -4423,6 +4461,43 @@
    "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
    "url": "https://therecord.media/cyberattack-college-board-ai"
   },
+  "381eed988952007f": {
+   "collected": "2026-12-03T16:59:56.223898+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [
+     "United Kingdom"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "healthcare",
+     "education",
+     "government",
+     "critical infrastructure"
+    ],
+    "severity": "low",
+    "summary": "The UK government will proceed with banning hospitals, schools, councils and critical infrastructure operators from paying ransomware demands. It is scaling back earlier plans: reporting will apply only to medium and large organizations (within 72 hours and again after 28 days), and the payment prevention regime is dropped.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T13:30:00+00:00",
+   "source": "The Record",
+   "title": "UK moves forward on ransomware ban, waters down reporting requirements",
+   "url": "https://therecord.media/ransomware-united-kingdom-ban"
+  },
   "3885183f32787fc7": {
    "collected": "2026-11-30T20:17:13.018481+00:00",
    "extraction": {
@@ -5371,6 +5446,36 @@
    "source": "CISA Advisories",
    "title": "Siemens RUGGEDCOM APE1808",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-04"
+  },
+  "40bad18be2db30e0": {
+   "collected": "2026-12-03T17:00:01.377540+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
+    "severity": "low",
+    "summary": "Interview profile of Airbus CSO Pascal Andrei covering his career, team management and views on converged cyber and physical security. It contains no specific threat activity, actors, vulnerabilities or indicators.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T12:23:15+00:00",
+   "source": "SecurityWeek",
+   "title": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
+   "url": "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/"
   },
   "415efee3262bc9c4": {
    "collected": "2026-11-30T20:17:02.096715+00:00",
@@ -7563,118 +7668,6 @@
    "title": "Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer",
    "url": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/"
   },
-  "5f2037864b2f69b1": {
-   "collected": "2026-11-30T20:17:47.362873+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [
-       "Rey"
-      ],
-      "attributed_country": null,
-      "attribution": "confirmed",
-      "evidence": "ShinyHunters has extorted more than $70 million from victims so far this year.",
-      "motivation": "financial",
-      "name": "ShinyHunters"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "Russia",
-      "attribution": "mentioned",
-      "evidence": "Dharma, a prolific Russian-language ransomware affiliate program that first surfaced in 2016.",
-      "motivation": "financial",
-      "name": "Dharma"
-     }
-    ],
-    "affected": [],
-    "countries": [
-     "United States",
-     "Canada"
-    ],
-    "cves": [],
-    "iocs": [
-     {
-      "role": "exfiltration",
-      "type": "domain",
-      "value": "shinywire[.]com"
-     },
-     {
-      "role": "unknown",
-      "type": "email",
-      "value": "ghostbyte@tutanota.com"
-     },
-     {
-      "role": "unknown",
-      "type": "email",
-      "value": "luckygoodlucky@tuta.io"
-     }
-    ],
-    "malware": [
-     "Dharma"
-    ],
-    "platforms": [
-     "web application"
-    ],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "yes",
-     "user_interaction": "yes"
-    },
-    "regions": [
-     "North America"
-    ],
-    "relevant": true,
-    "sectors": [
-     "government",
-     "healthcare",
-     "education",
-     "cybersecurity"
-    ],
-    "severity": "high",
-    "summary": "US federal investigators suspect executives at two ransomware negotiation firms had close ties to ShinyHunters, and that one US consulting executive helped operate the extortion site shinywire[.]com. ShinyHunters recently stole sensitive FBI recruitment data from fbijobs.gov, and the investigation has led to arrests including Pepijn van der Stap and Canadian executive Edward Dubrovsky.",
-    "techniques": [
-     {
-      "attack_id": "T1566",
-      "behaviour": "Targeted phishing email led to Intuitive Surgical breach"
-     },
-     {
-      "attack_id": "T1657",
-      "behaviour": "Extortion of victims via Shinywire site and threats to publish stolen data"
-     },
-     {
-      "attack_id": "T1567",
-      "behaviour": "Stolen data published on Tor-based victim shaming blog"
-     },
-     {
-      "attack_id": "T1486",
-      "behaviour": "Dharma ransomware encrypted files of a Canadian company"
-     }
-    ],
-    "victims": [
-     {
-      "country": "United States",
-      "organisation": "FBI (fbijobs.gov recruitment website)",
-      "sector": "government"
-     },
-     {
-      "country": "United States",
-      "organisation": "Intuitive Surgical",
-      "sector": "healthcare"
-     },
-     {
-      "country": "United States",
-      "organisation": "PowerSchool",
-      "sector": "education"
-     }
-    ]
-   },
-   "kind": "news",
-   "method": "ai",
-   "published": "2026-10-19T13:48:56+00:00",
-   "source": "Krebs on Security",
-   "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
-   "url": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/"
-  },
   "5ff0b7e6e14b44a1": {
    "collected": "2026-12-03T08:29:27.610872+00:00",
    "extraction": {
@@ -9242,6 +9235,57 @@
    "title": "Siemens Industrial Automation Software Products",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03"
   },
+  "7314e865e7f2cbe8": {
+   "collected": "2026-12-03T17:00:28.794710+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "vBulletin",
+      "vendor": "vBulletin",
+      "versions": "All versions before 6.2.2 Patch Level 1, plus unpatched 6.2.3 and 6.2.4 branches"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-137330",
+     "CVE-2026-137328",
+     "CVE-2026-137329"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "high",
+    "summary": "A public proof-of-concept now exists for CVE-2026-137330 (vBulletin2Shell), a critical unauthenticated PHP object injection flaw in vBulletin's BBCode attachment settings handling that gives remote OS command execution as the web server user. It was patched on November 19 and no confirmed attacks or CISA KEV listing exist, though two related privacy flaws were fixed in the same update.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploit unauthenticated PHP object injection in public-facing vBulletin forum via a single request"
+     },
+     {
+      "attack_id": "T1059",
+      "behaviour": "Run operating system commands as the web server user"
+     }
+    ],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T09:33:45+00:00",
+   "source": "The Hacker News",
+   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+  },
   "73a48b4594df4cbe": {
    "collected": "2026-12-01T14:20:21.107216+00:00",
    "extraction": {
@@ -10389,6 +10433,133 @@
    "title": "Defending against ARTEX with Microsoft Perception",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/"
   },
+  "82c6ef593651a601": {
+   "collected": "2026-12-03T17:00:16.075156+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "confirmed",
+      "evidence": "UAT-10147's use of AI-assisted tools against web servers",
+      "motivation": "unknown",
+      "name": "UAT-10147"
+     }
+    ],
+    "affected": [
+     {
+      "product": "CyberPanel",
+      "vendor": "CyberPanel",
+      "versions": ""
+     },
+     {
+      "product": "PHP-CGI",
+      "vendor": "PHP",
+      "versions": ""
+     },
+     {
+      "product": "cPanel and WHM",
+      "vendor": "cPanel",
+      "versions": ""
+     },
+     {
+      "product": "WordPress",
+      "vendor": "WordPress",
+      "versions": ""
+     },
+     {
+      "product": "ThinkPHP",
+      "vendor": "ThinkPHP",
+      "versions": ""
+     },
+     {
+      "product": "Webmin",
+      "vendor": "Webmin",
+      "versions": ""
+     },
+     {
+      "product": "Redis",
+      "vendor": "Redis",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "China",
+     "Vietnam",
+     "Malaysia",
+     "Taiwan",
+     "Japan",
+     "Pakistan",
+     "India",
+     "Australia"
+    ],
+    "cves": [
+     "CVE-2024-51567",
+     "CVE-2024-4577",
+     "CVE-2026-41940",
+     "CVE-2019-15107",
+     "CVE-2022-0824"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "web application",
+     "Linux",
+     "Windows"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [
+     "Asia-Pacific",
+     "Southeast Asia"
+    ],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "web hosting"
+    ],
+    "severity": "high",
+    "summary": "Cisco Talos reconstructed UAT-10147's operations from an exposed C2 server, showing AI-assisted mass scanning and n-day exploitation of web servers (CyberPanel, PHP-CGI, cPanel/WHM, ThinkPHP, Drupal, Redis) concentrated in APJC. Broad scanning produced few verified compromises, while recent n-day exploits yielded far more code execution (24 CyberPanel hosts, 18 PHP-CGI systems).",
+    "techniques": [
+     {
+      "attack_id": "T1595.002",
+      "behaviour": "Mass vulnerability scanning of internet-facing services"
+     },
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploiting public-facing web applications via n-day vulnerabilities"
+     },
+     {
+      "attack_id": "T1110",
+      "behaviour": "RDP password guessing"
+     },
+     {
+      "attack_id": "T1505.003",
+      "behaviour": "Web shells stored on actor server"
+     },
+     {
+      "attack_id": "T1596.005",
+      "behaviour": "Using Shodan to identify vulnerable servers"
+     }
+    ],
+    "victims": [
+     {
+      "country": "Vietnam",
+      "organisation": "Vietnamese government server",
+      "sector": "government"
+     }
+    ]
+   },
+   "kind": "research",
+   "method": "ai",
+   "published": "2026-12-03T11:00:00+00:00",
+   "source": "Cisco Talos",
+   "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+   "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/"
+  },
   "8335e08d488f22a9": {
    "collected": "2026-12-01T15:11:57.717492+00:00",
    "extraction": {
@@ -10503,7 +10674,8 @@
       "attribution": "suspected",
       "evidence": "several Chinese-speaking groups, including CoughingDown, Worok, and Obstinate Mogwai, use for cyber-espionage",
       "motivation": "espionage",
-      "name": "CoughingDown"
+      "name": "CoughingDown",
+      "verified": false
      },
      {
       "aliases": [],
@@ -10511,7 +10683,8 @@
       "attribution": "suspected",
       "evidence": "several Chinese-speaking groups, including CoughingDown, Worok, and Obstinate Mogwai, use for cyber-espionage",
       "motivation": "espionage",
-      "name": "Worok"
+      "name": "Worok",
+      "verified": false
      },
      {
       "aliases": [],
@@ -11609,6 +11782,131 @@
    "title": "Siemens Mendix Studio Pro",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-05"
   },
+  "91ce0a264489b2ee": {
+   "collected": "2026-12-03T16:59:47.145433+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Chrome",
+      "vendor": "Google",
+      "versions": ""
+     },
+     {
+      "product": "Edge",
+      "vendor": "Microsoft",
+      "versions": ""
+     },
+     {
+      "product": "Windows",
+      "vendor": "Microsoft",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [
+     {
+      "role": "payload_delivery",
+      "type": "other",
+      "value": "printspoolngv.exe"
+     },
+     {
+      "role": "payload_delivery",
+      "type": "other",
+      "value": "printspoolngv.db"
+     },
+     {
+      "role": "unknown",
+      "type": "other",
+      "value": "com.lunex.explorer"
+     },
+     {
+      "role": "compromised_or_legitimate",
+      "type": "domain",
+      "value": "Dropbox"
+     }
+    ],
+    "malware": [
+     "Lunex",
+     "Lunex Stealer",
+     "Psychedelic Stealer",
+     "LunexLoader"
+    ],
+    "platforms": [
+     "Windows"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "no",
+     "user_interaction": "yes"
+    },
+    "regions": [
+     "Europe"
+    ],
+    "relevant": true,
+    "sectors": [
+     "hospitality"
+    ],
+    "severity": "medium",
+    "summary": "ThreatDown disclosed a new delivery chain for the Lunex infostealer/MaaS platform, using an obfuscated JScript dropper hosted on Dropbox to target European hospitality firms. The stealer installs a fake Google Translate Chrome extension with a native messaging host for remote control and uses an Ethereum smart contract (EtherHiding) to resolve its C2.",
+    "techniques": [
+     {
+      "attack_id": "T1059.007",
+      "behaviour": "Heavily obfuscated JScript file used as initial dropper"
+     },
+     {
+      "attack_id": "T1059.001",
+      "behaviour": "JScript launches hidden PowerShell stager"
+     },
+     {
+      "attack_id": "T1548.002",
+      "behaviour": "LunexLoader bypasses User Account Control"
+     },
+     {
+      "attack_id": "T1562.001",
+      "behaviour": "BYOVD used to disarm security solutions"
+     },
+     {
+      "attack_id": "T1176",
+      "behaviour": "Malicious Chrome extension masquerading as Google Translate"
+     },
+     {
+      "attack_id": "T1555.003",
+      "behaviour": "Steals browser passwords and payment cards"
+     },
+     {
+      "attack_id": "T1539",
+      "behaviour": "Steals cookies and tokens"
+     },
+     {
+      "attack_id": "T1027",
+      "behaviour": "Multi-layer encryption and obfuscation (ChaCha20, RC4, XPRESS Huffman)"
+     },
+     {
+      "attack_id": "T1102",
+      "behaviour": "C2 address resolved from an Ethereum smart contract dead-drop"
+     },
+     {
+      "attack_id": "T1566",
+      "behaviour": "Spear-phishing suspected as initial access"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "European hospitality businesses",
+      "sector": "hospitality"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T14:13:09+00:00",
+   "source": "The Hacker News",
+   "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+   "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html"
+  },
   "92333b5b9c3bfc02": {
    "collected": "2026-12-01T15:13:24.170023+00:00",
    "extraction": {
@@ -11863,6 +12161,36 @@
    "source": "Krebs on Security",
    "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
    "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/"
+  },
+  "931929c42e41df18": {
+   "collected": "2026-12-03T17:00:14.102606+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
+    "severity": "low",
+    "summary": "NCSC blog post advising organisations to build cryptographic agility into their post-quantum cryptography migration planning. It is general guidance and does not describe a specific threat, actor, or incident.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "research",
+   "method": "ai",
+   "published": "2026-12-03T12:00:00+00:00",
+   "source": "NCSC (UK)",
+   "title": "Cryptographic agility: part of your PQC migration",
+   "url": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration"
   },
   "9327bd5edc120368": {
    "collected": "2026-11-30T20:17:41.494846+00:00",
@@ -12843,6 +13171,217 @@
    "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/"
   },
+  "9b96157153da3bcc": {
+   "collected": "2026-12-03T16:59:34.699956+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [
+       "Operation ShadowCloud"
+      ],
+      "attributed_country": "China",
+      "attribution": "confirmed",
+      "evidence": "conducting activities aligned with the People’s Republic of China (PRC) interests, mainly focusing on intelligence gathering",
+      "motivation": "espionage",
+      "name": "Bronze Sandcastle"
+     },
+     {
+      "aliases": [],
+      "attributed_country": "China",
+      "attribution": "suspected",
+      "evidence": "pointing to operational overlaps with Chinese-speaking groups such as FamousSparrow and CopperTurtle",
+      "motivation": "espionage",
+      "name": "FamousSparrow"
+     },
+     {
+      "aliases": [],
+      "attributed_country": "China",
+      "attribution": "suspected",
+      "evidence": "pointing to operational overlaps with Chinese-speaking groups such as FamousSparrow and CopperTurtle",
+      "motivation": "espionage",
+      "name": "CopperTurtle"
+     }
+    ],
+    "affected": [
+     {
+      "product": "SharePoint",
+      "vendor": "Microsoft",
+      "versions": ""
+     },
+     {
+      "product": "GitHub",
+      "vendor": "GitHub",
+      "versions": ""
+     },
+     {
+      "product": "Ably",
+      "vendor": "Ably",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "United States",
+     "Taiwan",
+     "Philippines",
+     "Italy",
+     "Argentina",
+     "Eswatini",
+     "Peru",
+     "Mexico",
+     "India",
+     "Brazil",
+     "Zambia",
+     "Uganda",
+     "Vietnam"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "GraphDoor",
+     "GitDoor"
+    ],
+    "platforms": [
+     "Windows",
+     "SaaS"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [
+     "Asia",
+     "Africa",
+     "Latin America",
+     "Southeast Asia",
+     "Europe",
+     "Caribbean"
+    ],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "military",
+     "political parties",
+     "defense",
+     "infrastructure",
+     "think tank",
+     "IT",
+     "energy",
+     "labor union"
+    ],
+    "severity": "high",
+    "summary": "Apiiro decoded over 80,000 deleted commands from public GitHub commit histories used by the GitDoor implant in Operation ShadowCloud, a two-year Chinese-speaking espionage campaign (Bronze Sandcastle) hitting organizations in 23 countries. The operators ran regional teams targeting governments, political parties, military suppliers and others, and kept working after Kaspersky's November report.",
+    "techniques": [
+     {
+      "attack_id": "T1102",
+      "behaviour": "Used GitHub, SharePoint and Ably for command-and-control"
+     },
+     {
+      "attack_id": "T1574.002",
+      "behaviour": "Used 170 side-loading DLLs"
+     },
+     {
+      "attack_id": "T1484.001",
+      "behaviour": "Planted loaders and drivers via Group Policy tasks"
+     },
+     {
+      "attack_id": "T1090",
+      "behaviour": "Deployed a proxy on a victim machine"
+     },
+     {
+      "attack_id": "T1068",
+      "behaviour": "Uploaded a Windows kernel exploit"
+     },
+     {
+      "attack_id": "T1070",
+      "behaviour": "Deleted commands from GitHub repositories hours after posting"
+     }
+    ],
+    "victims": [
+     {
+      "country": "United States",
+      "organisation": "Web development company serving Trump clubs and resorts",
+      "sector": "IT services"
+     },
+     {
+      "country": "United States",
+      "organisation": "Large industrial union IT headquarters",
+      "sector": "labor union"
+     },
+     {
+      "country": "United States",
+      "organisation": "Federal contractor's accounting database and software vendor",
+      "sector": "government contractor"
+     },
+     {
+      "country": "Philippines",
+      "organisation": "Philippine Coast Guard",
+      "sector": "government"
+     },
+     {
+      "country": "Philippines",
+      "organisation": "Philippine Department of Justice Office of Cybercrime",
+      "sector": "government"
+     },
+     {
+      "country": "Taiwan",
+      "organisation": "Kuomintang (KMT)",
+      "sector": "political party"
+     },
+     {
+      "country": "Taiwan",
+      "organisation": "Democratic Progressive Party (DPP)",
+      "sector": "political party"
+     },
+     {
+      "country": "Taiwan",
+      "organisation": "Taiwan People's Party (TPP)",
+      "sector": "political party"
+     },
+     {
+      "country": "Taiwan",
+      "organisation": "Taiwan military suppliers and infrastructure contractors",
+      "sector": "defense"
+     },
+     {
+      "country": "Italy",
+      "organisation": "Foreign-policy think tank",
+      "sector": "think tank"
+     },
+     {
+      "country": "Argentina",
+      "organisation": "Argentina foreign ministry",
+      "sector": "government"
+     },
+     {
+      "country": "Eswatini",
+      "organisation": "Eswatini national data center",
+      "sector": "government"
+     },
+     {
+      "country": "Peru",
+      "organisation": "Peru Ministry of Defense",
+      "sector": "government"
+     },
+     {
+      "country": "Mexico",
+      "organisation": "Mexico economy ministry",
+      "sector": "government"
+     },
+     {
+      "country": "India",
+      "organisation": "India national electronic toll collection system",
+      "sector": "transportation"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T16:04:12+00:00",
+   "source": "SecurityWeek",
+   "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+   "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/"
+  },
   "9c3818e954e8d173": {
    "collected": "2026-11-30T20:17:33.060875+00:00",
    "extraction": {
@@ -13262,6 +13801,55 @@
    "source": "CISA Advisories",
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+  },
+  "a0af4d166778520a": {
+   "collected": "2026-12-03T16:59:32.013743+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [
+     "France"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [
+     "Europe"
+    ],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "medium",
+    "summary": "French bank BRED Banque Populaire confirmed a cyberattack that exposed personal identification information and IBANs of fewer than 3% of its 1.7 million customers and forced it to suspend online banking and some transactions. The intrusion vector and the perpetrators have not been disclosed, and no fraud or financial losses have been found so far.",
+    "techniques": [
+     {
+      "attack_id": "T1657",
+      "behaviour": "Fraudulent transactions using the bank's own account (Crédit Mutuel Arkéa, mentioned separately)"
+     }
+    ],
+    "victims": [
+     {
+      "country": "France",
+      "organisation": "BRED Banque Populaire",
+      "sector": "finance"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T16:15:00+00:00",
+   "source": "The Record",
+   "title": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+   "url": "https://therecord.media/france-cyberattack-bred-breach"
   },
   "a0f483dd422adb0a": {
    "collected": "2026-11-30T20:17:33.077309+00:00",
@@ -14434,6 +15022,120 @@
    "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
    "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
   },
+  "b504084c2aeb5af3": {
+   "collected": "2026-12-03T17:00:35.465074+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Perplexity platform",
+      "vendor": "Perplexity",
+      "versions": ""
+     },
+     {
+      "product": "Bedrock",
+      "vendor": "Amazon",
+      "versions": ""
+     },
+     {
+      "product": "S3",
+      "vendor": "Amazon",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [
+     {
+      "role": "unknown",
+      "type": "ip",
+      "value": "185.87.121[.]140"
+     },
+     {
+      "role": "unknown",
+      "type": "ip",
+      "value": "169.254.169[.]254"
+     }
+    ],
+    "malware": [
+     "CAIRN"
+    ],
+    "platforms": [
+     "AWS",
+     "SaaS",
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "technology",
+     "AI"
+    ],
+    "severity": "medium",
+    "summary": "Perplexity disclosed it repelled a two-week autonomous LLM-agent attack (powered by the open-source CAIRN harness) aimed at harvesting cloud and AI-service credentials to obtain Amazon Bedrock access. The same operator reportedly gained deeper footholds at two undisclosed companies via a leaked OAuth credential in deleted git history and an exposed demo management API, but never obtained Bedrock access.",
+    "techniques": [
+     {
+      "attack_id": "T1595",
+      "behaviour": "Swept APIs and guessed ~28,000 API routes"
+     },
+     {
+      "attack_id": "T1190",
+      "behaviour": "Tested URL-fetching endpoints for SSRF and exploited an exposed management API on a demo environment"
+     },
+     {
+      "attack_id": "T1078",
+      "behaviour": "Used disposable accounts and a live customer OAuth credential"
+     },
+     {
+      "attack_id": "T1090",
+      "behaviour": "Rotated through ~290 residential and cloud proxies"
+     },
+     {
+      "attack_id": "T1552",
+      "behaviour": "Hunted for .env.production, .aws/credentials, and secrets in git history and object storage"
+     },
+     {
+      "attack_id": "T1552.005",
+      "behaviour": "Attempted to reach cloud metadata endpoint for credentials"
+     },
+     {
+      "attack_id": "T1213",
+      "behaviour": "Scanned public repositories, Gists, commit history and package releases for secrets"
+     },
+     {
+      "attack_id": "T1068",
+      "behaviour": "Attempted privilege escalation"
+     },
+     {
+      "attack_id": "T1555",
+      "behaviour": "Collected local password stores and Kubernetes secrets"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Perplexity",
+      "sector": "technology"
+     },
+     {
+      "country": "",
+      "organisation": "Two undisclosed companies",
+      "sector": "unknown"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T08:56:46+00:00",
+   "source": "The Hacker News",
+   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+  },
   "b5e1ece521f345a8": {
    "collected": "2026-11-30T20:17:35.541064+00:00",
    "extraction": {
@@ -14605,6 +15307,36 @@
    "source": "The Record",
    "title": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
    "url": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site"
+  },
+  "b67296f0dd90eb41": {
+   "collected": "2026-12-03T17:00:33.020167+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
+    "severity": "low",
+    "summary": "Belgian security vendor Aikido Security raised $370M in a Series C round at a $4B valuation, led by PSG Equity. The article is about funding and product capabilities and contains no threat activity.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T09:29:48+00:00",
+   "source": "SecurityWeek",
+   "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
+   "url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/"
   },
   "b831fe007cf6ea92": {
    "collected": "2026-11-30T20:16:49.525640+00:00",
@@ -14981,6 +15713,75 @@
    "source": "The Hacker News",
    "title": "Google Researcher Shows How a Single Bit Change in .NET Files Bypassed Windows Code Integrity",
    "url": "https://thehackernews.com/2026/11/google-researcher-shows-how-single-bit.html"
+  },
+  "bc8757e404d2053e": {
+   "collected": "2026-12-03T16:59:27.215961+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "confirmed",
+      "evidence": "a cybercrime group named WhiteArmor that it took 55GB of sensitive data",
+      "motivation": "financial",
+      "name": "WhiteArmor"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "mentioned",
+      "evidence": "The Nitrogen ransomware group claimed responsibility for the attack, saying it stole 8TB of data.",
+      "motivation": "financial",
+      "name": "Nitrogen"
+     }
+    ],
+    "affected": [],
+    "countries": [
+     "Taiwan"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "manufacturing",
+     "electronics"
+    ],
+    "severity": "medium",
+    "summary": "Foxconn (Hon Hai) confirmed in a December 2 filing that some of its servers were compromised, secured them and patched the relevant vulnerabilities. A group called WhiteArmor claims to have stolen 55GB of data, including job candidate and supplier records, and is demanding $15 million in Bitcoin with a December 19 leak deadline.",
+    "techniques": [
+     {
+      "attack_id": "T1657",
+      "behaviour": "Extortion demanding $15 million in Bitcoin with leak countdown"
+     },
+     {
+      "attack_id": "T1567",
+      "behaviour": "Data theft and publication on Tor-based leak site"
+     }
+    ],
+    "victims": [
+     {
+      "country": "Taiwan",
+      "organisation": "Foxconn (Hon Hai Precision Industry)",
+      "sector": "electronics manufacturing"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T16:51:28+00:00",
+   "source": "SecurityWeek",
+   "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+   "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/"
   },
   "bc9e6862ca59bec8": {
    "collected": "2026-12-01T15:15:49.825290+00:00",
@@ -16626,6 +17427,36 @@
    "title": "Flock announces major staff reduction amid ongoing backlash",
    "url": "https://therecord.media/flock-safety-cameras-layoffs"
   },
+  "ce0c4fb6008b8270": {
+   "collected": "2026-12-03T17:00:08.235451+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
+    "severity": "low",
+    "summary": "Vendor-sponsored article from Picus Security arguing for a mitigate-first approach while waiting for patches, with validation of mitigations, and promoting its exposure validation platform. It cites general statistics on vulnerability exploitation but describes no specific threat campaign, actor, or vulnerability.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T12:03:32+00:00",
+   "source": "The Hacker News",
+   "title": "Patches Take Weeks, Here's What to Do Until Then",
+   "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html"
+  },
   "ce2362fa272a2dc2": {
    "collected": "2026-11-30T20:17:40.678187+00:00",
    "extraction": {
@@ -17575,6 +18406,57 @@
    "source": "CISA Advisories",
    "title": "Siemens RUGGEDCOM APE1808",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-05"
+  },
+  "d2b5260133126a98": {
+   "collected": "2026-12-03T17:00:04.103639+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "GeoDjango RasterField (Django web framework)",
+      "vendor": "Django",
+      "versions": "Fixed in 6.1.4, 6.0.11, 5.2.20"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-124827",
+     "CVE-2026-87890",
+     "CVE-2026-15307"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "yes",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "high",
+    "summary": "Django released versions 6.1.4, 6.0.11 and 5.2.20 fixing seven bugs, including CVE-2026-124827 ('Django4Shell', CVSS 8.8), an authenticated arbitrary file-write flaw in GeoDjango RasterField that can lead to RCE and has public PoC details. It is an incomplete fix of earlier flaws CVE-2026-87890 and CVE-2026-15307; no in-the-wild exploitation is reported.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploit RasterField arbitrary file write in web application via crafted JSON raster body"
+     },
+     {
+      "attack_id": "T1505.003",
+      "behaviour": "Deploy web shells by writing files to the server"
+     }
+    ],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T12:13:50+00:00",
+   "source": "SecurityWeek",
+   "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+   "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/"
   },
   "d30b01c02498baa6": {
    "collected": "2026-11-30T20:17:13.510705+00:00",
@@ -18553,6 +19435,38 @@
    "title": "In Other News: Tanker Cyberattacks, EU Quantum Act, New VirusTotal Capabilities",
    "url": "https://www.securityweek.com/in-other-news-tanker-cyberattacks-eu-quantum-act-new-virustotal-capabilities/"
   },
+  "dbeb687fabb4fee1": {
+   "collected": "2026-12-03T16:59:44.105122+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "medium",
+    "summary": "The UK NCSC confirmed a new, valid discovery affecting cryptographic algorithms currently in use, which is separate from Anthropic's theoretical quantum attack on post-quantum standards. The NSA and NCSC say there is no immediate threat, but the NSA urged sensitive US networks to accelerate post-quantum migration and the NCSC kept its 2030 deadline for priority systems.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T15:15:00+00:00",
+   "source": "The Record",
+   "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+   "url": "https://therecord.media/uk-cryptography-cyber-encryption"
+  },
   "dc2d43865fd43cf0": {
    "collected": "2026-11-30T20:17:33.151600+00:00",
    "extraction": {
@@ -18930,6 +19844,57 @@
    "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02"
   },
+  "e1fee86de07a689e": {
+   "collected": "2026-12-03T17:00:22.498295+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Central On-Premises (COP)",
+      "vendor": "HPE Networking",
+      "versions": "below 2.5.8.13"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-137285",
+     "CVE-2026-137286",
+     "CVE-2026-137287",
+     "CVE-2026-137288",
+     "CVE-2026-137289",
+     "CVE-2026-137290",
+     "CVE-2026-137291",
+     "CVE-2026-137292",
+     "CVE-2026-137293",
+     "CVE-2026-137294",
+     "CVE-2026-137295",
+     "CVE-2026-137296"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "network appliance"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "unknown",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "high",
+    "summary": "HPE Networking patched 21 vulnerabilities in its Central On-Premises (COP) management platform, 12 of them critical, including hardcoded credentials flaws (CVSS 10) that allow unauthenticated SSH admin access. HPE found the bugs internally and is not aware of any exploitation; fixes are in COP 2.5.8.13 and above.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T10:54:19+00:00",
+   "source": "SecurityWeek",
+   "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
+   "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+  },
   "e293edf88b4e6655": {
    "collected": "2026-11-30T20:17:42.248504+00:00",
    "extraction": {
@@ -19019,6 +19984,36 @@
    "source": "ESET WeLiveSecurity",
    "title": "This month in security with Tony Anscombe – October 2026 edition",
    "url": "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-october-2026/"
+  },
+  "e3a15fa83a765550": {
+   "collected": "2026-12-03T16:59:59.115090+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
+    "severity": "low",
+    "summary": "This is a promotional announcement for an Okta Threat Intelligence webinar about MFA weaknesses and social engineering attacks. It contains no specific incident, actor, or indicator details.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T12:34:55+00:00",
+   "source": "The Hacker News",
+   "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+   "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html"
   },
   "e3a24527dd73e527": {
    "collected": "2026-11-30T20:17:31.465348+00:00",
@@ -20538,98 +21533,6 @@
    "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
    "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
   },
-  "f4c2f23f4895d315": {
-   "collected": "2026-11-30T20:17:47.655385+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": "China",
-      "attribution": "suspected",
-      "evidence": "Injected prompts point to a likely Chinese-speaking actor acting for cybercriminal purposes.",
-      "motivation": "financial",
-      "name": "Unnamed Chinese-speaking cybercriminal actor"
-     }
-    ],
-    "affected": [
-     {
-      "product": "Flowise",
-      "vendor": "FlowiseAI",
-      "versions": "2.2.8 (honeypot emulated version)"
-     }
-    ],
-    "countries": [],
-    "cves": [
-     "CVE-2025-59528",
-     "CVE-2026-41264",
-     "CVE-2024-31621"
-    ],
-    "iocs": [
-     {
-      "role": "c2",
-      "type": "url",
-      "value": "http://154.217.251[.]226:19999/flowise-hb"
-     },
-     {
-      "role": "c2",
-      "type": "ip",
-      "value": "154.217.251[.]226"
-     }
-    ],
-    "malware": [],
-    "platforms": [
-     "web application"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "AI/GenAI",
-     "gambling"
-    ],
-    "severity": "medium",
-    "summary": "Sekoia's Flowise honeypot (emulating v2.2.8) captured an unauthenticated attack in late August 2026 in which a likely Chinese-speaking, cybercriminal actor scanned for and exfiltrated credentials, tried to create a chatflow with a callback node, and used jailbreak prompts to turn the LLM agent against finance data and external targets. The activity abused legitimate Flowise functionality rather than exploiting specific vulnerabilities, and targeted the Nightingale monitoring tool and unregulated gambling infrastructure.",
-    "techniques": [
-     {
-      "attack_id": "T1595",
-      "behaviour": "Active scanning and fingerprinting of Flowise API endpoints"
-     },
-     {
-      "attack_id": "T1190",
-      "behaviour": "Accessing exposed unauthenticated Flowise instance"
-     },
-     {
-      "attack_id": "T1552",
-      "behaviour": "Retrieving stored credentials and API keys via /credentials endpoints"
-     },
-     {
-      "attack_id": "T1041",
-      "behaviour": "Periodic exfiltration of credentials, variables and chatflow inventory over the API"
-     },
-     {
-      "attack_id": "T1071.001",
-      "behaviour": "Malicious chatflow with HTTP Request node beaconing to attacker infrastructure"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Sekoia Flowise honeypot (exposed Flowise instance)",
-      "sector": "technology"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-19T11:22:00+00:00",
-   "source": "Sekoia",
-   "title": "Sekoia Honeypot Captures an Attack on GenAI Infrastructure",
-   "url": "https://www.sekoia.com/blog/a-honeypots-tale-deconstructing-an-attack-on-genai-infrastructure"
-  },
   "f5eee8a53f92f417": {
    "collected": "2026-11-30T20:17:04.944945+00:00",
    "extraction": {
@@ -20923,6 +21826,116 @@
    "source": "Unit 42",
    "title": "Black October and This Moment in Cybersecurity",
    "url": "https://unit42.paloaltonetworks.com/black-october/"
+  },
+  "f998a7d78b603624": {
+   "collected": "2026-12-03T17:00:10.710963+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "confirmed",
+      "evidence": "INC added Accenture to its leak website on December 1.",
+      "motivation": "financial",
+      "name": "INC ransomware"
+     }
+    ],
+    "affected": [],
+    "countries": [
+     "United States"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "INC ransomware"
+    ],
+    "platforms": [
+     "AWS"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "consulting",
+     "government",
+     "healthcare"
+    ],
+    "severity": "medium",
+    "summary": "INC ransomware group claimed theft of over 35 GB of Accenture and client data and listed the company on its leak site on December 1. Accenture says the incident is limited to a service delivery environment for a single client and is investigating.",
+    "techniques": [
+     {
+      "attack_id": "T1657",
+      "behaviour": "Claimed data theft and threatened to leak data, including S3 storage credentials"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Accenture",
+      "sector": "consulting"
+     },
+     {
+      "country": "United States",
+      "organisation": "Unnamed Accenture client (possibly a Massachusetts state health insurance marketplace agency)",
+      "sector": "government"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T12:01:49+00:00",
+   "source": "SecurityWeek",
+   "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+   "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"
+  },
+  "fb97b99f1785d287": {
+   "collected": "2026-12-03T16:59:52.352594+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [
+     "United States",
+     "United Kingdom",
+     "Australia"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "critical infrastructure",
+     "technology"
+    ],
+    "severity": "low",
+    "summary": "The NSA, CISA and ONCD, joined by the UK NCSC, Australia's ASD and eight major tech companies, urged faster migration to post-quantum cryptography after AI developers privately disclosed security issues in deployed cryptography. The agencies assess that recent AI advances pose no immediate, widespread threat, but warn that adversaries are stockpiling encrypted data for future decryption.",
+    "techniques": [
+     {
+      "attack_id": "T1020",
+      "behaviour": "Adversaries stockpiling encrypted data to decrypt later with quantum computing (harvest now, decrypt later)"
+     }
+    ],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T13:51:00+00:00",
+   "source": "SecurityWeek",
+   "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+   "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/"
   },
   "fc1fe5cb80de4b70": {
    "collected": "2026-11-30T20:17:08.217825+00:00",
@@ -21692,6 +22705,19 @@
     "calls": 32,
     "input_tokens": 54740,
     "output_tokens": 16026
+   }
+  },
+  {
+   "at": "2026-12-03T16:59:23.894258+00:00",
+   "seconds": 615.4,
+   "stats": {
+    "ai": 19
+   },
+   "usage": {
+    "cache_read_input_tokens": 74286,
+    "calls": 20,
+    "input_tokens": 28494,
+    "output_tokens": 9080
    }
   }
  ]

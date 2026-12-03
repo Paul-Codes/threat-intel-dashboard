@@ -35,9 +35,17 @@
 "vendor": "Amazon",
 "product": "S3"
 },
+"Amazon|Bedrock": {
+"vendor": "Amazon Web Services",
+"product": "Amazon Bedrock"
+},
 "Amazon|Corretto": {
 "vendor": "Amazon",
 "product": "Corretto"
+},
+"Amazon|S3": {
+"vendor": "Amazon Web Services",
+"product": "Amazon S3"
 },
 "Anthropic|Claude Code": {
 "vendor": "Anthropic",
@@ -127,6 +135,10 @@
 "vendor": "Anysphere",
 "product": "Cursor"
 },
+"CyberPanel|CyberPanel": {
+"vendor": "CyberPanel",
+"product": "CyberPanel"
+},
 "DTEK|Kyiv Electricity Networks website": {
 "vendor": "DTEK",
 "product": "Kyiv Electricity Networks website"
@@ -140,6 +152,10 @@
 "product": "Discord"
 },
 "Django|Django (GeoDjango django.contrib.gis RasterField)": {
+"vendor": "Django Software Foundation",
+"product": "Django"
+},
+"Django|GeoDjango RasterField (Django web framework)": {
 "vendor": "Django Software Foundation",
 "product": "Django"
 },
@@ -226,6 +242,10 @@
 "Government of Canada|Online export permit system": {
 "vendor": "Government of Canada",
 "product": "Online export permit system"
+},
+"HPE Networking|Central On-Premises (COP)": {
+"vendor": "Hewlett Packard Enterprise",
+"product": "Aruba Central On-Premises"
 },
 "Hewlett Packard Enterprise|Networking Central On-Premises (COP)": {
 "vendor": "Hewlett Packard Enterprise",
@@ -555,6 +575,14 @@
 "vendor": "PHP Group",
 "product": "PHP"
 },
+"PHP|PHP-CGI": {
+"vendor": "PHP Group",
+"product": "PHP"
+},
+"Perplexity|Perplexity platform": {
+"vendor": "Perplexity AI",
+"product": "Perplexity"
+},
 "Plerdy|SEO Tracker": {
 "vendor": "Plerdy",
 "product": "SEO Tracker"
@@ -566,6 +594,10 @@
 "Red Hat|build of OpenJDK": {
 "vendor": "Red Hat",
 "product": "build of OpenJDK"
+},
+"Redis|Redis": {
+"vendor": "Redis",
+"product": "Redis"
 },
 "Rejetto|HFS (HTTP File Server)": {
 "vendor": "Rejetto",
@@ -958,6 +990,10 @@
 "WordPress|WordPress": {
 "vendor": "WordPress",
 "product": "WordPress"
+},
+"cPanel|cPanel and WHM": {
+"vendor": "cPanel",
+"product": "cPanel & WHM"
 },
 "cPanel|cPanel hosting": {
 "vendor": "cPanel",

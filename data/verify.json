@@ -1,103 +1,71 @@
 {
 "pending": {
-"batch_id": "msgbatch_01SBhb3t6Smu6PW1XmBUKUeV",
-"submitted_at": "2026-12-03T08:38:51+00:00",
+"batch_id": "msgbatch_017AsVtbTx14u99QyaXfsaZU",
+"submitted_at": "2026-12-03T17:09:39+00:00",
 "items": {
 "story-0": {
 "kind": "story",
-"sig": "8e4edf4ad44368fa"
+"sig": "717574ef47fefa4a"
 },
 "story-1": {
 "kind": "story",
-"sig": "bfe0ecd32a98f18d"
+"sig": "e761e42d53d418df"
 },
 "story-2": {
 "kind": "story",
-"sig": "fdd28fa3f4305c53"
+"sig": "c4adc7603d5ac877"
 },
 "attribution-3": {
 "kind": "attribution",
-"key": "85687e72b8a432ea|CoughingDown"
+"key": "9b96157153da3bcc|Bronze Sandcastle"
 },
 "attribution-4": {
 "kind": "attribution",
-"key": "85687e72b8a432ea|Worok"
+"key": "9b96157153da3bcc|FamousSparrow"
 },
 "attribution-5": {
 "kind": "attribution",
-"key": "85687e72b8a432ea|Obstinate Mogwai"
+"key": "9b96157153da3bcc|CopperTurtle"
 },
 "attribution-6": {
 "kind": "attribution",
-"key": "7713251e8a62058a|Cyber Av3ngers"
+"key": "f998a7d78b603624|INC ransomware"
 },
-"attribution-7": {
-"kind": "attribution",
-"key": "fe698d9f7d2b0d96|NSO Group"
+"ioc-7": {
+"kind": "ioc",
+"key": "domain:legal-creditkarma.com"
 },
-"attribution-8": {
-"kind": "attribution",
-"key": "c0a83b342145fabb|Payouts King"
+"ioc-8": {
+"kind": "ioc",
+"key": "domain:legal-amd.com"
 },
 "ioc-9": {
 "kind": "ioc",
-"key": "domain:manybot.io"
+"key": "domain:legal-grubhub.com"
 },
 "ioc-10": {
 "kind": "ioc",
-"key": "ip:8.210.203.136"
+"key": "domain:legal-twitch.tv"
 },
 "ioc-11": {
 "kind": "ioc",
-"key": "ip:47.239.64.37"
+"key": "domain:masterdarky.com"
 },
 "ioc-12": {
 "kind": "ioc",
-"key": "ip:8.210.20.147"
+"key": "domain:rad2016.publicvm.com"
 },
 "ioc-13": {
 "kind": "ioc",
-"key": "domain:v3.p9a.xyz"
+"key": "domain:radpal.publicvm.com"
 },
 "ioc-14": {
 "kind": "ioc",
-"key": "domain:v5.p9a.xyz"
+"key": "domain:roro2016.linkpc.net"
 },
 "ioc-15": {
 "kind": "ioc",
-"key": "domain:top.argshipgis.com"
-},
-"ioc-16": {
-"kind": "ioc",
-"key": "domain:accurasofthire.com"
-},
-"ioc-17": {
-"kind": "ioc",
-"key": "domain:legal-pepsico.com"
-},
-"ioc-18": {
-"kind": "ioc",
-"key": "domain:legal-paychex.com"
-},
-"ioc-19": {
-"kind": "ioc",
-"key": "domain:legal-duolingo.com"
-},
-"ioc-20": {
-"kind": "ioc",
-"key": "domain:activisionblizzard-legal.com"
-},
-"ioc-21": {
-"kind": "ioc",
-"key": "domain:legal-westernunion.com"
-},
-"ioc-22": {
-"kind": "ioc",
-"key": "domain:legal-dropbox.com"
-},
-"ioc-23": {
-"kind": "ioc",
-"key": "domain:legal-indeed.com"
+"key": "domain:ns.mo7sen.dev"
 }
 }
 },
@@ -314,6 +282,41 @@
 "outliers": [],
 "reason": "Both reports cover active exploitation of the same WP Rocket unauthenticated RCE vulnerability, CVE-2026-125812, following the 3.24.2 patch.",
 "checked_at": "2026-12-03"
+},
+"fdd28fa3f4305c53": {
+"same_event": true,
+"outliers": [
+"50b8b790f8a4be80",
+"a3cef9df02f8e3a4",
+"4b0b066cf2183599",
+"9364f9baac682a40",
+"235c91400cfbaf46"
+],
+"reason": "Most reports center on the Java4Shell OpenJDK flaw CVE-2026-114938, while the others cover unrelated newsletters, Patch Tuesday, or a North Korea-aligned actor.",
+"checked_at": "2026-12-03"
+},
+"bfe0ecd32a98f18d": {
+"same_event": false,
+"outliers": [
+"457c08cf27ea6f55",
+"d52cc031d711c026",
+"31afdc96e80bb016",
+"0a281e08dc87a208"
+],
+"reason": "Core cluster is the Optimizely compromise (OPTIMJACK) delivering Coruna/DarkSword iOS kits, while the Drupal and ASP.NET Anti-CSRF exploitation and the separate APT29 October watering-hole campaign are different incidents.",
+"checked_at": "2026-12-03"
+},
+"8e4edf4ad44368fa": {
+"same_event": true,
+"outliers": [
+"d872f2acc57e1353",
+"1264dbf91ab382fa",
+"c947e45330307adf",
+"8113a7be409b911f",
+"885d13a5f08b81e4"
+],
+"reason": "Most reports cover AI-driven agentic offensive frameworks like CyberStrikeAI, Artex and Cairn used in intrusions, while the outliers cover post-quantum cryptography, unrelated ransomware breaches, a PPL bypass PoC, a Typo3 CVE and a general Q3 vulnerability report.",
+"checked_at": "2026-12-03"
 }
 },
 "attribution": {
@@ -471,13 +474,43 @@
 "supported": "yes",
 "reason": "The summary says Microsoft, Amazon and Google report Chinese state-backed groups using these AI frameworks, and the quote says prominent state-backed groups in China are using Artex.",
 "checked_at": "2026-12-03"
+},
+"85687e72b8a432ea|Worok": {
+"supported": "no",
+"reason": "Worok is only named in a quote as one of several Chinese-speaking groups using similar tools, and the activity itself is not attributed to it.",
+"checked_at": "2026-12-03"
+},
+"fe698d9f7d2b0d96|NSO Group": {
+"supported": "unclear",
+"reason": "Tusk claims NSO had full access to data and prosecutors found it flowed via NSO-controlled servers, but no evidence shows NSO accessed it, and the surveillance itself is attributed to the PiS government.",
+"checked_at": "2026-12-03"
+},
+"c0a83b342145fabb|Payouts King": {
+"supported": "yes",
+"reason": "The summary and quote state that Payouts King claimed the Proliance Surgeons attack (over 6 TB stolen), though it is not tied to the separate Omni Insurance breach.",
+"checked_at": "2026-12-03"
+},
+"85687e72b8a432ea|CoughingDown": {
+"supported": "no",
+"reason": "CoughingDown is named only in a quote as one of several Chinese-speaking groups using a tool; the summary attributes the EAGERBEE/PhantomNet/HelloNet activity to unnamed attackers, not to CoughingDown.",
+"checked_at": "2026-12-03"
+},
+"7713251e8a62058a|Cyber Av3ngers": {
+"supported": "yes",
+"reason": "The summary explicitly links the campaign against US and UK water and energy ICS/PLCs to TGR-STA-1128 (Cyber Av3ngers/GreenJuliett), and Recorded Future's reporting on the group's activity adds to this.",
+"checked_at": "2026-12-03"
+},
+"85687e72b8a432ea|Obstinate Mogwai": {
+"supported": "yes",
+"reason": "The quote ties ShadowRelay, which the material links to EAGERBEE, PhantomNet and HelloNet, to a period of Obstinate Mogwai activity, though the summary does not name the actor directly.",
+"checked_at": "2026-12-03"
 }
 },
 "spot": [],
 "daily": {
 "2026-12-01": 191,
 "2026-12-02": 20,
-"2026-12-03": 24
+"2026-12-03": 40
 },
 "iocs": {
 "domain:oskeysetup.com": {
@@ -679,12 +712,87 @@
 "verdict": "unclear",
 "reason": "The IP is linked to a rogue ScreenConnect client and SCKit in an exploitation report, but its role is listed as Unknown and no supporting detail is given to confirm it as attacker infrastructure.",
 "checked_at": "2026-12-03"
+},
+"domain:legal-paychex.com": {
+"verdict": "malicious",
+"reason": "The lookalike domain impersonating Paychex is linked to a ShinyHunters-associated vishing group in an Okta report, consistent with phishing infrastructure.",
+"checked_at": "2026-12-03"
+},
+"domain:legal-duolingo.com": {
+"verdict": "malicious",
+"reason": "The lookalike Duolingo domain is linked to ShinyHunters-associated vishing activity in an Okta report, which fits typical phishing infrastructure impersonating a brand.",
+"checked_at": "2026-12-03"
+},
+"domain:legal-westernunion.com": {
+"verdict": "malicious",
+"reason": "A lookalike Western Union domain (hyphenated 'legal-westernunion') reported alongside a ShinyHunters-linked vishing group's leak site is consistent with attacker-registered infrastructure rather than the legitimate Western Union domain.",
+"checked_at": "2026-12-03"
+},
+"domain:v3.p9a.xyz": {
+"verdict": "malicious",
+"reason": "The domain is reported as C2 for TZRat Android malware (linked to other RATs) in a report on phone hijacking and screen streaming, and the odd subdomain on a .xyz domain fits attacker infrastructure.",
+"checked_at": "2026-12-03"
+},
+"domain:accurasofthire.com": {
+"verdict": "malicious",
+"reason": "The domain is tied to the North Korea-linked Contagious Interview/PolinRider campaign and associated malware (InvisibleFerret, JADESNOW, Socket.IO RAT), and its odd, typosquat-like name fits attacker infrastructure, though the reports give no explicit role.",
+"checked_at": "2026-12-03"
+},
+"domain:legal-dropbox.com": {
+"verdict": "malicious",
+"reason": "A lookalike Dropbox domain reported in an Okta article about a ShinyHunters-linked vishing group is plausibly phishing infrastructure, though the role is not stated.",
+"checked_at": "2026-12-03"
+},
+"domain:legal-indeed.com": {
+"verdict": "malicious",
+"reason": "The lookalike domain 'legal-indeed[.]com' is linked to ShinyHunters-associated vishing activity in an Okta report on a data leak site, which fits attacker infrastructure, though the exact role is not stated.",
+"checked_at": "2026-12-03"
+},
+"domain:v5.p9a.xyz": {
+"verdict": "malicious",
+"reason": "The domain is reported as C2 for TZRat Android malware, which streams victims' screens, and it is linked to several other RAT families, so it is plausibly attacker infrastructure.",
+"checked_at": "2026-12-03"
+},
+"domain:legal-pepsico.com": {
+"verdict": "malicious",
+"reason": "The domain is a lookalike of PepsiCo's name (legal-pepsico[.]com) reported in connection with ShinyHunters-associated vishing activity, which fits typical phishing infrastructure rather than the legitimate company's domain.",
+"checked_at": "2026-12-03"
+},
+"ip:47.239.64.37": {
+"verdict": "malicious",
+"reason": "The report labels this IP as C2 and ties it to multiple malware components (DeviceSync, KKKD.PluginHost, backgroundTask.exe, winhost.exe) in a Python RAT and native backdoor attack chain.",
+"checked_at": "2026-12-03"
+},
+"domain:activisionblizzard-legal.com": {
+"verdict": "malicious",
+"reason": "The lookalike domain impersonating Activision Blizzard legal is linked to ShinyHunters-associated vishing activity in the Okta report, fitting typical phishing infrastructure.",
+"checked_at": "2026-12-03"
+},
+"domain:top.argshipgis.com": {
+"verdict": "malicious",
+"reason": "The domain is reported as C2 infrastructure tied to multiple backdoor families (EAGERBEE, PhantomNet, Worok-linked tools) in a campaign report, and the subdomain and domain name look attacker-registered rather than a legitimate service.",
+"checked_at": "2026-12-03"
+},
+"ip:8.210.20.147": {
+"verdict": "malicious",
+"reason": "The IP is reported as a C2 server and is linked to multiple malware components (DeviceSync, KKKD.PluginHost, backgroundTask.exe, winhost.exe) in an article on a Python RAT and native backdoor attack chain.",
+"checked_at": "2026-12-03"
+},
+"domain:manybot.io": {
+"verdict": "malicious",
+"reason": "The report lists manybot[.]io as C2 tied to the Neural Override Python RAT, XMRig mining and a SCADA-targeting script, which points to attacker infrastructure.",
+"checked_at": "2026-12-03"
+},
+"ip:8.210.203.136": {
+"verdict": "malicious",
+"reason": "The reports identify this IP as a C2 server tied to a Python RAT and native backdoor components (DeviceSync, KKKD.PluginHost, backgroundTask.exe, winhost.exe) in the SoftwareOK attack chain.",
+"checked_at": "2026-12-03"
 }
 },
 "usage": {
-"input_tokens": 108683,
-"output_tokens": 15880,
-"requests": 211
+"input_tokens": 128542,
+"output_tokens": 18218,
+"requests": 235
 },
 "victims": {}
 }
