@@ -38,6 +38,21 @@ EXPLOITED_RE = re.compile(
     r"exploited in the wild|actively exploited|active exploitation|under (active )?attack|"
     r"zero-day|0-day|exploitation (attempts|activity)|being exploited|hackers exploit|exploit(ed|ing) ",
     re.IGNORECASE)
+# Denials such as "no evidence of active exploitation" or "not observed in the wild". Only
+# evidence-type words may sit in between, so "no patch for an actively exploited flaw" still counts.
+NOT_EXPLOITED_RE = re.compile(
+    r"(?:\b(?:no|not|never|without|unaware of)|n['\u2019]t)"
+    r"(?:\s+(?:been|be|being|aware|of|any|known|public|publicly|direct|evidence|indications?|signs?|reports?|reported|"
+    r"as|that|it|is|was|were|has|have|had|active|actively|yet|observed|seen|currently|found|confirmed|listed|under|"
+    r"the|successful|malicious|widespread))*"
+    r"\s+(?:in[- ]the[- ]wild\s+)?(?:exploit\w*(?:\s+(?:attempts|activity))?(?:\s+in[- ]the[- ]wild)?|in[- ]the[- ]wild|attack)",
+    re.IGNORECASE)
+
+
+def reports_exploitation(text: str) -> bool:
+    """True if the text says a flaw is being exploited, ignoring statements that it isn't."""
+    return bool(EXPLOITED_RE.search(NOT_EXPLOITED_RE.sub(" ", text)))
+
 
 HEADERS = {"User-Agent": USER_AGENT}
 
@@ -281,7 +296,7 @@ def build_cve_view(cve_ids: list[str], cache: dict, exploitdb: dict, kev: list[d
         exploited_reported, first_exploit_report = False, None
         for a in arts:
             text = f"{a['title']} {(a.get('extraction') or {}).get('summary', '')}"
-            if EXPLOITED_RE.search(text):
+            if reports_exploitation(text):
                 exploited_reported = True
                 first_exploit_report = _min_date(first_exploit_report, a.get("published"))
             if a["id"] in roundup_ids:

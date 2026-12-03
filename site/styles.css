@@ -656,3 +656,7 @@ details > summary { cursor: pointer; padding: 4px 0; }
 .adv-row:hover { text-decoration: none; }
 .adv-vendor { font: 600 11px var(--mono); color: var(--violet-soft); margin-right: 2px; }
 .badge.adv { color: #6fd6ff; }
+
+/* "Relevant only" is on: say which panels still show everything. */
+.rel-on .panel.unfiltered > header > span:first-child::after,
+.rel-on .sum-tile[href="#/ransomware"] .sum-h::after, .rel-on .sum-tile[href="#/new"] .sum-h::after { content: " · everything"; opacity: .7; }
