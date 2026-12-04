@@ -1,42 +1,5 @@
 {
-"pending": {
-"batch_id": "msgbatch_01EHzDyGt8khP4qsXtfj7cyy",
-"submitted_at": "2026-12-04T13:09:12+00:00",
-"items": {
-"story-0": {
-"kind": "story",
-"sig": "dcde77d5099fe91f"
-},
-"attribution-1": {
-"kind": "attribution",
-"key": "ee7a726909462928|Operation ShadowCloud"
-},
-"ioc-2": {
-"kind": "ioc",
-"key": "ip:103.235.74.72"
-},
-"ioc-3": {
-"kind": "ioc",
-"key": "ip:112.78.154.32"
-},
-"ioc-4": {
-"kind": "ioc",
-"key": "domain:nas-lh.com"
-},
-"ioc-5": {
-"kind": "ioc",
-"key": "domain:a2.xlopz.cn"
-},
-"ioc-6": {
-"kind": "ioc",
-"key": "domain:snipp.codes-team.com"
-},
-"ioc-7": {
-"kind": "ioc",
-"key": "domain:roblx.codes-team.com"
-}
-}
-},
+"pending": null,
 "stories": {
 "8136241381b63eea": {
 "same_event": true,
@@ -329,6 +292,21 @@
 "outliers": [],
 "reason": "Both reports cover the exploitation of CVE-2026-87887 in the Acronis Backup plugin for cPanel/WHM and its addition to CISA's KEV catalog.",
 "checked_at": "2026-12-04"
+},
+"dcde77d5099fe91f": {
+"same_event": false,
+"outliers": [
+"ee7a726909462928",
+"9b96157153da3bcc",
+"7af80f27f51e5828",
+"f826bc33c8c8176e",
+"bc8757e404d2053e",
+"1264dbf91ab382fa",
+"d872f2acc57e1353",
+"1390fd428f673aca"
+],
+"reason": "The common thread is AI agentic offensive frameworks (ARTEX, CAIRN, CyberStrikeAI) in reports 2bfe74fb19d503b2, b504084c2aeb5af3, b8540618d0f1ba44 and 3a51881186ac34b4, while the rest cover unrelated events: ShadowCloud espionage, TeamCity CVE, UK ransomware ban, Foxconn/Accenture breaches, and post-quantum cryptography.",
+"checked_at": "2026-12-04"
 }
 },
 "attribution": {
@@ -535,6 +513,11 @@
 "9b96157153da3bcc|CopperTurtle": {
 "supported": "unclear",
 "reason": "The material attributes the campaign to Bronze Sandcastle and only cites operational overlaps with Chinese-speaking groups like CopperTurtle, which is not a firm attribution.",
+"checked_at": "2026-12-04"
+},
+"ee7a726909462928|Operation ShadowCloud": {
+"supported": "yes",
+"reason": "The title and summary describe the 80,409 espionage commands as part of Operation ShadowCloud, which is the actor named, and the quote supports Chinese-speaking operators.",
 "checked_at": "2026-12-04"
 }
 },
@@ -1015,12 +998,42 @@
 "verdict": "malicious",
 "reason": "The reports list this SharePoint tenant as C2 for cloud-based backdoors (GraphDoor, GitDoor) in Operation ShadowCloud, where attackers abuse legitimate cloud services, so the subdomain is plausibly attacker-controlled despite the legitimate parent domain.",
 "checked_at": "2026-12-04"
+},
+"domain:nas-lh.com": {
+"verdict": "malicious",
+"reason": "The domain is linked to the GreedyRat and Kimwolf botnets and the actor daemon12138 in a report on hijacked Android TV boxes, though its exact role is unspecified.",
+"checked_at": "2026-12-04"
+},
+"domain:snipp.codes-team.com": {
+"verdict": "malicious",
+"reason": "The domain is linked to Vinci RAT and a Setup Assistant app in a report about a Microsoft Store app delivering a remote-control RAT, so it is plausibly attacker infrastructure, though its exact role is not stated.",
+"checked_at": "2026-12-04"
+},
+"domain:a2.xlopz.cn": {
+"verdict": "malicious",
+"reason": "The domain is linked to multiple malware or C2 families (Godfather Tech, China Dragon C2, Panda V6/V7, etc.) in a report on Android banking malware, so it is plausibly attacker infrastructure.",
+"checked_at": "2026-12-04"
+},
+"ip:112.78.154.32": {
+"verdict": "unclear",
+"reason": "The IP appears only in an article about exploitation of a WP Rocket flaw with no role or linked actor given, so it could be attacker infrastructure or a victim/scanner but the material doesn't say.",
+"checked_at": "2026-12-04"
+},
+"domain:roblx.codes-team.com": {
+"verdict": "malicious",
+"reason": "The domain mimics Roblox with a lookalike subdomain on codes-team[.]com and is linked to Vinci RAT delivery via a trojanized Microsoft Store app in the report.",
+"checked_at": "2026-12-04"
+},
+"ip:103.235.74.72": {
+"verdict": "unclear",
+"reason": "The IP appears only in a report on WP Rocket exploitation with no stated role or linked actor, so there is not enough context to judge it malicious or benign.",
+"checked_at": "2026-12-04"
 }
 },
 "usage": {
-"input_tokens": 161736,
-"output_tokens": 22503,
-"requests": 283
+"input_tokens": 168648,
+"output_tokens": 23338,
+"requests": 291
 },
 "victims": {}
 }

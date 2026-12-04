@@ -139,9 +139,17 @@
 "vendor": "Bitcoin",
 "product": "Bitcoin blockchain"
 },
+"Bito|Bito VS Code/Cursor extension": {
+"vendor": "Bito",
+"product": "Bito AI Code Review Agent"
+},
 "CODESYS|Control runtime": {
 "vendor": "CODESYS",
 "product": "Control runtime"
+},
+"CODESYS|Control runtime, visualization and engineering components": {
+"vendor": "CODESYS",
+"product": "CODESYS Control"
 },
 "CODESYS|Development System simulation runtime": {
 "vendor": "CODESYS",
@@ -319,6 +327,10 @@
 "vendor": "Google",
 "product": "Brotli"
 },
+"Google|Gemini CLI and run-gemini-cli GitHub Action": {
+"vendor": "Google",
+"product": "Gemini CLI"
+},
 "Google|Google Trust Services WE1 intermediate": {
 "vendor": "Google",
 "product": "Google Trust Services WE1 intermediate"
@@ -382,6 +394,10 @@
 "Linux|Linux kernel KSMBD": {
 "vendor": "Linux",
 "product": "Kernel ksmbd"
+},
+"Linux|Linux kernel SCSI": {
+"vendor": "Linux",
+"product": "Linux Kernel"
 },
 "MDaemon|MDaemon mail server": {
 "vendor": "MDaemon Technologies",
@@ -622,6 +638,10 @@
 "OpenAI|gpt-4.1-mini (research test model)": {
 "vendor": "OpenAI",
 "product": "GPT-4.1 mini"
+},
+"OpenEMR|OpenEMR": {
+"vendor": "OpenEMR",
+"product": "OpenEMR"
 },
 "OpenJDK|Java": {
 "vendor": "OpenJDK",
@@ -1074,6 +1094,10 @@
 "VMware|vCenter Server Appliance": {
 "vendor": "VMware",
 "product": "vCenter Server Appliance"
+},
+"Veeam|Service Provider Console": {
+"vendor": "Veeam",
+"product": "Service Provider Console"
 },
 "Vercel|Next.js": {
 "vendor": "Vercel",

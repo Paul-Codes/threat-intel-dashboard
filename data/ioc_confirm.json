@@ -2150,114 +2150,6 @@
 },
 "otx_checked": "2026-12-01T15:27:20.843390+00:00"
 },
-"domain:static.flux-telemetry.com": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:27:23.132509+00:00",
-"otx": null,
-"otx_checked": "2026-12-01T15:27:23.196667+00:00"
-},
-"ip:109.104.106.107": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:27:25.069538+00:00",
-"otx": {
-"pulses": 3,
-"url": "https://otx.alienvault.com/indicator/ipv4/109.104.106.107"
-},
-"otx_checked": "2026-12-01T15:27:25.144170+00:00"
-},
-"domain:edge-ord.clouds-stacks.com": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:27:27.062740+00:00",
-"otx": null,
-"otx_checked": "2026-12-01T15:27:27.125266+00:00"
-},
-"domain:ads-it-assets.com": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:27:28.728814+00:00",
-"otx": {
-"pulses": 3,
-"url": "https://otx.alienvault.com/indicator/domain/ads-it-assets.com"
-},
-"otx_checked": "2026-12-01T15:27:28.798271+00:00"
-},
-"domain:cdn.adv-static.com": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:27:30.364750+00:00",
-"otx": null,
-"otx_checked": "2026-12-01T15:27:30.428949+00:00"
-},
-"domain:wpvortex-mod.com": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:27:32.304374+00:00",
-"otx": {
-"pulses": 3,
-"url": "https://otx.alienvault.com/indicator/domain/wpvortex-mod.com"
-},
-"otx_checked": "2026-12-01T15:27:32.376545+00:00"
-},
-"domain:assets-int.com": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:27:33.956522+00:00",
-"otx": {
-"pulses": 4,
-"url": "https://otx.alienvault.com/indicator/domain/assets-int.com"
-},
-"otx_checked": "2026-12-01T15:27:34.291523+00:00"
-},
-"domain:america250.holiday": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:27:35.929479+00:00",
-"otx": {
-"pulses": 9,
-"url": "https://otx.alienvault.com/indicator/domain/america250.holiday"
-},
-"otx_checked": "2026-12-01T15:27:38.116669+00:00"
-},
-"domain:theowo.club": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:27:40.037719+00:00",
-"otx": {
-"pulses": 12,
-"url": "https://otx.alienvault.com/indicator/domain/theowo.club"
-},
-"otx_checked": "2026-12-01T15:27:42.514814+00:00"
-},
-"url:https://a.plerdy.com/public/js/click/main.js": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:27:44.437411+00:00",
-"otx": null,
-"otx_checked": "2026-12-01T15:27:44.499991+00:00"
-},
 "ip:2.26.80.51": {
 "vendor": null,
 "threatfox": null,
@@ -2553,5 +2445,24 @@
 "url": "https://otx.alienvault.com/indicator/domain/npoint.io"
 },
 "otx_checked": "2026-12-04T07:19:33.607210+00:00"
+},
+"ip:5.39.253.206": {
+"vendor": null,
+"threatfox": {
+"id": "2068134",
+"confidence": 75,
+"malware": "Unknown RAT",
+"threat": "botnet_cc",
+"first_seen": "2026-12-03 10:17:02 UTC",
+"url": "https://threatfox.abuse.ch/ioc/2068134/"
+},
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-04T18:07:00.988955+00:00",
+"otx": {
+"pulses": 12,
+"url": "https://otx.alienvault.com/indicator/ipv4/5.39.253.206"
+},
+"otx_checked": "2026-12-04T18:07:03.065744+00:00"
 }
 }

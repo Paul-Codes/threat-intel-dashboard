@@ -5611,6 +5611,55 @@
    "title": "The global socket: how threat actors are weaponizing GSocket for stealthy C2",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/11/global-socket-how-threat-actors-weaponizing-gsocket-stealthy-c2/"
   },
+  "3d04164c61d01ae6": {
+   "collected": "2026-12-04T18:06:05.696308+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "ML-KEM",
+      "vendor": "NIST",
+      "versions": ""
+     },
+     {
+      "product": "ML-DSA",
+      "vendor": "NIST",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "United States",
+     "United Kingdom"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "national security"
+    ],
+    "severity": "low",
+    "summary": "Industry experts reacted to Anthropic's AI-discovered theoretical quantum attack on the math behind ML-KEM and ML-DSA, and to an NSA call to accelerate post-quantum cryptography migration. Reviewers and agencies said nothing is broken today and there is no immediate widespread threat, but stressed crypto agility and starting migration now.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T13:18:36+00:00",
+   "source": "SecurityWeek",
+   "title": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+   "url": "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/"
+  },
   "3d5994da4325ada8": {
    "collected": "2026-11-30T20:16:54.717091+00:00",
    "extraction": {
@@ -7289,6 +7338,171 @@
    "source": "ESET WeLiveSecurity",
    "title": "MythicRatatoskr: An Yggdrasil-enabled backdoor deployed in a UAC-0099-Sandworm collaboration",
    "url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/"
+  },
+  "4edf83fff5e5c78c": {
+   "collected": "2026-12-04T18:05:47.981611+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": "Russia",
+      "attribution": "confirmed",
+      "evidence": "Russia-linked hackers defaced the website of DTEK Kyiv Electricity Networks",
+      "motivation": "hacktivism",
+      "name": "Unnamed pro-Russian hacktivist alliance"
+     },
+     {
+      "aliases": [],
+      "attributed_country": "China",
+      "attribution": "suspected",
+      "evidence": "ESET links it with medium confidence to a Chinese-speaking threat actor.",
+      "motivation": "financial",
+      "name": "Chinese-speaking threat actor"
+     }
+    ],
+    "affected": [
+     {
+      "product": "Service Provider Console",
+      "vendor": "Veeam",
+      "versions": "before 9.3.0.35057"
+     },
+     {
+      "product": "Gemini CLI and run-gemini-cli GitHub Action",
+      "vendor": "Google",
+      "versions": "before May 12, 2026"
+     },
+     {
+      "product": "Control runtime, visualization and engineering components",
+      "vendor": "CODESYS",
+      "versions": ""
+     },
+     {
+      "product": "OpenEMR",
+      "vendor": "OpenEMR",
+      "versions": ""
+     },
+     {
+      "product": "Bito VS Code/Cursor extension",
+      "vendor": "Bito",
+      "versions": "1.6.8 and 1.7.0"
+     },
+     {
+      "product": "Linux kernel SCSI",
+      "vendor": "Linux",
+      "versions": "6.5 onward"
+     }
+    ],
+    "countries": [
+     "Ukraine",
+     "Romania",
+     "United Arab Emirates"
+    ],
+    "cves": [
+     "CVE-2026-98232",
+     "CVE-2026-85259",
+     "CVE-2026-58072",
+     "CVE-2026-58073",
+     "CVE-2026-127148"
+    ],
+    "iocs": [],
+    "malware": [
+     "TZRat",
+     "CyberStrikeAI"
+    ],
+    "platforms": [
+     "Linux",
+     "Android",
+     "ICS/OT",
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [
+     "Europe",
+     "Middle East"
+    ],
+    "relevant": true,
+    "sectors": [
+     "energy",
+     "healthcare",
+     "internet service provider",
+     "technology",
+     "industrial control systems",
+     "finance"
+    ],
+    "severity": "high",
+    "summary": "SecurityWeek's weekly roundup covers exploited Veeam Service Provider Console flaws, an AI-assisted Linux intrusion at an ISP, PLC2Shell CODESYS vulnerabilities, the TZRat Android RAT, and attacks on OpenEMR and a Kyiv power distributor's website. It also covers new vulnerabilities in the Linux kernel (usb2shell), Bito, and Gemini CLI.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploiting newly published OpenEMR vulnerabilities and Veeam console flaws"
+     },
+     {
+      "attack_id": "T1505.003",
+      "behaviour": "Planting PHP web shells on servers"
+     },
+     {
+      "attack_id": "T1491.002",
+      "behaviour": "Defacing DTEK Kyiv Electricity Networks website"
+     },
+     {
+      "attack_id": "T1417",
+      "behaviour": "TZRat harvests keystrokes and lock screen PINs"
+     },
+     {
+      "attack_id": "T1123",
+      "behaviour": "TZRat spies via microphone"
+     },
+     {
+      "attack_id": "T1125",
+      "behaviour": "TZRat spies via camera"
+     },
+     {
+      "attack_id": "T1627",
+      "behaviour": "TZRat abuses Accessibility Services and ADB self-pairing"
+     },
+     {
+      "attack_id": "T1552",
+      "behaviour": "Attacker attempting to collect cloud and AI service credentials at Perplexity"
+     }
+    ],
+    "victims": [
+     {
+      "country": "Ukraine",
+      "organisation": "DTEK Kyiv Electricity Networks",
+      "sector": "energy"
+     },
+     {
+      "country": "",
+      "organisation": "Perplexity",
+      "sector": "technology"
+     },
+     {
+      "country": "",
+      "organisation": "Unnamed internet service provider",
+      "sector": "telecommunications"
+     },
+     {
+      "country": "",
+      "organisation": "OpenEMR users",
+      "sector": "healthcare"
+     },
+     {
+      "country": "Romania",
+      "organisation": "Android users targeted by TZRat",
+      "sector": "finance"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T15:13:53+00:00",
+   "source": "SecurityWeek",
+   "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
+   "url": "https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/"
   },
   "4eefd27f1967b1e2": {
    "collected": "2026-12-03T08:29:48.699190+00:00",
@@ -10065,6 +10279,172 @@
    "title": "N-able Discloses Critical Mail Assure Vulnerability Found During Breach Investigation",
    "url": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html"
   },
+  "7609e1ac9654ef9f": {
+   "collected": "2026-12-04T18:05:39.615790+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": "China",
+      "attribution": "confirmed",
+      "evidence": "the use of ShadowRelay, EAGERBEE, and PhantomNet is assessed to be unique to CoughingDown",
+      "motivation": "espionage",
+      "name": "CoughingDown"
+     },
+     {
+      "aliases": [],
+      "attributed_country": "China",
+      "attribution": "mentioned",
+      "evidence": "Obstinate Mogwai was previously highlighted by Rostelecom's security division Solar in May 2024",
+      "motivation": "espionage",
+      "name": "Obstinate Mogwai"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "suspected",
+      "evidence": "Positive Technologies has attributed the July 2026 ViPNet attack to IAmTheKing.",
+      "motivation": "unknown",
+      "name": "IAmTheKing"
+     },
+     {
+      "aliases": [],
+      "attributed_country": "China",
+      "attribution": "mentioned",
+      "evidence": "zero-day ProxyLogon activity linked to another China-aligned hacking group known as HAFNIUM",
+      "motivation": "espionage",
+      "name": "HAFNIUM"
+     },
+     {
+      "aliases": [
+       "TA428"
+      ],
+      "attributed_country": "China",
+      "attribution": "mentioned",
+      "evidence": "Cotx used by a China-linked threat actor tracked as IronHusky and TA428",
+      "motivation": "espionage",
+      "name": "IronHusky"
+     }
+    ],
+    "affected": [
+     {
+      "product": "ViPNet",
+      "vendor": "Infotecs",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "Russia",
+     "Belarus"
+    ],
+    "cves": [
+     "CVE-2020-0688"
+    ],
+    "iocs": [
+     {
+      "role": "c2",
+      "type": "ip",
+      "value": "5.39.253[.]206"
+     }
+    ],
+    "malware": [
+     "EAGERBEE",
+     "HiveMind",
+     "ShadowRelay",
+     "PhantomNet",
+     "HelloBackdoor",
+     "HelloInjector",
+     "HelloProxy",
+     "Typhoon Loader",
+     "WasmLoader",
+     "KingOfHearts",
+     "Trochilus RAT",
+     "DimanoRAT",
+     "Plink",
+     "ProcDump"
+    ],
+    "platforms": [
+     "Windows"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [
+     "Eastern Europe"
+    ],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "education and science",
+     "enterprise",
+     "small and medium business"
+    ],
+    "severity": "high",
+    "summary": "Kaspersky found a previously undocumented EAGERBEE plugin, HiveMind, with 52 commands, used against Russian and Belarusian organizations since at least July 2024, often alongside ShadowRelay and PhantomNet. The toolset is assessed as unique to CoughingDown, though the link to the HelloNet ViPNet update-hijacking campaign is only partial.",
+    "techniques": [
+     {
+      "attack_id": "T1195",
+      "behaviour": "Hijacked ViPNet update mechanism to deliver malware"
+     },
+     {
+      "attack_id": "T1574.002",
+      "behaviour": "DLL sideloading to launch HelloProxy via HelloInjector"
+     },
+     {
+      "attack_id": "T1572",
+      "behaviour": "Reverse SSH tunnels with renamed Plink"
+     },
+     {
+      "attack_id": "T1036.005",
+      "behaviour": "Plink renamed to impersonate Chrome update binary"
+     },
+     {
+      "attack_id": "T1003",
+      "behaviour": "ProcDump to dump process memory for credentials"
+     },
+     {
+      "attack_id": "T1005",
+      "behaviour": "Stealing files by extension (.doc, .xls, .pdf)"
+     },
+     {
+      "attack_id": "T1090",
+      "behaviour": "SOCKS proxy relaying C2 traffic"
+     },
+     {
+      "attack_id": "T1059.003",
+      "behaviour": "Hidden interactive cmd.exe shell"
+     },
+     {
+      "attack_id": "T1055",
+      "behaviour": "Process injection of shellcode"
+     },
+     {
+      "attack_id": "T1030",
+      "behaviour": "Stealthy slow exfiltration"
+     }
+    ],
+    "victims": [
+     {
+      "country": "Russia",
+      "organisation": "Russian and Belarusian government, education/science, large enterprises and SMBs",
+      "sector": "government, education, enterprise"
+     },
+     {
+      "country": "Russia",
+      "organisation": "Fewer than 10 Russian government and science/education organizations (PhantomNet)",
+      "sector": "government, education and science"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T16:16:11+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+   "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+  },
   "7713251e8a62058a": {
    "collected": "2026-12-03T08:28:36.291566+00:00",
    "extraction": {
@@ -11939,6 +12319,54 @@
    "title": "Self-Hosted SOC Platforms Can Keep Pace With Modern Threats",
    "url": "https://www.sekoia.com/blog/self-hosted-soc-platform-principles"
   },
+  "8c7df99845ca3be9": {
+   "collected": "2026-12-04T18:05:36.678158+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [
+     "United States"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "food delivery",
+     "retail"
+    ],
+    "severity": "medium",
+    "summary": "DoorDash says attackers used unspecified AI tools to steal customer names, phone numbers and addresses, plus some employee delivery and referral bonus data, in an attack last month. The company contained the access, patched the affected system and notified law enforcement; the attackers' identity and motive are unknown.",
+    "techniques": [],
+    "victims": [
+     {
+      "country": "United States",
+      "organisation": "DoorDash",
+      "sector": "food delivery"
+     },
+     {
+      "country": "United States",
+      "organisation": "Organization running college exams such as SAT and ACT",
+      "sector": "education"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T16:47:00+00:00",
+   "source": "The Record",
+   "title": "DoorDash says AI tools used to steal user data",
+   "url": "https://therecord.media/doordash-data-breach-used-ai-tools"
+  },
   "8ca8ad8d11133602": {
    "collected": "2026-11-30T20:16:56.193703+00:00",
    "extraction": {
@@ -13551,6 +13979,44 @@
    "title": "Nextgen Healthcare Mirth Connect",
    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01"
   },
+  "9632142edcad0248": {
+   "collected": "2026-12-04T18:06:03.562677+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Chrome",
+      "vendor": "Google",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "Google announced Chrome will show full-page warnings from March 15 on sites whose certificate chains include a CA using P-256 to sign certificates, amid unconfirmed rumors that P-256 has been 'broken'. The NSA and allied agencies urged faster post-quantum migration after AI companies disclosed discoveries affecting some cryptographic systems, though the UK NCSC says there is no immediate threat.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T14:00:00+00:00",
+   "source": "The Record",
+   "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
+   "url": "https://therecord.media/cryptography-google-chrome-security"
+  },
   "98bf0c432201829a": {
    "collected": "2026-11-30T20:17:08.172776+00:00",
    "extraction": {
@@ -14804,6 +15270,65 @@
    "source": "CISA Advisories",
    "title": "Siemens ROS#",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06"
+  },
+  "a16a22d0776552f0": {
+   "collected": "2026-12-04T18:05:55.847096+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [
+     "United States"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [
+     "North America"
+    ],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "medium",
+    "summary": "The Texas Commission on Environmental Quality (TCEQ) confirmed a cyberattack that caused outages at its offices, and Texas Cyber Command is helping with the response; it has not said whether this is ransomware. The article places it among other recent US government incidents, including attacks on West Virginia's legislature, an Alabama pension manager and Colorado's myColorado app, where 100,000 people had data stolen.",
+    "techniques": [],
+    "victims": [
+     {
+      "country": "United States",
+      "organisation": "Texas Commission on Environmental Quality (TCEQ)",
+      "sector": "government"
+     },
+     {
+      "country": "United States",
+      "organisation": "myColorado app (State of Colorado)",
+      "sector": "government"
+     },
+     {
+      "country": "United States",
+      "organisation": "West Virginia state legislature",
+      "sector": "government"
+     },
+     {
+      "country": "United States",
+      "organisation": "Alabama state pension plan manager",
+      "sector": "government"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T15:00:00+00:00",
+   "source": "The Record",
+   "title": "Texas investigating cyberattack on state environmental agency",
+   "url": "https://therecord.media/texas-cyberattack-environmental-outage"
   },
   "a343d4849828a53b": {
    "collected": "2026-12-04T07:17:40.015724+00:00",
@@ -19970,6 +20495,36 @@
    "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
    "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html"
   },
+  "d5b6592f6215bbb0": {
+   "collected": "2026-12-04T18:05:33.712965+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
+    "severity": "low",
+    "summary": "The DOJ issued a nine-page guidance memo on corporate AI compliance, stating it will not act as a general regulator of AI and creates no new legal obligations. This is a policy article with no specific cyber threat activity, actors or indicators.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T17:30:00+00:00",
+   "source": "The Record",
+   "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
+   "url": "https://therecord.media/artificial-intelligence-doj-regulation"
+  },
   "d795f34684ade4cf": {
    "collected": "2026-12-01T14:20:20.896853+00:00",
    "extraction": {
@@ -23961,6 +24516,49 @@
    "title": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
    "url": "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/"
   },
+  "fe635416898ab20d": {
+   "collected": "2026-12-04T18:06:00.606398+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [
+     "Poland"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [
+     "Europe"
+    ],
+    "relevant": true,
+    "sectors": [
+     "healthcare",
+     "government"
+    ],
+    "severity": "medium",
+    "summary": "Poland's National Institute of Public Health detected a cybersecurity incident on November 30 and restricted access to its IT systems, disconnecting them from external partner institutions. The nature of the incident and any data theft are undisclosed, no actor has been attributed, and Polish authorities are investigating.",
+    "techniques": [],
+    "victims": [
+     {
+      "country": "Poland",
+      "organisation": "National Institute of Public Health",
+      "sector": "healthcare"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T14:13:00+00:00",
+   "source": "The Record",
+   "title": "Polish public health institute restricts IT access after cyber incident",
+   "url": "https://therecord.media/polish-national-public-health-institute-cyber-disruption"
+  },
   "fe698d9f7d2b0d96": {
    "collected": "2026-12-03T08:29:01.540090+00:00",
    "extraction": {
@@ -24476,6 +25074,19 @@
     "calls": 10,
     "input_tokens": 14368,
     "output_tokens": 4425
+   }
+  },
+  {
+   "at": "2026-12-04T18:05:30.628011+00:00",
+   "seconds": 95.9,
+   "stats": {
+    "ai": 8
+   },
+   "usage": {
+    "cache_read_input_tokens": 28889,
+    "calls": 9,
+    "input_tokens": 15928,
+    "output_tokens": 4542
    }
   }
  ]
