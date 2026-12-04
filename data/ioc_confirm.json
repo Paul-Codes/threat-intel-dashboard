@@ -2507,5 +2507,114 @@
 "url": "https://otx.alienvault.com/indicator/ipv4/185.87.121.140"
 },
 "otx_checked": "2026-12-03T17:09:35.544436+00:00"
+},
+"hash:d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1": {
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-04T07:19:23.675978+00:00",
+"otx": {
+"pulses": 1,
+"url": "https://otx.alienvault.com/indicator/file/d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1"
+},
+"otx_checked": "2026-12-04T07:19:23.885946+00:00"
+},
+"ip:202.61.160.251": {
+"vendor": {
+"url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/1dce308fc946636a2e85fe376d83c2825891b8b4/2026-12-02-Disk-image-uses-Side-Loading-and-Steganography-for-XiSe-RAT-leading-to-an-RMM-Agent.txt"
+},
+"threatfox": {
+"id": "2017098",
+"confidence": 75,
+"malware": "ValleyRAT",
+"threat": "botnet_cc",
+"first_seen": "2026-11-06 07:41:17 UTC",
+"url": "https://threatfox.abuse.ch/ioc/2017098/"
+},
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-04T07:19:25.605311+00:00",
+"otx": null,
+"otx_checked": "2026-12-04T07:19:25.690705+00:00"
+},
+"ip:156.234.7.141": {
+"vendor": {
+"url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/1dce308fc946636a2e85fe376d83c2825891b8b4/2026-12-02-Disk-image-uses-Side-Loading-and-Steganography-for-XiSe-RAT-leading-to-an-RMM-Agent.txt"
+},
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-04T07:19:27.163778+00:00",
+"otx": null,
+"otx_checked": "2026-12-04T07:19:27.245001+00:00"
+},
+"ip:85.202.161.25": {
+"vendor": null,
+"threatfox": {
+"id": "2051598",
+"confidence": 90,
+"malware": "AdaptixC2",
+"threat": "payload_delivery",
+"first_seen": "2026-11-25 16:10:26 UTC",
+"url": "https://threatfox.abuse.ch/ioc/2051598/"
+},
+"urlhaus": {
+"url": "https://urlhaus.abuse.ch/host/85.202.161.25/",
+"threat": null,
+"status": null,
+"url_count": "1",
+"first_seen": "2026-11-15 06:58:04 UTC"
+},
+"bazaar": null,
+"abuse_checked": "2026-12-04T07:19:28.758490+00:00",
+"otx": {
+"pulses": 3,
+"url": "https://otx.alienvault.com/indicator/ipv4/85.202.161.25"
+},
+"otx_checked": "2026-12-04T07:19:28.866248+00:00"
+},
+"ip:194.150.166.244": {
+"vendor": null,
+"threatfox": {
+"id": "2025025",
+"confidence": 75,
+"malware": "Unknown Stealer",
+"threat": "botnet_cc",
+"first_seen": "2026-11-12 06:49:04 UTC",
+"url": "https://threatfox.abuse.ch/ioc/2025025/"
+},
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-04T07:19:30.345062+00:00",
+"otx": {
+"pulses": 6,
+"url": "https://otx.alienvault.com/indicator/ipv4/194.150.166.244"
+},
+"otx_checked": "2026-12-04T07:19:30.461923+00:00"
+},
+"ip:18.143.168.96": {
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-04T07:19:31.952648+00:00",
+"otx": {
+"pulses": 2,
+"url": "https://otx.alienvault.com/indicator/ipv4/18.143.168.96"
+},
+"otx_checked": "2026-12-04T07:19:32.057981+00:00"
+},
+"domain:npoint.io": {
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-04T07:19:33.522934+00:00",
+"otx": {
+"pulses": 2,
+"url": "https://otx.alienvault.com/indicator/domain/npoint.io"
+},
+"otx_checked": "2026-12-04T07:19:33.607210+00:00"
 }
 }

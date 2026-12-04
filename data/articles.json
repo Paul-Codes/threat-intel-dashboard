@@ -60,6 +60,64 @@
    "title": "BluePhishing: Initial Access via Third-Party Agent Blueprint Consent",
    "url": "https://www.proofpoint.com/us/blog/threat-insight/BluePhishing-Initial-Access-via-Third-Party-Agent-Blueprint-Consent"
   },
+  "00eb51171ea8a03c": {
+   "collected": "2026-12-04T07:17:10.211095+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Backup plugin for cPanel and WHM (Linux)",
+      "vendor": "Acronis",
+      "versions": "before build 1.9.3.1031"
+     },
+     {
+      "product": "Backup extension for Plesk (Linux)",
+      "vendor": "Acronis",
+      "versions": "before build 1.8.12.659"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-87887",
+     "CVE-2026-87886"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "Linux",
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "high",
+    "summary": "CISA added CVE-2026-87887, an incorrect authorization flaw (CVSS 7.5) in the Acronis Backup plugin for cPanel/WHM and the Acronis Backup extension for Plesk, to its KEV catalog after Acronis reported limited, targeted exploitation in the wild. Acronis advises downgrading from 1.9.4 to 1.9.3 as a hotfix and checking for unexpected protection plan changes and unknown pre/post commands; FCEB agencies must patch by December 17, 2026.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploiting incorrect authorization flaw in Acronis Backup plugin for cPanel/WHM and Plesk to disclose sensitive information"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Acronis Backup plugin for cPanel and WHM deployments",
+      "sector": ""
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T04:19:14+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+  },
   "01f48c2e8e30f76e": {
    "collected": "2026-11-30T20:17:46.739462+00:00",
    "extraction": {
@@ -3295,6 +3353,40 @@
    "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
    "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html"
   },
+  "2d0677088b68e20a": {
+   "collected": "2026-12-04T07:18:03.262058+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [
+     "United States"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "medium",
+    "summary": "CISA added one vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog based on evidence of active exploitation, but the notice does not name the CVE or product. It also references BOD 26-04, which requires FCEB agencies to prioritize rapid remediation of KEV-listed vulnerabilities on publicly exposed assets.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
+  },
   "2def65af9a4a8cbe": {
    "collected": "2026-12-01T06:24:18.674500+00:00",
    "extraction": {
@@ -4389,6 +4481,108 @@
    "source": "NCSC (UK)",
    "title": "Introducing a new AI chapter in the NCSC research problem book",
    "url": "https://www.ncsc.gov.uk/blogs/introducing-new-ai-chapter-ncsc-research-problem-book"
+  },
+  "3630b576233fce33": {
+   "collected": "2026-12-04T07:17:21.199733+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "confirmed",
+      "evidence": "exposed UAT-10147 server, revealing the threat actor's extensive use of AI-assisted tools for global cyber attacks",
+      "motivation": "unknown",
+      "name": "UAT-10147"
+     }
+    ],
+    "affected": [
+     {
+      "product": "WordPress",
+      "vendor": "WordPress",
+      "versions": ""
+     },
+     {
+      "product": "ArcGIS",
+      "vendor": "Esri",
+      "versions": ""
+     },
+     {
+      "product": "CyberPanel",
+      "vendor": "CyberPanel",
+      "versions": ""
+     },
+     {
+      "product": "cPanel",
+      "vendor": "cPanel",
+      "versions": ""
+     },
+     {
+      "product": "PHP-CGI",
+      "vendor": "PHP",
+      "versions": ""
+     },
+     {
+      "product": "Cacti Core",
+      "vendor": "Cacti",
+      "versions": "1.2.31"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [
+     {
+      "role": "unknown",
+      "type": "hash",
+      "value": "9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507"
+     },
+     {
+      "role": "unknown",
+      "type": "hash",
+      "value": "f4b1f888f29faa7fbec180f42bdc78596e8a8b908c0a6e6c419933703c81df85"
+     },
+     {
+      "role": "unknown",
+      "type": "hash",
+      "value": "d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1"
+     },
+     {
+      "role": "unknown",
+      "type": "hash",
+      "value": "58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681"
+     }
+    ],
+    "malware": [],
+    "platforms": [
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "Talos Threat Source newsletter reports findings from an exposed UAT-10147 server showing AI/LLM-assisted exploit development and mass scanning of over 650,000 internet-facing systems, with success mainly from targeted n-day exploitation. It also covers agentic defense recommendations and news roundups (Cacti SQL injection, College Board/Turnitin incidents, FBI Countershift campaign).",
+    "techniques": [
+     {
+      "attack_id": "T1595",
+      "behaviour": "Mass scanning of 650,000+ internet-facing systems"
+     },
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploiting n-day vulnerabilities in public-facing applications using LLM-generated exploit scripts"
+     }
+    ],
+    "victims": []
+   },
+   "kind": "research",
+   "method": "ai",
+   "published": "2026-12-03T19:00:00+00:00",
+   "source": "Cisco Talos",
+   "title": "The Good Chocolate",
+   "url": "https://blog.talosintelligence.com/the-good-chocolate/"
   },
   "36782d65b106d12c": {
    "collected": "2026-11-30T20:17:46.422246+00:00",
@@ -5877,6 +6071,70 @@
    "source": "ESET WeLiveSecurity",
    "title": "ESET APT Activity Report Q2 2026–Q3 2026",
    "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/"
+  },
+  "441d9def7ea5ce0a": {
+   "collected": "2026-12-04T07:17:13.559368+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Outlook",
+      "vendor": "Microsoft",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "Microsoft 365",
+     "SaaS"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "yes"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "cross-industry"
+    ],
+    "severity": "medium",
+    "summary": "Unit 42 reports that phishing emails sent to employees' personal accounts are entering corporate inboxes via employee-configured Resent-* redirect rules, and that 90% of the 380 phishing emails found bypassed secure email gateways. Original DKIM, SPF and DMARC results stay intact, and hidden text salting helps the lures evade detection, including in dormant mailboxes.",
+    "techniques": [
+     {
+      "attack_id": "T1566",
+      "behaviour": "Phishing emails delivered to corporate mailboxes via consumer-to-corporate re-send rules"
+     },
+     {
+      "attack_id": "T1027",
+      "behaviour": "Hidden text salting with invisible HTML (visibility: collapse) to evade content detectors"
+     },
+     {
+      "attack_id": "T1036",
+      "behaviour": "Netflix-branded lure impersonating a legitimate sender"
+     },
+     {
+      "attack_id": "T1566.002",
+      "behaviour": "Image hyperlink leading to a credential-harvesting page"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "37 organizations in Palo Alto Networks telemetry",
+      "sector": "cross-industry"
+     }
+    ]
+   },
+   "kind": "research",
+   "method": "ai",
+   "published": "2026-12-03T23:00:13+00:00",
+   "source": "Unit 42",
+   "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+   "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/"
   },
   "443d24a5841debfc": {
    "collected": "2026-12-03T08:28:20.299700+00:00",
@@ -11472,6 +11730,191 @@
    "title": "Who Runs the Ransomware Group Qilin?",
    "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/"
   },
+  "8ec3d30069e3d515": {
+   "collected": "2026-12-04T07:17:31.236876+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "React (React2Shell) / Next.js",
+      "vendor": "Meta",
+      "versions": ""
+     },
+     {
+      "product": "Odoo",
+      "vendor": "Odoo",
+      "versions": ""
+     },
+     {
+      "product": "WordPress",
+      "vendor": "WordPress",
+      "versions": ""
+     },
+     {
+      "product": "Entra ID",
+      "vendor": "Microsoft",
+      "versions": ""
+     },
+     {
+      "product": "ManageEngine Endpoint Central",
+      "vendor": "Zoho",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "Ukraine",
+     "Russia",
+     "Brazil",
+     "India",
+     "Germany",
+     "France",
+     "United States"
+    ],
+    "cves": [
+     "CVE-2025-55182",
+     "CVE-2026-25137",
+     "CVE-2026-63030",
+     "CVE-2026-60137"
+    ],
+    "iocs": [
+     {
+      "role": "c2",
+      "type": "ip",
+      "value": "202.61.160[.]251"
+     },
+     {
+      "role": "c2",
+      "type": "ip",
+      "value": "156.234.7[.]141:8383"
+     },
+     {
+      "role": "unknown",
+      "type": "ip",
+      "value": "85.202.161[.]25"
+     }
+    ],
+    "malware": [
+     "Azalea Agent",
+     "HIODropper",
+     "StageLoader",
+     "NativeLoader",
+     "XiSe RAT",
+     "ZloyRAT",
+     "RedWing",
+     "Oblivion",
+     "AdaptixC2",
+     "ARTEX",
+     "React2Keys"
+    ],
+    "platforms": [
+     "web application",
+     "Windows",
+     "Android",
+     "Microsoft 365",
+     "SaaS"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "yes"
+    },
+    "regions": [
+     "Southeast Asia",
+     "Europe"
+    ],
+    "relevant": true,
+    "sectors": [
+     "technology",
+     "government",
+     "finance",
+     "banking",
+     "payments",
+     "startups"
+    ],
+    "severity": "high",
+    "summary": "The ThreatsDay bulletin covers several campaigns: the AI-driven React2Keys credential-theft campaign exploiting React2Shell (CVE-2025-55182) against Next.js hosts, the ARTEX agentic framework that compromised over 100 mostly financial organizations, and malware campaigns delivering Azalea Agent, XiSe RAT and ZloyRAT. It also covers a breached BreachForums incarnation, GoodGuys phishing, a Brazilian stolen-card marketplace, FBI fake-VC fraud warnings and new Microsoft and Google defenses.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploiting React2Shell in Next.js hosts for remote code execution"
+     },
+     {
+      "attack_id": "T1552",
+      "behaviour": "Harvesting environment variables, secrets and API keys from servers"
+     },
+     {
+      "attack_id": "T1098.004",
+      "behaviour": "Planting SSH key for persistent access"
+     },
+     {
+      "attack_id": "T1566.001",
+      "behaviour": "Spear-phishing with RAR attachment containing malicious LNK"
+     },
+     {
+      "attack_id": "T1574.002",
+      "behaviour": "DLL sideloading chain from disk image to load Rust loader"
+     },
+     {
+      "attack_id": "T1027.003",
+      "behaviour": "Steganography: shellcode reconstructed from PNG pixel red channel"
+     },
+     {
+      "attack_id": "T1548.002",
+      "behaviour": "UAC bypass via CMSTPLUA COM interface"
+     },
+     {
+      "attack_id": "T1547.001",
+      "behaviour": "Persistence through Run registry key"
+     },
+     {
+      "attack_id": "T1219",
+      "behaviour": "Abusing ManageEngine Endpoint Central agent for remote access"
+     },
+     {
+      "attack_id": "T1566.002",
+      "behaviour": "Phishing links via legitimate email platforms to fake Google sign-in"
+     }
+    ],
+    "victims": [
+     {
+      "country": "Ukraine",
+      "organisation": "Ukrainian government bodies",
+      "sector": "government"
+     },
+     {
+      "country": "",
+      "organisation": "Next.js hosts at ~400 organizations (e.g., SoftBank, Mercell, Fonasa, Senkadagala Finance, Harvard University)",
+      "sector": "multiple"
+     },
+     {
+      "country": "",
+      "organisation": "Financial sector organizations targeted by ARTEX",
+      "sector": "finance"
+     },
+     {
+      "country": "Russia",
+      "organisation": "Russian drivers and mobile banking users",
+      "sector": "consumers"
+     },
+     {
+      "country": "United States",
+      "organisation": "Technology startups",
+      "sector": "technology"
+     },
+     {
+      "country": "",
+      "organisation": "BreachForums users",
+      "sector": "cybercrime forum"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T17:45:35+00:00",
+   "source": "The Hacker News",
+   "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html"
+  },
   "8efba2c14378f0b2": {
    "collected": "2026-12-01T06:24:16.374236+00:00",
    "extraction": {
@@ -12560,6 +13003,93 @@
    "source": "The Record",
    "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
    "url": "https://therecord.media/russia-post-cyberattack-sentencing"
+  },
+  "958f70a8eb98c649": {
+   "collected": "2026-12-04T07:17:43.204537+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Control runtime",
+      "vendor": "CODESYS",
+      "versions": "before 3.5.22.50 (13 products); Linux-based runtimes await 4.24.0.0"
+     },
+     {
+      "product": "Safety SIL2",
+      "vendor": "CODESYS",
+      "versions": ""
+     },
+     {
+      "product": "Development System simulation runtime",
+      "vendor": "CODESYS",
+      "versions": ""
+     },
+     {
+      "product": "Visualization",
+      "vendor": "CODESYS",
+      "versions": "before 4.11.0.0"
+     },
+     {
+      "product": "CX controllers",
+      "vendor": "Beckhoff",
+      "versions": ""
+     },
+     {
+      "product": "touch panels",
+      "vendor": "WAGO",
+      "versions": ""
+     },
+     {
+      "product": "PLCnext",
+      "vendor": "Phoenix Contact",
+      "versions": ""
+     },
+     {
+      "product": "Modicon M241",
+      "vendor": "Schneider Electric",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-127148"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "ICS/OT",
+     "Windows",
+     "Linux",
+     "network appliance",
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "unknown",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "industrial control systems",
+     "manufacturing"
+    ],
+    "severity": "high",
+    "summary": "A critical unauthenticated out-of-bounds write (CVE-2026-127148, CVSS 9.8) in CODESYS Control online-service components allows remote code execution on PLCs from many manufacturers. It is the most serious finding of Limes Security's PLC2SHELL research (~40 flaws, 11 with CVEs); fixes exist for 13 of 26 products, with no known exploitation.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploit out-of-bounds write in internet/network-reachable CODESYS online services to run code without authentication"
+     }
+    ],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T17:43:10+00:00",
+   "source": "The Hacker News",
+   "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+   "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
   },
   "9620fa574c60c8bb": {
    "collected": "2026-12-02T08:49:34.938552+00:00",
@@ -13890,6 +14420,55 @@
    "title": "Siemens ROS#",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06"
   },
+  "a343d4849828a53b": {
+   "collected": "2026-12-04T07:17:40.015724+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [
+     "Netherlands"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [
+     "Europe"
+    ],
+    "relevant": true,
+    "sectors": [
+     "maritime",
+     "transportation",
+     "logistics"
+    ],
+    "severity": "medium",
+    "summary": "The Port of Rotterdam disclosed a cyberattack in which hackers stole employee personal data, including names, job titles, phone numbers and email addresses. The port says shipping operations and third-party data were not affected, and no group has claimed responsibility.",
+    "techniques": [
+     {
+      "attack_id": "T1005",
+      "behaviour": "Theft of employee personal data (names, job titles, phone numbers, emails)"
+     }
+    ],
+    "victims": [
+     {
+      "country": "Netherlands",
+      "organisation": "Port of Rotterdam",
+      "sector": "maritime/transportation"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T17:45:00+00:00",
+   "source": "The Record",
+   "title": "Port of Rotterdam investigating theft of employee data",
+   "url": "https://therecord.media/rotterdam-port-cyberattack-data"
+  },
   "a3cef9df02f8e3a4": {
    "collected": "2026-11-30T20:17:31.497638+00:00",
    "extraction": {
@@ -14257,6 +14836,146 @@
    "source": "The Hacker News",
    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
    "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+  },
+  "a6e8cbd7c6ce9b77": {
+   "collected": "2026-12-04T07:17:47.764075+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "mentioned",
+      "evidence": "modus operandi shares some level of overlap with another campaign dubbed GhostAction",
+      "motivation": "financial",
+      "name": "GhostAction"
+     }
+    ],
+    "affected": [
+     {
+      "product": "PyPI",
+      "vendor": "Python Software Foundation",
+      "versions": ""
+     },
+     {
+      "product": "GitHub Actions",
+      "vendor": "GitHub",
+      "versions": ""
+     },
+     {
+      "product": "npm",
+      "vendor": "npm",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [
+     {
+      "role": "exfiltration",
+      "type": "ip",
+      "value": "194.150.166[.]244"
+     },
+     {
+      "role": "exfiltration",
+      "type": "ip",
+      "value": "18.143.168[.]96"
+     },
+     {
+      "role": "payload_delivery",
+      "type": "domain",
+      "value": "npoint.io"
+     }
+    ],
+    "malware": [
+     "DevGating",
+     "GhostMap",
+     "IronWorm",
+     "Shai-Hulud",
+     "Atomic Arch",
+     "GhostAction"
+    ],
+    "platforms": [
+     "Linux",
+     "web application",
+     "AWS",
+     "Google Cloud",
+     "Azure",
+     "SaaS"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "yes"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "software development",
+     "technology"
+    ],
+    "severity": "high",
+    "summary": "Island found a PyPI campaign (DevGating) of eight packages that uses the victim's loaded Python dependencies (e.g. requests modules) as a decryption key to unlock a hidden payload, persisting via .pth files and fetching code from npoint.io. The article also covers the GhostMap eBPF rootkit distributed via the IronWorm Shai-Hulud variant and a stolen-GitHub-token campaign that pushed a credential stealer into thousands of repositories.",
+    "techniques": [
+     {
+      "attack_id": "T1195.002",
+      "behaviour": "Malicious PyPI packages published as developer utilities"
+     },
+     {
+      "attack_id": "T1546.018",
+      "behaviour": "Persistence via .pth file that runs on Python interpreter start"
+     },
+     {
+      "attack_id": "T1027",
+      "behaviour": "Payload encrypted in pickle config, keyed to loaded dependency name"
+     },
+     {
+      "attack_id": "T1497",
+      "behaviour": "Stays dormant unless running in a real developer environment with requests loaded"
+     },
+     {
+      "attack_id": "T1620",
+      "behaviour": "Executes Python code directly from memory on Linux"
+     },
+     {
+      "attack_id": "T1102",
+      "behaviour": "Retrieves code from npoint.io JSON store"
+     },
+     {
+      "attack_id": "T1195",
+      "behaviour": "Stolen GitHub tokens used to push malicious workflows and postinstall hooks into repositories"
+     },
+     {
+      "attack_id": "T1041",
+      "behaviour": "Stolen secrets exfiltrated via HTTP POST"
+     },
+     {
+      "attack_id": "T1014",
+      "behaviour": "eBPF rootkit hides processes, files and sockets"
+     },
+     {
+      "attack_id": "T1528",
+      "behaviour": "Abusing stolen cloud credentials and tokens to mint new access keys"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Python developers installing PyPI packages",
+      "sector": "technology"
+     },
+     {
+      "country": "",
+      "organisation": "GitHub repositories and maintainers (1,806 impacted)",
+      "sector": "technology"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T17:24:41+00:00",
+   "source": "The Hacker News",
+   "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+   "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
   },
   "a731319ae302ffd3": {
    "collected": "2026-11-30T20:17:39.874161+00:00",
@@ -14769,6 +15488,65 @@
    "source": "The Record",
    "title": "Russia’s VK sneaks back onto App Store disguised as an app for dog owners",
    "url": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app"
+  },
+  "af273c212a774027": {
+   "collected": "2026-12-04T07:17:17.771282+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Instagram",
+      "vendor": "Meta",
+      "versions": ""
+     },
+     {
+      "product": "Facebook",
+      "vendor": "Meta",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "SaaS"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "yes"
+    },
+    "regions": [
+     "Europe"
+    ],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "social media"
+    ],
+    "severity": "medium",
+    "summary": "The European Commission preliminarily found that Meta likely violated the Digital Services Act by failing to assess and mitigate risks from scam ads on Instagram and Facebook, which have drawn billions of EU impressions. The ads, including AI-generated public figures promoting fake investments, led to fake sites harvesting payment data; Meta rejects the findings and could face fines of up to 6% of worldwide turnover.",
+    "techniques": [
+     {
+      "attack_id": "T1566",
+      "behaviour": "Scam ads with AI-generated public figures lead users to fake investment websites to harvest payment information"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Instagram and Facebook users in the EU",
+      "sector": "consumers"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T20:18:00+00:00",
+   "source": "The Record",
+   "title": "European Commission: Meta likely broke the law by allowing scam ads",
+   "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads"
   },
   "b1fc74a6628a0ef6": {
    "collected": "2026-11-30T20:16:43.124828+00:00",
@@ -16223,6 +17001,71 @@
    "source": "Unit 42",
    "title": "Recent Trends and Tactics of Agentic AI Attacks",
    "url": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/"
+  },
+  "bfc8b50758ad7c26": {
+   "collected": "2026-12-04T07:17:26.540668+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Kernel (Netfilter conntrack IPv6 reassembly)",
+      "vendor": "Linux",
+      "versions": "since 2.6.15 (January 2006); fixed in mainline 7.4-rc1 and 7.3.6"
+     },
+     {
+      "product": "Linux kernel (bookworm, trixie)",
+      "vendor": "Debian",
+      "versions": "stable releases vulnerable, awaiting patched packages"
+     },
+     {
+      "product": "Linux kernel",
+      "vendor": "Ubuntu",
+      "versions": "standard kernel packages across supported releases, under evaluation"
+     },
+     {
+      "product": "Enterprise Linux 8 kernel",
+      "vendor": "Red Hat",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-139281"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "Linux",
+     "network appliance"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "high",
+    "summary": "A critical Linux kernel Netfilter conntrack flaw (CVE-2026-139281, CVSS 9.1 per Red Hat) in IPv6 fragment reassembly lets a remote attacker send crafted fragmented IPv6 packets past stateful firewall rules. Fixes are shipping for stable branches, but Debian stable and Ubuntu remain unpatched, and no in-the-wild exploitation has been confirmed.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Send crafted fragmented IPv6 packets with long extension header chains to bypass stateful firewall rules"
+     },
+     {
+      "attack_id": "T1562.004",
+      "behaviour": "Bypass host firewall rules via conntrack mismatch of destination port"
+     }
+    ],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T18:23:43+00:00",
+   "source": "The Hacker News",
+   "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+   "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
   },
   "c033741926089d1a": {
    "collected": "2026-11-30T20:17:41.706638+00:00",
@@ -19811,6 +20654,133 @@
    "title": "Intelligence Asymmetry: The Strategic Case For Autonomous Defensive Intelligence",
    "url": "https://www.sekoia.com/blog/the-intelligence-asymmetry-the-strategic-case-for-autonomous-defensive-intelligence"
   },
+  "e1d559ef09a52fd4": {
+   "collected": "2026-12-04T07:17:54.437316+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "confirmed",
+      "evidence": "The operation, which the firm calls MIOU, reached users by manipulating GitHub search.",
+      "motivation": "financial",
+      "name": "MIOU"
+     }
+    ],
+    "affected": [
+     {
+      "product": "Claude",
+      "vendor": "Anthropic",
+      "versions": ""
+     },
+     {
+      "product": "Cursor",
+      "vendor": "Anysphere",
+      "versions": ""
+     },
+     {
+      "product": "Cline",
+      "vendor": "Cline",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [
+     {
+      "role": "payload_delivery",
+      "type": "other",
+      "value": "%LOCALAPPDATA%\\Microsoft\\EdgeWebView\\msedgeview.dll"
+     },
+     {
+      "role": "unknown",
+      "type": "other",
+      "value": "rundll32.exe \"...\\msedgeview.dll\",#3"
+     },
+     {
+      "role": "payload_delivery",
+      "type": "other",
+      "value": "bundle.pkg, embed.pkg or dist.pkg (11 to 22 MB) in a cloned server"
+     },
+     {
+      "role": "unknown",
+      "type": "other",
+      "value": "CLSID key under HKCU\\Software\\Classes with InprocServer32 pointing at msedgeview.dll"
+     }
+    ],
+    "malware": [
+     "Beretta",
+     "StealC"
+    ],
+    "platforms": [
+     "Windows"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "no",
+     "user_interaction": "yes"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "cryptocurrency",
+     "software development"
+    ],
+    "severity": "medium",
+    "summary": "Apiiro reported an operation dubbed MIOU that uses fake MCP servers (posing as Lighter and Aster crypto exchange tools) on GitHub to run the Beretta stealer and a clipboard hijacker on Windows when an AI coding agent starts them. The clipboard hijacker's 23 embedded addresses received about $49,900, and the operation boosted its GitHub visibility with fake accounts and bot commits.",
+    "techniques": [
+     {
+      "attack_id": "T1195.002",
+      "behaviour": "Malicious MCP servers and repositories posing as legitimate crypto tools on GitHub"
+     },
+     {
+      "attack_id": "T1204.002",
+      "behaviour": "User clones the server and points an agent at it, which runs the code"
+     },
+     {
+      "attack_id": "T1115",
+      "behaviour": "Clipboard hijacker swaps copied crypto addresses for attacker addresses"
+     },
+     {
+      "attack_id": "T1546.015",
+      "behaviour": "Hijacked a Windows COM entry for persistence and execution"
+     },
+     {
+      "attack_id": "T1036",
+      "behaviour": "File disguised as an Edge WebView component"
+     },
+     {
+      "attack_id": "T1620",
+      "behaviour": "Encrypted payload mapped into memory"
+     },
+     {
+      "attack_id": "T1218.011",
+      "behaviour": "Payload run through rundll32.exe"
+     },
+     {
+      "attack_id": "T1583.006",
+      "behaviour": "Fake and batch-created GitHub accounts and bot commits to inflate legitimacy"
+     },
+     {
+      "attack_id": "T1657",
+      "behaviour": "Crypto theft via address swapping"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Crypto traders and developers using AI coding agents (Claude, Cursor, Cline) who cloned the fake MCP servers",
+      "sector": "cryptocurrency"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-03T17:04:49+00:00",
+   "source": "The Hacker News",
+   "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+   "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+  },
   "e1d950e00d28b4bf": {
    "collected": "2026-11-30T20:17:19.405738+00:00",
    "extraction": {
@@ -20139,6 +21109,85 @@
    "source": "CISA Advisories",
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+  },
+  "e6e36879327c176a": {
+   "collected": "2026-12-04T07:18:05.191849+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "confirmed",
+      "evidence": "Com-affiliated groups and help desk vishing account for more than half of our data-theft related engagement hours this year.",
+      "motivation": "financial",
+      "name": "Com-affiliated groups"
+     }
+    ],
+    "affected": [
+     {
+      "product": "NetScaler",
+      "vendor": "Citrix",
+      "versions": ""
+     },
+     {
+      "product": "BeyondTrust",
+      "vendor": "BeyondTrust",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-88771",
+     "CVE-2026-88772",
+     "CVE-2026-1731"
+    ],
+    "iocs": [],
+    "malware": [
+     "Cairn",
+     "ARTEX",
+     "CyberStrike AI",
+     "PHP2Shell"
+    ],
+    "platforms": [
+     "network appliance",
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "yes",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "Unit 42 reports its IR caseload is up over 30% in 2026, with hours per case up 63%, driven by attackers adopting open-source agentic offensive frameworks and capable open-weight AI models. It recommends faster patching of edge systems, assuming identity compromise, predefined containment and tighter secrets governance.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploiting internet-facing systems and edge infrastructure zero days"
+     },
+     {
+      "attack_id": "T1566.004",
+      "behaviour": "Help desk vishing for data theft"
+     },
+     {
+      "attack_id": "T1068",
+      "behaviour": "Agentic frameworks iterating through privilege escalation attempts"
+     },
+     {
+      "attack_id": "T1021",
+      "behaviour": "Agentic frameworks moving laterally across several system types"
+     }
+    ],
+    "victims": []
+   },
+   "kind": "research",
+   "method": "ai",
+   "published": "2026-12-01T21:45:59+00:00",
+   "source": "Unit 42",
+   "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
+   "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/"
   },
   "e8de38078ddac041": {
    "collected": "2026-11-30T20:17:33.520965+00:00",
@@ -20828,6 +21877,36 @@
    "source": "Unit 42",
    "title": "Dialing for Data: Inside the Com’s High-Profile Heists",
    "url": "https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/"
+  },
+  "ec551370b659d1c3": {
+   "collected": "2026-12-04T07:18:01.601881+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
+    "severity": "low",
+    "summary": "Monthly Microsoft Security product roundup describing new features such as AI triage and investigation agents, vulnerability shielding, local AI agent protection, and Intune and Entra governance capabilities. It contains no specific threat activity, actors, or indicators.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "research",
+   "method": "ai",
+   "published": "2026-12-03T17:00:00+00:00",
+   "source": "Microsoft Security",
+   "title": "What’s new in Microsoft Security: December 2026",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/"
   },
   "eccc11dfc0f79146": {
    "collected": "2026-12-01T16:15:21.572362+00:00",
@@ -21827,6 +22906,94 @@
    "title": "Black October and This Moment in Cybersecurity",
    "url": "https://unit42.paloaltonetworks.com/black-october/"
   },
+  "f826bc33c8c8176e": {
+   "collected": "2026-12-04T07:17:04.892265+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "mentioned",
+      "evidence": "The most prolific ransomware groups during the time period were N0n (124)",
+      "motivation": "financial",
+      "name": "N0n"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "mentioned",
+      "evidence": "The Gentlemen (116)",
+      "motivation": "financial",
+      "name": "The Gentlemen"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "mentioned",
+      "evidence": "INC (82)",
+      "motivation": "financial",
+      "name": "INC"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "mentioned",
+      "evidence": "Qilin (78)",
+      "motivation": "financial",
+      "name": "Qilin"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "mentioned",
+      "evidence": "PixelLeaks (43)",
+      "motivation": "financial",
+      "name": "PixelLeaks"
+     }
+    ],
+    "affected": [],
+    "countries": [
+     "United Kingdom",
+     "United States",
+     "Canada",
+     "Germany",
+     "India"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "healthcare",
+     "education",
+     "critical infrastructure"
+    ],
+    "severity": "medium",
+    "summary": "The U.K. government plans to ban public sector bodies and critical national infrastructure providers from paying ransomware gangs, and to require medium and large businesses to report attacks within 72 hours. Ransomware activity remains high, with over 1,100 attacks recorded in November 2026, led by N0n, The Gentlemen, INC, Qilin and PixelLeaks.",
+    "techniques": [],
+    "victims": [
+     {
+      "country": "United Kingdom",
+      "organisation": "U.K. hospitals, councils and schools",
+      "sector": "public sector"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T07:08:57+00:00",
+   "source": "The Hacker News",
+   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+   "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
+  },
   "f998a7d78b603624": {
    "collected": "2026-12-03T17:00:10.710963+00:00",
    "extraction": {
@@ -22364,48 +23531,48 @@
   }
  },
  "briefing": {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-03T08:39:02.978389+00:00",
-  "headline": "AI-driven intrusion tools and fast-weaponized critical flaws dominate; Drupal, Mitel, WP Rocket exploited",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T07:19:47.327080+00:00",
+  "headline": "AI-driven attack frameworks surge as critical web and edge flaws are exploited within days",
   "items": [
    {
-    "action": "Hunt for rapid post-exploitation activity and credential dumping (e.g. Mimikatz) and shorten detection and response timelines for internet-facing systems.",
-    "detail": "CISA says it has responded to many incidents involving agentic offensive frameworks such as Artex and Cairn against federal, state/local and critical infrastructure targets. The tools speed up and scale intrusions, and Microsoft, Amazon and Google report Chinese state-backed groups using them. Defenders should expect faster attack progression.",
-    "story_id": "e8de38078ddac041",
-    "title": "CISA warns of numerous AI-driven agentic attack frameworks hitting agencies"
+    "action": "Hunt for activity tied to Artex and Cairn and the named tooling (e.g. Mimikatz), and tighten detection and response timelines for rapid, automated intrusions.",
+    "detail": "CISA says it has responded to many incidents involving AI-driven frameworks such as Artex and Cairn against federal, state/local and critical infrastructure targets. These tools speed and scale intrusions, and Microsoft, Amazon and Google report Chinese state-backed groups using them. Related entities include Salt Typhoon, Mimikatz and Storm-3358.",
+    "story_id": "9b96157153da3bcc",
+    "title": "CISA warns of numerous AI agentic offensive framework attacks"
    },
    {
-    "action": "Patch Drupal to a supported fixed branch immediately, verify installs are complete, and migrate off end-of-life branches.",
-    "detail": "A highly critical (CVSS 9.8) Drupal core vulnerability is being exploited to take over sites in unusual or incomplete install states, and remains after the fix for CVE-2026-132165. CISA added it to KEV; patches exist for 10.6, 11.3 and 11.4, while older end-of-life branches get no fix.",
+    "action": "Patch Drupal to a supported fixed branch immediately, check for incomplete installs, and migrate off end-of-life branches.",
+    "detail": "A highly critical (CVSS 9.8) Drupal core flaw is being exploited to take over sites in unusual or incomplete install states, remaining after the Fail2Install fix (CVE-2026-132165). CISA added it to KEV. Patches exist for the 10.6, 11.3 and 11.4 branches, but older end-of-life branches have no fix.",
     "story_id": "457c08cf27ea6f55",
-    "title": "Drupal core flaw CVE-2026-136716 exploited for site takeover"
+    "title": "Drupal core flaw CVE-2026-136716 exploited; added to KEV"
    },
    {
-    "action": "Patch the KEV-listed Mitel, Juniper, Vates and Danfoss products, hunt for web shells on MiCollab, and isolate exposed Danfoss AK-SM devices.",
-    "detail": "CISA added 10 flaws to KEV, including five Mitel MiCollab bugs that Accenture Apex Labs says an unknown actor may have used as zero-days. At one victim Accenture saw a web shell, root access within 30 minutes and domain controller authentication within 32 minutes. The list also covers Vates Xen Orchestra, HPE Juniper Session Smart and Danfoss AK-SM, with a new unpatched critical Danfoss flaw.",
+    "action": "Patch MiCollab, Xen Orchestra, Juniper Session Smart and Danfoss AK-SM, and hunt for web shells and rapid lateral movement to domain controllers.",
+    "detail": "CISA added 10 flaws to KEV, including five Mitel MiCollab bugs that Accenture Apex Labs says may have been exploited as zero-days in a suspected AI-assisted data theft campaign. At one victim, Accenture saw a web shell, root access within 30 minutes and domain controller authentication within 32 minutes. CISA also warned of a new unpatched critical Danfoss AK-SM 8xxA flaw.",
     "story_id": "1d57aa7ac03a11fd",
-    "title": "Mitel MiCollab zero-days and other KEV flaws exploited in suspected AI-assisted campaign"
+    "title": "Mitel, Juniper, Vates, Danfoss flaws added to KEV"
    },
    {
-    "action": "Update WP Rocket to 3.24.2 or later and review sites for signs of compromise.",
-    "detail": "CVE-2026-125812 (CVSS 9.8) is an unauthenticated RCE in WP Rocket 3.15 through 3.24.1. Patchstack saw automated campaigns from several independent operators with tens of thousands of blocked attempts on November 26 alone.",
+    "action": "Upgrade WP Rocket to 3.24.2 or later and review sites for signs of compromise.",
+    "detail": "CVE-2026-125812 (CVSS 9.8) is an unauthenticated RCE in WP Rocket 3.15 through 3.24.1. Exploitation began six days after the 3.24.2 patch, and Patchstack saw tens of thousands of blocked attempts on November 26 from several independent operators.",
     "story_id": "8704d1021947f4b3",
-    "title": "WP Rocket RCE exploited six days after patch release"
+    "title": "WP Rocket RCE exploited six days after patch"
    },
    {
-    "action": "Upgrade the ScreenConnect host client to 26.6.5 or later and review guest session logs for unexpected run-file activity.",
-    "detail": "CVE-2026-84869 (CVSS 9.9) allows a malicious guest to push and run files on a technician's workstation without a prompt. Huntress observed over 688,000 run-file requests against 42 servers and 2,408 fake guest sessions on 118 servers.",
+    "action": "Update ScreenConnect host clients to 26.6.5 or later and review logs for anomalous guest run-file requests.",
+    "detail": "CVE-2026-84869 (CVSS 9.9) lets a malicious guest push and run files on a technician workstation without a prompt. Huntress observed 688,000+ run-file requests against 42 servers and 2,408 fake guest sessions on 118 servers.",
     "story_id": "33d65726f50ee8a4",
     "title": "ScreenConnect flaw lets guests run files on MSP technician PCs"
    },
    {
-    "action": "Audit for new MFA device enrollments and anomalous session token use, and require phishing-resistant MFA plus help desk verification for resets.",
-    "detail": "Unit 42 reports waves of vishing since August 2026 using AiTM phishing kits to steal credentials and session tokens and enroll rogue MFA devices. Attackers exfiltrate Microsoft 365 and SaaS data from financial, healthcare and legal targets in the U.S., U.K. and Australia.",
+    "action": "Hunt for rogue MFA device enrollments and unusual cloud data exports, and adopt phishing-resistant MFA plus helpdesk verification controls.",
+    "detail": "Unit 42 reports vishing waves since August 2026 using AiTM phishing kits to steal credentials and session tokens, enroll rogue MFA devices and exfiltrate Microsoft 365 and SaaS data. Targets include financial services, healthcare and legal firms in the U.S., U.K. and Australia, and ShinyHunters is among the related entities.",
     "story_id": "7a5ea8907df3325d",
-    "title": "Com-affiliated vishing campaigns hijack cloud accounts for extortion"
+    "title": "Com-affiliated vishing groups hijack cloud accounts for extortion"
    }
   ],
-  "overview": "CISA reports numerous incidents where AI-driven agentic offensive frameworks such as Artex and Cairn are speeding up intrusions, and several other stories show the same compressed timelines, including a suspected AI-assisted Mitel campaign and WP Rocket exploitation six days after its patch. Actively exploited critical flaws in Drupal, Mitel MiCollab, WP Rocket, ScreenConnect and Hex.pm put web-facing and management infrastructure at risk, while NGINX and VMware vCenter bugs are patched but not reported as exploited. Identity-focused social engineering from Com-affiliated groups continues to target cloud accounts with AiTM phishing and rogue MFA enrollment."
+  "overview": "CISA reports numerous AI-driven offensive framework intrusions, while exploitation of newly patched flaws in Drupal, WP Rocket, ScreenConnect and Mitel shows how quickly attackers weaponize fixes. The Accenture report on a suspected AI-assisted Mitel campaign (root access in 30 minutes) links the AI-speed theme to the edge-device exploitation theme. Identity-focused extortion by Com-affiliated groups and several high-severity pre-patch or no-exploitation flaws (NGINX, vCenter, Django, Java4Shell) round out the picture."
  },
  "runs": [
   {
@@ -22718,6 +23885,19 @@
     "calls": 20,
     "input_tokens": 28494,
     "output_tokens": 9080
+   }
+  },
+  {
+   "at": "2026-12-04T07:17:00.768067+00:00",
+   "seconds": 166.6,
+   "stats": {
+    "ai": 14
+   },
+   "usage": {
+    "cache_read_input_tokens": 53651,
+    "calls": 15,
+    "input_tokens": 27602,
+    "output_tokens": 9239
    }
   }
  ]

@@ -1,71 +1,71 @@
 {
 "pending": {
-"batch_id": "msgbatch_017AsVtbTx14u99QyaXfsaZU",
-"submitted_at": "2026-12-03T17:09:39+00:00",
+"batch_id": "msgbatch_015BUxtVYVhwu4qJGXnXKMsh",
+"submitted_at": "2026-12-04T07:19:36+00:00",
 "items": {
 "story-0": {
 "kind": "story",
-"sig": "717574ef47fefa4a"
+"sig": "808fe559179fcaf7"
 },
-"story-1": {
-"kind": "story",
-"sig": "e761e42d53d418df"
+"ioc-1": {
+"kind": "ioc",
+"key": "ip:156.234.7.141"
 },
-"story-2": {
-"kind": "story",
-"sig": "c4adc7603d5ac877"
+"ioc-2": {
+"kind": "ioc",
+"key": "domain:npoint.io"
 },
-"attribution-3": {
-"kind": "attribution",
-"key": "9b96157153da3bcc|Bronze Sandcastle"
+"ioc-3": {
+"kind": "ioc",
+"key": "domain:sc.payproofkit.com"
 },
-"attribution-4": {
-"kind": "attribution",
-"key": "9b96157153da3bcc|FamousSparrow"
+"ioc-4": {
+"kind": "ioc",
+"key": "domain:analytics.insightjs.com"
 },
-"attribution-5": {
-"kind": "attribution",
-"key": "9b96157153da3bcc|CopperTurtle"
+"ioc-5": {
+"kind": "ioc",
+"key": "domain:static.flux-telemetry.com"
 },
-"attribution-6": {
-"kind": "attribution",
-"key": "f998a7d78b603624|INC ransomware"
+"ioc-6": {
+"kind": "ioc",
+"key": "domain:edge-ord.clouds-stacks.com"
 },
 "ioc-7": {
 "kind": "ioc",
-"key": "domain:legal-creditkarma.com"
+"key": "domain:cdn.adv-static.com"
 },
 "ioc-8": {
 "kind": "ioc",
-"key": "domain:legal-amd.com"
+"key": "ip:185.87.121.140"
 },
 "ioc-9": {
 "kind": "ioc",
-"key": "domain:legal-grubhub.com"
+"key": "domain:aibigdatausa.com"
 },
 "ioc-10": {
 "kind": "ioc",
-"key": "domain:legal-twitch.tv"
+"key": "domain:codes-team.com"
 },
 "ioc-11": {
 "kind": "ioc",
-"key": "domain:masterdarky.com"
+"key": "domain:setup-assistant.com"
 },
 "ioc-12": {
 "kind": "ioc",
-"key": "domain:rad2016.publicvm.com"
+"key": "domain:huntrole.org"
 },
 "ioc-13": {
 "kind": "ioc",
-"key": "domain:radpal.publicvm.com"
+"key": "ip:204.76.203.204"
 },
 "ioc-14": {
 "kind": "ioc",
-"key": "domain:roro2016.linkpc.net"
+"key": "ip:91.211.251.112"
 },
 "ioc-15": {
 "kind": "ioc",
-"key": "domain:ns.mo7sen.dev"
+"key": "domain:vizprod.aihw.gov.au"
 }
 }
 },
@@ -317,6 +317,31 @@
 ],
 "reason": "Most reports cover AI-driven agentic offensive frameworks like CyberStrikeAI, Artex and Cairn used in intrusions, while the outliers cover post-quantum cryptography, unrelated ransomware breaches, a PPL bypass PoC, a Typo3 CVE and a general Q3 vulnerability report.",
 "checked_at": "2026-12-03"
+},
+"717574ef47fefa4a": {
+"same_event": true,
+"outliers": [
+"bc8757e404d2053e",
+"9b96157153da3bcc",
+"d872f2acc57e1353",
+"1264dbf91ab382fa",
+"c947e45330307adf",
+"8113a7be409b911f"
+],
+"reason": "Most reports cover AI-assisted agentic offensive frameworks (Cairn, CyberStrikeAI) used in intrusions, while the Foxconn/Accenture breaches, GitDoor espionage, post-quantum crypto, PPLhost, and Typo3 reports are unrelated.",
+"checked_at": "2026-12-04"
+},
+"e761e42d53d418df": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports cover the Django4Shell flaw (CVE-2026-124827) in GeoDjango RasterField fixed in the same Django releases.",
+"checked_at": "2026-12-04"
+},
+"c4adc7603d5ac877": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports cover HPE's patch release for critical vulnerabilities, including CVSS 10 hardcoded credential flaws, in the Networking Central On-Premises platform.",
+"checked_at": "2026-12-04"
 }
 },
 "attribution": {
@@ -504,13 +529,34 @@
 "supported": "yes",
 "reason": "The quote ties ShadowRelay, which the material links to EAGERBEE, PhantomNet and HelloNet, to a period of Obstinate Mogwai activity, though the summary does not name the actor directly.",
 "checked_at": "2026-12-03"
+},
+"9b96157153da3bcc|Bronze Sandcastle": {
+"supported": "yes",
+"reason": "The summary explicitly links Operation ShadowCloud, the GitDoor espionage campaign, to Bronze Sandcastle and describes the operators' activity.",
+"checked_at": "2026-12-04"
+},
+"f998a7d78b603624|INC ransomware": {
+"supported": "yes",
+"reason": "The material says INC ransomware group claimed the theft of over 35 GB of data and listed Accenture on its leak site on December 1, though Accenture has not confirmed the full scope of the claim.",
+"checked_at": "2026-12-04"
+},
+"9b96157153da3bcc|FamousSparrow": {
+"supported": "unclear",
+"reason": "The material only cites operational overlaps with FamousSparrow among other Chinese-speaking groups and attributes the campaign to Bronze Sandcastle, without directly attributing it to FamousSparrow.",
+"checked_at": "2026-12-04"
+},
+"9b96157153da3bcc|CopperTurtle": {
+"supported": "unclear",
+"reason": "The material attributes the campaign to Bronze Sandcastle and only cites operational overlaps with Chinese-speaking groups like CopperTurtle, which is not a firm attribution.",
+"checked_at": "2026-12-04"
 }
 },
 "spot": [],
 "daily": {
 "2026-12-01": 191,
 "2026-12-02": 20,
-"2026-12-03": 40
+"2026-12-03": 40,
+"2026-12-04": 16
 },
 "iocs": {
 "domain:oskeysetup.com": {
@@ -787,12 +833,57 @@
 "verdict": "malicious",
 "reason": "The reports identify this IP as a C2 server tied to a Python RAT and native backdoor components (DeviceSync, KKKD.PluginHost, backgroundTask.exe, winhost.exe) in the SoftwareOK attack chain.",
 "checked_at": "2026-12-03"
+},
+"domain:ns.mo7sen.dev": {
+"verdict": "malicious",
+"reason": "The domain is reported as a payload/download host linked to the SCKit campaign and its RelayTrap and ToolboxRelayUploader.exe components, which abuse ScreenConnect to deploy remote access.",
+"checked_at": "2026-12-04"
+},
+"domain:legal-twitch.tv": {
+"verdict": "malicious",
+"reason": "A lookalike Twitch domain reported in an Okta article about a ShinyHunters-associated vishing group and its data leak site is plausibly attacker infrastructure, though the exact role is not stated.",
+"checked_at": "2026-12-04"
+},
+"domain:radpal.publicvm.com": {
+"verdict": "malicious",
+"reason": "The domain is reported as C2 in an article on Retadup spreading CoffeeLoader and is linked to malware families (Smoke Loader, Armoury), and it sits on a free dynamic DNS-style domain (publicvm.com) often abused by attackers.",
+"checked_at": "2026-12-04"
+},
+"domain:masterdarky.com": {
+"verdict": "malicious",
+"reason": "The domain is linked to a rogue ScreenConnect client and the SCKit tool in a report on exploitation of a ScreenConnect flaw to hijack technician PCs, so it is plausibly attacker infrastructure, though its exact role is unstated.",
+"checked_at": "2026-12-04"
+},
+"domain:roro2016.linkpc.net": {
+"verdict": "malicious",
+"reason": "The domain is reported as C2 in a report on Retadup spreading CoffeeLoader and is linked to several malware families (Armoury, CoffeeLoader, Retadup, Smoke Loader), on a free dynamic DNS domain commonly abused by attackers.",
+"checked_at": "2026-12-04"
+},
+"domain:legal-grubhub.com": {
+"verdict": "malicious",
+"reason": "A lookalike domain impersonating Grubhub, listed in a report on a ShinyHunters-linked vishing group's data leak site, fits typical phishing infrastructure rather than the legitimate service.",
+"checked_at": "2026-12-04"
+},
+"domain:rad2016.publicvm.com": {
+"verdict": "malicious",
+"reason": "The reports identify this publicvm.com subdomain as C2 tied to Retadup, CoffeeLoader, Smoke Loader and Armoury malware, and free dynamic-DNS subdomains like this are commonly abused by attackers.",
+"checked_at": "2026-12-04"
+},
+"domain:legal-amd.com": {
+"verdict": "malicious",
+"reason": "The lookalike domain legal-amd[.]com is linked to ShinyHunters-associated vishing activity in an Okta report, which suggests impersonation infrastructure rather than a legitimate AMD service.",
+"checked_at": "2026-12-04"
+},
+"domain:legal-creditkarma.com": {
+"verdict": "malicious",
+"reason": "The lookalike 'legal-creditkarma' domain is linked to ShinyHunters-associated vishing activity in an Okta report, which fits typical attacker-registered impersonation infrastructure rather than the legitimate Credit Karma site.",
+"checked_at": "2026-12-04"
 }
 },
 "usage": {
-"input_tokens": 128542,
-"output_tokens": 18218,
-"requests": 235
+"input_tokens": 140645,
+"output_tokens": 19709,
+"requests": 251
 },
 "victims": {}
 }

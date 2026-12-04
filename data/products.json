@@ -7,6 +7,14 @@
 "vendor": "Ably",
 "product": "Ably"
 },
+"Acronis|Backup extension for Plesk (Linux)": {
+"vendor": "Acronis",
+"product": "Backup extension for Plesk"
+},
+"Acronis|Backup plugin for cPanel and WHM (Linux)": {
+"vendor": "Acronis",
+"product": "Backup plugin for cPanel and WHM"
+},
 "Adobe|Magento (CosmicSting)": {
 "vendor": "Adobe",
 "product": "Magento"
@@ -47,6 +55,10 @@
 "vendor": "Amazon Web Services",
 "product": "Amazon S3"
 },
+"Anthropic|Claude": {
+"vendor": "Anthropic",
+"product": "Claude"
+},
 "Anthropic|Claude Code": {
 "vendor": "Anthropic",
 "product": "Claude Code"
@@ -54,6 +66,10 @@
 "Anthropic|Claude Code (harness)": {
 "vendor": "Anthropic",
 "product": "Claude Code"
+},
+"Anysphere|Cursor": {
+"vendor": "Anysphere",
+"product": "Cursor"
 },
 "Apple|iOS code-signing (.p12 certificates)": {
 "vendor": "Apple",
@@ -83,6 +99,10 @@
 "vendor": "Barracuda Networks",
 "product": "Email Security Gateway"
 },
+"Beckhoff|CX controllers": {
+"vendor": "Beckhoff",
+"product": "CX controllers"
+},
 "BellSoft|Liberica": {
 "vendor": "BellSoft",
 "product": "Liberica"
@@ -94,6 +114,26 @@
 "Bitcoin|Bitcoin blockchain": {
 "vendor": "Bitcoin",
 "product": "Bitcoin blockchain"
+},
+"CODESYS|Control runtime": {
+"vendor": "CODESYS",
+"product": "Control runtime"
+},
+"CODESYS|Development System simulation runtime": {
+"vendor": "CODESYS",
+"product": "Development System"
+},
+"CODESYS|Safety SIL2": {
+"vendor": "CODESYS",
+"product": "Safety SIL2"
+},
+"CODESYS|Visualization": {
+"vendor": "CODESYS",
+"product": "Visualization"
+},
+"Cacti|Cacti Core": {
+"vendor": "Cacti",
+"product": "Cacti"
 },
 "Check Point|Security Gateway Mobile Access": {
 "vendor": "Check Point",
@@ -123,6 +163,10 @@
 "vendor": "Citrix",
 "product": "NetScaler Gateway"
 },
+"Cline|Cline": {
+"vendor": "Cline",
+"product": "Cline"
+},
 "ConnectWise|ConnectWise application": {
 "vendor": "ConnectWise",
 "product": "ScreenConnect"
@@ -146,6 +190,10 @@
 "Danfoss|refrigeration controllers (800A web interface / System Manager)": {
 "vendor": "Danfoss",
 "product": "AK-SM 800A System Manager"
+},
+"Debian|Linux kernel (bookworm, trixie)": {
+"vendor": "Debian",
+"product": "Linux kernel"
 },
 "Discord|Discord": {
 "vendor": "Discord",
@@ -174,6 +222,10 @@
 "Eclipse|Temurin": {
 "vendor": "Eclipse Foundation",
 "product": "Temurin"
+},
+"Esri|ArcGIS": {
+"vendor": "Esri",
+"product": "ArcGIS"
 },
 "Ethereum|Smart contracts": {
 "vendor": "Ethereum",
@@ -214,6 +266,10 @@
 "GitHub|GitHub": {
 "vendor": "GitHub",
 "product": "GitHub"
+},
+"GitHub|GitHub Actions": {
+"vendor": "GitHub",
+"product": "GitHub Actions"
 },
 "GitHub|GitHub repositories": {
 "vendor": "GitHub",
@@ -283,6 +339,10 @@
 "vendor": "Level Infinite",
 "product": "Goddess of Victory: NIKKE PC launcher"
 },
+"Linux|Kernel (Netfilter conntrack IPv6 reassembly)": {
+"vendor": "Linux",
+"product": "Kernel"
+},
 "Linux|Linux kernel (SCSI core, usb-storage/uas)": {
 "vendor": "Linux",
 "product": "Linux kernel"
@@ -303,6 +363,10 @@
 "vendor": "MeshCentral",
 "product": "MeshCentral Agent"
 },
+"Meta|Facebook": {
+"vendor": "Meta",
+"product": "Facebook"
+},
 "Meta|Facebook / Meta Business accounts": {
 "vendor": "Meta",
 "product": "Facebook / Meta Business accounts"
@@ -311,7 +375,15 @@
 "vendor": "Meta",
 "product": "Facebook and Instagram"
 },
+"Meta|Instagram": {
+"vendor": "Meta",
+"product": "Instagram"
+},
 "Meta|React": {
+"vendor": "Meta",
+"product": "React"
+},
+"Meta|React (React2Shell) / Next.js": {
 "vendor": "Meta",
 "product": "React"
 },
@@ -495,6 +567,10 @@
 "vendor": "OSGeo",
 "product": "GDAL"
 },
+"Odoo|Odoo": {
+"vendor": "Odoo",
+"product": "Odoo"
+},
 "Open Integration Engine|Open Integration Engine": {
 "vendor": "Open Integration Engine",
 "product": "Open Integration Engine"
@@ -583,13 +659,25 @@
 "vendor": "Perplexity AI",
 "product": "Perplexity"
 },
+"Phoenix Contact|PLCnext": {
+"vendor": "Phoenix Contact",
+"product": "PLCnext"
+},
 "Plerdy|SEO Tracker": {
 "vendor": "Plerdy",
 "product": "SEO Tracker"
 },
+"Python Software Foundation|PyPI": {
+"vendor": "Python Software Foundation",
+"product": "PyPI"
+},
 "Python Software Foundation|certifi/pip/uv": {
 "vendor": "Python Software Foundation",
 "product": "certifi/pip/uv"
+},
+"Red Hat|Enterprise Linux 8 kernel": {
+"vendor": "Red Hat",
+"product": "Enterprise Linux kernel"
 },
 "Red Hat|build of OpenJDK": {
 "vendor": "Red Hat",
@@ -614,6 +702,10 @@
 "SAP|SapMachine": {
 "vendor": "SAP",
 "product": "SapMachine"
+},
+"Schneider Electric|Modicon M241": {
+"vendor": "Schneider Electric",
+"product": "Modicon M241"
 },
 "Siemens|.NET Client Library for SIMATIC S7 Webserver API": {
 "vendor": "Siemens",
@@ -979,6 +1071,10 @@
 "vendor": "WAGO",
 "product": "WAGO OS Linux"
 },
+"WAGO|touch panels": {
+"vendor": "WAGO",
+"product": "Touch Panels"
+},
 "WP Rocket|WP Rocket WordPress plugin": {
 "vendor": "WP Rocket",
 "product": "WP Rocket"
@@ -990,6 +1086,14 @@
 "WordPress|WordPress": {
 "vendor": "WordPress",
 "product": "WordPress"
+},
+"Zoho|ManageEngine Endpoint Central": {
+"vendor": "Zoho",
+"product": "ManageEngine Endpoint Central"
+},
+"cPanel|cPanel": {
+"vendor": "cPanel",
+"product": "cPanel"
 },
 "cPanel|cPanel and WHM": {
 "vendor": "cPanel",
@@ -1018,6 +1122,10 @@
 "easyDNS|easyRoute53 integration": {
 "vendor": "easyDNS",
 "product": "easyRoute53"
+},
+"npm|npm": {
+"vendor": "npm",
+"product": "npm"
 },
 "|Cheap Android phones": {
 "vendor": "Google",
