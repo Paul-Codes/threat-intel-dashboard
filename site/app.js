@@ -3,11 +3,11 @@
 // is only ever inserted with textContent (never innerHTML), and links are
 // restricted to http(s).
 // The ?v= query keeps these modules in step with app.js after a deploy (Pages caches for 10 minutes).
-import { startStreams } from "./streams.js?v=20261204d";
-import { initTips } from "./tips.js?v=20261204d";
-import { GLOSSARY } from "./glossary.js?v=20261204d";
-import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261204d";
-import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261204d";
+import { startStreams } from "./streams.js?v=20261204e";
+import { initTips } from "./tips.js?v=20261204e";
+import { GLOSSARY } from "./glossary.js?v=20261204e";
+import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261204e";
+import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261204e";
 
 const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", technique: "#6fd6ff" };
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
@@ -895,7 +895,9 @@ function renderAccount() {
   box.hidden = false;
   const u = currentUser();
   if (!u) {
-    box.replaceChildren(el("button", { class: "acct-btn", type: "button", onclick: () => signIn().catch((e) => toast(e.message, "error")) }, "Sign in with GitHub"));
+    box.replaceChildren(el("button", { class: "acct-btn", type: "button", "aria-label": "Sign in with GitHub", title: "Sign in with GitHub",
+      onclick: () => signIn().catch((e) => toast(e.message, "error")) },
+      el("img", { class: "gh-icon", src: "github.svg", alt: "", width: "14", height: "14" }), "Sign in"));
     return;
   }
   const t = activeTeam();
@@ -1371,7 +1373,7 @@ function resumeAnims() {
 }
 function startCoreOnce() {
   if (core || state.lite) return;
-  import("./core.js?v=20261204d").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
+  import("./core.js?v=20261204e").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
 }
 // Lite mode hides the 3D map: default on small screens and with reduced motion; remembered per browser.
 function initLite() {
