@@ -3,11 +3,11 @@
 // is only ever inserted with textContent (never innerHTML), and links are
 // restricted to http(s).
 // The ?v= query keeps these modules in step with app.js after a deploy (Pages caches for 10 minutes).
-import { startStreams } from "./streams.js?v=20261204c";
-import { initTips } from "./tips.js?v=20261204c";
-import { GLOSSARY } from "./glossary.js?v=20261204c";
-import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261204c";
-import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261204c";
+import { startStreams } from "./streams.js?v=20261204d";
+import { initTips } from "./tips.js?v=20261204d";
+import { GLOSSARY } from "./glossary.js?v=20261204d";
+import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261204d";
+import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261204d";
 
 const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", technique: "#6fd6ff" };
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
@@ -1335,7 +1335,7 @@ function renderSummary() {
   if (state.rw && state.rw.daily) {
     const dly = state.rw.daily, now7 = dly.slice(-7).reduce((a, b) => a + b, 0), prev7 = dly.slice(-14, -7).reduce((a, b) => a + b, 0);
     const g = state.rw.groups[0];
-    rwTile = tile("Ransomware · 7 days", "#/ransomware",
+    rwTile = tile("Ransomware · 7d", "#/ransomware",
       el("div", { class: "sum-big" }, `${now7}`, trendArrow(now7, prev7)),
       el("div", { class: "sum-s" }, "victims claimed", g ? ` · most active: ${g.name} (${g.count_7d})` : ""));
   }
@@ -1347,7 +1347,7 @@ function renderSummary() {
       el("div", { class: "btnrow", style: { marginTop: "6px", gap: "6px" } },
         el("a", { class: "btn ghost sum-btn", href: "#/brief" }, "Board briefing"),
         el("button", { class: "btn ghost sum-btn", type: "button", onclick: () => setLite(!state.lite) }, state.lite ? "Show 3D map" : "Hide 3D map"))),
-    tile("Exploited vulnerabilities · 7 days", "#/cves",
+    tile("Exploited CVEs · 7d", "#/cves",
       el("div", { class: "sum-big" }, `${kev7}`, kevNew != null ? el("span", { class: kevNew ? "up" : "flat" }, ` +${kevNew} since yesterday`) : null),
       el("div", { class: "sum-s" }, "added to CISA KEV", topKev ? ` · latest: ${topKev.id} (${topKev.kev.vendor} ${topKev.kev.product})` : "")),
     ...(rwTile ? [rwTile] : []),
@@ -1371,7 +1371,7 @@ function resumeAnims() {
 }
 function startCoreOnce() {
   if (core || state.lite) return;
-  import("./core.js?v=20261204c").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
+  import("./core.js?v=20261204d").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
 }
 // Lite mode hides the 3D map: default on small screens and with reduced motion; remembered per browser.
 function initLite() {

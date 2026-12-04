@@ -7,7 +7,7 @@ export const GLOSSARY = [
   // ---- vulnerability terms
   { terms: ["cve", "cves"], title: "CVE", group: "Vulnerabilities",
     text: "Common Vulnerabilities and Exposures: the public ID for a specific software flaw, e.g. CVE-2026-12345." },
-  { terms: ["kev", "added to kev", "kev 7d", "kev 30d", "cisa kev", "exploited vulnerabilities", "recently exploited vulnerabilities",
+  { terms: ["kev", "added to kev", "kev 7d", "kev 30d", "cisa kev", "exploited cves · 7d", "exploited vulnerabilities", "recently exploited vulnerabilities",
     "cisa known exploited vulnerability", "added to cisa kev"], title: "KEV (CISA Known Exploited Vulnerabilities)", group: "Vulnerabilities",
     text: "The US cyber agency's list of flaws confirmed to be exploited in real attacks. If you run an affected product, treat it as patch now." },
   { terms: ["epss"], title: "EPSS (Exploit Prediction Scoring System)", group: "Vulnerabilities",

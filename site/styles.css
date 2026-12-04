@@ -660,3 +660,6 @@ details > summary { cursor: pointer; padding: 4px 0; }
 /* "Relevant only" is on: say which panels still show everything. */
 .rel-on .panel.unfiltered > header > span:first-child::after,
 .rel-on .sum-tile[href="#/ransomware"] .sum-h::after, .rel-on .sum-tile[href="#/new"] .sum-h::after { content: " · everything"; opacity: .7; }
+/* Panel headings stay on one line: the filter box gives up space first. */
+.panel > header > span:first-child { white-space: nowrap; min-width: 0; overflow: hidden; text-overflow: ellipsis; padding-bottom: 2px; }
+.panel header input.pf { flex-shrink: 9999; min-width: 54px; }
