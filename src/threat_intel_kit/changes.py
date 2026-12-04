@@ -38,6 +38,8 @@ def snapshot(now: datetime, dashboard: dict, result: dict, cve_view: dict | None
         "stories": [{"id": s["id"], "title": s["title"], "articles": s["articles"], "sources": s["sources"]}
                     for s in dashboard["stories"]],
         "cves": {c["id"]: {"kev": bool(c["kev"]), "rw": bool(c["kev"] and c["kev"].get("ransomware")),
+                           "added": (c["kev"] or {}).get("added") or "",
+                           "first_poc": (c.get("timeline") or {}).get("first_poc") or "",
                            "epss": c["epss"], "poc": c["poc_count"] + len(c["exploits"])}
                  for c in (cve_view or {}).get("cves", [])},
         "actors": {a["name"]: [t["id"] for t in a["techniques_seen"]] for a in profiles},
@@ -105,16 +107,19 @@ def diff(cur: dict, base: dict, dashboard: dict, rw_view: dict | None, tech_name
         key=lambda e: e["count"], reverse=True)
 
     kev_added, rw_flagged, epss_jumps, poc_new = [], [], [], []
+    base_day = base["at"][:10]
     for cid, c in cur["cves"].items():
         b = base["cves"].get(cid)
-        if c["kev"] and not (b and b["kev"]):
+        # An old KEV entry we only just started tracking is not a new one.
+        known = b is not None or c["added"] >= base_day
+        if c["kev"] and known and not (b and b["kev"]):
             kev_added.append(cid)
-        if c["rw"] and not (b and b["rw"]):
+        if c["rw"] and known and not (b and b["rw"]):
             rw_flagged.append(cid)
         if b and c["epss"] is not None and b["epss"] is not None:
             if c["epss"] - b["epss"] >= EPSS_JUMP or (b["epss"] >= 0.01 and c["epss"] >= 2 * b["epss"]):
                 epss_jumps.append({"id": cid, "from": b["epss"], "to": c["epss"]})
-        if c["poc"] and not (b and b["poc"]):
+        if c["poc"] and not (b and b["poc"]) and (b or c["first_poc"] >= base_day):
             poc_new.append({"id": cid, "count": c["poc"]})
     epss_jumps.sort(key=lambda x: x["to"] - x["from"], reverse=True)
 

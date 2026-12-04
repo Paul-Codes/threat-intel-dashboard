@@ -405,9 +405,10 @@ input.lf:focus { border-color: var(--pink); }
 .mini-link { font: 11px var(--mono); }
 
 /* executive summary */
-.summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1px; background: var(--line);
+/* Flex, so every row fills its width: one row on wide screens, 3 + 3 on medium, 2 across on phones. */
+.summary { display: flex; flex-wrap: wrap; gap: 1px; background: var(--line);
   border-bottom: 1px solid var(--line); }
-.sum-tile { display: block; background: var(--panel); padding: 10px 14px; color: var(--text); text-decoration: none; min-width: 0; }
+.sum-tile { display: block; background: var(--panel); padding: 10px 14px; color: var(--text); text-decoration: none; min-width: 0; flex: 1 1 0; }
 a.sum-tile:hover { background: rgba(255, 79, 176, 0.06); text-decoration: none; }
 .sum-h { font: 11px var(--mono); letter-spacing: .16em; text-transform: uppercase; color: var(--dim); margin-bottom: 4px; }
 .sum-big { font: 600 22px var(--mono); color: var(--text); }
@@ -415,11 +416,12 @@ a.sum-tile:hover { background: rgba(255, 79, 176, 0.06); text-decoration: none; 
 .sum-unit { font: 12px var(--mono); color: var(--dim); }
 .sum-cta { color: #7dffb3; }
 .sum-s { font-size: 12px; color: var(--dim); margin-top: 2px; overflow: hidden; text-overflow: ellipsis; }
-.sum-top { grid-column: span 2; }
+.sum-top { flex-grow: 2; }
 .sum-story { display: block; font-size: 12.5px; color: var(--text); padding: 2px 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .sum-fresh.fresh .sum-big { color: var(--ok); } .sum-fresh.aging .sum-big { color: var(--amber); } .sum-fresh.stale .sum-big { color: var(--red); }
 .sum-btn { margin-top: 6px; font-size: 11px; padding: 2px 8px; }
-@media (max-width: 700px) { .sum-top { grid-column: auto; } .sum-story { white-space: normal; } }
+@media (max-width: 1240px) { .sum-tile { flex-basis: 30%; } .sum-fresh, .sum-top + .sum-tile { flex-basis: 22%; } .sum-top { flex-basis: 44%; } }
+@media (max-width: 700px) { .sum-tile, .sum-top + .sum-tile { flex-basis: 40%; } .sum-fresh, .sum-top { flex-basis: 100%; } .sum-story { white-space: normal; } }
 /* smaller map leaves room for the summary; lite mode hides it */
 .stage { height: min(56vh, 600px); min-height: 400px; }
 body.lite .stage { display: none; }

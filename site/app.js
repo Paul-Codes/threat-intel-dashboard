@@ -3,11 +3,11 @@
 // is only ever inserted with textContent (never innerHTML), and links are
 // restricted to http(s).
 // The ?v= query keeps these modules in step with app.js after a deploy (Pages caches for 10 minutes).
-import { startStreams } from "./streams.js?v=20261204a";
-import { initTips } from "./tips.js?v=20261204a";
-import { GLOSSARY } from "./glossary.js?v=20261204a";
-import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261204a";
-import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261204a";
+import { startStreams } from "./streams.js?v=20261204b";
+import { initTips } from "./tips.js?v=20261204b";
+import { GLOSSARY } from "./glossary.js?v=20261204b";
+import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261204b";
+import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261204b";
 
 const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", technique: "#6fd6ff" };
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
@@ -1350,9 +1350,9 @@ function renderSummary() {
       ...(top.length ? top.map((st) => el("a", { class: "sum-story", href: `#/s/${st.id}` }, sev(st.severity), st.title, ...marks(`s:${st.id}`)))
         : [el("div", { class: "sum-s" }, relOn() ? "No stories match your profile." : "No multi-source stories yet.")])),
     tile("Exploited vulnerabilities · 7 days", "#/cves",
-      el("div", { class: "sum-big" }, `${kev7}`, kevNew != null ? el("span", { class: kevNew ? "up" : "flat" }, ` +${kevNew} today`) : null),
+      el("div", { class: "sum-big" }, `${kev7}`, kevNew != null ? el("span", { class: kevNew ? "up" : "flat" }, ` +${kevNew} since yesterday`) : null),
       el("div", { class: "sum-s" }, "added to CISA KEV", topKev ? ` · latest: ${topKev.id} (${topKev.kev.vendor} ${topKev.kev.product})` : "")),
-    rwTile,
+    ...(rwTile ? [rwTile] : []),
     tile("Since yesterday", "#/new",
       w1 ? el("div", { class: "sum-big" }, `${w1.articles_new}`, el("span", { class: "sum-unit" }, " new reports")) : el("div", { class: "sum-big" }, "–"),
       el("div", { class: "sum-s" }, w1 ? `${w1.stories_new.length} new stories · ${w1.entities_new.filter((e) => e.type !== "cve").length} new actors/malware`
@@ -1378,7 +1378,7 @@ function resumeAnims() {
 }
 function startCoreOnce() {
   if (core || state.lite) return;
-  import("./core.js?v=20261204a").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
+  import("./core.js?v=20261204b").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
 }
 // Lite mode hides the 3D map: default on small screens and with reduced motion; remembered per browser.
 function initLite() {
