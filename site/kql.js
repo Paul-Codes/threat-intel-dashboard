@@ -3,7 +3,9 @@
 // use. They are not validated detections. Indicators are refanged here (from
 // iocs.json) and stay defanged everywhere in the UI.
 
-const SITE = "https://paul-codes.github.io/threat-intel-dashboard/";
+// The address Sentinel fetches indicators from: wherever this copy of the site is published.
+const SITE = ["localhost", "127.0.0.1"].includes(location.hostname)
+  ? "https://paul-codes.github.io/threat-intel-dashboard/" : new URL(".", location.origin + location.pathname).href;
 
 // KQL string literal: escape backslashes and double quotes.
 const q = (s) => `"${String(s).replace(/\\/g, "\\\\").replace(/"/g, '\\"')}"`;

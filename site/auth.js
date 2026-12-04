@@ -2,13 +2,13 @@
 // with plain fetch: no third-party library. Only the publishable key and the
 // signed-in user's own token are ever used in the browser.
 
-import { SUPABASE } from "./supabase-config.js?v=20261203b";
+import { SUPABASE } from "./supabase-config.js?v=20261204a";
 
 const SESSION_KEY = "tik.session";
 const VERIFIER_KEY = "tik.pkce";
 const RETURN_KEY = "tik.returnTo";
 
-export const authEnabled = () => !!(SUPABASE.url && SUPABASE.key);
+export const authEnabled = () => !!(SUPABASE.url && SUPABASE.key) && [SUPABASE.host, "localhost", "127.0.0.1"].includes(location.hostname);
 const siteBase = () => location.origin + location.pathname;  // the exact URL on the Supabase redirect allow list
 
 const store = {

@@ -55,7 +55,7 @@ KEEP_DAYS = int(os.environ.get("TIK_KEEP_DAYS", "45"))
 ARTICLE_TEXT_LIMIT = 12_000         # characters of article body sent to Claude
 
 USER_AGENT = (
-    "threat-intel-kit/0.1 (+https://github.com/Paul-Codes/threat-intel-dashboard)"
+    f"threat-intel-kit/0.1 (+https://github.com/{os.environ.get('GITHUB_REPOSITORY') or 'Paul-Codes/threat-intel-dashboard'})"
 )
 
 KEV_URL = (

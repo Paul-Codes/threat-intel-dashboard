@@ -58,6 +58,7 @@ jobs:
         env:
           EVENT: ${{ github.event_name }}
           CRON: ${{ github.event.schedule }}
+          GITHUB_TIMER: ${{ vars.GITHUB_TIMER }}   # set to "off" when something else starts the updates
         run: |
           case "$EVENT" in
             push) mode=deploy ;;
@@ -71,6 +72,7 @@ jobs:
                 13|18) mode=light ;;
                 *) mode=skip ;;
               esac
+              if [ "$GITHUB_TIMER" = "off" ]; then mode=skip; fi
               echo "cron '$CRON' -> UK hour $uk_hour (UTC offset $offset)" ;;
             *) mode=skip ;;
           esac
@@ -91,12 +93,12 @@ jobs:
       - uses: actions/checkout@v7
 
       - uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2  # v10.3.3
-        if: (needs.gate.outputs.mode == 'full' || needs.gate.outputs.mode == 'light') && github.repository == 'Paul-Codes/threat-intel-dashboard'
+        if: needs.gate.outputs.mode == 'full' || needs.gate.outputs.mode == 'light'
         with:
           python-version: "3.12"
 
-      # Claude only runs on the schedule or a manual run by someone with write
-      # access, and only in this repository. A code push just redeploys the site.
+      # Claude only runs on a timed run or a manual run by someone with write
+      # access. A code push just redeploys the site.
       #
       # Auth is Workload Identity Federation: no API key is stored anywhere.
       # GitHub issues a short-lived OIDC token for this run, and Anthropic
@@ -104,14 +106,17 @@ jobs:
       # rule only accepts subject
       #   repo:Paul-Codes@29272003/threat-intel-dashboard@1478412840:ref:refs/heads/main
       # (this repo, main branch, by immutable IDs). The IDs below are not secrets.
+      # In your own copy, set yours as repository variables with the same names, or add
+      # an ANTHROPIC_API_KEY secret. With neither, updates use keywords only (free).
       - name: Collect, extract and correlate
-        if: (needs.gate.outputs.mode == 'full' || needs.gate.outputs.mode == 'light') && github.repository == 'Paul-Codes/threat-intel-dashboard'
+        if: needs.gate.outputs.mode == 'full' || needs.gate.outputs.mode == 'light'
         env:
-          ANTHROPIC_FEDERATION_RULE_ID: fdrl_01AwZ8LgysKY2RDDwrzaDQ6T
-          ANTHROPIC_ORGANIZATION_ID: 74dcd7a0-b415-48b9-84fc-4e514006c437
-          ANTHROPIC_SERVICE_ACCOUNT_ID: svac_012jhpLWDxzKRAaEo5kuyqmZ
-          ANTHROPIC_WORKSPACE_ID: wrkspc_01WedfaL54kFsF2dXkpErz81
+          ANTHROPIC_FEDERATION_RULE_ID: ${{ github.repository == 'Paul-Codes/threat-intel-dashboard' && 'fdrl_01AwZ8LgysKY2RDDwrzaDQ6T' || vars.ANTHROPIC_FEDERATION_RULE_ID }}
+          ANTHROPIC_ORGANIZATION_ID: ${{ github.repository == 'Paul-Codes/threat-intel-dashboard' && '74dcd7a0-b415-48b9-84fc-4e514006c437' || vars.ANTHROPIC_ORGANIZATION_ID }}
+          ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ github.repository == 'Paul-Codes/threat-intel-dashboard' && 'svac_012jhpLWDxzKRAaEo5kuyqmZ' || vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+          ANTHROPIC_WORKSPACE_ID: ${{ github.repository == 'Paul-Codes/threat-intel-dashboard' && 'wrkspc_01WedfaL54kFsF2dXkpErz81' || vars.ANTHROPIC_WORKSPACE_ID }}
           ANTHROPIC_IDENTITY_TOKEN_FILE: ${{ runner.temp }}/gha-oidc-token
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # optional alternative for your own copy
           # Manual runs: the form value. 08:00 UK: the whole day's budget. Top-ups: up to 40
           # (in practice whatever the 08:00 run left of the daily 120).
           TIK_MAX_NEW: ${{ inputs.max_new || (needs.gate.outputs.mode == 'full' && '120') || '40' }}
@@ -126,6 +131,14 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}                   # read-only use: raises GitHub API limits for vendor IOC repos
         run: |
           umask 077
+          # Empty settings would confuse the Claude SDK, so drop them. An API key wins if both are set.
+          for v in ANTHROPIC_API_KEY ANTHROPIC_FEDERATION_RULE_ID ANTHROPIC_ORGANIZATION_ID ANTHROPIC_SERVICE_ACCOUNT_ID ANTHROPIC_WORKSPACE_ID; do
+            if [ -z "${!v}" ]; then unset "$v"; fi
+          done
+          if [ -n "${ANTHROPIC_API_KEY:-}" ] || [ -z "${ANTHROPIC_FEDERATION_RULE_ID:-}" ]; then
+            unset ANTHROPIC_FEDERATION_RULE_ID ANTHROPIC_ORGANIZATION_ID ANTHROPIC_SERVICE_ACCOUNT_ID ANTHROPIC_WORKSPACE_ID ANTHROPIC_IDENTITY_TOKEN_FILE
+            exec uv run --frozen threat-intel-kit
+          fi
           # GitHub OIDC tokens last ~5 minutes and are single-use, and the SDK
           # re-reads this file on every token exchange, so keep it fresh in the
           # background for the length of the run.
@@ -142,7 +155,7 @@ jobs:
           uv run --frozen threat-intel-kit
 
       - name: Commit refreshed data
-        if: (needs.gate.outputs.mode == 'full' || needs.gate.outputs.mode == 'light') && github.repository == 'Paul-Codes/threat-intel-dashboard'
+        if: needs.gate.outputs.mode == 'full' || needs.gate.outputs.mode == 'light'
         run: |
           git config user.name "threat-intel-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

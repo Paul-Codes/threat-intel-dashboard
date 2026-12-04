@@ -19,6 +19,7 @@ revoke all on schema private from public;
 create or replace function private.start_update(force boolean default false)
 returns text language plpgsql security definer set search_path = '' as $$
 declare
+  repo text := 'Paul-Codes/threat-intel-dashboard';   -- change to yours: OWNER/REPO
   uk_hour int := extract(hour from now() at time zone 'Europe/London');
   token text;
 begin
@@ -31,7 +32,7 @@ begin
     raise exception 'Vault secret github_dispatch_token is missing';
   end if;
   perform net.http_post(
-    url := 'https://api.github.com/repos/Paul-Codes/threat-intel-dashboard/actions/workflows/update.yml/dispatches',
+    url := 'https://api.github.com/repos/' || repo || '/actions/workflows/update.yml/dispatches',
     headers := jsonb_build_object(
       'Authorization', 'Bearer ' || trim(token),
       'Accept', 'application/vnd.github+json',

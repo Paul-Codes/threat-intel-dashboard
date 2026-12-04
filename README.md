@@ -26,7 +26,7 @@
 - **Indicators (IOCs)**: every indicator gets a role (C2, payload, phishing, exfiltration, scanner, legitimate/compromised, sinkhole), a rule-based **confidence score 0–100** with the reasons shown, and an **expiry** by type (IPs 14 days, URLs 30, domains 60, hashes 180 after last reported). Cloud and CDN address ranges (AWS, Google, Cloudflare), the 10,000 most popular domains (Tranco) and sinkholes are marked as shared infrastructure and kept out of exports. Indicators are **confirmed, never imported**, by look-ups in abuse.ch ThreatFox / URLhaus / MalwareBazaar (`ABUSECH_AUTH_KEY`), AlienVault OTX (`OTX_API_KEY`) and the ESET and Unit 42 IOC repositories on GitHub; unclear ones get a batched Claude check. The watchlist CSV and STIX bundle hold only watchlist-ready indicators (confidence ≥ `TIK_IOC_MIN_CONFIDENCE`, default 60), and a ready-made `externaldata()` KQL query reads the CSV straight from the site, so Sentinel always hunts on the current list. Browse and filter them on the IOCs page.
 - **Vendor security advisories** (early warning, no AI cost): PSIRT feeds from Microsoft, Fortinet, Cisco, Palo Alto Networks, Ivanti and Google Chrome, parsed by code. Cisco and Chrome are shown with titles; for Microsoft, Fortinet, Palo Alto Networks and Ivanti only facts are used (CVE IDs, product, severity, dates) with links back, because their website terms restrict republishing. Advisories appear in a 7-day panel (Microsoft's monthly release grouped by day), on each CVE (with an ADVISORY badge), in What's new and in search, and are matched against your profile; important advisory CVEs get full CVE intelligence.
 - **Briefs**: once a day Claude writes an analyst briefing from the top correlated stories, with a concrete defensive action for each.
-- **Publishes** a static site to GitHub Pages. There's no server, no database and nothing to attack.
+- **Publishes** a static site to GitHub Pages. The dashboard needs no server or database of its own; sign-in is an optional extra.
 
 Without an API key it still works, using a deterministic keyword engine (CVE and ATT&CK ID patterns, plus the ATT&CK group and software catalogue with aliases). Claude adds the depth on top.
 
@@ -48,7 +48,7 @@ flowchart LR
   J --> P[GitHub Pages HUD]
 ```
 
-A GitHub Action runs the pipeline on UK time, adjusting for GMT/BST automatically: a main run at 08:00 (the day's Claude budget and the daily briefing, after overnight US news and morning European research) and light top-ups at 13:00 and 18:00. It can also be run on demand via Run workflow. Each run commits the refreshed data and redeploys the site.
+A GitHub Action runs the pipeline three times a day on UK time, adjusting for GMT/BST automatically: a main run at about 08:00 (the day's Claude budget and the daily briefing, after overnight US news and morning European research) and light top-ups at 13:00 and 18:00. It can also be run on demand via Run workflow. Each run commits the refreshed data and redeploys the site.
 
 | Path | What |
 |---|---|
@@ -81,13 +81,40 @@ Settings (environment variables): `TIK_MODEL` (default `claude-sonnet-5-5`), `TI
 
 ## Deploy your own
 
-1. Fork or clone this repo.
-2. Give the workflow Claude access. Either:
-   - **Workload Identity Federation (recommended, no stored key):** in the Claude Console, go to Workload identity → Connect workload → GitHub Actions. Create a rule whose subject is your repo and `main` branch, using GitHub's immutable-ID format, e.g. `repo:OWNER@<owner-id>/REPO@<repo-id>:ref:refs/heads/main`. Add the service account to a dedicated workspace with a spend limit, then put your rule, organisation, service account and workspace IDs in `.github/workflows/update.yml`.
-   - **Or an API key:** add a repository secret `ANTHROPIC_API_KEY` and pass it to the pipeline step instead.
-   - Skip both to run keyword-only.
-3. **Settings → Pages → Source: GitHub Actions.**
-4. **Actions → Update threat intel → Run workflow.**
+You need a GitHub account. Everything below is free except Claude, which is optional. Steps 1 to 3 give you a working dashboard.
+
+### 1. Copy the code
+
+[Fork this repository](https://github.com/Paul-Codes/threat-intel-dashboard/fork) and keep it **public**, so GitHub's machines and website hosting are free. In your fork, open **Actions** and click the button to enable workflows.
+
+### 2. Turn on the website
+
+Go to **Settings → Pages** and set **Source** to **GitHub Actions**.
+
+### 3. Run the first update
+
+Go to **Actions → Update threat intel → Run workflow**. When it finishes, your dashboard is at `https://YOUR-NAME.github.io/REPO-NAME/`. Without Claude it uses keyword matching, which finds less detail and writes no daily briefing.
+
+Your copy starts with this project's existing articles. They drop off after 45 days.
+
+### 4. Add Claude (optional, paid)
+
+In the [Claude Console](https://platform.claude.com/), buy a small amount of credit and leave auto-reload off, so you can't spend more than you've added. Then choose one:
+
+- **API key (simplest):** create a key, then in your repository go to **Settings → Secrets and variables → Actions → Secrets** and save it as `ANTHROPIC_API_KEY`.
+- **Workload Identity Federation (no stored key):** in the Console, go to **Workload identity → Connect workload → GitHub Actions**. Use the subject `repo:OWNER@<owner-id>/REPO@<repo-id>:ref:refs/heads/main`. You can find both IDs with `gh api repos/OWNER/REPO --jq '.owner.id, .id'`. Then save these four IDs under **Settings → Secrets and variables → Actions → Variables**: `ANTHROPIC_FEDERATION_RULE_ID`, `ANTHROPIC_ORGANIZATION_ID`, `ANTHROPIC_SERVICE_ACCOUNT_ID` and `ANTHROPIC_WORKSPACE_ID`.
+
+The next update uses Claude automatically. You don't need to edit the workflow.
+
+### 5. Choose what starts the updates
+
+- **GitHub's timer** is already in the workflow: 08:23, 13:23 and 18:23 UK time. In a fork, you may need to enable the workflow on its page under **Actions**. To change the times, edit the `cron` lines in `.github/workflows/update.yml` and the hours in the `gate` job.
+- **A Supabase timer** is the alternative if GitHub's doesn't start, which happened on this project. Change the repository name in [`supabase/schedule.sql`](supabase/schedule.sql), follow the steps at the top of that file, then add a repository variable `GITHUB_TIMER` set to `off` so updates can't run twice.
+
+### 6. Optional extras
+
+- **Sign-in and team profiles:** follow [docs/ACCOUNTS-SETUP.md](docs/ACCOUNTS-SETUP.md). Until you do, sign-in is hidden on your copy.
+- **More data:** add any of these free keys as repository secrets: `NVD_API_KEY` (faster CVE details), `ABUSECH_AUTH_KEY` and `OTX_API_KEY` (double-check indicators).
 
 ## Cost
 
@@ -103,8 +130,8 @@ Each run processes only articles it hasn't seen, capped at 120 Claude calls per 
 
 - Article text is untrusted. The extraction prompt tells Claude to treat it as data, and the output is constrained to a JSON schema.
 - The front end inserts every string with `textContent` (never `innerHTML`), only renders `http(s)` links, and ships a strict Content Security Policy.
-- No API key exists. The workflow authenticates with **Workload Identity Federation**: GitHub's short-lived OIDC token is exchanged for a ~10 minute Claude token. The Anthropic rule only accepts this repository's `main` branch, matched by immutable repository and owner IDs, so forks, pull requests and other branches can't get a token. The token is scoped to a dedicated workspace with its own spend limit.
-- The public site makes no API calls, so visitors can't spend your credit. On top of that, the pipeline caps Claude at 120 calls per day.
+- This project stores no Claude API key. The workflow authenticates with **Workload Identity Federation**: GitHub's short-lived OIDC token is exchanged for a ~10 minute Claude token. The Anthropic rule only accepts this repository's `main` branch, matched by immutable repository and owner IDs, so forks, pull requests and other branches can't get a token. The token is scoped to a dedicated workspace with its own spend limit.
+- The public site never calls Claude, so visitors can't spend your credit. On top of that, the pipeline caps Claude at 120 calls per day.
 - IOCs are shown as published (usually defanged). Verify before blocking anything.
 
 ## Disclaimer
