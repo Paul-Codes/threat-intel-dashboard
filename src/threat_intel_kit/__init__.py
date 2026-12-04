@@ -408,7 +408,8 @@ def run(use_ai: bool, refresh_attack: bool = False) -> None:
 
     # One AI briefing per day (cheap, and the picture rarely changes faster).
     today = started.date().isoformat()
-    if ai is not None and (store.get("briefing") or {}).get("date") != today and dashboard["stories"]:
+    current = store.get("briefing") or {}
+    if ai is not None and dashboard["stories"] and (current.get("date") != today or "plain_headline" not in current):
         from .brief import write_briefing
         try:
             briefing = write_briefing(dashboard["stories"], {e["key"]: e for e in dashboard["entities"]}, kev,
@@ -420,6 +421,9 @@ def run(use_ai: bool, refresh_attack: bool = False) -> None:
             print("[brief] new briefing written")
         except Exception as exc:
             print(f"[brief] failed: {exc}")
+    if dashboard.get("briefing"):
+        from .brief import rate
+        rate(dashboard["briefing"], extras["cves"], started.date())  # every run: the facts can change during the day
 
     store["runs"].append({
         "at": started.isoformat(), "seconds": round((_now() - started).total_seconds(), 1),

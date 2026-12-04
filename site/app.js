@@ -3,11 +3,11 @@
 // is only ever inserted with textContent (never innerHTML), and links are
 // restricted to http(s).
 // The ?v= query keeps these modules in step with app.js after a deploy (Pages caches for 10 minutes).
-import { startStreams } from "./streams.js?v=20261204e";
-import { initTips } from "./tips.js?v=20261204e";
-import { GLOSSARY } from "./glossary.js?v=20261204e";
-import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261204e";
-import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261204e";
+import { startStreams } from "./streams.js?v=20261204f";
+import { initTips } from "./tips.js?v=20261204f";
+import { GLOSSARY } from "./glossary.js?v=20261204f";
+import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261204f";
+import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261204f";
 
 const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", technique: "#6fd6ff" };
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
@@ -1052,7 +1052,7 @@ function cleanSettings(s) {
   return {
     theme: ok(s.theme, ["dark", "light", "contrast"], "dark"),
     density: ok(s.density, ["comfortable", "compact"], "comfortable"),
-    start: ok(s.start, ["#/", "#/new", "#/brief", "#/stories", "#/iocs"], "#/"),
+    start: ok(s.start, ["#/", "#/new", "#/brief", "#/technical", "#/stories", "#/iocs"], "#/"),
     lite: typeof s.lite === "boolean" ? s.lite : undefined,
     panels: {
       order: ((s.panels && s.panels.order) || []).filter((x) => ids.includes(x)),
@@ -1116,7 +1116,7 @@ function viewSettings() {
         el("label", { class: "pf-check", style: { marginTop: "6px" } },
           (() => { const c = el("input", { type: "checkbox" }); c.checked = state.lite; c.addEventListener("change", () => { s.lite = c.checked; saveSettings(s); }); return c; })(), " Lite mode (hide the 3D map)")),
       el("div", { class: "pf-field" }, el("label", {}, "Open on"),
-        ...[["#/", "Overview"], ["#/new", "What's new"], ["#/brief", "Board briefing"], ["#/stories", "Stories"], ["#/iocs", "Indicators"]]
+        ...[["#/", "Overview"], ["#/new", "What's new"], ["#/brief", "Board briefing"], ["#/technical", "Technical briefing"], ["#/stories", "Stories"], ["#/iocs", "Indicators"]]
           .map(([v, l]) => radio("start", v, l, s.start, pick("start")))),
       el("div", { class: "pf-field wide" }, el("label", {}, "Overview panels (show, hide, reorder)"), panelList)),
     el("div", { class: "btnrow", style: { marginTop: "12px" } },
@@ -1348,6 +1348,7 @@ function renderSummary() {
         : [el("div", { class: "sum-s" }, relOn() ? "No stories match your profile." : "No multi-source stories yet.")]),
       el("div", { class: "btnrow", style: { marginTop: "6px", gap: "6px" } },
         el("a", { class: "btn ghost sum-btn", href: "#/brief" }, "Board briefing"),
+        el("a", { class: "btn ghost sum-btn", href: "#/technical" }, "Technical briefing"),
         el("button", { class: "btn ghost sum-btn", type: "button", onclick: () => setLite(!state.lite) }, state.lite ? "Show 3D map" : "Hide 3D map"))),
     tile("Exploited CVEs · 7d", "#/cves",
       el("div", { class: "sum-big" }, `${kev7}`, kevNew != null ? el("span", { class: kevNew ? "up" : "flat" }, ` +${kevNew} since yesterday`) : null),
@@ -1373,7 +1374,7 @@ function resumeAnims() {
 }
 function startCoreOnce() {
   if (core || state.lite) return;
-  import("./core.js?v=20261204e").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
+  import("./core.js?v=20261204f").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
 }
 // Lite mode hides the 3D map: default on small screens and with reduced motion; remembered per browser.
 function initLite() {
@@ -2342,8 +2343,79 @@ function viewIocs() {
     el("table", { class: "ents" }, el("thead", {}, el("tr", {}, ...["Indicator", "Type", "Confidence", "Role", "Linked to", "Confirmed · sources", "Last reported", "Expires"].map((h) => el("th", {}, h)))), body)];
 }
 
-// ---------- board briefing (print view) ----------
-// A one-page summary to print or save as PDF for leadership. Everything is drawn
+// ---------- board briefing (plain English, for leadership) ----------
+// Verdict first, then what it is, whether it affects us, and what to ask for. Claude writes
+// the wording; the urgency comes from fixed rules in brief.py. Profile matching stays in this browser.
+const URGENCY = {
+  today: { n: 3, label: "Act today", when: "If yes, ask for this today", why: "Attacks are confirmed and recent." },
+  week: { n: 2, label: "Check this week", when: "If yes, ask for this within a week", why: "A real risk, but with a little more time." },
+  watch: { n: 1, label: "Keep watching", when: "If yes, ask for", why: "Worth knowing about. Nothing to do yet." },
+  none: { n: 0, label: "No action needed", when: "If yes, ask for", why: "Reported, but low impact." },
+};
+const FACTS = [["attacks", "Attackers are already using it"], ["cisa", "Confirmed by the US cyber agency"],
+  ["ransomware", "Used in ransomware attacks"], ["code", "Attack code is public"]];
+function boardItems(b) {
+  const best = (it) => [`s:${it.story_id}`, ...(it.cves || []).map((c) => `cve:${c}`)].map(relOf).filter(Boolean)
+    .sort((x, y) => (y.level === "high") - (x.level === "high"))[0];
+  return b.items.map((it) => ({ ...it, u: URGENCY[it.urgency] || URGENCY.watch, rel: best(it) }))
+    .sort((x, y) => y.u.n - x.u.n || !!y.rel - !!x.rel).slice(0, 5);
+}
+function boardVerdict(items) {
+  const top = items[0] ? items[0].u : URGENCY.none;
+  const n = items.filter((i) => i.u === top).length;
+  const things = `${n} thing${n === 1 ? "" : "s"}`;
+  return { top, text: top.n === 3 ? `${things} to check today` : top.n === 2 ? `${things} to check this week` : "Nothing urgent today" };
+}
+function boardText(b, items) {
+  const L = [`BOARD BRIEFING · ${new Date(b.generated_at).toUTCString().slice(0, 16)}`, boardVerdict(items).text, "", b.plain_headline, b.plain_overview];
+  items.forEach((it, i) => L.push("", `${i + 1}. ${it.u.label.toUpperCase()}: ${it.plain_title}`, it.plain_summary,
+    `Why it matters: ${it.plain_impact}`, `Are we affected? Ask ${it.ask_who}: "${it.ask_question}"`, `${it.u.when}: ${it.ask_for}`));
+  L.push("", `From public reporting, written with AI help. Check before acting. ${location.href.split("#")[0]}#/brief`);
+  return L.join("\n");
+}
+function viewBoard() {
+  const b = state.data.briefing;
+  const tech = el("a", { class: "btn ghost", href: "#/technical" }, "Technical briefing");
+  if (!b || !b.plain_headline) {
+    return [el("h2", {}, "Board briefing"),
+      el("p", {}, b ? "The plain-English briefing will appear after the next update." : "The briefing is written by Claude, which isn't set up on this copy yet."), tech];
+  }
+  const items = boardItems(b), v = boardVerdict(items);
+  const copy = el("button", { class: "btn ghost", type: "button" }, "Copy as text");
+  copy.addEventListener("click", () => copyText(boardText(b, items), copy));
+  const cell = (title, ...kids) => el("div", {}, el("h4", {}, title), ...kids);
+  return [
+    el("div", { class: "btnrow no-print" },
+      el("button", { class: "btn", type: "button", onclick: () => window.print() }, "Print / save as PDF"), copy, tech),
+    el("article", { class: "brief board" },
+      el("header", {}, el("div", { class: "brief-kicker" }, "Board briefing"),
+        el("div", { class: "bd-date" }, new Date(b.generated_at).toUTCString().slice(0, 16)),
+        el("div", { class: `bd-verdict u${v.top.n}` }, v.text),
+        el("p", { class: "bd-lead" }, b.plain_headline), el("p", {}, b.plain_overview)),
+      ...items.map((it) => el("section", { class: `bd-card u${it.u.n}` },
+        el("div", { class: "bd-top" },
+          el("span", { class: "bd-meter", "aria-hidden": "true" }, ...[0, 1, 2, 3].map((i) => el("i", { class: i <= it.u.n ? "on" : "" }))),
+          el("b", { class: "bd-level" }, it.u.label),
+          it.rel ? el("span", { class: "bd-us", title: it.rel.reasons.join("\n") }, it.rel.level === "high" ? "Likely affects us" : "May affect us") : null),
+        el("h3", {}, it.plain_title),
+        el("p", { class: "bd-sum" }, it.plain_summary),
+        el("div", { class: "bd-grid" },
+          cell("Why it matters", el("p", {}, it.plain_impact)),
+          cell("Are we affected?", el("p", {}, `Ask ${it.ask_who}: `, el("b", {}, `“${it.ask_question}”`))),
+          cell(it.u.when, el("p", {}, it.ask_for))),
+        FACTS.some(([k]) => (it.facts || {})[k])
+          ? el("ul", { class: "bd-facts" }, ...FACTS.filter(([k]) => it.facts[k]).map(([, t]) => el("li", {}, t))) : null,
+        el("details", { class: "no-print" }, el("summary", {}, "Technical detail"),
+          el("p", {}, el("b", {}, it.title)), el("p", {}, it.detail), el("p", { class: "brief-act" }, `Action: ${it.action}`),
+          state.stories[it.story_id] ? el("a", { href: `#/s/${it.story_id}` }, "Sources") : null))),
+      el("section", { class: "bd-key" }, el("h4", {}, "How urgency is decided"),
+        el("ul", {}, ...Object.values(URGENCY).map((u) => el("li", {}, el("b", {}, u.label), `: ${u.why}`)))),
+      el("footer", {}, "This page helps you ask the right questions. It can't tell you that you're safe. Built from public reporting and written with AI help, so check before acting.")),
+  ];
+}
+
+// ---------- technical briefing (print view) ----------
+// A one-page summary to print or save as PDF for security teams. Everything is drawn
 // from data already on the page; the profile section stays in this browser.
 function briefModel() {
   const d = state.data, f = freshness(), b = d.briefing;
@@ -2366,7 +2438,7 @@ function briefModel() {
 function briefText(m) {
   const L = [];
   const date = new Date(m.d.generated_at).toUTCString().slice(0, 16);
-  L.push(`THREAT BRIEFING · ${date}`, `Data as of ${new Date(m.d.generated_at).toUTCString()} (${m.f.label.toLowerCase()}).`, "");
+  L.push(`TECHNICAL BRIEFING · ${date}`, `Data as of ${new Date(m.d.generated_at).toUTCString()} (${m.f.label.toLowerCase()}).`, "");
   L.push("AT A GLANCE",
     `- Exploited vulnerabilities added to CISA KEV (7 days): ${m.d.stats.kev_7d}${m.w1 ? ` (+${m.w1.cves.kev_added.length} since yesterday)` : ""}`,
     m.rw ? `- Ransomware victims claimed (7 days): ${m.rw.now7} (previous 7 days: ${m.rw.prev7})` : "",
@@ -2395,7 +2467,7 @@ function viewBrief() {
       el("button", { class: "btn", type: "button", onclick: () => window.print() }, "Print / save as PDF"), copy,
       el("span", { class: "dim", style: { fontSize: "12px" } }, "Prints in a light, one-page layout.")),
     el("article", { class: "brief" },
-      el("header", {}, el("div", { class: "brief-kicker" }, "Threat briefing"), el("h2", {}, date),
+      el("header", {}, el("div", { class: "brief-kicker" }, "Technical briefing"), el("h2", {}, date),
         el("div", { class: `brief-fresh ${m.f.cls}` }, `Data as of ${new Date(m.d.generated_at).toUTCString()} · ${m.f.label}`)),
       el("div", { class: "brief-kpis" },
         el("div", {}, el("b", {}, `${m.d.stats.kev_7d}`), el("span", {}, "exploited vulnerabilities added to CISA KEV, 7 days"),
@@ -2842,7 +2914,7 @@ function route(fromNav = true) {
     ensureVictims().then(() => route(fromNav));
     return;
   }
-  const views = { "#/stories": viewStories, "#/actors": viewActors, "#/techniques": viewTechniques, "#/ransomware": viewRansomware, "#/iocs": viewIocs, "#/brief": viewBrief, "#/team": viewTeam, "#/settings": viewSettings, "#/new": viewNew, "#/search": viewSearch, "#/profile": viewProfile, "#/cves": viewCves, "#/entities": viewEntities, "#/feed": viewFeed, "#/about": viewAbout };
+  const views = { "#/stories": viewStories, "#/actors": viewActors, "#/techniques": viewTechniques, "#/ransomware": viewRansomware, "#/iocs": viewIocs, "#/brief": viewBoard, "#/technical": viewBrief, "#/team": viewTeam, "#/settings": viewSettings, "#/new": viewNew, "#/search": viewSearch, "#/profile": viewProfile, "#/cves": viewCves, "#/entities": viewEntities, "#/feed": viewFeed, "#/about": viewAbout };
   if (h.startsWith("#/join/")) {  // invite links: #/join/<token>
     closeDrawerSilently();
     $("overview").classList.add("hidden");
