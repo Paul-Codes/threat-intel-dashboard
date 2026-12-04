@@ -1,71 +1,71 @@
 {
 "pending": {
-"batch_id": "msgbatch_015BUxtVYVhwu4qJGXnXKMsh",
-"submitted_at": "2026-12-04T07:19:36+00:00",
+"batch_id": "msgbatch_01Q7ZCsvoTp3exbgafLJRqZJ",
+"submitted_at": "2026-12-04T08:06:23+00:00",
 "items": {
 "story-0": {
 "kind": "story",
-"sig": "808fe559179fcaf7"
+"sig": "654b272f9c396b27"
 },
 "ioc-1": {
 "kind": "ioc",
-"key": "ip:156.234.7.141"
+"key": "domain:tascredit-pay.com"
 },
 "ioc-2": {
 "kind": "ioc",
-"key": "domain:npoint.io"
+"key": "ip:31.22.91.156"
 },
 "ioc-3": {
 "kind": "ioc",
-"key": "domain:sc.payproofkit.com"
+"key": "domain:tibetpost.net"
 },
 "ioc-4": {
 "kind": "ioc",
-"key": "domain:analytics.insightjs.com"
+"key": "domain:buggergame.onl"
 },
 "ioc-5": {
 "kind": "ioc",
-"key": "domain:static.flux-telemetry.com"
+"key": "domain:rateclue.com"
 },
 "ioc-6": {
 "kind": "ioc",
-"key": "domain:edge-ord.clouds-stacks.com"
+"key": "domain:m.needtowatchthelist.com"
 },
 "ioc-7": {
 "kind": "ioc",
-"key": "domain:cdn.adv-static.com"
+"key": "ip:204.76.203.216"
 },
 "ioc-8": {
 "kind": "ioc",
-"key": "ip:185.87.121.140"
+"key": "ip:91.224.92.167"
 },
 "ioc-9": {
 "kind": "ioc",
-"key": "domain:aibigdatausa.com"
+"key": "domain:buildersemp.sharepoint.com"
 },
 "ioc-10": {
 "kind": "ioc",
-"key": "domain:codes-team.com"
+"key": "domain:em4493.moments-notice.com"
 },
 "ioc-11": {
 "kind": "ioc",
-"key": "domain:setup-assistant.com"
+"key": "domain:em.newbooker.com"
 },
 "ioc-12": {
 "kind": "ioc",
-"key": "domain:huntrole.org"
+"key": "domain:url.newbooker.com"
 },
 "ioc-13": {
 "kind": "ioc",
-"key": "ip:204.76.203.204"
+"key": "domain:url7489.newbooker.com"
 },
 "ioc-14": {
 "kind": "ioc",
-"key": "ip:91.211.251.112"
+"key": "domain:gsgg.b-cdn.net"
 },
 "ioc-15": {
 "kind": "ioc",
-"key": "domain:vizprod.aihw.gov.au"
+"key": "ip:180.232.236.101"
 }
 }
 },
@@ -342,6 +342,19 @@
 "outliers": [],
 "reason": "Both reports cover HPE's patch release for critical vulnerabilities, including CVSS 10 hardcoded credential flaws, in the Networking Central On-Premises platform.",
 "checked_at": "2026-12-04"
+},
+"808fe559179fcaf7": {
+"same_event": false,
+"outliers": [
+"f826bc33c8c8176e",
+"bc8757e404d2053e",
+"9b96157153da3bcc",
+"d872f2acc57e1353",
+"1264dbf91ab382fa",
+"c947e45330307adf"
+],
+"reason": "The core story is AI-agent offensive frameworks (CAIRN, CyberStrikeAI) and related IR trends, while the UK ransomware ban, Foxconn/Accenture breaches, GitHub espionage, crypto analysis and PPLhost research are unrelated.",
+"checked_at": "2026-12-04"
 }
 },
 "attribution": {
@@ -556,7 +569,7 @@
 "2026-12-01": 191,
 "2026-12-02": 20,
 "2026-12-03": 40,
-"2026-12-04": 16
+"2026-12-04": 32
 },
 "iocs": {
 "domain:oskeysetup.com": {
@@ -878,12 +891,87 @@
 "verdict": "malicious",
 "reason": "The lookalike 'legal-creditkarma' domain is linked to ShinyHunters-associated vishing activity in an Okta report, which fits typical attacker-registered impersonation infrastructure rather than the legitimate Credit Karma site.",
 "checked_at": "2026-12-04"
+},
+"domain:sc.payproofkit.com": {
+"verdict": "malicious",
+"reason": "The domain is described as a payload/download host tied to the SCKit campaign, RelayTrap and ToolboxRelayUploader.exe, which abuse ScreenConnect for remote access.",
+"checked_at": "2026-12-04"
+},
+"domain:vizprod.aihw.gov.au": {
+"verdict": "likely_benign",
+"reason": "The domain is a subdomain of aihw.gov.au (Australian Institute of Health and Welfare), a legitimate government site, and is most plausibly a victim or targeted resource rather than attacker infrastructure, with no role given in the reports.",
+"checked_at": "2026-12-04"
+},
+"domain:huntrole.org": {
+"verdict": "malicious",
+"reason": "The domain is linked to the North Korea-associated Contagious Interview/PolinRider campaign and its malware families (InvisibleFerret, JADESNOW, Socket.IO RAT), and nothing suggests it is a legitimate service.",
+"checked_at": "2026-12-04"
+},
+"ip:204.76.203.204": {
+"verdict": "unclear",
+"reason": "The IP is reported in an exploitation article and linked to Shahid Kaveh, but its role is listed as Unknown and no detail confirms it is attacker infrastructure rather than a scanner or victim.",
+"checked_at": "2026-12-04"
+},
+"domain:codes-team.com": {
+"verdict": "malicious",
+"reason": "The domain is linked to a Microsoft Store app named Setup Assistant that delivers Vinci RAT, so it plausibly serves as attacker infrastructure even though its exact role is not specified.",
+"checked_at": "2026-12-04"
+},
+"domain:edge-ord.clouds-stacks.com": {
+"verdict": "malicious",
+"reason": "The domain is reported as a payload/download host tied to APT29 watering-hole activity involving DarkSword and UltimateFingerprinter, with no sign of a legitimate service.",
+"checked_at": "2026-12-04"
+},
+"domain:setup-assistant.com": {
+"verdict": "malicious",
+"reason": "The domain is linked to Setup Assistant and Vinci RAT in a report about a Microsoft Store app delivering a remote-control RAT, so it is plausibly attacker infrastructure, though its exact role is unstated.",
+"checked_at": "2026-12-04"
+},
+"ip:91.211.251.112": {
+"verdict": "malicious",
+"reason": "The IP is linked to the threat actor Shahid Kaveh in a report on active exploitation of vulnerabilities, and nothing indicates a legitimate service, researcher or victim, though its exact role is unspecified.",
+"checked_at": "2026-12-04"
+},
+"domain:analytics.insightjs.com": {
+"verdict": "malicious",
+"reason": "The reports list this domain as a payload/download host tied to k2f-agent in a campaign abusing the NIKKE game launcher, though no further corroborating detail is given.",
+"checked_at": "2026-12-04"
+},
+"ip:156.234.7.141": {
+"verdict": "malicious",
+"reason": "The report labels this IP as C2 and ties it to multiple malware families (AdaptixC2, ZloyRAT, XiSe RAT, etc.), though it comes from a roundup article with little detail.",
+"checked_at": "2026-12-04"
+},
+"ip:185.87.121.140": {
+"verdict": "unclear",
+"reason": "The IP is linked to CAIRN in a report about an autonomous AI hacker, but its role is unspecified and no details show whether it is attacker infrastructure or a victim or benign host.",
+"checked_at": "2026-12-04"
+},
+"domain:npoint.io": {
+"verdict": "unclear",
+"reason": "npoint.io is a legitimate JSON hosting service that attackers have abused to stage payloads or configs, so the domain alone is not clearly malicious and the reports provide no further detail.",
+"checked_at": "2026-12-04"
+},
+"domain:cdn.adv-static.com": {
+"verdict": "malicious",
+"reason": "The reports tie this domain to APT29 watering-hole activity as a payload/download host linked to DarkSword and UltimateFingerprinter, with no indication it is a legitimate service.",
+"checked_at": "2026-12-04"
+},
+"domain:aibigdatausa.com": {
+"verdict": "malicious",
+"reason": "The domain is linked to the GreedyRat and Kimwolf botnets and the actor daemon12138 in a report on hijacked Android TV boxes, though its exact role is unspecified.",
+"checked_at": "2026-12-04"
+},
+"domain:static.flux-telemetry.com": {
+"verdict": "malicious",
+"reason": "The domain is reported as a payload/download host tied to APT29 watering-hole activity involving DarkSword and UltimateFingerprinter, with no sign of legitimate use.",
+"checked_at": "2026-12-04"
 }
 },
 "usage": {
-"input_tokens": 140645,
-"output_tokens": 19709,
-"requests": 251
+"input_tokens": 152068,
+"output_tokens": 21132,
+"requests": 267
 },
 "victims": {}
 }

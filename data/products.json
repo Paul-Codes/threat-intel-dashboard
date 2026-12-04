@@ -7,9 +7,17 @@
 "vendor": "Ably",
 "product": "Ably"
 },
+"Acronis|Backup extension for Plesk": {
+"vendor": "Acronis",
+"product": "Backup extension for Plesk"
+},
 "Acronis|Backup extension for Plesk (Linux)": {
 "vendor": "Acronis",
 "product": "Backup extension for Plesk"
+},
+"Acronis|Backup plugin for cPanel & WHM": {
+"vendor": "Acronis",
+"product": "Backup plugin for cPanel & WHM"
 },
 "Acronis|Backup plugin for cPanel and WHM (Linux)": {
 "vendor": "Acronis",
@@ -1086,6 +1094,10 @@
 "WordPress|WordPress": {
 "vendor": "WordPress",
 "product": "WordPress"
+},
+"Zimbra|Collaboration Suite": {
+"vendor": "Zimbra",
+"product": "Collaboration Suite"
 },
 "Zoho|ManageEngine Endpoint Central": {
 "vendor": "Zoho",
