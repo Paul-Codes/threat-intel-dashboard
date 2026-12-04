@@ -3,11 +3,11 @@
 // is only ever inserted with textContent (never innerHTML), and links are
 // restricted to http(s).
 // The ?v= query keeps these modules in step with app.js after a deploy (Pages caches for 10 minutes).
-import { startStreams } from "./streams.js?v=20261204b";
-import { initTips } from "./tips.js?v=20261204b";
-import { GLOSSARY } from "./glossary.js?v=20261204b";
-import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261204b";
-import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261204b";
+import { startStreams } from "./streams.js?v=20261204c";
+import { initTips } from "./tips.js?v=20261204c";
+import { GLOSSARY } from "./glossary.js?v=20261204c";
+import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261204c";
+import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261204c";
 
 const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", technique: "#6fd6ff" };
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
@@ -678,10 +678,14 @@ function updateRelUi() {
   const btn = $("relbtn");
   if (!btn) return;
   const has = !profileEmpty(state.profile);
-  btn.hidden = !has;
+  btn.hidden = false;
   btn.classList.toggle("on", has && state.relOnly);
   btn.setAttribute("aria-pressed", String(has && state.relOnly));
-  btn.textContent = state.relOnly ? "◉ Relevant only" : "○ Relevant only";
+  // One button: set up a profile first, then switch the filter on and off.
+  const high = has ? [...state.rel.values()].filter((v) => v.level === "high").length : 0;
+  btn.textContent = has ? `${state.relOnly ? "◉" : "○"} Relevant only · ${high}` : "Relevant to us";
+  btn.title = has ? `Show only items that match your organisation profile (${high} high-relevance, ${state.rel.size} in total)`
+    : "Add your products, sectors and countries to see what matters to you";
   document.body.classList.toggle("rel-on", relOn());
   searchDocs = null;  // search index carries relevance keys; rebuild lazily
 }
@@ -689,6 +693,7 @@ function initProfile() {
   state.profile = loadProfile();
   try { state.relOnly = localStorage.getItem(RELONLY_KEY) === "1"; } catch { state.relOnly = false; }
   $("relbtn").addEventListener("click", () => {
+    if (profileEmpty(state.profile)) { location.hash = "#/profile"; return; }
     state.relOnly = !state.relOnly;
     try { localStorage.setItem(RELONLY_KEY, state.relOnly ? "1" : "0"); } catch { /* ignore */ }
     updateRelUi();
@@ -1318,7 +1323,6 @@ function renderSummary() {
   const box = $("summary");
   if (!box || !state.data) return;
   const d = state.data;
-  const f = freshness();
   const w1 = state.changes && state.changes.windows && state.changes.windows["1d"];
   const tile = (title, href, ...body) => el("a", { class: "sum-tile", href }, el("div", { class: "sum-h" }, title), ...body);
 
@@ -1335,20 +1339,14 @@ function renderSummary() {
       el("div", { class: "sum-big" }, `${now7}`, trendArrow(now7, prev7)),
       el("div", { class: "sum-s" }, "victims claimed", g ? ` · most active: ${g.name} (${g.count_7d})` : ""));
   }
-  const profile = !profileEmpty(state.profile);
-  const relHigh = profile ? [...state.rel.values()].filter((v) => v.level === "high").length : 0;
   box.replaceChildren(
-    el("div", { class: `sum-tile sum-fresh ${f.cls}` },
-      el("div", { class: "sum-h" }, "Data"),
-      el("div", { class: "sum-big", title: new Date(d.generated_at).toUTCString() }, ago(d.generated_at)),
-      el("div", { class: "sum-s" }, f.label, ` · ${d.stats.feeds_ok}/${d.stats.feeds_total} feeds OK`),
-      el("div", { class: "btnrow", style: { marginTop: "6px", gap: "6px" } },
-        el("a", { class: "btn ghost sum-btn", href: "#/brief" }, "Board briefing"),
-        el("button", { class: "btn ghost sum-btn", type: "button", onclick: () => setLite(!state.lite) }, state.lite ? "Show 3D map" : "Hide 3D map"))),
     el("div", { class: "sum-tile sum-top" },
       el("div", { class: "sum-h" }, "Top stories now"),
       ...(top.length ? top.map((st) => el("a", { class: "sum-story", href: `#/s/${st.id}` }, sev(st.severity), st.title, ...marks(`s:${st.id}`)))
-        : [el("div", { class: "sum-s" }, relOn() ? "No stories match your profile." : "No multi-source stories yet.")])),
+        : [el("div", { class: "sum-s" }, relOn() ? "No stories match your profile." : "No multi-source stories yet.")]),
+      el("div", { class: "btnrow", style: { marginTop: "6px", gap: "6px" } },
+        el("a", { class: "btn ghost sum-btn", href: "#/brief" }, "Board briefing"),
+        el("button", { class: "btn ghost sum-btn", type: "button", onclick: () => setLite(!state.lite) }, state.lite ? "Show 3D map" : "Hide 3D map"))),
     tile("Exploited vulnerabilities · 7 days", "#/cves",
       el("div", { class: "sum-big" }, `${kev7}`, kevNew != null ? el("span", { class: kevNew ? "up" : "flat" }, ` +${kevNew} since yesterday`) : null),
       el("div", { class: "sum-s" }, "added to CISA KEV", topKev ? ` · latest: ${topKev.id} (${topKev.kev.vendor} ${topKev.kev.product})` : "")),
@@ -1356,12 +1354,7 @@ function renderSummary() {
     tile("Since yesterday", "#/new",
       w1 ? el("div", { class: "sum-big" }, `${w1.articles_new}`, el("span", { class: "sum-unit" }, " new reports")) : el("div", { class: "sum-big" }, "–"),
       el("div", { class: "sum-s" }, w1 ? `${w1.stories_new.length} new stories · ${w1.entities_new.filter((e) => e.type !== "cve").length} new actors/malware`
-        : "Comparison starts after the next day's run")),
-    tile("Relevant to us", "#/profile",
-      profile ? el("div", { class: "sum-big" }, `${relHigh}`, el("span", { class: "sum-unit" }, " high-relevance items"))
-        : el("div", { class: "sum-big sum-cta" }, "Set up"),
-      el("div", { class: "sum-s" }, profile ? `${state.rel.size} matches in total · profile stored in this browser`
-        : "Add your products, sectors and countries to see what matters to you")));
+        : "Comparison starts after the next day's run")));
 }
 
 // ---------- stage ----------
@@ -1378,7 +1371,7 @@ function resumeAnims() {
 }
 function startCoreOnce() {
   if (core || state.lite) return;
-  import("./core.js?v=20261204b").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
+  import("./core.js?v=20261204c").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
 }
 // Lite mode hides the 3D map: default on small screens and with reduced motion; remembered per browser.
 function initLite() {
