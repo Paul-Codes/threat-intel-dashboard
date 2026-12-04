@@ -2258,69 +2258,6 @@
 "otx": null,
 "otx_checked": "2026-12-01T15:27:44.499991+00:00"
 },
-"domain:config.pinyin.sogou.com": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:27:46.097757+00:00",
-"otx": null,
-"otx_checked": "2026-12-01T15:27:46.157603+00:00"
-},
-"domain:sogou-cdn.com": {
-"vendor": {
-"url": "https://github.com/eset/malware-ioc/blob/714d56bc8eaa121b19c7c43580ed4a047ae69385/slippynunchucks/README.adoc"
-},
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:27:47.994687+00:00",
-"otx": {
-"pulses": 6,
-"url": "https://otx.alienvault.com/indicator/domain/sogou-cdn.com"
-},
-"otx_checked": "2026-12-01T15:27:48.075603+00:00"
-},
-"ip:47.239.250.102": {
-"vendor": {
-"url": "https://github.com/eset/malware-ioc/blob/714d56bc8eaa121b19c7c43580ed4a047ae69385/slippynunchucks/README.adoc"
-},
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:27:49.924270+00:00",
-"otx": {
-"pulses": 4,
-"url": "https://otx.alienvault.com/indicator/ipv4/47.239.250.102"
-},
-"otx_checked": "2026-12-01T15:27:50.004416+00:00"
-},
-"ip:47.237.122.175": {
-"vendor": {
-"url": "https://github.com/eset/malware-ioc/blob/714d56bc8eaa121b19c7c43580ed4a047ae69385/slippynunchucks/README.adoc"
-},
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:27:51.561941+00:00",
-"otx": {
-"pulses": 4,
-"url": "https://otx.alienvault.com/indicator/ipv4/47.237.122.175"
-},
-"otx_checked": "2026-12-01T15:27:51.640754+00:00"
-},
-"hash:79188c8de2378b437d39e867475c5b4714a0d7c9": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:39:01.023663+00:00",
-"otx": {
-"pulses": 3,
-"url": "https://otx.alienvault.com/indicator/file/79188c8de2378b437d39e867475c5b4714a0d7c9"
-},
-"otx_checked": "2026-12-01T15:39:01.212323+00:00"
-},
 "ip:2.26.80.51": {
 "vendor": null,
 "threatfox": null,

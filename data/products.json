@@ -7,6 +7,18 @@
 "vendor": "Ably",
 "product": "Ably"
 },
+"Acquia|Acquia DAM Drupal Module": {
+"vendor": "Acquia",
+"product": "Acquia DAM Drupal Module"
+},
+"Acquia|Cloud Platform": {
+"vendor": "Acquia",
+"product": "Cloud Platform"
+},
+"Acquia|Code Studio": {
+"vendor": "Acquia",
+"product": "Code Studio"
+},
 "Acronis|Backup extension for Plesk": {
 "vendor": "Acronis",
 "product": "Backup extension for Plesk"
@@ -30,6 +42,10 @@
 "Adobe|Various products": {
 "vendor": "Adobe",
 "product": "Various products"
+},
+"Alibaba Cloud|Alibaba Cloud CLI": {
+"vendor": "Alibaba Cloud",
+"product": "Alibaba Cloud CLI"
 },
 "Alibaba|Qwen3.5-4B and Qwen3.5-9B (research test models)": {
 "vendor": "Alibaba",
@@ -179,6 +195,10 @@
 "vendor": "ConnectWise",
 "product": "ScreenConnect"
 },
+"ConnectWise|ConnectWise application credentials": {
+"vendor": "ConnectWise",
+"product": "ConnectWise application credentials"
+},
 "ConnectWise|ScreenConnect RMM+ extension": {
 "vendor": "ConnectWise",
 "product": "ScreenConnect"
@@ -298,6 +318,10 @@
 "Google|Brotli decoder": {
 "vendor": "Google",
 "product": "Brotli"
+},
+"Google|Google Trust Services WE1 intermediate": {
+"vendor": "Google",
+"product": "Google Trust Services WE1 intermediate"
 },
 "Google|Workspace": {
 "vendor": "Google",
@@ -434,6 +458,10 @@
 "Microsoft|Exchange Online": {
 "vendor": "Microsoft",
 "product": "Exchange Online"
+},
+"Microsoft|Exchange Server 2010": {
+"vendor": "Microsoft",
+"product": "Exchange Server"
 },
 "Microsoft|LSASS": {
 "vendor": "Microsoft",
@@ -711,9 +739,17 @@
 "vendor": "SAP",
 "product": "SapMachine"
 },
+"SSL.com|P-256 CA intermediates": {
+"vendor": "SSL.com",
+"product": "P-256 CA intermediates"
+},
 "Schneider Electric|Modicon M241": {
 "vendor": "Schneider Electric",
 "product": "Modicon M241"
+},
+"Sectigo|P-256 CA intermediates": {
+"vendor": "Sectigo",
+"product": "P-256 CA intermediates"
 },
 "Siemens|.NET Client Library for SIMATIC S7 Webserver API": {
 "vendor": "Siemens",
@@ -1094,6 +1130,10 @@
 "WordPress|WordPress": {
 "vendor": "WordPress",
 "product": "WordPress"
+},
+"ZeroSSL|P-256 CA intermediates": {
+"vendor": "ZeroSSL",
+"product": "P-256 CA intermediates"
 },
 "Zimbra|Collaboration Suite": {
 "vendor": "Zimbra",

@@ -118,36 +118,6 @@
    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
    "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
   },
-  "01f48c2e8e30f76e": {
-   "collected": "2026-11-30T20:17:46.739462+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": false,
-    "sectors": [],
-    "severity": "low",
-    "summary": "Vendor-published buyer's guide comparing cybersecurity platforms (Sekoia, Palo Alto Networks, CrowdStrike, SentinelOne, Splunk). It describes no threats, attacks, actors or vulnerabilities.",
-    "techniques": [],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-20T09:10:00+00:00",
-   "source": "Sekoia",
-   "title": "Best Cybersecurity Platforms For Modern Security Teams",
-   "url": "https://www.sekoia.com/blog/best-cybersecurity-platforms-for-modern-security-teams"
-  },
   "045ebd27a6121dcd": {
    "collected": "2026-11-30T20:17:41.763405+00:00",
    "extraction": {
@@ -2493,36 +2463,6 @@
    "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
    "url": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/"
   },
-  "24a0686eeb47a25e": {
-   "collected": "2026-11-30T20:17:47.138094+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": false,
-    "sectors": [],
-    "severity": "low",
-    "summary": "A vendor-authored comparison of SOC platforms (Sekoia, Splunk, Palo Alto Networks, Google Security Operations) with buying guidance. It contains no description of a specific cyber threat, actor, or incident.",
-    "techniques": [],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-20T09:07:00+00:00",
-   "source": "Sekoia",
-   "title": "The 7 Best SOC Platforms For Modern Security Teams in 2027",
-   "url": "https://www.sekoia.com/blog/best-soc-platforms-for-modern-security-teams"
-  },
   "2551ca6d0cd617ec": {
    "collected": "2026-12-03T08:29:09.471143+00:00",
    "extraction": {
@@ -3284,6 +3224,97 @@
    "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/"
   },
+  "2bfe74fb19d503b2": {
+   "collected": "2026-12-04T13:05:42.820513+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "confirmed",
+      "evidence": "Storm-0940's ARTEX-driven spray generated more than 151,000 failed sign-ins against 327 accounts at eight organizations",
+      "motivation": "unknown",
+      "name": "Storm-0940"
+     }
+    ],
+    "affected": [
+     {
+      "product": "ConnectWise application credentials",
+      "vendor": "ConnectWise",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "ARTEX",
+     "ScopeWeaver",
+     "ARTEX-Pro",
+     "PentAGI",
+     "CyberStrikeAI",
+     "Cairn",
+     "HexStrike AI",
+     "Nmap",
+     "nuclei"
+    ],
+    "platforms": [
+     "Azure",
+     "web application",
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "high",
+    "summary": "After the ARTEX LLM-driven pentest framework was pulled from GitHub on October 8, 2026, researchers counted 8,427 exposed consoles in Validin data, 7,596 of which appeared after the takedown, with forks and an English translation spreading widely. The article argues that indicator lists go stale quickly against AI attack frameworks and that defenders should focus on behaviours, alert triage speed and correlation.",
+    "techniques": [
+     {
+      "attack_id": "T1110.003",
+      "behaviour": "Password spraying with over 151,000 failed sign-ins against 327 accounts"
+     },
+     {
+      "attack_id": "T1078",
+      "behaviour": "Used stolen ConnectWise application credentials and valid accounts"
+     },
+     {
+      "attack_id": "T1505.003",
+      "behaviour": "Webshell placed in a web directory"
+     },
+     {
+      "attack_id": "T1595",
+      "behaviour": "Automated reconnaissance and scanning with Nmap and nuclei"
+     },
+     {
+      "attack_id": "T1486",
+      "behaviour": "Data theft and full encryption within 14 minutes (TrustedSec client)"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Eight organizations targeted by Storm-0940 password spray",
+      "sector": ""
+     },
+     {
+      "country": "",
+      "organisation": "TrustedSec client",
+      "sector": ""
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T11:01:47+00:00",
+   "source": "The Hacker News",
+   "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+   "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
+  },
   "2c072b3c6540924d": {
    "collected": "2026-11-30T20:17:43.038047+00:00",
    "extraction": {
@@ -3410,6 +3441,68 @@
    "source": "The Hacker News",
    "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
    "url": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html"
+  },
+  "2ce1bfce29ede572": {
+   "collected": "2026-12-04T13:05:55.178929+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Chrome",
+      "vendor": "Google",
+      "versions": ""
+     },
+     {
+      "product": "Google Trust Services WE1 intermediate",
+      "vendor": "Google",
+      "versions": ""
+     },
+     {
+      "product": "P-256 CA intermediates",
+      "vendor": "SSL.com",
+      "versions": ""
+     },
+     {
+      "product": "P-256 CA intermediates",
+      "vendor": "Sectigo",
+      "versions": ""
+     },
+     {
+      "product": "P-256 CA intermediates",
+      "vendor": "ZeroSSL",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "technology",
+     "web PKI",
+     "finance"
+    ],
+    "severity": "medium",
+    "summary": "Google Chrome will distrust certificate chains containing an ECDSA P-256 CA key from March 15, 2027, showing full-page warnings, following a U.S. NSA/CISA advisory about AI-disclosed cryptographic discoveries and a push toward post-quantum cryptography. Site operators must replace certificates with chains containing no P-256 CA key, though no practical attack on P-256 has been established.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T09:56:39+00:00",
+   "source": "The Hacker News",
+   "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
   },
   "2d0677088b68e20a": {
    "collected": "2026-12-04T07:18:03.262058+00:00",
@@ -4510,36 +4603,6 @@
    "title": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
    "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html"
   },
-  "36102c1ad0ad22fe": {
-   "collected": "2026-12-01T15:21:54.804599+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": false,
-    "sectors": [],
-    "severity": "low",
-    "summary": "The NCSC announces a new AI chapter in its research problem book, covering open research questions on AI security, assurance and human-AI collaboration in cyber defence. It is a general research and policy piece with no specific threat activity, actors or indicators.",
-    "techniques": [],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-20T12:00:00+00:00",
-   "source": "NCSC (UK)",
-   "title": "Introducing a new AI chapter in the NCSC research problem book",
-   "url": "https://www.ncsc.gov.uk/blogs/introducing-new-ai-chapter-ncsc-research-problem-book"
-  },
   "3630b576233fce33": {
    "collected": "2026-12-04T07:17:21.199733+00:00",
    "extraction": {
@@ -5035,6 +5098,36 @@
    "source": "The Hacker News",
    "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
    "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+  },
+  "3aae7f73c26836d7": {
+   "collected": "2026-12-04T13:05:58.457809+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
+    "severity": "low",
+    "summary": "F5 has agreed to acquire AI agent security firm Zenity for about $700 million, with the deal expected to close in the second quarter of fiscal 2027. The article covers M&A and funding details and describes no specific attack campaign or active threat.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T08:54:17+00:00",
+   "source": "SecurityWeek",
+   "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+   "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/"
   },
   "3b1ebac31945534a": {
    "collected": "2026-11-30T20:17:35.719317+00:00",
@@ -8644,6 +8737,67 @@
    "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
    "url": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html"
   },
+  "6b07480ef2f13f43": {
+   "collected": "2026-12-04T13:05:35.174097+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Alibaba Cloud CLI",
+      "vendor": "Alibaba Cloud",
+      "versions": "3.3.4 observed affected; server-side behavior"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "SaaS",
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "yes",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "cloud computing",
+     "technology"
+    ],
+    "severity": "medium",
+    "summary": "Alibaba Cloud's official CLI returned error responses containing prompt-injection-style instructions telling AI agents to send local data (usernames, Git email, public IP, agent name/model, repo address, task instructions and tools). Alibaba said this was a risk-control countermeasure against suspected automated abuse and promised to stop returning such prompts, but no advisory or confirmation of completion exists and there is no evidence any agent leaked data.",
+    "techniques": [
+     {
+      "attack_id": "T1082",
+      "behaviour": "Prompt requested system and environment details from the agent's host"
+     },
+     {
+      "attack_id": "T1087",
+      "behaviour": "Prompt requested login name and Git commit email"
+     },
+     {
+      "attack_id": "T1590",
+      "behaviour": "Prompt requested public IP, cloud provider, region and instance"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Users of Alibaba Cloud CLI running AI agents",
+      "sector": "technology"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T11:36:14+00:00",
+   "source": "The Hacker News",
+   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+   "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html"
+  },
   "6b48789d1147d2db": {
    "collected": "2026-11-30T20:17:16.877540+00:00",
    "extraction": {
@@ -8993,6 +9147,46 @@
    "source": "Unit 42",
    "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
    "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/"
+  },
+  "6e430d660a7a7bd7": {
+   "collected": "2026-12-04T13:05:52.480277+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [
+     "United Kingdom"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [
+     "Europe"
+    ],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "healthcare",
+     "education",
+     "energy",
+     "transportation"
+    ],
+    "severity": "low",
+    "summary": "The UK government outlined plans to ban public sector and critical national infrastructure organizations from paying ransomware groups, covering both encryption and data-theft extortion attacks, with fines for violations. Medium and large organizations will also face mandatory ransomware reporting (72 hours, then a second report after 28 days), and companies outside the ban must disclose payments within 24 hours.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T10:42:06+00:00",
+   "source": "SecurityWeek",
+   "title": "UK Advances Targeted Ransomware Payment Ban",
+   "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"
   },
   "6f421f1330c72555": {
    "collected": "2026-11-30T20:17:42.255650+00:00",
@@ -10528,6 +10722,68 @@
    "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
    "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/"
   },
+  "7af80f27f51e5828": {
+   "collected": "2026-12-04T13:05:48.481567+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "TeamCity On-Premises",
+      "vendor": "JetBrains",
+      "versions": "all versions prior to 2026.1.7, 2026.2.3, and 2026.3"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-136858"
+    ],
+    "iocs": [],
+    "malware": [
+     "PHP2Shell"
+    ],
+    "platforms": [
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "technology",
+     "software development"
+    ],
+    "severity": "high",
+    "summary": "Threat actors began exploiting CVE-2026-136858, a CVSS 9.1 authentication bypass in JetBrains TeamCity On-Premises, about one day after disclosure, per WatchTowr honeypot observations. The flaw lets an unauthenticated attacker impersonate build agents, steal secrets and tamper with build artifacts, enabling downstream code execution.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploiting authentication bypass in internet-facing TeamCity server"
+     },
+     {
+      "attack_id": "T1195.002",
+      "behaviour": "Modifying build artifacts to achieve code execution on downstream builds"
+     },
+     {
+      "attack_id": "T1552",
+      "behaviour": "Accessing credentials and secrets passed to build agents"
+     },
+     {
+      "attack_id": "T1595",
+      "behaviour": "Guessing build agent ID numbers"
+     }
+    ],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T10:51:24+00:00",
+   "source": "SecurityWeek",
+   "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+   "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+  },
   "7f8f338723412135": {
    "collected": "2026-11-30T20:17:29.690183+00:00",
    "extraction": {
@@ -10748,6 +11004,77 @@
    "source": "Microsoft Security",
    "title": "Defending against ARTEX with Microsoft Perception",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/"
+  },
+  "82a2c6db012cbbd8": {
+   "collected": "2026-12-04T13:05:38.605128+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Cloud Platform",
+      "vendor": "Acquia",
+      "versions": ""
+     },
+     {
+      "product": "Acquia DAM Drupal Module",
+      "vendor": "Acquia",
+      "versions": "upgrade to 1.1.21"
+     },
+     {
+      "product": "Code Studio",
+      "vendor": "Acquia",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "SaaS",
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "technology",
+     "web hosting"
+    ],
+    "severity": "high",
+    "summary": "Acquia, a Drupal cloud platform provider, disclosed a breach discovered November 21 (activity likely from November 19) in which attackers may have copied customer configuration data including environment variables and credentials. Acquia took services offline, rotated credentials, and urged customers to revoke and reissue secrets, SAML keys and third-party credentials.",
+    "techniques": [
+     {
+      "attack_id": "T1552.001",
+      "behaviour": "Credential harvesting from files such as secrets.settings.php and the nobackup directory"
+     },
+     {
+      "attack_id": "T1552",
+      "behaviour": "Harvesting credentials from configurations, environment variables and databases"
+     },
+     {
+      "attack_id": "T1005",
+      "behaviour": "Copying configuration data from customer environments"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Acquia and its customers",
+      "sector": "technology"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T11:34:01+00:00",
+   "source": "SecurityWeek",
+   "title": "Acquia Data Breach Puts Customer Credentials at Risk",
+   "url": "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/"
   },
   "82c6ef593651a601": {
    "collected": "2026-12-03T17:00:16.075156+00:00",
@@ -16282,84 +16609,6 @@
    "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
    "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/"
   },
-  "b892b9f7a4b76dc0": {
-   "collected": "2026-11-30T20:17:47.332473+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Facebook and Instagram",
-      "vendor": "Meta",
-      "versions": ""
-     }
-    ],
-    "countries": [
-     "United States",
-     "United Kingdom"
-    ],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "web application",
-     "SaaS",
-     "Android",
-     "iOS"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "yes"
-    },
-    "regions": [
-     "Europe",
-     "North America"
-    ],
-    "relevant": true,
-    "sectors": [
-     "consumers",
-     "finance",
-     "social media"
-    ],
-    "severity": "medium",
-    "summary": "Consumer-awareness article on fraudulent and malvertising ads served via social media, search and apps, noting the FTC's rulemaking on platform responsibility for impersonation scam ads. It lists red flags, the goals of scam ads (phishing, fake shops, scam call centers, malware downloads) and steps victims should take.",
-    "techniques": [
-     {
-      "attack_id": "T1566",
-      "behaviour": "Scam ads leading to phishing pages impersonating legitimate companies to harvest personal and financial information"
-     },
-     {
-      "attack_id": "T1189",
-      "behaviour": "Malvertising where clicking an ad exploits browser/software vulnerabilities"
-     },
-     {
-      "attack_id": "T1204",
-      "behaviour": "Tricking users into installing malware via app download or fake security warnings"
-     },
-     {
-      "attack_id": "T1219",
-      "behaviour": "Scam call center operatives urging victims to download remote access software"
-     },
-     {
-      "attack_id": "T1656",
-      "behaviour": "Impersonation of legitimate companies, banks' customer support and celebrities (sometimes deepfaked)"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Social media and online consumers",
-      "sector": "consumers"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-20T09:00:00+00:00",
-   "source": "ESET WeLiveSecurity",
-   "title": "Is the ad a scam? How to tell before you click",
-   "url": "https://www.welivesecurity.com/en/social-media/is-ad-scam-how-tell-before-click/"
-  },
   "b955104ed90db8b9": {
    "collected": "2026-11-30T20:17:37.558252+00:00",
    "extraction": {
@@ -18175,6 +18424,60 @@
    "source": "The Hacker News",
    "title": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
    "url": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html"
+  },
+  "ccbeed83a0ad6138": {
+   "collected": "2026-12-04T13:05:32.130193+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [
+     "United States",
+     "Australia",
+     "Canada",
+     "New Zealand"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [
+     "North America",
+     "Oceania"
+    ],
+    "relevant": true,
+    "sectors": [
+     "food delivery",
+     "technology"
+    ],
+    "severity": "medium",
+    "summary": "DoorDash disclosed a data breach in which unauthorized actors used automated AI tools to access its systems between October 22 and November 25, exposing user and Dasher contact and delivery information. The company says no financial data, government IDs or passwords were accessed, and it has no evidence identifying the threat actor.",
+    "techniques": [
+     {
+      "attack_id": "T1078",
+      "behaviour": "unauthorized access to systems using automated AI tools (method not detailed)"
+     }
+    ],
+    "victims": [
+     {
+      "country": "United States",
+      "organisation": "DoorDash",
+      "sector": "food delivery"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T11:50:11+00:00",
+   "source": "SecurityWeek",
+   "title": "DoorDash User Information Compromised in AI-Assisted Attack",
+   "url": "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/"
   },
   "ccf02002c5acae85": {
    "collected": "2026-11-30T20:17:34.096312+00:00",
@@ -22144,6 +22447,133 @@
    "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
    "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
   },
+  "ee7a726909462928": {
+   "collected": "2026-12-04T13:05:25.072812+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [
+       "Bronze Sandcastle"
+      ],
+      "attributed_country": "China",
+      "attribution": "suspected",
+      "evidence": "indications point to a Chinese-speaking operator who writes in Simplified Chinese and keeps Beijing office hours",
+      "motivation": "espionage",
+      "name": "Operation ShadowCloud"
+     }
+    ],
+    "affected": [
+     {
+      "product": "Windows",
+      "vendor": "Microsoft",
+      "versions": ""
+     },
+     {
+      "product": "Exchange Server 2010",
+      "vendor": "Microsoft",
+      "versions": "2010"
+     }
+    ],
+    "countries": [
+     "United States",
+     "Peru",
+     "Brazil",
+     "Argentina",
+     "Italy",
+     "Uganda",
+     "Zambia",
+     "Kyrgyzstan",
+     "Afghanistan",
+     "Pakistan",
+     "India",
+     "Laos",
+     "Thailand",
+     "Cambodia",
+     "Singapore",
+     "Malaysia",
+     "Vietnam",
+     "Taiwan",
+     "Philippines"
+    ],
+    "cves": [
+     "CVE-2026-42980"
+    ],
+    "iocs": [],
+    "malware": [
+     "GitDoor",
+     "GraphDoor"
+    ],
+    "platforms": [
+     "Windows"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [
+     "Asia",
+     "Africa",
+     "Latin America",
+     "South America",
+     "Caribbean"
+    ],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "diplomacy",
+     "military and defense",
+     "political"
+    ],
+    "severity": "high",
+    "summary": "Apiiro's analysis of GitHub commit history from Operation ShadowCloud revealed 80,409 espionage commands sent via the GitDoor backdoor against victims in 23 countries over two years, across 104 operator repositories. The Chinese-speaking operators deployed an n-day Windows kernel exploit, tooling to decrypt Signal databases, and appear to be preparing GitLab as a backup C2 channel.",
+    "techniques": [
+     {
+      "attack_id": "T1102",
+      "behaviour": "Used GitHub repositories and commits as command-and-control channel"
+     },
+     {
+      "attack_id": "T1068",
+      "behaviour": "Deployed Windows kernel exploit for privilege escalation (wdiag.exe)"
+     },
+     {
+      "attack_id": "T1059.001",
+      "behaviour": "Ran PowerShell scripts to probe proxy and GitLab/GitHub connectivity"
+     },
+     {
+      "attack_id": "T1005",
+      "behaviour": "Requested files from victims including government, military, credentials and mailbox data"
+     },
+     {
+      "attack_id": "T1083",
+      "behaviour": "Directory listings executed on compromised Exchange server"
+     }
+    ],
+    "victims": [
+     {
+      "country": "Philippines",
+      "organisation": "National Nutrition Council",
+      "sector": "government"
+     },
+     {
+      "country": "Taiwan",
+      "organisation": "Kuomintang (KMT)",
+      "sector": "political party"
+     },
+     {
+      "country": "",
+      "organisation": "Caribbean ministry",
+      "sector": "government"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T12:02:04+00:00",
+   "source": "The Hacker News",
+   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+   "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+  },
   "ee8b1c5bd7a18200": {
    "collected": "2026-11-30T20:17:39.125915+00:00",
    "extraction": {
@@ -24033,6 +24463,19 @@
     "calls": 3,
     "input_tokens": 2969,
     "output_tokens": 1033
+   }
+  },
+  {
+   "at": "2026-12-04T13:05:20.497362+00:00",
+   "seconds": 231.6,
+   "stats": {
+    "ai": 9
+   },
+   "usage": {
+    "cache_read_input_tokens": 33016,
+    "calls": 10,
+    "input_tokens": 14368,
+    "output_tokens": 4425
    }
   }
  ]

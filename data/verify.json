@@ -1,71 +1,39 @@
 {
 "pending": {
-"batch_id": "msgbatch_01Q7ZCsvoTp3exbgafLJRqZJ",
-"submitted_at": "2026-12-04T08:06:23+00:00",
+"batch_id": "msgbatch_01EHzDyGt8khP4qsXtfj7cyy",
+"submitted_at": "2026-12-04T13:09:12+00:00",
 "items": {
 "story-0": {
 "kind": "story",
-"sig": "654b272f9c396b27"
+"sig": "dcde77d5099fe91f"
 },
-"ioc-1": {
-"kind": "ioc",
-"key": "domain:tascredit-pay.com"
+"attribution-1": {
+"kind": "attribution",
+"key": "ee7a726909462928|Operation ShadowCloud"
 },
 "ioc-2": {
 "kind": "ioc",
-"key": "ip:31.22.91.156"
+"key": "ip:103.235.74.72"
 },
 "ioc-3": {
 "kind": "ioc",
-"key": "domain:tibetpost.net"
+"key": "ip:112.78.154.32"
 },
 "ioc-4": {
 "kind": "ioc",
-"key": "domain:buggergame.onl"
+"key": "domain:nas-lh.com"
 },
 "ioc-5": {
 "kind": "ioc",
-"key": "domain:rateclue.com"
+"key": "domain:a2.xlopz.cn"
 },
 "ioc-6": {
 "kind": "ioc",
-"key": "domain:m.needtowatchthelist.com"
+"key": "domain:snipp.codes-team.com"
 },
 "ioc-7": {
 "kind": "ioc",
-"key": "ip:204.76.203.216"
-},
-"ioc-8": {
-"kind": "ioc",
-"key": "ip:91.224.92.167"
-},
-"ioc-9": {
-"kind": "ioc",
-"key": "domain:buildersemp.sharepoint.com"
-},
-"ioc-10": {
-"kind": "ioc",
-"key": "domain:em4493.moments-notice.com"
-},
-"ioc-11": {
-"kind": "ioc",
-"key": "domain:em.newbooker.com"
-},
-"ioc-12": {
-"kind": "ioc",
-"key": "domain:url.newbooker.com"
-},
-"ioc-13": {
-"kind": "ioc",
-"key": "domain:url7489.newbooker.com"
-},
-"ioc-14": {
-"kind": "ioc",
-"key": "domain:gsgg.b-cdn.net"
-},
-"ioc-15": {
-"kind": "ioc",
-"key": "ip:180.232.236.101"
+"key": "domain:roblx.codes-team.com"
 }
 }
 },
@@ -355,6 +323,12 @@
 ],
 "reason": "The core story is AI-agent offensive frameworks (CAIRN, CyberStrikeAI) and related IR trends, while the UK ransomware ban, Foxconn/Accenture breaches, GitHub espionage, crypto analysis and PPLhost research are unrelated.",
 "checked_at": "2026-12-04"
+},
+"654b272f9c396b27": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports cover the exploitation of CVE-2026-87887 in the Acronis Backup plugin for cPanel/WHM and its addition to CISA's KEV catalog.",
+"checked_at": "2026-12-04"
 }
 },
 "attribution": {
@@ -569,7 +543,7 @@
 "2026-12-01": 191,
 "2026-12-02": 20,
 "2026-12-03": 40,
-"2026-12-04": 32
+"2026-12-04": 40
 },
 "iocs": {
 "domain:oskeysetup.com": {
@@ -966,12 +940,87 @@
 "verdict": "malicious",
 "reason": "The domain is reported as a payload/download host tied to APT29 watering-hole activity involving DarkSword and UltimateFingerprinter, with no sign of legitimate use.",
 "checked_at": "2026-12-04"
+},
+"domain:rateclue.com": {
+"verdict": "malicious",
+"reason": "The reports list rateclue[.]com as a payload/download domain tied to an EtherHiding-based campaign that delivers a Go installer and a Windows information stealer via fake game cheat lures.",
+"checked_at": "2026-12-04"
+},
+"domain:buggergame.onl": {
+"verdict": "malicious",
+"reason": "The domain is labeled as C2 in reports on a fake game cheat malware campaign tied to EtherHiding, a Go-based installer, and an information stealer.",
+"checked_at": "2026-12-04"
+},
+"domain:em.newbooker.com": {
+"verdict": "unclear",
+"reason": "The reports label it phishing, but em.newbooker.com looks like a subdomain of a legitimate booking-related brand (possibly a compromised or abused email-sending service), and no linked actor or supporting detail is given.",
+"checked_at": "2026-12-04"
+},
+"ip:91.224.92.167": {
+"verdict": "malicious",
+"reason": "The IP is linked to a rogue ScreenConnect client and the SCKit tool in a report on attackers exploiting a critical ScreenConnect flaw, though its exact role is not stated.",
+"checked_at": "2026-12-04"
+},
+"domain:tascredit-pay.com": {
+"verdict": "malicious",
+"reason": "The domain is linked to ErrTraffic, LOM, Macfinger and an airwp-online.php backdoor in a report on backdoored WordPress plugins, and its lookalike payment-themed name fits attacker infrastructure, though its exact role is unspecified.",
+"checked_at": "2026-12-04"
+},
+"ip:204.76.203.216": {
+"verdict": "unclear",
+"reason": "The report lists the IP with an unknown role and a link to Shahid Kaveh, but no detail confirms it is attacker infrastructure rather than a scanner or victim.",
+"checked_at": "2026-12-04"
+},
+"domain:m.needtowatchthelist.com": {
+"verdict": "malicious",
+"reason": "The reports identify this domain as C2 infrastructure for Protopterus spyware used against families of Azerbaijani political prisoners, and nothing suggests a legitimate service.",
+"checked_at": "2026-12-04"
+},
+"domain:url7489.newbooker.com": {
+"verdict": "malicious",
+"reason": "The reports list this subdomain as phishing infrastructure in a high-volume Microsoft 365 outage lure campaign, and the numbered 'url7489' subdomain pattern fits attacker-generated tracking or redirect links.",
+"checked_at": "2026-12-04"
+},
+"ip:31.22.91.156": {
+"verdict": "unclear",
+"reason": "The IP is linked to several suspected threat actors and AI-agent exploitation activity, but the reports give no specific role, so attacker infrastructure is plausible but unconfirmed.",
+"checked_at": "2026-12-04"
+},
+"domain:tibetpost.net": {
+"verdict": "unclear",
+"reason": "tibetpost.net appears to be a legitimate Tibet-focused news site, labeled 'compromised or legitimate' and linked to many APT groups, so it is likely a victim or lure target rather than confirmed attacker infrastructure.",
+"checked_at": "2026-12-04"
+},
+"domain:url.newbooker.com": {
+"verdict": "malicious",
+"reason": "The reports list this domain with a Phishing role in a high-volume Microsoft 365 outage lure campaign, and nothing indicates it is a legitimate service.",
+"checked_at": "2026-12-04"
+},
+"domain:em4493.moments-notice.com": {
+"verdict": "malicious",
+"reason": "The domain is listed as phishing infrastructure in a report on a high-volume Microsoft 365 outage lure campaign, and its random-looking subdomain is consistent with attacker-controlled use.",
+"checked_at": "2026-12-04"
+},
+"domain:gsgg.b-cdn.net": {
+"verdict": "malicious",
+"reason": "The domain is a BunnyCDN-hosted host reported as a payload/download source for GSocket (gs-netcat) tooling abused for stealthy C2, so it is plausibly attacker-used infrastructure despite the legitimate CDN provider.",
+"checked_at": "2026-12-04"
+},
+"ip:180.232.236.101": {
+"verdict": "unclear",
+"reason": "The IP appears only in a report on exploitation of the WP Rocket flaw, with no role or attribution given, so it could be attacker infrastructure or a victim/scanner but the material doesn't say.",
+"checked_at": "2026-12-04"
+},
+"domain:buildersemp.sharepoint.com": {
+"verdict": "malicious",
+"reason": "The reports list this SharePoint tenant as C2 for cloud-based backdoors (GraphDoor, GitDoor) in Operation ShadowCloud, where attackers abuse legitimate cloud services, so the subdomain is plausibly attacker-controlled despite the legitimate parent domain.",
+"checked_at": "2026-12-04"
 }
 },
 "usage": {
-"input_tokens": 152068,
-"output_tokens": 21132,
-"requests": 267
+"input_tokens": 161736,
+"output_tokens": 22503,
+"requests": 283
 },
 "victims": {}
 }

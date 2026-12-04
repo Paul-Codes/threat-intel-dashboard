@@ -11,7 +11,7 @@
     "2026-12-02": 0.13527,
     "2026-12-03": 0.13527
    },
-   "last_tracked": "2026-12-04T08:06:19.025143+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806241+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -47,7 +47,7 @@
     "2026-12-02": 0.00396,
     "2026-12-03": 0.00396
    },
-   "last_tracked": "2026-12-04T08:06:19.025146+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806246+00:00",
    "nvd": {
     "cvss": {
      "score": 5.5,
@@ -84,7 +84,7 @@
     "2026-12-02": 0.99497,
     "2026-12-03": 0.99497
    },
-   "last_tracked": "2026-12-04T08:06:19.025148+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806248+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -225,7 +225,7 @@
     "2026-12-02": 0.99945,
     "2026-12-03": 0.99945
    },
-   "last_tracked": "2026-12-04T08:06:19.025150+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806250+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -367,7 +367,7 @@
     "2026-12-02": 0.20089,
     "2026-12-03": 0.20089
    },
-   "last_tracked": "2026-12-04T08:06:19.025152+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806251+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -447,7 +447,7 @@
     "2026-12-02": 0.99999,
     "2026-12-03": 0.99999
    },
-   "last_tracked": "2026-12-04T08:06:19.025153+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806253+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -590,7 +590,7 @@
     "2026-12-02": 0.93289,
     "2026-12-03": 0.93289
    },
-   "last_tracked": "2026-12-04T08:06:19.025155+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806255+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -670,7 +670,7 @@
     "2026-12-02": 0.52199,
     "2026-12-03": 0.52199
    },
-   "last_tracked": "2026-12-04T08:06:19.025156+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806256+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -808,7 +808,7 @@
    "epss_history": {
     "2026-12-03": 0.9971
    },
-   "last_tracked": "2026-12-04T08:06:19.025157+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806258+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -951,7 +951,7 @@
     "2026-12-02": 0.14184,
     "2026-12-03": 0.14184
    },
-   "last_tracked": "2026-12-04T08:06:19.025158+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806259+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -1061,7 +1061,7 @@
     "2026-12-02": 0.99389,
     "2026-12-03": 0.99389
    },
-   "last_tracked": "2026-12-04T08:06:19.025159+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806261+00:00",
    "nvd": {
     "cvss": {
      "score": 5.5,
@@ -1246,7 +1246,7 @@
     "2026-12-02": 0.99865,
     "2026-12-03": 0.99865
    },
-   "last_tracked": "2026-12-04T08:06:19.025161+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806262+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -1393,7 +1393,7 @@
     "2026-12-02": 0.45063,
     "2026-12-03": 0.45063
    },
-   "last_tracked": "2026-12-04T08:06:19.025162+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806264+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -1484,7 +1484,7 @@
     "2026-12-02": 0.99999,
     "2026-12-03": 0.99999
    },
-   "last_tracked": "2026-12-04T08:06:19.025163+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806265+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -1601,7 +1601,7 @@
     "2026-12-02": 0.99999,
     "2026-12-03": 0.99999
    },
-   "last_tracked": "2026-12-04T08:06:19.025164+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806267+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -1723,7 +1723,7 @@
     "2026-12-02": 0.78684,
     "2026-12-03": 0.78684
    },
-   "last_tracked": "2026-12-04T08:06:19.025165+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806269+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -1859,7 +1859,7 @@
     "2026-12-02": 0.99996,
     "2026-12-03": 0.99996
    },
-   "last_tracked": "2026-12-04T08:06:19.025166+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806270+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -2046,7 +2046,7 @@
     "2026-12-02": 0.99999,
     "2026-12-03": 0.99999
    },
-   "last_tracked": "2026-12-04T08:06:19.025168+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806272+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -2163,7 +2163,7 @@
     "2026-12-02": 0.011,
     "2026-12-03": 0.011
    },
-   "last_tracked": "2026-12-04T08:06:19.025168+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806273+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -2197,7 +2197,7 @@
    "epss_history": {
     "2026-12-03": 0.96977
    },
-   "last_tracked": "2026-12-04T08:06:19.025170+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806275+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -2264,7 +2264,7 @@
     "2026-12-02": 0.92795,
     "2026-12-03": 0.92795
    },
-   "last_tracked": "2026-12-04T08:06:19.025171+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806276+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -2407,7 +2407,7 @@
     "2026-12-02": 0.01573,
     "2026-12-03": 0.01573
    },
-   "last_tracked": "2026-12-04T08:06:19.025172+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806278+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -2442,7 +2442,7 @@
     "2026-12-02": 0.99781,
     "2026-12-03": 0.99781
    },
-   "last_tracked": "2026-12-04T08:06:19.025173+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806279+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -2585,7 +2585,7 @@
     "2026-12-02": 0.02184,
     "2026-12-03": 0.02184
    },
-   "last_tracked": "2026-12-04T08:06:19.025174+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806281+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -2622,7 +2622,7 @@
     "2026-12-02": 0.0294,
     "2026-12-03": 0.0294
    },
-   "last_tracked": "2026-12-04T08:06:19.025175+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806282+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -2659,7 +2659,7 @@
     "2026-12-02": 0.13443,
     "2026-12-03": 0.13443
    },
-   "last_tracked": "2026-12-04T08:06:19.025176+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806284+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -2750,7 +2750,7 @@
     "2026-12-02": 0.99234,
     "2026-12-03": 0.99234
    },
-   "last_tracked": "2026-12-04T08:06:19.025177+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806286+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -2799,7 +2799,7 @@
     "2026-12-02": 0.9978,
     "2026-12-03": 0.9978
    },
-   "last_tracked": "2026-12-04T08:06:19.025178+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806287+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -2940,7 +2940,7 @@
     "2026-12-02": 0.99998,
     "2026-12-03": 0.99998
    },
-   "last_tracked": "2026-12-04T08:06:19.025179+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806288+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -3088,7 +3088,7 @@
     "2026-12-02": 0.99999,
     "2026-12-03": 0.99999
    },
-   "last_tracked": "2026-12-04T08:06:19.025180+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806290+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -3228,7 +3228,7 @@
     "2026-12-02": 0.0309,
     "2026-12-03": 0.0309
    },
-   "last_tracked": "2026-12-04T08:06:19.025182+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806292+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -3291,7 +3291,7 @@
     "2026-12-02": 0.99999,
     "2026-12-03": 0.99999
    },
-   "last_tracked": "2026-12-04T08:06:19.025183+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806293+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -3355,7 +3355,7 @@
     "2026-12-02": 0.01032,
     "2026-12-03": 0.01032
    },
-   "last_tracked": "2026-12-04T08:06:19.025184+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806295+00:00",
    "nvd": {
     "cvss": {
      "score": 5.5,
@@ -3408,7 +3408,7 @@
     "2026-12-02": 0.99813,
     "2026-12-03": 0.99813
    },
-   "last_tracked": "2026-12-04T08:06:19.025185+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806296+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -3552,7 +3552,7 @@
     "2026-12-02": 0.2677,
     "2026-12-03": 0.2677
    },
-   "last_tracked": "2026-12-04T08:06:19.025186+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806298+00:00",
    "nvd": {
     "cvss": {
      "score": 7.2,
@@ -3624,7 +3624,7 @@
     "2026-12-02": 0.54571,
     "2026-12-03": 0.54571
    },
-   "last_tracked": "2026-12-04T08:06:19.025187+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806299+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -3673,7 +3673,7 @@
     "2026-12-02": 0.17355,
     "2026-12-03": 0.17355
    },
-   "last_tracked": "2026-12-04T08:06:19.025188+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806300+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -3720,7 +3720,7 @@
    "epss_history": {
     "2026-12-03": 0.99985
    },
-   "last_tracked": "2026-12-04T08:06:19.025188+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806302+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -3864,7 +3864,7 @@
    "epss_history": {
     "2026-12-03": 0.85223
    },
-   "last_tracked": "2026-12-04T08:06:19.025189+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806303+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -3927,7 +3927,7 @@
     "2026-12-02": 0.29517,
     "2026-12-03": 0.29517
    },
-   "last_tracked": "2026-12-04T08:06:19.025191+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806305+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -3972,7 +3972,7 @@
     "2026-12-02": 0.02415,
     "2026-12-03": 0.02415
    },
-   "last_tracked": "2026-12-04T08:06:19.025191+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806306+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -4025,7 +4025,7 @@
     "2026-12-02": 0.01016,
     "2026-12-03": 0.01016
    },
-   "last_tracked": "2026-12-04T08:06:19.025192+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806307+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -4074,7 +4074,7 @@
     "2026-12-02": 0.02367,
     "2026-12-03": 0.02367
    },
-   "last_tracked": "2026-12-04T08:06:19.025193+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806309+00:00",
    "nvd": {
     "cvss": {
      "score": 6.0,
@@ -4131,7 +4131,7 @@
     "2026-12-02": 0.98924,
     "2026-12-03": 0.98924
    },
-   "last_tracked": "2026-12-04T08:06:19.025195+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806310+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -4274,7 +4274,7 @@
     "2026-12-02": 0.99992,
     "2026-12-03": 0.99992
    },
-   "last_tracked": "2026-12-04T08:06:19.025195+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806312+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -4418,7 +4418,7 @@
     "2026-12-02": 0.05092,
     "2026-12-03": 0.05092
    },
-   "last_tracked": "2026-12-04T08:06:19.025196+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806313+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -4477,7 +4477,7 @@
     "2026-12-02": 0.01102,
     "2026-12-03": 0.01102
    },
-   "last_tracked": "2026-12-04T08:06:19.025197+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806315+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -4522,7 +4522,7 @@
     "2026-12-02": 0.99731,
     "2026-12-03": 0.99731
    },
-   "last_tracked": "2026-12-04T08:06:19.025198+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806316+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -4673,7 +4673,7 @@
     "2026-12-02": 0.99922,
     "2026-12-03": 0.99922
    },
-   "last_tracked": "2026-12-04T08:06:19.025199+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806318+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -4821,7 +4821,7 @@
     "2026-12-02": 0.0472,
     "2026-12-03": 0.0472
    },
-   "last_tracked": "2026-12-04T08:06:19.025200+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806319+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -4885,7 +4885,7 @@
     "2026-12-02": 0.98795,
     "2026-12-03": 0.98795
    },
-   "last_tracked": "2026-12-04T08:06:19.025201+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806321+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -4965,7 +4965,7 @@
     "2026-12-02": 0.94287,
     "2026-12-03": 0.94287
    },
-   "last_tracked": "2026-12-04T08:06:19.025202+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806323+00:00",
    "nvd": {
     "cvss": {
      "score": 8.4,
@@ -5108,7 +5108,7 @@
     "2026-12-02": 0.96119,
     "2026-12-03": 0.96119
    },
-   "last_tracked": "2026-12-04T08:06:19.025203+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806324+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -5206,7 +5206,7 @@
     "2026-12-02": 0.00645,
     "2026-12-03": 0.00645
    },
-   "last_tracked": "2026-12-04T08:06:19.025205+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806326+00:00",
    "nvd": {
     "cvss": {
      "score": 6.1,
@@ -5249,7 +5249,7 @@
     "2026-12-02": 0.00499,
     "2026-12-03": 0.00499
    },
-   "last_tracked": "2026-12-04T08:06:19.025206+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806327+00:00",
    "nvd": {
     "cvss": {
      "score": 7.0,
@@ -5294,7 +5294,7 @@
     "2026-12-02": 0.60662,
     "2026-12-03": 0.60662
    },
-   "last_tracked": "2026-12-04T08:06:19.025207+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806329+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -5353,7 +5353,7 @@
     "2026-12-02": 0.2014,
     "2026-12-03": 0.2014
    },
-   "last_tracked": "2026-12-04T08:06:19.025208+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806330+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -5407,7 +5407,7 @@
     "2026-12-02": 0.01822,
     "2026-12-03": 0.01822
    },
-   "last_tracked": "2026-12-04T08:06:19.025209+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806332+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -5458,7 +5458,7 @@
     "2026-12-02": 0.00709,
     "2026-12-03": 0.00709
    },
-   "last_tracked": "2026-12-04T08:06:19.025210+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806334+00:00",
    "nvd": {
     "cvss": {
      "score": 7.4,
@@ -5516,7 +5516,7 @@
     "2026-12-02": 0.01744,
     "2026-12-03": 0.01744
    },
-   "last_tracked": "2026-12-04T08:06:19.025211+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806335+00:00",
    "nvd": {
     "cvss": {
      "score": 7.4,
@@ -5716,7 +5716,7 @@
     "2026-12-02": 0.00441,
     "2026-12-03": 0.00441
    },
-   "last_tracked": "2026-12-04T08:06:19.025212+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806337+00:00",
    "nvd": {
     "cvss": {
      "score": 7.4,
@@ -5761,7 +5761,7 @@
     "2026-12-02": 0.00141,
     "2026-12-03": 0.00141
    },
-   "last_tracked": "2026-12-04T08:06:19.025213+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806338+00:00",
    "nvd": {
     "cvss": {
      "score": 2.3,
@@ -5809,7 +5809,7 @@
     "2026-12-02": 0.00302,
     "2026-12-03": 0.00302
    },
-   "last_tracked": "2026-12-04T08:06:19.025214+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806340+00:00",
    "nvd": {
     "cvss": {
      "score": 8.3,
@@ -5845,7 +5845,7 @@
     "2026-12-02": 0.00398,
     "2026-12-03": 0.00398
    },
-   "last_tracked": "2026-12-04T08:06:19.025215+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806341+00:00",
    "nvd": {
     "cvss": {
      "score": 9.5,
@@ -5886,7 +5886,7 @@
     "2026-12-02": 0.00779,
     "2026-12-03": 0.00779
    },
-   "last_tracked": "2026-12-04T08:06:19.025216+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806343+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -5945,7 +5945,72 @@
     "2026-12-02": 0.00719,
     "2026-12-03": 0.00719
    },
-   "last_tracked": "2026-12-03T17:09:30.683331+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806345+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122"
+    ],
+    "description": "Heap-based buffer overflow in Windows ODBC Driver allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:18:11.593",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-04T13:07:15.293955+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-03T08:37:53.541592+00:00"
   },
@@ -5961,7 +6026,7 @@
     "2026-12-02": 0.00169,
     "2026-12-03": 0.00169
    },
-   "last_tracked": "2026-12-04T08:06:19.025217+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806346+00:00",
    "nvd": {
     "cvss": {
      "score": 8.6,
@@ -5986,6 +6051,40 @@
    "pocs": [],
    "pocs_fetched": "2026-12-03T08:37:53.650676+00:00"
   },
+  "CVE-2026-109457": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.56573,
+    "score": 0.00758
+   },
+   "epss_history": {
+    "2026-12-03": 0.00758
+   },
+   "last_tracked": "2026-12-04T13:09:07.806347+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.0,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-78"
+    ],
+    "description": "Improper neutralization of special elements used in an os command ('os command injection') in Azure CLI allows an authorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Azure Machine Learning",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:18:14.803",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-12-04T13:07:08.683168+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:08:55.173644+00:00"
+  },
   "CVE-2026-109459": {
    "epss": {
     "date": "2026-12-03",
@@ -5998,7 +6097,7 @@
     "2026-12-02": 0.00876,
     "2026-12-03": 0.00876
    },
-   "last_tracked": "2026-12-04T08:06:19.025218+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806349+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -6067,6 +6166,156 @@
    "pocs": [],
    "pocs_fetched": "2026-12-03T08:37:53.759343+00:00"
   },
+  "CVE-2026-109463": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.671,
+    "score": 0.01115
+   },
+   "epss_history": {
+    "2026-12-03": 0.01115
+   },
+   "last_tracked": "2026-12-04T13:09:07.806351+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-502"
+    ],
+    "description": "Deserialization of untrusted data in Windows DNS allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012 R2",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:18:15.410",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-04T13:07:02.070911+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:08:55.280345+00:00"
+  },
+  "CVE-2026-109464": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.80583,
+    "score": 0.0192
+   },
+   "epss_history": {
+    "2026-12-03": 0.0192
+   },
+   "last_tracked": "2026-12-04T13:09:07.806352+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-502"
+    ],
+    "description": "Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft SharePoint Server Subscription Edition",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:18:15.607",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-04T13:06:55.295905+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:08:55.379467+00:00"
+  },
+  "CVE-2026-109467": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.55523,
+    "score": 0.00727
+   },
+   "epss_history": {
+    "2026-12-03": 0.00727
+   },
+   "last_tracked": "2026-12-04T13:09:07.806354+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.9,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:L",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-287"
+    ],
+    "description": "Improper authentication in Azure DevOps allows an authorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Azure DevOps",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Azure DevOps Server 2025",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:18:15.890",
+    "status": "Undergoing Analysis"
+   },
+   "nvd_fetched": "2026-12-04T13:06:48.661401+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:08:55.492638+00:00"
+  },
   "CVE-2026-109469": {
    "epss": {
     "date": "2026-12-03",
@@ -6079,7 +6328,7 @@
     "2026-12-02": 0.01221,
     "2026-12-03": 0.01221
    },
-   "last_tracked": "2026-12-04T08:06:19.025219+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806355+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -6103,6 +6352,40 @@
    "nvd_fetched": "2026-12-01T07:10:08.745703+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-03T08:37:53.878022+00:00"
+  },
+  "CVE-2026-109472": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.76465,
+    "score": 0.0159
+   },
+   "epss_history": {
+    "2026-12-03": 0.0159
+   },
+   "last_tracked": "2026-12-04T13:09:07.806357+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-502"
+    ],
+    "description": "Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft SharePoint Server Subscription Edition",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:18:16.043",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-04T13:06:42.043591+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:08:55.606253+00:00"
   },
   "CVE-2026-109473": {
    "epss": {
@@ -6182,6 +6465,114 @@
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:50.457419+00:00"
   },
+  "CVE-2026-109487": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.54176,
+    "score": 0.00689
+   },
+   "epss_history": {
+    "2026-12-03": 0.00689
+   },
+   "last_tracked": "2026-12-04T13:09:07.806359+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "Use after free in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft 365 Apps for Enterprise",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office 365 for Mac",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2024",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:18:17.593",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-04T13:06:35.406473+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:08:55.705957+00:00"
+  },
+  "CVE-2026-109491": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.54246,
+    "score": 0.00691
+   },
+   "epss_history": {
+    "2026-12-03": 0.00691
+   },
+   "last_tracked": "2026-12-04T13:09:07.806360+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft 365 Apps for Enterprise",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office 365 for Mac",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC 2024",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2021",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft Office LTSC for Mac 2024",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:18:17.767",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-04T13:06:28.796702+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:08:55.801798+00:00"
+  },
   "CVE-2026-109618": {
    "epss": {
     "date": "2026-12-03",
@@ -6194,7 +6585,7 @@
     "2026-12-02": 0.99999,
     "2026-12-03": 0.99999
    },
-   "last_tracked": "2026-12-04T08:06:19.025220+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806362+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -6384,7 +6775,7 @@
     "2026-12-02": 0.99999,
     "2026-12-03": 0.99999
    },
-   "last_tracked": "2026-12-04T08:06:19.025221+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806363+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -6574,7 +6965,7 @@
     "2026-12-02": 0.00178,
     "2026-12-03": 0.00178
    },
-   "last_tracked": "2026-12-04T08:06:19.025222+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806365+00:00",
    "nvd": {
     "cvss": {
      "score": 7.0,
@@ -6611,7 +7002,7 @@
     "2026-12-02": 0.01104,
     "2026-12-03": 0.01104
    },
-   "last_tracked": "2026-12-04T08:06:19.025223+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806366+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -6764,7 +7155,7 @@
     "2026-12-02": 0.01081,
     "2026-12-03": 0.01081
    },
-   "last_tracked": "2026-12-04T08:06:19.025224+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806368+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -6929,7 +7320,7 @@
     "2026-12-02": 0.01081,
     "2026-12-03": 0.01081
    },
-   "last_tracked": "2026-12-04T08:06:19.025225+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806369+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -6974,7 +7365,7 @@
     "2026-12-02": 0.99987,
     "2026-12-03": 0.99987
    },
-   "last_tracked": "2026-12-04T08:06:19.025226+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806371+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -7162,7 +7553,7 @@
     "2026-12-02": 0.66465,
     "2026-12-03": 0.66465
    },
-   "last_tracked": "2026-12-04T08:06:19.025227+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806372+00:00",
    "nvd": {
     "cvss": {
      "score": 8.6,
@@ -7227,7 +7618,7 @@
     "2026-12-02": 0.01316,
     "2026-12-03": 0.01316
    },
-   "last_tracked": "2026-12-04T08:06:19.025228+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806374+00:00",
    "nvd": {
     "cvss": {
      "score": 4.3,
@@ -7285,7 +7676,7 @@
     "2026-12-02": 0.00314,
     "2026-12-03": 0.00314
    },
-   "last_tracked": "2026-12-04T08:06:19.025229+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806375+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -7326,7 +7717,7 @@
     "2026-12-02": 0.00125,
     "2026-12-03": 0.00125
    },
-   "last_tracked": "2026-12-04T08:06:19.025230+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806376+00:00",
    "nvd": {
     "cvss": {
      "score": 5.1,
@@ -7365,7 +7756,7 @@
     "2026-12-02": 0.01342,
     "2026-12-03": 0.01342
    },
-   "last_tracked": "2026-12-04T08:06:19.025231+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806378+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -7605,7 +7996,7 @@
     "2026-12-02": 0.01369,
     "2026-12-03": 0.01369
    },
-   "last_tracked": "2026-12-04T08:06:19.025232+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806379+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -7709,7 +8100,7 @@
     "2026-12-02": 0.14872,
     "2026-12-03": 0.14872
    },
-   "last_tracked": "2026-12-04T08:06:19.025233+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806381+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -7804,7 +8195,7 @@
     "2026-12-02": 0.00771,
     "2026-12-03": 0.00771
    },
-   "last_tracked": "2026-12-04T08:06:19.025234+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806382+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -7886,7 +8277,7 @@
     "2026-12-02": 0.00524,
     "2026-12-03": 0.00524
    },
-   "last_tracked": "2026-12-04T08:06:19.025235+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806384+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -8001,7 +8392,7 @@
     "2026-12-02": 0.00627,
     "2026-12-03": 0.00628
    },
-   "last_tracked": "2026-12-04T08:06:19.025236+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806385+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -8152,7 +8543,7 @@
     "2026-12-02": 0.00535,
     "2026-12-03": 0.00535
    },
-   "last_tracked": "2026-12-04T08:06:19.025238+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806386+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -8365,7 +8756,7 @@
     "2026-12-02": 0.00913,
     "2026-12-03": 0.00913
    },
-   "last_tracked": "2026-12-04T08:06:19.025239+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806388+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -8594,7 +8985,7 @@
     "2026-12-02": 0.01146,
     "2026-12-03": 0.01146
    },
-   "last_tracked": "2026-12-04T08:06:19.025240+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806389+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -8619,16 +9010,143 @@
    "pocs": [],
    "pocs_fetched": "2026-12-03T08:37:56.947042+00:00"
   },
-  "CVE-2026-114169": {
+  "CVE-2026-114164": {
    "epss": {
-    "date": "2026-11-30",
-    "percentile": 0.55108,
-    "score": 0.00837
+    "date": "2026-12-03",
+    "percentile": 0.59988,
+    "score": 0.00869
    },
    "epss_history": {
-    "2026-11-30": 0.00837
+    "2026-12-03": 0.00869
    },
-   "last_tracked": "2026-12-01T14:21:54.232941+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806391+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-191"
+    ],
+    "description": "Integer underflow (wrap or wraparound) in Microsoft Windows Codecs Library allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "HEVC Video Extensions",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "HEVC Video Extensions for Licensed Applications",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "HEVC Video Extensions from Device Manufacturer",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:19:09.963",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-12-04T13:06:22.152944+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:08:55.892777+00:00"
+  },
+  "CVE-2026-114165": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.44793,
+    "score": 0.00505
+   },
+   "epss_history": {
+    "2026-12-03": 0.00505
+   },
+   "last_tracked": "2026-12-04T13:09:07.806392+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Windows Codecs Library allows an unauthorized attacker to execute code locally.",
+    "products": [
+     {
+      "product": "HEVC Video Extensions",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "HEVC Video Extensions for Licensed Applications",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "HEVC Video Extensions from Device Manufacturer",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:19:10.107",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-12-04T13:06:15.502796+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:08:55.991145+00:00"
+  },
+  "CVE-2026-114167": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.3944,
+    "score": 0.00433
+   },
+   "epss_history": {
+    "2026-12-03": 0.00433
+   },
+   "last_tracked": "2026-12-04T13:09:07.806393+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft Windows Codecs Library allows an unauthorized attacker to execute code locally.",
+    "products": [
+     {
+      "product": "HEVC Video Extensions",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "HEVC Video Extensions for Licensed Applications",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "HEVC Video Extensions from Device Manufacturer",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:19:10.397",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-12-04T13:06:08.875258+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:08:56.094610+00:00"
+  },
+  "CVE-2026-114169": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.63645,
+    "score": 0.0099
+   },
+   "epss_history": {
+    "2026-11-30": 0.00837,
+    "2026-12-03": 0.0099
+   },
+   "last_tracked": "2026-12-04T13:09:07.806395+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -8651,7 +9169,7 @@
    },
    "nvd_fetched": "2026-12-01T07:06:19.856964+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-11-30T21:29:09.181441+00:00"
+   "pocs_fetched": "2026-12-04T13:08:56.209095+00:00"
   },
   "CVE-2026-114202": {
    "epss": {
@@ -8712,7 +9230,7 @@
     "2026-12-02": 0.10202,
     "2026-12-03": 0.10202
    },
-   "last_tracked": "2026-12-04T08:06:19.025240+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806396+00:00",
    "nvd": {
     "cvss": {
      "score": 7.7,
@@ -8778,7 +9296,7 @@
     "2026-12-02": 0.00506,
     "2026-12-03": 0.00506
    },
-   "last_tracked": "2026-12-04T08:06:19.025241+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806398+00:00",
    "nvd": {
     "cvss": {
      "score": 9.9,
@@ -8815,7 +9333,7 @@
     "2026-12-02": 0.72539,
     "2026-12-03": 0.72539
    },
-   "last_tracked": "2026-12-04T08:06:19.025243+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806399+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -9107,7 +9625,7 @@
     "2026-12-02": 0.12579,
     "2026-12-03": 0.12579
    },
-   "last_tracked": "2026-12-04T08:06:19.025244+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806401+00:00",
    "nvd": {
     "cvss": {
      "score": 9.4,
@@ -9157,7 +9675,7 @@
    "epss_history": {
     "2026-12-03": 0.00544
    },
-   "last_tracked": "2026-12-04T08:06:19.025245+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806402+00:00",
    "nvd": {
     "cvss": {
      "score": 5.1,
@@ -9194,7 +9712,7 @@
     "2026-12-02": 0.77091,
     "2026-12-03": 0.77091
    },
-   "last_tracked": "2026-12-04T08:06:19.025246+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806404+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -9324,7 +9842,7 @@
     "2026-12-02": 0.43693,
     "2026-12-03": 0.43693
    },
-   "last_tracked": "2026-12-04T08:06:19.025247+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806405+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -9413,7 +9931,7 @@
     "2026-12-02": 0.08959,
     "2026-12-03": 0.08959
    },
-   "last_tracked": "2026-12-04T08:06:19.025248+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806407+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -9494,7 +10012,7 @@
     "2026-12-02": 0.00765,
     "2026-12-03": 0.00765
    },
-   "last_tracked": "2026-12-04T08:06:19.025249+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806408+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -9613,7 +10131,7 @@
     "2026-12-02": 0.01023,
     "2026-12-03": 0.01023
    },
-   "last_tracked": "2026-12-04T08:06:19.025250+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806410+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -9694,7 +10212,7 @@
     "2026-12-02": 0.01001,
     "2026-12-03": 0.01001
    },
-   "last_tracked": "2026-12-04T08:06:19.025251+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806411+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -9775,7 +10293,7 @@
     "2026-12-02": 0.01176,
     "2026-12-03": 0.01176
    },
-   "last_tracked": "2026-12-04T08:06:19.025252+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806413+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -10623,7 +11141,7 @@
     "2026-12-02": 0.11185,
     "2026-12-03": 0.11185
    },
-   "last_tracked": "2026-12-04T08:06:19.025253+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806414+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -11023,7 +11541,7 @@
     "2026-12-02": 0.03788,
     "2026-12-03": 0.03788
    },
-   "last_tracked": "2026-12-04T08:06:19.025254+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806416+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -11072,7 +11590,7 @@
     "2026-12-02": 0.00184,
     "2026-12-03": 0.00184
    },
-   "last_tracked": "2026-12-04T08:06:19.025255+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806417+00:00",
    "nvd": {
     "cvss": {
      "score": 4.6,
@@ -11187,7 +11705,7 @@
     "2026-12-02": 0.28224,
     "2026-12-03": 0.28224
    },
-   "last_tracked": "2026-12-04T08:06:19.025256+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806419+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -11466,7 +11984,7 @@
     "2026-12-02": 0.0093,
     "2026-12-03": 0.0093
    },
-   "last_tracked": "2026-12-04T08:06:19.025257+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806420+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -11605,7 +12123,7 @@
     "2026-12-02": 0.01583,
     "2026-12-03": 0.01583
    },
-   "last_tracked": "2026-12-04T08:06:19.025258+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806422+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -12122,7 +12640,7 @@
     "2026-12-02": 0.00894,
     "2026-12-03": 0.00894
    },
-   "last_tracked": "2026-12-04T08:06:19.025259+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806423+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -12403,7 +12921,7 @@
     "2026-12-02": 0.01254,
     "2026-12-03": 0.01254
    },
-   "last_tracked": "2026-12-04T08:06:19.025260+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806425+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -12640,7 +13158,7 @@
    "pocs_fetched": "2026-12-03T08:37:59.964403+00:00"
   },
   "CVE-2026-120704": {
-   "last_tracked": "2026-12-04T08:06:19.025262+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806426+00:00",
    "nvd": {},
    "nvd_fetched": "2026-11-30T21:35:22.770177+00:00",
    "pocs": [],
@@ -12657,7 +13175,7 @@
     "2026-12-02": 0.22743,
     "2026-12-03": 0.22743
    },
-   "last_tracked": "2026-12-04T08:06:19.025263+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806428+00:00",
    "nvd": {
     "cvss": {
      "score": 8.6,
@@ -12702,7 +13220,7 @@
     "2026-12-02": 0.00391,
     "2026-12-03": 0.00391
    },
-   "last_tracked": "2026-12-04T08:06:19.025264+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806429+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -12956,7 +13474,7 @@
     "2026-12-02": 0.00407,
     "2026-12-03": 0.00407
    },
-   "last_tracked": "2026-12-04T08:06:19.025265+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806431+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -12996,7 +13514,7 @@
     "2026-12-02": 0.00466,
     "2026-12-03": 0.00466
    },
-   "last_tracked": "2026-12-04T08:06:19.025266+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806432+00:00",
    "nvd": {
     "cvss": {
      "score": 6.3,
@@ -13044,7 +13562,7 @@
     "2026-12-02": 0.01988,
     "2026-12-03": 0.01988
    },
-   "last_tracked": "2026-12-04T08:06:19.025267+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806434+00:00",
    "nvd": {
     "cvss": {
      "score": 6.9,
@@ -14096,7 +14614,7 @@
     "2026-12-02": 0.0033,
     "2026-12-03": 0.0033
    },
-   "last_tracked": "2026-12-04T08:06:19.025292+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806435+00:00",
    "nvd": {
     "cvss": {
      "score": 7.4,
@@ -14119,7 +14637,7 @@
    },
    "nvd_fetched": "2026-12-03T08:35:36.043568+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:15.745510+00:00"
+   "pocs_fetched": "2026-12-04T13:08:56.343771+00:00"
   },
   "CVE-2026-121174": {
    "epss": {
@@ -14166,7 +14684,7 @@
     "2026-12-02": 0.00575,
     "2026-12-03": 0.00575
    },
-   "last_tracked": "2026-12-04T08:06:19.025293+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806436+00:00",
    "nvd": {
     "cvss": {
      "score": 9.6,
@@ -14189,7 +14707,7 @@
    },
    "nvd_fetched": "2026-12-03T08:35:29.357107+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:15.855954+00:00"
+   "pocs_fetched": "2026-12-04T13:08:56.468703+00:00"
   },
   "CVE-2026-121805": {
    "epss": {
@@ -14245,7 +14763,7 @@
     "2026-12-02": 0.1637,
     "2026-12-03": 0.1637
    },
-   "last_tracked": "2026-12-04T08:06:19.025295+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806438+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -14368,7 +14886,7 @@
     "2026-12-02": 0.00995,
     "2026-12-03": 0.00995
    },
-   "last_tracked": "2026-12-04T08:06:19.025296+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806439+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -14405,7 +14923,7 @@
     "2026-12-02": 0.46134,
     "2026-12-03": 0.46134
    },
-   "last_tracked": "2026-12-04T08:06:19.025297+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806440+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -14593,7 +15111,7 @@
     "2026-12-02": 0.03269,
     "2026-12-03": 0.03269
    },
-   "last_tracked": "2026-12-04T08:06:19.025298+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806442+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -14657,7 +15175,7 @@
     "2026-12-02": 0.89631,
     "2026-12-03": 0.89631
    },
-   "last_tracked": "2026-12-04T08:06:19.025298+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806443+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -14800,7 +15318,7 @@
     "2026-12-02": 0.01014,
     "2026-12-03": 0.01014
    },
-   "last_tracked": "2026-12-04T08:06:19.025300+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806445+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -14845,7 +15363,7 @@
     "2026-12-02": 0.22445,
     "2026-12-03": 0.22445
    },
-   "last_tracked": "2026-12-04T08:06:19.025301+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806446+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -14997,7 +15515,7 @@
     "2026-12-02": 0.18333,
     "2026-12-03": 0.18333
    },
-   "last_tracked": "2026-12-04T08:06:19.025302+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806448+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -15119,7 +15637,7 @@
     "2026-12-02": 0.00684,
     "2026-12-03": 0.00684
    },
-   "last_tracked": "2026-12-04T08:06:19.025303+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806449+00:00",
    "nvd": {
     "cvss": {
      "score": 6.9,
@@ -15168,7 +15686,7 @@
     "2026-12-02": 0.0493,
     "2026-12-03": 0.0493
    },
-   "last_tracked": "2026-12-04T08:06:19.025304+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806451+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -15277,7 +15795,7 @@
     "2026-12-02": 0.20709,
     "2026-12-03": 0.20709
    },
-   "last_tracked": "2026-12-04T08:06:19.025305+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806452+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -15341,7 +15859,7 @@
     "2026-12-02": 0.01167,
     "2026-12-03": 0.01167
    },
-   "last_tracked": "2026-12-04T08:06:19.025306+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806454+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -15390,7 +15908,7 @@
     "2026-12-02": 0.01192,
     "2026-12-03": 0.01192
    },
-   "last_tracked": "2026-12-04T08:06:19.025307+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806455+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -15439,7 +15957,7 @@
     "2026-12-02": 0.0119,
     "2026-12-03": 0.0119
    },
-   "last_tracked": "2026-12-04T08:06:19.025307+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806457+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -15488,7 +16006,7 @@
     "2026-12-02": 0.0119,
     "2026-12-03": 0.0119
    },
-   "last_tracked": "2026-12-04T08:06:19.025308+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806458+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -15637,7 +16155,7 @@
     "2026-12-02": 0.24894,
     "2026-12-03": 0.24894
    },
-   "last_tracked": "2026-12-04T08:06:19.025310+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806460+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -15716,7 +16234,7 @@
     "2026-12-02": 0.01743,
     "2026-12-03": 0.01743
    },
-   "last_tracked": "2026-12-04T08:06:19.025311+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806462+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -15753,7 +16271,7 @@
     "2026-12-02": 0.00365,
     "2026-12-03": 0.00365
    },
-   "last_tracked": "2026-12-04T08:06:19.025312+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806463+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -15798,7 +16316,7 @@
     "2026-12-02": 0.04937,
     "2026-12-03": 0.04937
    },
-   "last_tracked": "2026-12-04T08:06:19.025313+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806465+00:00",
    "nvd": {
     "cvss": {
      "score": 8.9,
@@ -15836,7 +16354,7 @@
     "2026-12-02": 0.00368,
     "2026-12-03": 0.00368
    },
-   "last_tracked": "2026-12-04T08:06:19.025314+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806466+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -15873,7 +16391,7 @@
     "2026-12-02": 0.00643,
     "2026-12-03": 0.00643
    },
-   "last_tracked": "2026-12-04T08:06:19.025315+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806468+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -15907,7 +16425,7 @@
    "epss_history": {
     "2026-12-03": 0.02885
    },
-   "last_tracked": "2026-12-04T08:06:19.025315+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806469+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -15971,7 +16489,7 @@
     "2026-12-02": 0.00337,
     "2026-12-03": 0.00337
    },
-   "last_tracked": "2026-12-04T08:06:19.025316+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806471+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -15994,7 +16512,7 @@
    },
    "nvd_fetched": "2026-12-03T08:35:09.072972+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:15.958508+00:00"
+   "pocs_fetched": "2026-12-04T13:08:56.604228+00:00"
   },
   "CVE-2026-125132": {
    "epss": {
@@ -16008,7 +16526,7 @@
     "2026-12-02": 0.00838,
     "2026-12-03": 0.00838
    },
-   "last_tracked": "2026-12-04T08:06:19.025317+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806472+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -16267,7 +16785,7 @@
     "2026-12-02": 0.00857,
     "2026-12-03": 0.00857
    },
-   "last_tracked": "2026-12-04T08:06:19.025318+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806473+00:00",
    "nvd": {
     "cvss": {
      "score": 6.3,
@@ -16304,7 +16822,7 @@
     "2026-12-02": 0.00513,
     "2026-12-03": 0.00513
    },
-   "last_tracked": "2026-12-04T08:06:19.025319+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806475+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -16341,7 +16859,7 @@
     "2026-12-02": 0.00452,
     "2026-12-03": 0.00452
    },
-   "last_tracked": "2026-12-04T08:06:19.025321+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806476+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -16386,7 +16904,7 @@
     "2026-12-02": 0.0058,
     "2026-12-03": 0.0058
    },
-   "last_tracked": "2026-12-04T08:06:19.025322+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806478+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -16426,7 +16944,7 @@
     "2026-12-02": 0.01593,
     "2026-12-03": 0.01593
    },
-   "last_tracked": "2026-12-04T08:06:19.025323+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806479+00:00",
    "nvd": {
     "cvss": {
      "score": 6.9,
@@ -16509,7 +17027,7 @@
     "2026-12-02": 0.068,
     "2026-12-03": 0.068
    },
-   "last_tracked": "2026-12-04T08:06:19.025324+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806481+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -16589,7 +17107,7 @@
     "2026-12-02": 0.00475,
     "2026-12-03": 0.00475
    },
-   "last_tracked": "2026-12-04T08:06:19.025325+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806482+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -16680,7 +17198,7 @@
    "epss_history": {
     "2026-12-03": 0.00617
    },
-   "last_tracked": "2026-12-04T08:06:19.025326+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806483+00:00",
    "nvd": {
     "cvss": {
      "score": 6.3,
@@ -16717,7 +17235,7 @@
     "2026-12-02": 0.07323,
     "2026-12-03": 0.07323
    },
-   "last_tracked": "2026-12-04T08:06:19.025327+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806485+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -16783,7 +17301,7 @@
     "2026-12-02": 0.00268,
     "2026-12-03": 0.00268
    },
-   "last_tracked": "2026-12-04T08:06:19.025328+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806486+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -16852,7 +17370,7 @@
     "2026-12-02": 0.00368,
     "2026-12-03": 0.00368
    },
-   "last_tracked": "2026-12-04T08:06:19.025329+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806488+00:00",
    "nvd": {
     "cvss": {
      "score": 6.0,
@@ -16875,7 +17393,7 @@
    },
    "nvd_fetched": "2026-12-03T08:34:55.569222+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:16.072069+00:00"
+   "pocs_fetched": "2026-12-04T13:08:56.694344+00:00"
   },
   "CVE-2026-126574": {
    "epss": {
@@ -16927,7 +17445,7 @@
     "2026-12-02": 0.316,
     "2026-12-03": 0.316
    },
-   "last_tracked": "2026-12-04T08:06:19.025330+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806489+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -17041,7 +17559,7 @@
     "2026-12-02": 0.0037,
     "2026-12-03": 0.0037
    },
-   "last_tracked": "2026-12-04T08:06:19.025331+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806491+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -17077,7 +17595,7 @@
     "2026-12-02": 0.0037,
     "2026-12-03": 0.0037
    },
-   "last_tracked": "2026-12-04T08:06:19.025332+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806492+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -17113,7 +17631,7 @@
     "2026-12-02": 0.00334,
     "2026-12-03": 0.00334
    },
-   "last_tracked": "2026-12-04T08:06:19.025333+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806494+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -17149,7 +17667,7 @@
     "2026-12-02": 0.00256,
     "2026-12-03": 0.00256
    },
-   "last_tracked": "2026-12-04T08:06:19.025334+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806495+00:00",
    "nvd": {
     "cvss": {
      "score": 4.3,
@@ -17355,7 +17873,7 @@
     "2026-12-02": 0.00466,
     "2026-12-03": 0.00466
    },
-   "last_tracked": "2026-12-04T08:06:19.025335+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806496+00:00",
    "nvd": {
     "cvss": {
      "score": 9.6,
@@ -17391,7 +17909,7 @@
     "2026-12-02": 0.00417,
     "2026-12-03": 0.00417
    },
-   "last_tracked": "2026-12-04T08:06:19.025336+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806498+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -17427,7 +17945,7 @@
     "2026-12-02": 0.00377,
     "2026-12-03": 0.00377
    },
-   "last_tracked": "2026-12-04T08:06:19.025337+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806499+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -17463,7 +17981,7 @@
     "2026-12-02": 0.00417,
     "2026-12-03": 0.00417
    },
-   "last_tracked": "2026-12-04T08:06:19.025338+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806501+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -17499,7 +18017,7 @@
     "2026-12-02": 0.00448,
     "2026-12-03": 0.00448
    },
-   "last_tracked": "2026-12-04T08:06:19.025339+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806502+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -17653,7 +18171,7 @@
     "2026-12-02": 0.00419,
     "2026-12-03": 0.00419
    },
-   "last_tracked": "2026-12-04T08:06:19.025339+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806503+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -17689,7 +18207,7 @@
     "2026-12-02": 0.00235,
     "2026-12-03": 0.00235
    },
-   "last_tracked": "2026-12-04T08:06:19.025341+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806505+00:00",
    "nvd": {
     "cvss": {
      "score": 3.4,
@@ -17843,7 +18361,7 @@
     "2026-12-02": 0.00377,
     "2026-12-03": 0.00377
    },
-   "last_tracked": "2026-12-04T08:06:19.025342+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806507+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -17877,7 +18395,7 @@
    "epss_history": {
     "2026-12-03": 0.00965
    },
-   "last_tracked": "2026-12-04T08:06:19.025343+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806508+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -17964,7 +18482,7 @@
     "2026-12-02": 0.00858,
     "2026-12-03": 0.00858
    },
-   "last_tracked": "2026-12-04T08:06:19.025344+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806509+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -17995,7 +18513,7 @@
    },
    "nvd_fetched": "2026-12-03T08:34:48.677545+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:16.173419+00:00"
+   "pocs_fetched": "2026-12-04T13:08:56.844166+00:00"
   },
   "CVE-2026-128061": {
    "epss": {
@@ -18007,7 +18525,7 @@
     "2026-12-02": 0.00198,
     "2026-12-03": 0.00198
    },
-   "last_tracked": "2026-12-04T08:06:19.025345+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806511+00:00",
    "nvd": {
     "cvss": {
      "score": 7.1,
@@ -18034,7 +18552,7 @@
    },
    "nvd_fetched": "2026-12-03T08:34:42.049484+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:16.281850+00:00"
+   "pocs_fetched": "2026-12-04T13:08:56.944928+00:00"
   },
   "CVE-2026-128062": {
    "epss": {
@@ -18046,7 +18564,7 @@
     "2026-12-02": 0.00387,
     "2026-12-03": 0.00387
    },
-   "last_tracked": "2026-12-04T08:06:19.025346+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806513+00:00",
    "nvd": {
     "cvss": {
      "score": 6.9,
@@ -18077,7 +18595,7 @@
    },
    "nvd_fetched": "2026-12-03T08:34:35.113180+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:16.366028+00:00"
+   "pocs_fetched": "2026-12-04T13:08:57.026197+00:00"
   },
   "CVE-2026-129182": {
    "epss": {
@@ -18123,7 +18641,7 @@
    "pocs_fetched": "2026-11-30T21:29:36.928208+00:00"
   },
   "CVE-2026-129242": {
-   "last_tracked": "2026-12-04T08:06:19.025347+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806514+00:00",
    "nvd": {},
    "nvd_fetched": "2026-11-30T21:25:52.492489+00:00",
    "pocs": [],
@@ -18140,7 +18658,7 @@
     "2026-12-02": 0.71195,
     "2026-12-03": 0.71195
    },
-   "last_tracked": "2026-12-04T08:06:19.025348+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806515+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -18166,7 +18684,7 @@
    "pocs_fetched": "2026-12-03T08:38:05.372610+00:00"
   },
   "CVE-2026-129244": {
-   "last_tracked": "2026-12-04T08:06:19.025349+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806517+00:00",
    "nvd": {},
    "nvd_fetched": "2026-11-30T21:25:38.495006+00:00",
    "pocs": [
@@ -18181,7 +18699,7 @@
    "pocs_fetched": "2026-12-03T08:38:05.478517+00:00"
   },
   "CVE-2026-129245": {
-   "last_tracked": "2026-12-04T08:06:19.025350+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806518+00:00",
    "nvd": {},
    "nvd_fetched": "2026-11-30T21:25:31.583057+00:00",
    "pocs": [
@@ -18272,7 +18790,7 @@
     "2026-12-02": 0.51769,
     "2026-12-03": 0.51769
    },
-   "last_tracked": "2026-12-04T08:06:19.025351+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806520+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -18501,7 +19019,7 @@
     "2026-12-02": 0.03135,
     "2026-12-03": 0.03135
    },
-   "last_tracked": "2026-12-04T08:06:19.025353+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806521+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -18546,7 +19064,7 @@
     "2026-12-02": 0.0197,
     "2026-12-03": 0.0197
    },
-   "last_tracked": "2026-12-04T08:06:19.025354+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806523+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -18668,7 +19186,7 @@
     "2026-12-02": 0.0123,
     "2026-12-03": 0.0123
    },
-   "last_tracked": "2026-12-04T08:06:19.025355+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806524+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -19214,7 +19732,7 @@
     "2026-12-02": 0.00309,
     "2026-12-03": 0.00309
    },
-   "last_tracked": "2026-12-04T08:06:19.025356+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806526+00:00",
    "nvd": {
     "cvss": {
      "score": 4.7,
@@ -19420,7 +19938,7 @@
     "2026-12-02": 0.00378,
     "2026-12-03": 0.00378
    },
-   "last_tracked": "2026-12-04T08:06:19.025357+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806527+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -19443,7 +19961,7 @@
    },
    "nvd_fetched": "2026-12-03T08:34:08.773981+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:16.487265+00:00"
+   "pocs_fetched": "2026-12-04T13:08:57.128147+00:00"
   },
   "CVE-2026-131008": {
    "epss": {
@@ -19490,7 +20008,7 @@
     "2026-12-02": 0.00265,
     "2026-12-03": 0.00265
    },
-   "last_tracked": "2026-12-04T08:06:19.025358+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806529+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -19560,7 +20078,7 @@
     "2026-12-02": 0.0038,
     "2026-12-03": 0.0038
    },
-   "last_tracked": "2026-12-04T08:06:19.025358+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806530+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -19583,7 +20101,7 @@
    },
    "nvd_fetched": "2026-12-03T08:34:02.096452+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:16.608141+00:00"
+   "pocs_fetched": "2026-12-04T13:08:57.236492+00:00"
   },
   "CVE-2026-131054": {
    "epss": {
@@ -19664,7 +20182,7 @@
     "2026-12-02": 0.00404,
     "2026-12-03": 0.00404
    },
-   "last_tracked": "2026-12-04T08:06:19.025359+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806532+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -19701,7 +20219,7 @@
     "2026-12-02": 0.04238,
     "2026-12-03": 0.04238
    },
-   "last_tracked": "2026-12-04T08:06:19.025360+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806533+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -19771,7 +20289,7 @@
    "epss_history": {
     "2026-12-03": 0.00735
    },
-   "last_tracked": "2026-12-04T08:06:19.025361+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806534+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -19808,7 +20326,7 @@
     "2026-12-02": 0.13979,
     "2026-12-03": 0.14544
    },
-   "last_tracked": "2026-12-04T08:06:19.025362+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806535+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -19895,7 +20413,7 @@
     "2026-12-02": 0.01055,
     "2026-12-03": 0.01055
    },
-   "last_tracked": "2026-12-04T08:06:19.025363+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806537+00:00",
    "nvd": {
     "cvss": {
      "score": 7.1,
@@ -19966,7 +20484,7 @@
     "2026-12-02": 0.01973,
     "2026-12-03": 0.01973
    },
-   "last_tracked": "2026-12-04T08:06:19.025364+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806538+00:00",
    "nvd": {
     "cvss": {
      "score": 7.4,
@@ -20053,7 +20571,7 @@
     "2026-12-02": 0.00903,
     "2026-12-03": 0.00903
    },
-   "last_tracked": "2026-12-04T08:06:19.025365+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806540+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -20079,7 +20597,7 @@
    "pocs_fetched": "2026-12-03T08:38:07.134456+00:00"
   },
   "CVE-2026-133300": {
-   "last_tracked": "2026-12-04T08:06:19.025366+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806541+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -20116,7 +20634,7 @@
     "2026-12-02": 0.01551,
     "2026-12-03": 0.01551
    },
-   "last_tracked": "2026-12-04T08:06:19.025367+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806543+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -20153,7 +20671,7 @@
     "2026-12-02": 0.01128,
     "2026-12-03": 0.01128
    },
-   "last_tracked": "2026-12-04T08:06:19.025368+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806544+00:00",
    "nvd": {
     "cvss": {
      "score": 5.9,
@@ -20190,7 +20708,7 @@
     "2026-12-02": 0.12422,
     "2026-12-03": 0.12422
    },
-   "last_tracked": "2026-12-04T08:06:19.025370+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806546+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -20249,7 +20767,7 @@
     "2026-12-02": 0.00973,
     "2026-12-03": 0.00973
    },
-   "last_tracked": "2026-12-04T08:06:19.025370+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806548+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -20286,7 +20804,7 @@
     "2026-12-02": 0.33324,
     "2026-12-03": 0.33324
    },
-   "last_tracked": "2026-12-04T08:06:19.025372+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806549+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -20336,7 +20854,7 @@
     "2026-12-02": 0.00474,
     "2026-12-03": 0.00474
    },
-   "last_tracked": "2026-12-04T08:06:19.025373+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806551+00:00",
    "nvd": {
     "cvss": {
      "score": 8.9,
@@ -20373,7 +20891,7 @@
     "2026-12-02": 0.6275,
     "2026-12-03": 0.62874
    },
-   "last_tracked": "2026-12-04T08:06:19.025373+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806552+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -20438,7 +20956,7 @@
     "2026-12-02": 0.02233,
     "2026-12-03": 0.02233
    },
-   "last_tracked": "2026-12-04T08:06:19.025374+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806554+00:00",
    "nvd": {
     "cvss": {
      "score": 9.6,
@@ -20490,7 +21008,7 @@
     "2026-12-02": 0.0186,
     "2026-12-03": 0.0186
    },
-   "last_tracked": "2026-12-04T08:06:19.025375+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806555+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -20535,7 +21053,7 @@
     "2026-12-02": 0.02126,
     "2026-12-03": 0.02126
    },
-   "last_tracked": "2026-12-04T08:06:19.025376+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806557+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -20594,7 +21112,7 @@
     "2026-12-02": 0.02672,
     "2026-12-03": 0.02672
    },
-   "last_tracked": "2026-12-04T08:06:19.025377+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806558+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -20659,7 +21177,7 @@
     "2026-12-02": 0.05559,
     "2026-12-03": 0.05559
    },
-   "last_tracked": "2026-12-04T08:06:19.025378+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806560+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -20701,7 +21219,7 @@
    "epss_history": {
     "2026-12-03": 0.0154
    },
-   "last_tracked": "2026-12-04T08:06:19.025379+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806561+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -20736,7 +21254,7 @@
     "2026-12-02": 0.00298,
     "2026-12-03": 0.00298
    },
-   "last_tracked": "2026-12-04T08:06:19.025380+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806562+00:00",
    "nvd": {
     "cvss": {
      "score": 5.6,
@@ -20771,7 +21289,7 @@
     "2026-12-02": 0.00607,
     "2026-12-03": 0.00605
    },
-   "last_tracked": "2026-12-04T08:06:19.025381+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806564+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -20804,7 +21322,7 @@
     "2026-12-02": 0.00624,
     "2026-12-03": 0.00548
    },
-   "last_tracked": "2026-12-04T08:06:19.025382+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806565+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -20837,7 +21355,7 @@
     "2026-12-02": 0.00636,
     "2026-12-03": 0.00636
    },
-   "last_tracked": "2026-12-04T08:06:19.025383+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806567+00:00",
    "nvd": {
     "cvss": {
      "score": 9.9,
@@ -20870,7 +21388,7 @@
     "2026-12-02": 0.01077,
     "2026-12-03": 0.01077
    },
-   "last_tracked": "2026-12-04T08:06:19.025384+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806568+00:00",
    "nvd": {
     "cvss": {
      "score": 9.9,
@@ -20903,7 +21421,7 @@
     "2026-12-02": 0.00659,
     "2026-12-03": 0.00659
    },
-   "last_tracked": "2026-12-04T08:06:19.025385+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806570+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -20936,7 +21454,7 @@
     "2026-12-02": 0.00548,
     "2026-12-03": 0.00548
    },
-   "last_tracked": "2026-12-04T08:06:19.025386+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806571+00:00",
    "nvd": {
     "cvss": {
      "score": 9.6,
@@ -20969,7 +21487,7 @@
     "2026-12-02": 0.00593,
     "2026-12-03": 0.00593
    },
-   "last_tracked": "2026-12-04T08:06:19.025387+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806573+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -21002,7 +21520,7 @@
     "2026-12-02": 0.00541,
     "2026-12-03": 0.00541
    },
-   "last_tracked": "2026-12-04T08:06:19.025388+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806574+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -21035,7 +21553,7 @@
     "2026-12-02": 0.00593,
     "2026-12-03": 0.00593
    },
-   "last_tracked": "2026-12-04T08:06:19.025389+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806576+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -21068,7 +21586,7 @@
     "2026-12-02": 0.00624,
     "2026-12-03": 0.00624
    },
-   "last_tracked": "2026-12-04T08:06:19.025390+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806577+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -21101,7 +21619,7 @@
     "2026-12-02": 0.00678,
     "2026-12-03": 0.00678
    },
-   "last_tracked": "2026-12-04T08:06:19.025391+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806578+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -21134,7 +21652,7 @@
     "2026-12-02": 0.00666,
     "2026-12-03": 0.00666
    },
-   "last_tracked": "2026-12-04T08:06:19.025391+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806580+00:00",
    "nvd": {
     "cvss": {
      "score": 9.0,
@@ -21167,7 +21685,7 @@
     "2026-12-02": 0.00831,
     "2026-12-03": 0.00831
    },
-   "last_tracked": "2026-12-04T08:06:19.025393+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806581+00:00",
    "nvd": {
     "cvss": {
      "score": 8.3,
@@ -21199,7 +21717,7 @@
    "epss_history": {
     "2026-12-03": 0.00291
    },
-   "last_tracked": "2026-12-04T08:06:19.025393+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806582+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -21233,7 +21751,7 @@
    "epss_history": {
     "2026-12-03": 0.00365
    },
-   "last_tracked": "2026-12-04T08:06:19.025394+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806584+00:00",
    "nvd": {
     "cvss": {
      "score": 7.1,
@@ -21267,7 +21785,7 @@
    "epss_history": {
     "2026-12-03": 0.01025
    },
-   "last_tracked": "2026-12-04T08:06:19.025395+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806585+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -21301,7 +21819,7 @@
    "pocs_fetched": "2026-12-03T17:09:28.050205+00:00"
   },
   "CVE-2026-137843": {
-   "last_tracked": "2026-12-04T08:06:19.025396+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806587+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -21335,7 +21853,7 @@
    "epss_history": {
     "2026-12-03": 0.01045
    },
-   "last_tracked": "2026-12-04T08:06:19.025397+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806588+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -21359,518 +21877,518 @@
    "pocs_fetched": "2026-12-04T07:19:20.019873+00:00"
   },
   "CVE-2026-141680": {
-   "last_tracked": "2026-12-04T08:06:19.025398+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806590+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-03T08:32:14.672657+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:16.762185+00:00"
+   "pocs_fetched": "2026-12-04T13:08:57.333558+00:00"
   },
   "CVE-2026-141681": {
-   "last_tracked": "2026-12-04T08:06:19.025399+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806591+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-03T08:32:07.684923+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:16.879483+00:00"
+   "pocs_fetched": "2026-12-04T13:08:57.456148+00:00"
   },
   "CVE-2026-141682": {
-   "last_tracked": "2026-12-04T08:06:19.025401+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806592+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-03T08:32:00.991291+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:16.984821+00:00"
+   "pocs_fetched": "2026-12-04T13:08:57.616534+00:00"
   },
   "CVE-2026-141683": {
-   "last_tracked": "2026-12-04T08:06:19.025402+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806594+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-03T08:31:54.281064+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:17.101780+00:00"
+   "pocs_fetched": "2026-12-04T13:08:57.706206+00:00"
   },
   "CVE-2026-141684": {
-   "last_tracked": "2026-12-04T08:06:19.025402+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806595+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-03T08:31:47.607396+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:17.250649+00:00"
+   "pocs_fetched": "2026-12-04T13:08:57.827034+00:00"
   },
   "CVE-2026-141685": {
-   "last_tracked": "2026-12-04T08:06:19.025403+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806596+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-03T08:31:40.739674+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:17.369120+00:00"
+   "pocs_fetched": "2026-12-04T13:08:57.931772+00:00"
   },
   "CVE-2026-141686": {
-   "last_tracked": "2026-12-04T08:06:19.025404+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806598+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-03T08:31:33.828308+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:17.505490+00:00"
+   "pocs_fetched": "2026-12-04T13:08:58.061994+00:00"
   },
   "CVE-2026-141687": {
-   "last_tracked": "2026-12-04T08:06:19.025405+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806599+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-03T08:31:27.167446+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:17.644758+00:00"
+   "pocs_fetched": "2026-12-04T13:08:58.149391+00:00"
   },
   "CVE-2026-141688": {
-   "last_tracked": "2026-12-04T08:06:19.025406+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806601+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-03T08:31:20.467557+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:17.764631+00:00"
+   "pocs_fetched": "2026-12-04T13:08:58.315019+00:00"
   },
   "CVE-2026-141689": {
-   "last_tracked": "2026-12-04T08:06:19.025406+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806602+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-03T08:31:13.574272+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:17.893226+00:00"
+   "pocs_fetched": "2026-12-04T13:08:58.423159+00:00"
   },
   "CVE-2026-141690": {
-   "last_tracked": "2026-12-04T08:06:19.025407+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806603+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:57:15.629177+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:18.036364+00:00"
+   "pocs_fetched": "2026-12-04T13:08:58.514289+00:00"
   },
   "CVE-2026-141691": {
-   "last_tracked": "2026-12-04T08:06:19.025408+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806604+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:57:08.962699+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:18.135911+00:00"
+   "pocs_fetched": "2026-12-04T13:08:58.633691+00:00"
   },
   "CVE-2026-141692": {
-   "last_tracked": "2026-12-04T08:06:19.025409+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806606+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:57:02.238072+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:18.251618+00:00"
+   "pocs_fetched": "2026-12-04T13:08:58.728576+00:00"
   },
   "CVE-2026-141693": {
-   "last_tracked": "2026-12-04T08:06:19.025410+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806607+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:56:55.517427+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:18.378752+00:00"
+   "pocs_fetched": "2026-12-04T13:08:58.827240+00:00"
   },
   "CVE-2026-141694": {
-   "last_tracked": "2026-12-04T08:06:19.025410+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806609+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:56:48.815277+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:18.494510+00:00"
+   "pocs_fetched": "2026-12-04T13:08:58.988347+00:00"
   },
   "CVE-2026-141695": {
-   "last_tracked": "2026-12-04T08:06:19.025411+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806610+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:56:42.129342+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:18.627781+00:00"
+   "pocs_fetched": "2026-12-04T13:08:59.087329+00:00"
   },
   "CVE-2026-141697": {
-   "last_tracked": "2026-12-04T08:06:19.025412+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806611+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:56:35.424939+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:18.739692+00:00"
+   "pocs_fetched": "2026-12-04T13:08:59.206103+00:00"
   },
   "CVE-2026-141698": {
-   "last_tracked": "2026-12-04T08:06:19.025413+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806613+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:56:28.746124+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:18.874278+00:00"
+   "pocs_fetched": "2026-12-04T13:08:59.440332+00:00"
   },
   "CVE-2026-141699": {
-   "last_tracked": "2026-12-04T08:06:19.025414+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806614+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:56:22.074019+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:19.014167+00:00"
+   "pocs_fetched": "2026-12-04T13:08:59.551805+00:00"
   },
   "CVE-2026-141700": {
-   "last_tracked": "2026-12-04T08:06:19.025415+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806615+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:56:15.372556+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:19.147087+00:00"
+   "pocs_fetched": "2026-12-04T13:08:59.664512+00:00"
   },
   "CVE-2026-141701": {
-   "last_tracked": "2026-12-04T08:06:19.025416+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806617+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:56:08.699816+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:19.298334+00:00"
+   "pocs_fetched": "2026-12-04T13:08:59.764125+00:00"
   },
   "CVE-2026-141702": {
-   "last_tracked": "2026-12-04T08:06:19.025417+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806618+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:56:02.002373+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:19.417561+00:00"
+   "pocs_fetched": "2026-12-04T13:09:00.023725+00:00"
   },
   "CVE-2026-141704": {
-   "last_tracked": "2026-12-04T08:06:19.025417+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806620+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:55:55.317609+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:19.543576+00:00"
+   "pocs_fetched": "2026-12-04T13:09:00.161191+00:00"
   },
   "CVE-2026-141705": {
-   "last_tracked": "2026-12-04T08:06:19.025418+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806621+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:55:48.607050+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:19.654317+00:00"
+   "pocs_fetched": "2026-12-04T13:09:00.296338+00:00"
   },
   "CVE-2026-141706": {
-   "last_tracked": "2026-12-04T08:06:19.025419+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806622+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:55:41.918820+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:19.772305+00:00"
+   "pocs_fetched": "2026-12-04T13:09:00.432692+00:00"
   },
   "CVE-2026-141707": {
-   "last_tracked": "2026-12-04T08:06:19.025420+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806624+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:55:35.224140+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:19.883634+00:00"
+   "pocs_fetched": "2026-12-04T13:09:00.559594+00:00"
   },
   "CVE-2026-141708": {
-   "last_tracked": "2026-12-04T08:06:19.025421+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806625+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:55:28.519577+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:20.000341+00:00"
+   "pocs_fetched": "2026-12-04T13:09:00.679676+00:00"
   },
   "CVE-2026-141709": {
-   "last_tracked": "2026-12-04T08:06:19.025421+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806627+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:55:21.523668+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:20.115399+00:00"
+   "pocs_fetched": "2026-12-04T13:09:00.812646+00:00"
   },
   "CVE-2026-141710": {
-   "last_tracked": "2026-12-04T08:06:19.025422+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806628+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:55:14.588085+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:20.254389+00:00"
+   "pocs_fetched": "2026-12-04T13:09:00.943389+00:00"
   },
   "CVE-2026-141711": {
-   "last_tracked": "2026-12-04T08:06:19.025423+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806630+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:55:07.858277+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:20.376139+00:00"
+   "pocs_fetched": "2026-12-04T13:09:01.061404+00:00"
   },
   "CVE-2026-141712": {
-   "last_tracked": "2026-12-04T08:06:19.025424+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806631+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:55:01.159819+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:20.497466+00:00"
+   "pocs_fetched": "2026-12-04T13:09:01.186821+00:00"
   },
   "CVE-2026-141713": {
-   "last_tracked": "2026-12-04T08:06:19.025424+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806632+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:54:54.447426+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:20.612960+00:00"
+   "pocs_fetched": "2026-12-04T13:09:01.312668+00:00"
   },
   "CVE-2026-141714": {
-   "last_tracked": "2026-12-04T08:06:19.025425+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806634+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:54:47.743351+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:20.741947+00:00"
+   "pocs_fetched": "2026-12-04T13:09:01.412524+00:00"
   },
   "CVE-2026-141715": {
-   "last_tracked": "2026-12-04T08:06:19.025426+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806635+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:54:41.048907+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:20.879236+00:00"
+   "pocs_fetched": "2026-12-04T13:09:01.528385+00:00"
   },
   "CVE-2026-141716": {
-   "last_tracked": "2026-12-04T08:06:19.025427+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806636+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:54:34.347688+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:20.995517+00:00"
+   "pocs_fetched": "2026-12-04T13:09:01.651934+00:00"
   },
   "CVE-2026-141717": {
-   "last_tracked": "2026-12-04T08:06:19.025428+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806637+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:54:27.584573+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:21.177886+00:00"
+   "pocs_fetched": "2026-12-04T13:09:01.783547+00:00"
   },
   "CVE-2026-141718": {
-   "last_tracked": "2026-12-04T08:06:19.025429+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806639+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:54:20.844552+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:21.325078+00:00"
+   "pocs_fetched": "2026-12-04T13:09:01.916914+00:00"
   },
   "CVE-2026-141719": {
-   "last_tracked": "2026-12-04T08:06:19.025430+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806640+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:54:14.165128+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:21.444159+00:00"
+   "pocs_fetched": "2026-12-04T13:09:02.007083+00:00"
   },
   "CVE-2026-141720": {
-   "last_tracked": "2026-12-04T08:06:19.025431+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806642+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:54:07.481786+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:21.566322+00:00"
+   "pocs_fetched": "2026-12-04T13:09:02.135395+00:00"
   },
   "CVE-2026-141721": {
-   "last_tracked": "2026-12-04T08:06:19.025432+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806643+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:54:00.793744+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:21.685411+00:00"
+   "pocs_fetched": "2026-12-04T13:09:02.228631+00:00"
   },
   "CVE-2026-141722": {
-   "last_tracked": "2026-12-04T08:06:19.025433+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806644+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:53:54.068202+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:21.834058+00:00"
+   "pocs_fetched": "2026-12-04T13:09:02.320051+00:00"
   },
   "CVE-2026-141723": {
-   "last_tracked": "2026-12-04T08:06:19.025434+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806645+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:53:47.402957+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:21.944484+00:00"
+   "pocs_fetched": "2026-12-04T13:09:02.433609+00:00"
   },
   "CVE-2026-141724": {
-   "last_tracked": "2026-12-04T08:06:19.025435+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806647+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:53:40.731350+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:22.073874+00:00"
+   "pocs_fetched": "2026-12-04T13:09:02.534442+00:00"
   },
   "CVE-2026-141725": {
-   "last_tracked": "2026-12-04T08:06:19.025435+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806648+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:53:34.030326+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:22.201122+00:00"
+   "pocs_fetched": "2026-12-04T13:09:02.650139+00:00"
   },
   "CVE-2026-141726": {
-   "last_tracked": "2026-12-04T08:06:19.025436+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806650+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:53:27.336148+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:22.321528+00:00"
+   "pocs_fetched": "2026-12-04T13:09:02.741315+00:00"
   },
   "CVE-2026-141727": {
-   "last_tracked": "2026-12-04T08:06:19.025437+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806651+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:53:20.611766+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:22.462749+00:00"
+   "pocs_fetched": "2026-12-04T13:09:02.846760+00:00"
   },
   "CVE-2026-141728": {
-   "last_tracked": "2026-12-04T08:06:19.025439+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806652+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:53:13.929044+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:22.585303+00:00"
+   "pocs_fetched": "2026-12-04T13:09:02.943743+00:00"
   },
   "CVE-2026-141729": {
-   "last_tracked": "2026-12-04T08:06:19.025439+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806654+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:53:07.165201+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:22.689260+00:00"
+   "pocs_fetched": "2026-12-04T13:09:03.076797+00:00"
   },
   "CVE-2026-141731": {
-   "last_tracked": "2026-12-04T08:06:19.025440+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806655+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:53:00.487366+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:22.802207+00:00"
+   "pocs_fetched": "2026-12-04T13:09:03.184167+00:00"
   },
   "CVE-2026-141732": {
-   "last_tracked": "2026-12-04T08:06:19.025441+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806657+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:52:53.750063+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:22.933878+00:00"
+   "pocs_fetched": "2026-12-04T13:09:03.329446+00:00"
   },
   "CVE-2026-141733": {
-   "last_tracked": "2026-12-04T08:06:19.025442+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806658+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:52:46.784204+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:23.065368+00:00"
+   "pocs_fetched": "2026-12-04T13:09:03.452412+00:00"
   },
   "CVE-2026-141734": {
-   "last_tracked": "2026-12-04T08:06:19.025443+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806660+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:52:40.108866+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:23.206617+00:00"
+   "pocs_fetched": "2026-12-04T13:09:03.587340+00:00"
   },
   "CVE-2026-141736": {
-   "last_tracked": "2026-12-04T08:06:19.025444+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806661+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:52:33.414687+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:23.321050+00:00"
+   "pocs_fetched": "2026-12-04T13:09:03.690360+00:00"
   },
   "CVE-2026-141737": {
-   "last_tracked": "2026-12-04T08:06:19.025445+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806662+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:52:26.730379+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:23.431706+00:00"
+   "pocs_fetched": "2026-12-04T13:09:03.791530+00:00"
   },
   "CVE-2026-141738": {
-   "last_tracked": "2026-12-04T08:06:19.025446+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806664+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:52:20.039287+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:23.568101+00:00"
+   "pocs_fetched": "2026-12-04T13:09:03.897197+00:00"
   },
   "CVE-2026-141739": {
-   "last_tracked": "2026-12-04T08:06:19.025447+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806665+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:52:13.330341+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:23.678059+00:00"
+   "pocs_fetched": "2026-12-04T13:09:03.998550+00:00"
   },
   "CVE-2026-141740": {
-   "last_tracked": "2026-12-04T08:06:19.025462+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806667+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:52:06.644335+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:23.787080+00:00"
+   "pocs_fetched": "2026-12-04T13:09:04.121545+00:00"
   },
   "CVE-2026-141741": {
-   "last_tracked": "2026-12-04T08:06:19.025463+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806668+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:51:59.962499+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:23.932599+00:00"
+   "pocs_fetched": "2026-12-04T13:09:04.224322+00:00"
   },
   "CVE-2026-141744": {
-   "last_tracked": "2026-12-04T08:06:19.025464+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806670+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:51:43.678074+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:24.052800+00:00"
+   "pocs_fetched": "2026-12-04T13:09:04.336128+00:00"
   },
   "CVE-2026-141745": {
-   "last_tracked": "2026-12-04T08:06:19.025465+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806671+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:51:17.331078+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:24.168060+00:00"
+   "pocs_fetched": "2026-12-04T13:09:04.465313+00:00"
   },
   "CVE-2026-141746": {
-   "last_tracked": "2026-12-04T08:06:19.025466+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806673+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:51:10.649930+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:24.306022+00:00"
+   "pocs_fetched": "2026-12-04T13:09:04.622432+00:00"
   },
   "CVE-2026-141747": {
-   "last_tracked": "2026-12-04T08:06:19.025467+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806674+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:51:03.957115+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:24.479412+00:00"
+   "pocs_fetched": "2026-12-04T13:09:04.751125+00:00"
   },
   "CVE-2026-141748": {
-   "last_tracked": "2026-12-04T08:06:19.025467+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806676+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:50:57.274191+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:24.598276+00:00"
+   "pocs_fetched": "2026-12-04T13:09:04.884554+00:00"
   },
   "CVE-2026-141750": {
-   "last_tracked": "2026-12-04T08:06:19.025468+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806677+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:50:50.591715+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:24.736126+00:00"
+   "pocs_fetched": "2026-12-04T13:09:05.019351+00:00"
   },
   "CVE-2026-141751": {
-   "last_tracked": "2026-12-04T08:06:19.025469+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806679+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:50:43.867707+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:24.837131+00:00"
+   "pocs_fetched": "2026-12-04T13:09:05.123359+00:00"
   },
   "CVE-2026-141756": {
-   "last_tracked": "2026-12-04T08:06:19.025470+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806680+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:50:37.153812+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:24.980085+00:00"
+   "pocs_fetched": "2026-12-04T13:09:05.217487+00:00"
   },
   "CVE-2026-141760": {
-   "last_tracked": "2026-12-04T08:06:19.025471+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806682+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:50:30.443265+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:25.112382+00:00"
+   "pocs_fetched": "2026-12-04T13:09:05.311163+00:00"
   },
   "CVE-2026-141762": {
-   "last_tracked": "2026-12-04T08:06:19.025472+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806683+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:50:23.726528+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:25.233773+00:00"
+   "pocs_fetched": "2026-12-04T13:09:05.425619+00:00"
   },
   "CVE-2026-141764": {
-   "last_tracked": "2026-12-04T08:06:19.025473+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806684+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:50:17.045324+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:25.358861+00:00"
+   "pocs_fetched": "2026-12-04T13:09:05.545377+00:00"
   },
   "CVE-2026-141766": {
-   "last_tracked": "2026-12-04T08:06:19.025474+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806686+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-02T08:50:10.382298+00:00",
    "pocs": [],
-   "pocs_fetched": "2026-12-02T08:57:25.515180+00:00"
+   "pocs_fetched": "2026-12-04T13:09:05.642412+00:00"
   },
   "CVE-2026-141830": {
-   "last_tracked": "2026-12-04T08:06:19.025475+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806687+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-03T08:31:06.309246+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-03T08:38:10.107801+00:00"
   },
   "CVE-2026-141839": {
-   "last_tracked": "2026-12-04T08:06:19.025476+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806689+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-03T08:30:59.578082+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-03T08:38:10.222764+00:00"
   },
   "CVE-2026-141903": {
-   "last_tracked": "2026-12-04T08:06:19.025477+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806690+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-03T08:30:52.894916+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-03T08:38:10.347919+00:00"
   },
   "CVE-2026-141907": {
-   "last_tracked": "2026-12-04T08:06:19.025478+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806692+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-03T08:30:44.481661+00:00",
    "pocs": [],
@@ -21899,7 +22417,7 @@
     "2026-12-02": 0.01134,
     "2026-12-03": 0.01134
    },
-   "last_tracked": "2026-12-04T08:06:19.025479+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806693+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -21937,7 +22455,7 @@
     "2026-12-02": 0.91485,
     "2026-12-03": 0.91485
    },
-   "last_tracked": "2026-12-04T08:06:19.025479+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806695+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -22017,7 +22535,7 @@
     "2026-12-02": 0.83314,
     "2026-12-03": 0.83314
    },
-   "last_tracked": "2026-12-04T08:06:19.025480+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806696+00:00",
    "nvd": {
     "cvss": {
      "score": 7.2,
@@ -22062,7 +22580,7 @@
     "2026-12-02": 0.79552,
     "2026-12-03": 0.79552
    },
-   "last_tracked": "2026-12-04T08:06:19.025481+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806698+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -22131,7 +22649,7 @@
     "2026-12-02": 0.93852,
     "2026-12-03": 0.93852
    },
-   "last_tracked": "2026-12-04T08:06:19.025482+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806699+00:00",
    "nvd": {
     "cvss": {
      "score": 9.9,
@@ -22190,7 +22708,7 @@
      "url": "https://github.com/ridhinva/beyondtrust-rce-scanner"
     }
    ],
-   "pocs_fetched": "2026-12-02T08:57:25.640626+00:00"
+   "pocs_fetched": "2026-12-04T13:09:05.748625+00:00"
   },
   "CVE-2026-19868": {
    "epss": {
@@ -22204,7 +22722,7 @@
     "2026-12-02": 0.0804,
     "2026-12-03": 0.0804
    },
-   "last_tracked": "2026-12-04T08:06:19.025484+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806701+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -22255,7 +22773,7 @@
     "2026-12-02": 0.00237,
     "2026-12-03": 0.00237
    },
-   "last_tracked": "2026-12-04T08:06:19.025485+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806702+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -22296,7 +22814,7 @@
     "2026-12-02": 0.02678,
     "2026-12-03": 0.02678
    },
-   "last_tracked": "2026-12-04T08:06:19.025486+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806704+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -22341,7 +22859,7 @@
     "2026-12-02": 0.0048,
     "2026-12-03": 0.0048
    },
-   "last_tracked": "2026-12-04T08:06:19.025487+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806705+00:00",
    "nvd": {
     "cvss": {
      "score": 3.5,
@@ -22379,7 +22897,7 @@
    "epss_history": {
     "2026-12-03": 0.10328
    },
-   "last_tracked": "2026-12-04T08:06:19.025488+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806707+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -22417,7 +22935,7 @@
     "2026-12-02": 0.00301,
     "2026-12-03": 0.00301
    },
-   "last_tracked": "2026-12-04T08:06:19.025489+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806708+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -22454,7 +22972,7 @@
     "2026-12-02": 0.83124,
     "2026-12-03": 0.83124
    },
-   "last_tracked": "2026-12-04T08:06:19.025490+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806709+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -22523,7 +23041,7 @@
     "2026-12-02": 0.78335,
     "2026-12-03": 0.78335
    },
-   "last_tracked": "2026-12-04T08:06:19.025491+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806711+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -22630,7 +23148,7 @@
    "epss_history": {
     "2026-12-03": 0.98527
    },
-   "last_tracked": "2026-12-04T08:06:19.025492+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806712+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -22769,6 +23287,93 @@
    ],
    "pocs_fetched": "2026-12-03T17:09:28.525515+00:00"
   },
+  "CVE-2026-42980": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.95632,
+    "score": 0.0969
+   },
+   "epss_history": {
+    "2026-12-03": 0.0969
+   },
+   "last_tracked": "2026-12-04T13:09:07.806714+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122",
+     "CWE-191"
+    ],
+    "description": "Integer underflow (wrap or wraparound) in Windows NT OS Kernel allows an authorized attacker to elevate privileges locally.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012 R2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012 R2 (Server Core installation)",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-06-09T17:17:13.883",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-04T13:08:55.056513+00:00",
+   "pocs": [
+    {
+     "created": "2026-07-07T03:52:26Z",
+     "description": "CVE-2026-42980 PUBLIC EXPLOIT + RESEARCH",
+     "repo": "G4sp4rCS/CVE-2026-42980-POC",
+     "stars": 153,
+     "url": "https://github.com/G4sp4rCS/CVE-2026-42980-POC"
+    }
+   ],
+   "pocs_fetched": "2026-12-04T13:09:05.857828+00:00"
+  },
   "CVE-2026-43284": {
    "epss": {
     "date": "2026-12-03",
@@ -22781,7 +23386,7 @@
     "2026-12-02": 0.99224,
     "2026-12-03": 0.99224
    },
-   "last_tracked": "2026-12-04T08:06:19.025493+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806715+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -22968,7 +23573,7 @@
     "2026-12-02": 0.00324,
     "2026-12-03": 0.00324
    },
-   "last_tracked": "2026-12-04T08:06:19.025494+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806717+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -23012,7 +23617,7 @@
     "2026-12-02": 0.00184,
     "2026-12-03": 0.00184
    },
-   "last_tracked": "2026-12-04T08:06:19.025495+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806718+00:00",
    "nvd": {
     "cvss": {
      "score": 8.4,
@@ -23049,7 +23654,7 @@
     "2026-12-02": 0.78649,
     "2026-12-03": 0.78649
    },
-   "last_tracked": "2026-12-04T08:06:19.025496+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806720+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -23113,7 +23718,7 @@
     "2026-12-02": 0.00252,
     "2026-12-03": 0.00252
    },
-   "last_tracked": "2026-12-04T08:06:19.025497+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806721+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -23194,7 +23799,7 @@
     "2026-12-02": 0.02256,
     "2026-12-03": 0.02256
    },
-   "last_tracked": "2026-12-04T08:06:19.025499+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806722+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -23374,7 +23979,7 @@
     "2026-12-02": 0.00284,
     "2026-12-03": 0.00284
    },
-   "last_tracked": "2026-12-04T08:06:19.025500+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806724+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -23411,7 +24016,7 @@
     "2026-12-02": 0.00354,
     "2026-12-03": 0.00354
    },
-   "last_tracked": "2026-12-04T08:06:19.025501+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806725+00:00",
    "nvd": {
     "cvss": {
      "score": 7.7,
@@ -23492,7 +24097,7 @@
     "2026-12-02": 0.07508,
     "2026-12-03": 0.07508
    },
-   "last_tracked": "2026-12-04T08:06:19.025502+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806727+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -23542,7 +24147,7 @@
     "2026-12-02": 0.00652,
     "2026-12-03": 0.00652
    },
-   "last_tracked": "2026-12-04T08:06:19.025503+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806729+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -23577,7 +24182,7 @@
     "2026-12-02": 0.00627,
     "2026-12-03": 0.00627
    },
-   "last_tracked": "2026-12-04T08:06:19.025504+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806730+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -23613,7 +24218,7 @@
     "2026-12-02": 0.00419,
     "2026-12-03": 0.00419
    },
-   "last_tracked": "2026-12-04T08:06:19.025505+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806731+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -23650,7 +24255,7 @@
     "2026-12-02": 0.00171,
     "2026-12-03": 0.00171
    },
-   "last_tracked": "2026-12-04T08:06:19.025506+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806733+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -23695,7 +24300,7 @@
     "2026-12-02": 0.56032,
     "2026-12-03": 0.56032
    },
-   "last_tracked": "2026-12-04T08:06:19.025507+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806735+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -23756,7 +24361,7 @@
     "2026-12-02": 0.88458,
     "2026-12-03": 0.88458
    },
-   "last_tracked": "2026-12-04T08:06:19.025508+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806736+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -23845,7 +24450,7 @@
     "2026-12-02": 0.0053,
     "2026-12-03": 0.0053
    },
-   "last_tracked": "2026-12-04T08:06:19.025509+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806738+00:00",
    "nvd": {
     "cvss": {
      "score": 6.1,
@@ -23880,7 +24485,7 @@
    "epss_history": {
     "2026-12-03": 0.89128
    },
-   "last_tracked": "2026-12-04T08:06:19.025511+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806739+00:00",
    "nvd": {
     "cvss": {
      "score": 5.9,
@@ -23981,7 +24586,7 @@
     "2026-12-02": 0.06452,
     "2026-12-03": 0.5532
    },
-   "last_tracked": "2026-12-04T08:06:19.025512+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806740+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -24030,7 +24635,7 @@
    "epss_history": {
     "2026-12-03": 0.96261
    },
-   "last_tracked": "2026-12-04T08:06:19.025513+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806742+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -24173,7 +24778,7 @@
     "2026-12-02": 0.93936,
     "2026-12-03": 0.93936
    },
-   "last_tracked": "2026-12-04T08:06:19.025514+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806744+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -24253,7 +24858,7 @@
     "2026-12-02": 0.00437,
     "2026-12-03": 0.00437
    },
-   "last_tracked": "2026-12-04T08:06:19.025515+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806745+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -24319,7 +24924,7 @@
     "2026-12-02": 0.00296,
     "2026-12-03": 0.00296
    },
-   "last_tracked": "2026-12-04T08:06:19.025516+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806747+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -24392,7 +24997,7 @@
     "2026-12-02": 0.01546,
     "2026-12-03": 0.01546
    },
-   "last_tracked": "2026-12-04T08:06:19.025517+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806748+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -24465,7 +25070,7 @@
     "2026-12-02": 0.00467,
     "2026-12-03": 0.00467
    },
-   "last_tracked": "2026-12-04T08:06:19.025518+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806750+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -24573,7 +25178,7 @@
     "2026-12-02": 0.00127,
     "2026-12-03": 0.00127
    },
-   "last_tracked": "2026-12-04T08:06:19.025519+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806751+00:00",
    "nvd": {
     "cvss": {
      "score": 7.3,
@@ -24606,6 +25211,218 @@
    "pocs": [],
    "pocs_fetched": "2026-12-03T08:38:15.582450+00:00"
   },
+  "CVE-2026-66801": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.67398,
+    "score": 0.01127
+   },
+   "epss_history": {
+    "2026-12-03": 0.01127
+   },
+   "last_tracked": "2026-12-04T13:09:07.806753+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122"
+    ],
+    "description": "Heap-based buffer overflow in Xbox allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft GDK",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:21:17.250",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-04T13:08:48.418756+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:09:05.945021+00:00"
+  },
+  "CVE-2026-67391": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.61715,
+    "score": 0.00928
+   },
+   "epss_history": {
+    "2026-12-03": 0.00928
+   },
+   "last_tracked": "2026-12-04T13:09:07.806754+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122"
+    ],
+    "description": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft SQL Server 2017 (GDR)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft SQL Server 2017 for x64-based Systems (CU31)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft SQL Server 2019 (GDR)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft SQL Server 2019 for x64-based Systems (CU32)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft SQL Server 2022 (GDR)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft SQL Server 2022 for x64-based Systems (CU27)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft SQL Server 2025 CU10",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft SQL Server 2025 for x64-based Systems (GDR)",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:21:18.843",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-04T13:08:41.788297+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:09:06.052270+00:00"
+  },
+  "CVE-2026-69327": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.22151,
+    "score": 0.00281
+   },
+   "epss_history": {
+    "2026-12-03": 0.00281
+   },
+   "last_tracked": "2026-12-04T13:09:07.806755+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.4,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "Use after free in Remote Desktop Gateway Service allows an unauthorized attacker to execute code locally.",
+    "products": [
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2022",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025 (Server Core installation)",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:21:19.600",
+    "status": "Undergoing Analysis"
+   },
+   "nvd_fetched": "2026-12-04T13:08:35.146522+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:09:06.190425+00:00"
+  },
+  "CVE-2026-69565": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.17797,
+    "score": 0.00252
+   },
+   "epss_history": {
+    "2026-12-03": 0.00252
+   },
+   "last_tracked": "2026-12-04T13:09:07.806757+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.0,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "Use after free in Remote Desktop Gateway Service allows an authorized attacker to execute code locally.",
+    "products": [
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2022",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025 (Server Core installation)",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:21:19.750",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-04T13:08:28.509558+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:09:06.311723+00:00"
+  },
   "CVE-2026-73570": {
    "epss": {
     "date": "2026-12-03",
@@ -24615,7 +25432,7 @@
    "epss_history": {
     "2026-12-03": 0.76619
    },
-   "last_tracked": "2026-12-04T08:06:19.025520+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806758+00:00",
    "nvd": {
     "cvss": {
      "score": 8.9,
@@ -24715,7 +25532,7 @@
     "2026-12-02": 0.00322,
     "2026-12-03": 0.00322
    },
-   "last_tracked": "2026-12-04T08:06:19.025521+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806759+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -24751,7 +25568,7 @@
     "2026-12-02": 0.00328,
     "2026-12-03": 0.00328
    },
-   "last_tracked": "2026-12-04T08:06:19.025522+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806761+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -24786,7 +25603,7 @@
     "2026-12-02": 0.00278,
     "2026-12-03": 0.00278
    },
-   "last_tracked": "2026-12-04T08:06:19.025523+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806762+00:00",
    "nvd": {
     "cvss": {
      "score": 6.1,
@@ -24823,7 +25640,7 @@
     "2026-12-02": 0.02697,
     "2026-12-03": 0.02697
    },
-   "last_tracked": "2026-12-04T08:06:19.025524+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806764+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -24887,7 +25704,7 @@
     "2026-12-02": 0.01727,
     "2026-12-03": 0.01727
    },
-   "last_tracked": "2026-12-04T08:06:19.025525+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806765+00:00",
    "nvd": {
     "cvss": {
      "score": 7.6,
@@ -24924,7 +25741,7 @@
     "2026-12-02": 0.29775,
     "2026-12-03": 0.29775
    },
-   "last_tracked": "2026-12-04T08:06:19.025526+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806767+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -24971,6 +25788,48 @@
    ],
    "pocs_fetched": "2026-12-03T08:38:16.036156+00:00"
   },
+  "CVE-2026-81384": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.57294,
+    "score": 0.00781
+   },
+   "epss_history": {
+    "2026-12-03": 0.00781
+   },
+   "last_tracked": "2026-12-04T13:09:07.806768+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122"
+    ],
+    "description": "Heap-based buffer overflow in DNS Server allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows Server 2022",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025 (Server Core installation)",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:21:23.460",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-04T13:08:21.836820+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:09:06.417403+00:00"
+  },
   "CVE-2026-82979": {
    "epss": {
     "date": "2026-12-03",
@@ -24983,7 +25842,7 @@
     "2026-12-02": 0.01001,
     "2026-12-03": 0.01001
    },
-   "last_tracked": "2026-12-04T08:06:19.025527+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806769+00:00",
    "nvd": {
     "cvss": {
      "score": 7.1,
@@ -25020,7 +25879,7 @@
     "2026-12-02": 0.00947,
     "2026-12-03": 0.00947
    },
-   "last_tracked": "2026-12-04T08:06:19.025528+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806771+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -25057,7 +25916,7 @@
     "2026-12-02": 0.01317,
     "2026-12-03": 0.01317
    },
-   "last_tracked": "2026-12-04T08:06:19.025529+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806772+00:00",
    "nvd": {
     "cvss": {
      "score": 9.9,
@@ -25095,7 +25954,7 @@
     "2026-12-02": 0.0033,
     "2026-12-03": 0.0033
    },
-   "last_tracked": "2026-12-04T08:06:19.025530+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806774+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -25132,7 +25991,7 @@
     "2026-12-02": 0.00109,
     "2026-12-03": 0.00109
    },
-   "last_tracked": "2026-12-04T08:06:19.025531+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806775+00:00",
    "nvd": {
     "cvss": {
      "score": 6.8,
@@ -25157,6 +26016,162 @@
    "pocs": [],
    "pocs_fetched": "2026-12-03T08:38:16.863384+00:00"
   },
+  "CVE-2026-85838": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.55234,
+    "score": 0.00719
+   },
+   "epss_history": {
+    "2026-12-03": 0.00719
+   },
+   "last_tracked": "2026-12-04T13:09:07.806776+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft WDAC OLE DB provider for SQL allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012 R2",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:21:25.250",
+    "status": "Undergoing Analysis"
+   },
+   "nvd_fetched": "2026-12-04T13:08:15.173238+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:09:06.535014+00:00"
+  },
+  "CVE-2026-85839": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.55234,
+    "score": 0.00719
+   },
+   "epss_history": {
+    "2026-12-03": 0.00719
+   },
+   "last_tracked": "2026-12-04T13:09:07.806778+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122"
+    ],
+    "description": "Heap-based buffer overflow in Microsoft WDAC OLE DB provider for SQL allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2012 R2",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:21:25.460",
+    "status": "Undergoing Analysis"
+   },
+   "nvd_fetched": "2026-12-04T13:08:08.504518+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:09:06.633992+00:00"
+  },
   "CVE-2026-87268": {
    "epss": {
     "date": "2026-12-03",
@@ -25169,7 +26184,7 @@
     "2026-12-02": 0.00161,
     "2026-12-03": 0.00161
    },
-   "last_tracked": "2026-12-04T08:06:19.025532+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806779+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -25203,7 +26218,7 @@
    "epss_history": {
     "2026-12-03": 0.00295
    },
-   "last_tracked": "2026-12-04T08:06:19.025533+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806781+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -25237,7 +26252,7 @@
    "pocs_fetched": "2026-12-04T07:19:20.149481+00:00"
   },
   "CVE-2026-87887": {
-   "last_tracked": "2026-12-04T08:06:19.025534+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806782+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -25276,7 +26291,7 @@
     "2026-12-02": 0.00275,
     "2026-12-03": 0.00275
    },
-   "last_tracked": "2026-12-04T08:06:19.025535+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806784+00:00",
    "nvd": {
     "cvss": {
      "score": 6.9,
@@ -25301,6 +26316,299 @@
    "pocs": [],
    "pocs_fetched": "2026-12-03T08:38:17.282535+00:00"
   },
+  "CVE-2026-88216": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.42442,
+    "score": 0.00471
+   },
+   "epss_history": {
+    "2026-12-03": 0.00471
+   },
+   "last_tracked": "2026-12-04T13:09:07.806785+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122",
+     "CWE-367"
+    ],
+    "description": "Time-of-check time-of-use (toctou) race condition in Windows DHCP Server allows an authorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2022",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2025 (Server Core installation)",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:21:28.500",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-04T13:08:01.894260+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:09:06.750413+00:00"
+  },
+  "CVE-2026-88218": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.68485,
+    "score": 0.01172
+   },
+   "epss_history": {
+    "2026-12-03": 0.01172
+   },
+   "last_tracked": "2026-12-04T13:09:07.806787+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-415"
+    ],
+    "description": "Double free in Windows DNS allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:21:28.907",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-04T13:07:55.275345+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:09:06.861444+00:00"
+  },
+  "CVE-2026-88244": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.36294,
+    "score": 0.00399
+   },
+   "epss_history": {
+    "2026-12-03": 0.00399
+   },
+   "last_tracked": "2026-12-04T13:09:07.806788+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.5,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "Use after free in Windows Link Layer Topology Discovery Protocol allows an unauthorized attacker to execute code over an adjacent network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:21:33.937",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-04T13:07:48.635536+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:09:06.969404+00:00"
+  },
+  "CVE-2026-88249": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.50438,
+    "score": 0.00605
+   },
+   "epss_history": {
+    "2026-12-03": 0.00605
+   },
+   "last_tracked": "2026-12-04T13:09:07.806789+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "Use after free in Windows Client for NFS allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:21:34.447",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-04T13:07:41.981733+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:09:07.071617+00:00"
+  },
   "CVE-2026-88771": {
    "epss": {
     "date": "2026-12-03",
@@ -25312,7 +26620,7 @@
     "2026-12-02": 0.83043,
     "2026-12-03": 0.83043
    },
-   "last_tracked": "2026-12-04T08:06:19.025536+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806791+00:00",
    "nvd": {
     "cvss": {
      "score": 9.5,
@@ -25431,7 +26739,7 @@
      "url": "https://github.com/joomo-enterprises/netscaler"
     }
    ],
-   "pocs_fetched": "2026-12-02T08:57:25.746314+00:00"
+   "pocs_fetched": "2026-12-04T13:09:07.252105+00:00"
   },
   "CVE-2026-88772": {
    "epss": {
@@ -25444,7 +26752,7 @@
     "2026-12-02": 0.76566,
     "2026-12-03": 0.76566
    },
-   "last_tracked": "2026-12-04T08:06:19.025537+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806792+00:00",
    "nvd": {
     "cvss": {
      "score": 9.5,
@@ -25500,7 +26808,7 @@
      "url": "https://github.com/CompleteTech-Security/netscaler-pitscaler-cve-2026-88772-check"
     }
    ],
-   "pocs_fetched": "2026-12-02T08:57:25.874423+00:00"
+   "pocs_fetched": "2026-12-04T13:09:07.377063+00:00"
   },
   "CVE-2026-89422": {
    "epss": {
@@ -25514,7 +26822,7 @@
     "2026-12-02": 0.00498,
     "2026-12-03": 0.00498
    },
-   "last_tracked": "2026-12-04T08:06:19.025538+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806794+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -25551,7 +26859,7 @@
     "2026-12-02": 0.6022,
     "2026-12-03": 0.66633
    },
-   "last_tracked": "2026-12-04T08:06:19.025539+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806795+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -25624,7 +26932,7 @@
     "2026-12-02": 0.37584,
     "2026-12-03": 0.37584
    },
-   "last_tracked": "2026-12-04T08:06:19.025540+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806797+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -25712,7 +27020,7 @@
     "2026-12-02": 0.90766,
     "2026-12-03": 0.90766
    },
-   "last_tracked": "2026-12-04T08:06:19.025541+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806799+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -25833,7 +27141,7 @@
     "2026-12-02": 0.00444,
     "2026-12-03": 0.00444
    },
-   "last_tracked": "2026-12-04T08:06:19.025542+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806800+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -25867,7 +27175,7 @@
    "epss_history": {
     "2026-12-03": 0.00319
    },
-   "last_tracked": "2026-12-04T08:06:19.025543+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806802+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -25901,7 +27209,7 @@
    "epss_history": {
     "2026-12-03": 0.00319
    },
-   "last_tracked": "2026-12-04T08:06:19.025544+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806803+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -25935,7 +27243,7 @@
    "epss_history": {
     "2026-12-03": 0.00344
    },
-   "last_tracked": "2026-12-04T08:06:19.025545+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806805+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -25961,7 +27269,7 @@
    "pocs_fetched": "2026-12-04T08:06:18.844770+00:00"
   },
   "CVE-2026-93646": {
-   "last_tracked": "2026-12-04T08:06:19.025546+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806806+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -25987,7 +27295,7 @@
    "pocs_fetched": "2026-12-04T08:06:18.945324+00:00"
   },
   "CVE-2026-93648": {
-   "last_tracked": "2026-12-04T08:06:19.025547+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806808+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -26024,7 +27332,7 @@
     "2026-12-02": 0.01097,
     "2026-12-03": 0.01097
    },
-   "last_tracked": "2026-12-04T08:06:19.025548+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806809+00:00",
    "nvd": {
     "cvss": {
      "score": 9.0,
@@ -26049,6 +27357,224 @@
    "pocs": [],
    "pocs_fetched": "2026-12-03T08:38:18.463440+00:00"
   },
+  "CVE-2026-94511": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.54576,
+    "score": 0.00701
+   },
+   "epss_history": {
+    "2026-12-03": 0.00701
+   },
+   "last_tracked": "2026-12-04T13:09:07.806811+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122"
+    ],
+    "description": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft SQL Server 2017 (GDR)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft SQL Server 2017 for x64-based Systems (CU31)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft SQL Server 2019 (GDR)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft SQL Server 2019 for x64-based Systems (CU32)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft SQL Server 2022 (GDR)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft SQL Server 2022 for x64-based Systems (CU27)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft SQL Server 2025 CU10",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft SQL Server 2025 for x64-based Systems (GDR)",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:21:36.760",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-04T13:07:35.344423+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:09:07.467680+00:00"
+  },
+  "CVE-2026-95882": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.66852,
+    "score": 0.01105
+   },
+   "epss_history": {
+    "2026-12-03": 0.01105
+   },
+   "last_tracked": "2026-12-04T13:09:07.806812+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-121"
+    ],
+    "description": "Stack-based buffer overflow in Windows Microsoft DirectMusic allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:21:41.527",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-04T13:07:28.627682+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:09:07.583076+00:00"
+  },
+  "CVE-2026-95901": {
+   "epss": {
+    "date": "2026-12-03",
+    "percentile": 0.57469,
+    "score": 0.00787
+   },
+   "epss_history": {
+    "2026-12-03": 0.00787
+   },
+   "last_tracked": "2026-12-04T13:09:07.806814+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-415"
+    ],
+    "description": "Double free in Windows Microsoft DirectMusic allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 23H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-11-10T19:21:43.510",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-04T13:07:22.004019+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-04T13:09:07.678603+00:00"
+  },
   "CVE-2026-96805": {
    "epss": {
     "date": "2026-12-03",
@@ -26061,7 +27587,7 @@
     "2026-12-02": 0.01459,
     "2026-12-03": 0.01459
    },
-   "last_tracked": "2026-12-04T08:06:19.025549+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806815+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -26105,7 +27631,7 @@
     "2026-12-02": 0.01699,
     "2026-12-03": 0.01699
    },
-   "last_tracked": "2026-12-04T08:06:19.025549+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806817+00:00",
    "nvd": {
     "cvss": {
      "score": 9.5,
@@ -26152,7 +27678,7 @@
      "url": "https://github.com/RayanZiani/Bootjack"
     }
    ],
-   "pocs_fetched": "2026-12-02T08:57:25.991222+00:00"
+   "pocs_fetched": "2026-12-04T13:09:07.805890+00:00"
   },
   "CVE-2026-98232": {
    "epss": {
@@ -26166,7 +27692,7 @@
     "2026-12-02": 0.00479,
     "2026-12-03": 0.00479
    },
-   "last_tracked": "2026-12-04T08:06:19.025550+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806818+00:00",
    "nvd": {
     "cvss": null,
     "cwes": [],
@@ -26239,7 +27765,7 @@
     "2026-12-02": 0.86655,
     "2026-12-03": 0.86655
    },
-   "last_tracked": "2026-12-04T08:06:19.025551+00:00",
+   "last_tracked": "2026-12-04T13:09:07.806819+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
