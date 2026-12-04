@@ -482,8 +482,8 @@ body.lite .stage { display: none; }
 @media print {
   .board { font-size: 10.5px; line-height: 1.32; } .board p { margin: 1px 0; } .board h3 { font-size: 13px; margin: 2px 0 1px; } .board h4 { font-size: 10px; }
   .board header { padding-bottom: 4px; margin-bottom: 6px; } .bd-verdict { font-size: 20px; margin: 2px 0 4px; } .bd-lead { font-size: 12.5px; } .bd-date { font-size: 10px; margin: 0; }
-  .bd-card { break-inside: avoid; padding: 5px 10px; margin: 6px 0; } .bd-grid { margin: 4px 0 2px; gap: 4px 16px; } .bd-meter i { height: 5px; } .bd-meter i:not(.on) { background: #ccc; }
-  .bd-facts { margin: 3px 0 0; font-size: 9.5px; } .bd-key { font-size: 9.5px; margin-top: 6px; } .bd-key ul { padding: 0; } .board .bd-key li { display: inline; margin-right: 10px; }
+  .bd-card { break-inside: avoid; padding: 4px 10px; margin: 5px 0; } .bd-grid { margin: 3px 0 1px; gap: 4px 16px; } .bd-meter i { height: 5px; } .bd-meter i:not(.on) { background: #ccc; }
+  .bd-card { position: relative; } .bd-facts { position: absolute; top: 5px; right: 10px; margin: 0; font-size: 9.5px; gap: 0 12px; } .bd-key { display: none; }
   .board footer { margin-top: 6px; padding-top: 4px; font-size: 9px; } .bd-top { font-size: 11px; } .bd-us { font-size: 9.5px; }
   .board .u3 { --u: #c00; } .board .u2 { --u: #b60; } .board .u1 { --u: #546; } .board .u0 { --u: #0a5; }
   .brief.board .bd-card { border-left-color: var(--u) !important; } .brief.board .bd-level, .brief.board .bd-verdict { color: var(--u) !important; }
@@ -491,7 +491,7 @@ body.lite .stage { display: none; }
 }
 
 @media print {
-  @page { margin: 14mm; }
+  @page { margin: 10mm; }
   body, .view { background: #fff !important; color: #111 !important; }
   .topbar, .stats, #overview, #footer, .drawer, .scrim, .no-print, #search-pop { display: none !important; }
   .view { padding: 0 !important; }

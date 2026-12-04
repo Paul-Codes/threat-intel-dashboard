@@ -3,11 +3,11 @@
 // is only ever inserted with textContent (never innerHTML), and links are
 // restricted to http(s).
 // The ?v= query keeps these modules in step with app.js after a deploy (Pages caches for 10 minutes).
-import { startStreams } from "./streams.js?v=20261204f";
-import { initTips } from "./tips.js?v=20261204f";
-import { GLOSSARY } from "./glossary.js?v=20261204f";
-import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261204f";
-import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261204f";
+import { startStreams } from "./streams.js?v=20261204g";
+import { initTips } from "./tips.js?v=20261204g";
+import { GLOSSARY } from "./glossary.js?v=20261204g";
+import { authEnabled, initAuth, signIn, signOut, currentUser, onAuthChange, api, rpc } from "./auth.js?v=20261204g";
+import { bundleKql, iocCsv, watchlistKql, stixImportedKql, cveExposureKql, externaldataKql } from "./kql.js?v=20261204g";
 
 const TYPE_COLOR = { actor: "#ff4fb0", malware: "#a184ff", cve: "#ffc46b", technique: "#6fd6ff" };
 const TYPE_LABEL = { actor: "Actor", malware: "Malware", cve: "CVE", technique: "Technique" };
@@ -1374,7 +1374,7 @@ function resumeAnims() {
 }
 function startCoreOnce() {
   if (core || state.lite) return;
-  import("./core.js?v=20261204f").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
+  import("./core.js?v=20261204g").then(({ startCore }) => { core = startCore($("core"), { reduced, isActive: animActive }); }).catch(() => {});
 }
 // Lite mode hides the 3D map: default on small screens and with reduced motion; remembered per browser.
 function initLite() {
@@ -2347,18 +2347,19 @@ function viewIocs() {
 // Verdict first, then what it is, whether it affects us, and what to ask for. Claude writes
 // the wording; the urgency comes from fixed rules in brief.py. Profile matching stays in this browser.
 const URGENCY = {
-  today: { n: 3, label: "Act today", when: "If yes, ask for this today", why: "Attacks are confirmed and recent." },
-  week: { n: 2, label: "Check this week", when: "If yes, ask for this within a week", why: "A real risk, but with a little more time." },
-  watch: { n: 1, label: "Keep watching", when: "If yes, ask for", why: "Worth knowing about. Nothing to do yet." },
-  none: { n: 0, label: "No action needed", when: "If yes, ask for", why: "Reported, but low impact." },
+  today: { n: 3, label: "Act today", when: "Ask for this today", why: "Attacks are confirmed and recent." },
+  week: { n: 2, label: "Check this week", when: "Ask for this within a week", why: "A real risk, but with a little more time." },
+  watch: { n: 1, label: "Keep watching", when: "Ask for", why: "Worth knowing about. Nothing to do yet." },
+  none: { n: 0, label: "No action needed", when: "Ask for", why: "Reported, but low impact." },
 };
 const FACTS = [["attacks", "Attackers are already using it"], ["cisa", "Confirmed by the US cyber agency"],
   ["ransomware", "Used in ransomware attacks"], ["code", "Attack code is public"]];
 function boardItems(b) {
   const best = (it) => [`s:${it.story_id}`, ...(it.cves || []).map((c) => `cve:${c}`)].map(relOf).filter(Boolean)
     .sort((x, y) => (y.level === "high") - (x.level === "high"))[0];
-  return b.items.map((it) => ({ ...it, u: URGENCY[it.urgency] || URGENCY.watch, rel: best(it) }))
-    .sort((x, y) => y.u.n - x.u.n || !!y.rel - !!x.rel).slice(0, 5);
+  return b.items.map((it) => ({ ...it, u: URGENCY[it.urgency] || URGENCY.watch, rel: best(it),
+    ask_for: String(it.ask_for || "").replace(/^ask for (.)/i, (_, c) => c.toUpperCase()) }))
+    .sort((x, y) => y.u.n - x.u.n || !!y.rel - !!x.rel);
 }
 function boardVerdict(items) {
   const top = items[0] ? items[0].u : URGENCY.none;

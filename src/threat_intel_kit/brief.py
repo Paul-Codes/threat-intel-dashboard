@@ -28,8 +28,8 @@ class BriefingItem(BaseModel):
     plain_summary: str = Field(description="For leadership: one or two short sentences, under 40 words in total. Say what kind of thing any named product is, e.g. 'Drupal, the website software'. Say if a fix exists, when the input says so.")
     plain_impact: str = Field(description="For leadership: one sentence, under 25 words, on what could happen to an organisation that is affected: money, customers, data, services.")
     ask_who: str = Field(description="The team to ask, in two or three words, e.g. 'the web team', 'the IT team', 'our IT supplier'.")
-    ask_question: str = Field(description="The one short yes/no question that shows whether the organisation is affected, e.g. 'Do any of our websites use Drupal?'")
-    ask_for: str = Field(description="What leadership should ask for if the answer is yes: one sentence, under 25 words, describing an outcome a non-technical person can check. No deadlines.")
+    ask_question: str = Field(description="The one short yes/no question that shows whether the organisation is affected, where 'yes' means it may be, e.g. 'Do any of our websites use Drupal?'")
+    ask_for: str = Field(description="What leadership should ask for, starting with the thing itself, e.g. 'Confirmation that every Drupal site is updated.' One sentence, under 25 words, that a non-technical person can check. No deadlines.")
 
 
 class Briefing(BaseModel):
