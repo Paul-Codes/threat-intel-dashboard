@@ -109,7 +109,7 @@ The next update uses Claude automatically. You don't need to edit the workflow.
 ### 5. Choose what starts the updates
 
 - **GitHub's timer** is already in the workflow: 08:23, 13:23 and 18:23 UK time. In a fork, you may need to enable the workflow on its page under **Actions**. To change the times, edit the `cron` lines in `.github/workflows/update.yml` and the hours in the `gate` job.
-- **A Supabase timer** is the alternative if GitHub's doesn't start, which happened on this project. Change the repository name in [`supabase/schedule.sql`](supabase/schedule.sql), follow the steps at the top of that file, then add a repository variable `GITHUB_TIMER` set to `off` so updates can't run twice.
+- **A Supabase timer** is the alternative if GitHub's doesn't start, which happened on this project. Change the repository name in [`supabase/schedule.sql`](supabase/schedule.sql), follow the steps at the top of that file, then add a repository variable `BUILT_IN_TIMER` set to `off` so updates can't run twice.
 
 ### 6. Optional extras
 

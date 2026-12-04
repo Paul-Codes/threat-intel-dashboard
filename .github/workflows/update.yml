@@ -58,7 +58,7 @@ jobs:
         env:
           EVENT: ${{ github.event_name }}
           CRON: ${{ github.event.schedule }}
-          GITHUB_TIMER: ${{ vars.GITHUB_TIMER }}   # set to "off" when something else starts the updates
+          BUILT_IN_TIMER: ${{ vars.BUILT_IN_TIMER }}   # set to "off" when something else starts the updates
         run: |
           case "$EVENT" in
             push) mode=deploy ;;
@@ -72,7 +72,7 @@ jobs:
                 13|18) mode=light ;;
                 *) mode=skip ;;
               esac
-              if [ "$GITHUB_TIMER" = "off" ]; then mode=skip; fi
+              if [ "$BUILT_IN_TIMER" = "off" ]; then mode=skip; fi
               echo "cron '$CRON' -> UK hour $uk_hour (UTC offset $offset)" ;;
             *) mode=skip ;;
           esac
