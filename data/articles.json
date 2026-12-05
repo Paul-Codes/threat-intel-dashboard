@@ -2376,93 +2376,6 @@
    "title": "Bring a tent, I've got the coffee: Lessons from it-sa",
    "url": "https://blog.talosintelligence.com/bring-a-tent-ive-got-the-coffee-lessons-from-it-sa/"
   },
-  "24755a352d3db087": {
-   "collected": "2026-11-30T20:17:46.100694+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "PHP",
-      "vendor": "PHP",
-      "versions": "5.4 or later; fixed in 8.5.12, 8.4.27, 8.3.36, 8.2.35"
-     },
-     {
-      "product": "Drupal",
-      "vendor": "Drupal",
-      "versions": ""
-     },
-     {
-      "product": "Magento",
-      "vendor": "Magento",
-      "versions": ""
-     },
-     {
-      "product": "Joomla",
-      "vendor": "Joomla",
-      "versions": ""
-     },
-     {
-      "product": "WordPress",
-      "vendor": "WordPress",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [
-     "CVE-2026-109618",
-     "CVE-2026-109619"
-    ],
-    "iocs": [],
-    "malware": [
-     "web shells"
-    ],
-    "platforms": [
-     "web application",
-     "Linux"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [
-     "Europe"
-    ],
-    "relevant": true,
-    "sectors": [
-     "government"
-    ],
-    "severity": "critical",
-    "summary": "PHP released an emergency update for two critical vulnerabilities (CVE-2026-109618 and CVE-2026-109619) that allow remote code execution on web servers, and they are already being exploited in the wild. Government sites in Europe reportedly went offline, and Wiz expects mass exploitation to install web shells.",
-    "techniques": [
-     {
-      "attack_id": "T1190",
-      "behaviour": "Exploiting PHP vulnerabilities in internet-facing web servers to execute code"
-     },
-     {
-      "attack_id": "T1505.003",
-      "behaviour": "Expected installation of web shells/backdoors on compromised sites"
-     },
-     {
-      "attack_id": "T1499",
-      "behaviour": "Exploitation could cause denial of service"
-     }
-    ],
-    "victims": [
-     {
-      "country": "Europe",
-      "organisation": "Government websites",
-      "sector": "government"
-     }
-    ]
-   },
-   "kind": "news",
-   "method": "ai",
-   "published": "2026-10-21T15:26:07+00:00",
-   "source": "Krebs on Security",
-   "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
-   "url": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/"
-  },
   "2551ca6d0cd617ec": {
    "collected": "2026-12-03T08:29:09.471143+00:00",
    "extraction": {
@@ -25554,6 +25467,17 @@
     "calls": 2,
     "input_tokens": 3933,
     "output_tokens": 807
+   }
+  },
+  {
+   "at": "2026-12-05T18:05:23.046547+00:00",
+   "seconds": 20.7,
+   "stats": {},
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
    }
   }
  ]
