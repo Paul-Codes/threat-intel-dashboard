@@ -95,6 +95,10 @@
 "vendor": "Anysphere",
 "product": "Cursor"
 },
+"Apple|App Store": {
+"vendor": "Apple",
+"product": "App Store"
+},
 "Apple|iOS code-signing (.p12 certificates)": {
 "vendor": "Apple",
 "product": "iOS code signing"
@@ -443,6 +447,14 @@
 "vendor": "Microsoft",
 "product": "Active Directory Domain Services"
 },
+"Microsoft|Azure API Management": {
+"vendor": "Microsoft",
+"product": "Azure API Management"
+},
+"Microsoft|Azure API Management (APIM classic tier)": {
+"vendor": "Microsoft",
+"product": "Azure API Management"
+},
 "Microsoft|Azure Key Vault": {
 "vendor": "Microsoft",
 "product": "Azure Key Vault"
@@ -718,6 +730,10 @@
 "Phoenix Contact|PLCnext": {
 "vendor": "Phoenix Contact",
 "product": "PLCnext"
+},
+"Ping Identity|PingIDM (formerly ForgeRock Identity Management)": {
+"vendor": "Ping Identity",
+"product": "PingIDM"
 },
 "Plerdy|SEO Tracker": {
 "vendor": "Plerdy",

@@ -1,5 +1,50 @@
 {
-"pending": null,
+"pending": {
+"batch_id": "msgbatch_014wzCe9srbbrP5eezCZYaU8",
+"submitted_at": "2026-12-05T08:06:19+00:00",
+"items": {
+"story-0": {
+"kind": "story",
+"sig": "642416095970f9db"
+},
+"story-1": {
+"kind": "story",
+"sig": "56270fb1405e4cab"
+},
+"story-2": {
+"kind": "story",
+"sig": "073f30856f13c37c"
+},
+"attribution-3": {
+"kind": "attribution",
+"key": "7609e1ac9654ef9f|IAmTheKing"
+},
+"attribution-4": {
+"kind": "attribution",
+"key": "4edf83fff5e5c78c|Unnamed pro-Russian hacktivist alliance"
+},
+"attribution-5": {
+"kind": "attribution",
+"key": "4edf83fff5e5c78c|Chinese-speaking threat actor"
+},
+"ioc-6": {
+"kind": "ioc",
+"key": "domain:teams.codes-team.com"
+},
+"ioc-7": {
+"kind": "ioc",
+"key": "domain:teamsmac.codes-team.com"
+},
+"ioc-8": {
+"kind": "ioc",
+"key": "domain:teams-bing.codes-team.com"
+},
+"ioc-9": {
+"kind": "ioc",
+"key": "domain:mail.c1a2.top"
+}
+}
+},
 "stories": {
 "8136241381b63eea": {
 "same_event": true,
@@ -526,7 +571,8 @@
 "2026-12-01": 191,
 "2026-12-02": 20,
 "2026-12-03": 40,
-"2026-12-04": 40
+"2026-12-04": 40,
+"2026-12-05": 10
 },
 "iocs": {
 "domain:oskeysetup.com": {

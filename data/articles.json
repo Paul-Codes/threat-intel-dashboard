@@ -15330,6 +15330,79 @@
    "title": "Texas investigating cyberattack on state environmental agency",
    "url": "https://therecord.media/texas-cyberattack-environmental-outage"
   },
+  "a1ce6eda0fee6ace": {
+   "collected": "2026-12-05T08:05:27.160532+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "PingIDM (formerly ForgeRock Identity Management)",
+      "vendor": "Ping Identity",
+      "versions": ""
+     },
+     {
+      "product": "Azure API Management (APIM classic tier)",
+      "vendor": "Microsoft",
+      "versions": "Classic tier only; v2 and Consumption not affected"
+     }
+    ],
+    "countries": [
+     "Norway"
+    ],
+    "cves": [
+     "CVE-2026-80325",
+     "CVE-2026-80326",
+     "CVE-2026-139934"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "Azure",
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [
+     "Europe"
+    ],
+    "relevant": true,
+    "sectors": [
+     "energy"
+    ],
+    "severity": "critical",
+    "summary": "CISA added three critical flaws in Ping Identity PingIDM (CVE-2026-80325, CVE-2026-80326) and Microsoft Azure API Management (CVE-2026-139934) to its KEV catalog due to active exploitation. The Azure APIM flaw was reportedly used against Norwegian energy companies, and Microsoft advises rotating credentials and secrets for exposed instances since the fix does not invalidate previously exposed credentials.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploiting unauthenticated flaw in internet-facing Azure API Management classic instances via crafted requests"
+     },
+     {
+      "attack_id": "T1068",
+      "behaviour": "Privilege escalation by bypassing field-level access controls in PingIDM via managed object copying"
+     },
+     {
+      "attack_id": "T1059",
+      "behaviour": "Executing arbitrary scripts on the IDM server via policy object validation"
+     }
+    ],
+    "victims": [
+     {
+      "country": "Norway",
+      "organisation": "Energy companies in Norway",
+      "sector": "energy"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-05T05:51:09+00:00",
+   "source": "The Hacker News",
+   "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+  },
   "a343d4849828a53b": {
    "collected": "2026-12-04T07:17:40.015724+00:00",
    "extraction": {
@@ -17266,6 +17339,53 @@
    "title": "Ransomware at the hypervisor layer: how attackers use ESXi and vCenter features for malicious purposes",
    "url": "https://securelist.com/esxi-ransomware/121959/"
   },
+  "bad1ff8f8e4f5561": {
+   "collected": "2026-12-05T08:05:30.898444+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [
+     "United States"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "yes",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "legal"
+    ],
+    "severity": "medium",
+    "summary": "The American Bar Association's website has been offline since November 24, which the ABA attributes to a high volume of AI-powered malicious activity; membership renewals are suspended and the ABA would not say whether data was breached or a ransom demanded. The Texas Bar also took its site offline from November 22 over suspicious activity and restored it on Thursday, amid reports of similar AI-powered outages elsewhere.",
+    "techniques": [],
+    "victims": [
+     {
+      "country": "United States",
+      "organisation": "American Bar Association",
+      "sector": "legal"
+     },
+     {
+      "country": "United States",
+      "organisation": "State Bar of Texas",
+      "sector": "legal"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T21:00:00+00:00",
+   "source": "The Record",
+   "title": "American Bar Association: ‘AI-powered malicious activity’ has kept website down for 10 days",
+   "url": "https://therecord.media/american-bar-extended-website-outage-ai-attacks"
+  },
   "bb2aa84be5114ecb": {
    "collected": "2026-11-30T20:17:19.369372+00:00",
    "extraction": {
@@ -17833,6 +17953,137 @@
    "source": "Unit 42",
    "title": "Recent Trends and Tactics of Agentic AI Attacks",
    "url": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/"
+  },
+  "bf5b1116b5d1b399": {
+   "collected": "2026-12-05T08:05:19.740960+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [
+       "MKV Srls",
+       "Makrovision Srl"
+      ],
+      "attributed_country": "Italy",
+      "attribution": "confirmed",
+      "evidence": "We attribute UltraMob to Robco SpA, with MKV Srls used as a disposable publisher identity on the App Store",
+      "motivation": "espionage",
+      "name": "Robco SpA"
+     }
+    ],
+    "affected": [
+     {
+      "product": "iOS",
+      "vendor": "Apple",
+      "versions": "26.0 to 26.6.1 and 27.0 beta 4"
+     },
+     {
+      "product": "App Store",
+      "vendor": "Apple",
+      "versions": ""
+     },
+     {
+      "product": "Android",
+      "vendor": "Google",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "Italy"
+    ],
+    "cves": [],
+    "iocs": [
+     {
+      "role": "payload_delivery",
+      "type": "other",
+      "value": "com.mkv.MobAssistance"
+     },
+     {
+      "role": "payload_delivery",
+      "type": "other",
+      "value": "com.smart.scan.installer"
+     },
+     {
+      "role": "payload_delivery",
+      "type": "other",
+      "value": "com.smart.scan"
+     }
+    ],
+    "malware": [
+     "UltraMob",
+     "MySupport",
+     "Smart Scan",
+     "bad_query"
+    ],
+    "platforms": [
+     "iOS",
+     "Android"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "no",
+     "user_interaction": "yes"
+    },
+    "regions": [
+     "Europe"
+    ],
+    "relevant": true,
+    "sectors": [
+     "general public"
+    ],
+    "severity": "high",
+    "summary": "Osservatorio Nessuno reports UltraMob, a cross-platform commercial spyware attributed to Italian vendor Robco SpA, which sat on Apple's App Store as 'MySupport' for about six months and targeted Italian iPhone users. The Android version was distributed via phishing pages mimicking Italian mobile operators and abuses accessibility services, while the iOS version uses an iOS Shortcut for activation and a sandbox escape to access WhatsApp data.",
+    "techniques": [
+     {
+      "attack_id": "T1660",
+      "behaviour": "Phishing pages mimicking Italian mobile operators lure Android users to download the APK"
+     },
+     {
+      "attack_id": "T1626",
+      "behaviour": "Abuses accessibility services to gain additional permissions and control the device"
+     },
+     {
+      "attack_id": "T1429",
+      "behaviour": "Enables the microphone to record audio"
+     },
+     {
+      "attack_id": "T1430",
+      "behaviour": "Tracks device location"
+     },
+     {
+      "attack_id": "T1636",
+      "behaviour": "Gathers contacts, photos and messaging app content"
+     },
+     {
+      "attack_id": "T1521",
+      "behaviour": "Communicates with the C2 server over a WebSocket channel"
+     },
+     {
+      "attack_id": "T1630",
+      "behaviour": "Disables Google Play Protect and hides activity behind a fake update screen"
+     },
+     {
+      "attack_id": "T1404",
+      "behaviour": "Uses the iOS sandbox escape bad_query to access WhatsApp data"
+     },
+     {
+      "attack_id": "T1437",
+      "behaviour": "Sends collected data to an attacker-controlled server"
+     }
+    ],
+    "victims": [
+     {
+      "country": "Italy",
+      "organisation": "iPhone and Android users in Italy",
+      "sector": "general public"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-05T05:55:22+00:00",
+   "source": "The Hacker News",
+   "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
   },
   "bfc8b50758ad7c26": {
    "collected": "2026-12-04T07:17:26.540668+00:00",
@@ -22064,6 +22315,64 @@
    "title": "The challenge of defending against bulletproof dead drops on public blockchains",
    "url": "https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/"
   },
+  "e5bffe57f495b981": {
+   "collected": "2026-12-05T08:05:33.963801+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "PingIDM",
+      "vendor": "Ping Identity",
+      "versions": ""
+     },
+     {
+      "product": "Azure API Management",
+      "vendor": "Microsoft",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "United States"
+    ],
+    "cves": [
+     "CVE-2026-80325",
+     "CVE-2026-80326",
+     "CVE-2026-139934"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "Azure",
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "high",
+    "summary": "CISA added three vulnerabilities to its KEV Catalog based on evidence of active exploitation: two in Ping Identity PingIDM and one in Microsoft Azure API Management. Federal agencies are directed under BOD 26-04 to prioritize remediation of KEV entries on publicly exposed assets.",
+    "techniques": [],
+    "victims": [
+     {
+      "country": "United States",
+      "organisation": "Federal Civilian Executive Branch agencies",
+      "sector": "government"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-04T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+  },
   "e66a2e1c8c17bc39": {
    "collected": "2026-11-30T20:17:01.117867+00:00",
    "extraction": {
@@ -24681,152 +24990,150 @@
   }
  },
  "briefing": {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T18:11:54.694304+00:00",
-  "headline": "AI-driven attack tools, Drupal and WP Rocket takeovers, and Mitel flaws are actively exploited",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T08:06:40.093555+00:00",
+  "headline": "AI-driven attack tools and fast-exploited web, identity and cloud flaws dominate today's threats",
   "items": [
    {
-    "action": "Review the CISA advisory, hunt for automated scanning and rapid post-compromise activity, and tighten detection and response speed.",
-    "ask_for": "Ask for a short confirmation that our monitoring and response are ready for rapid attacks, and what gaps exist.",
-    "ask_question": "Can we spot and respond to a fast, automated break-in attempt within hours?",
+    "action": "Review CISA's advisory, hunt for the named frameworks' activity, and tighten detection and response time targets for rapid intrusions.",
+    "ask_for": "A short briefing on how quickly we can detect and respond to an attack, and whether that is fast enough.",
+    "ask_question": "Are we prepared to spot and stop attacks that move much faster than before?",
     "ask_who": "our security team",
     "cves": [],
-    "detail": "CISA says it has responded to many incidents involving agentic offensive frameworks such as Artex and Cairn, aimed at federal, state/local and critical infrastructure targets. The tools speed up and scale intrusions, and Microsoft, Amazon and Google report Chinese state-backed groups using them.",
+    "detail": "CISA says it has responded to many incidents involving agentic offensive frameworks such as Artex and Cairn, aimed at federal, state/local and critical infrastructure targets. The tools speed up and scale intrusions, and Microsoft, Amazon and Google report Chinese state-backed groups using them. Defenders should expect faster intrusions with shorter response windows.",
     "facts": {
      "attacks": false,
      "cisa": false,
      "code": false,
      "ransomware": false
     },
-    "plain_impact": "Attacks may happen faster and at larger scale, leaving us less time to spot and stop break-ins that could expose data or halt services.",
-    "plain_summary": "The US cyber agency says it has handled many attacks that use AI-driven hacking tools against government and key services. Some are reportedly linked to Chinese state-backed groups.",
+    "plain_impact": "Attacks could move from first break-in to data theft much faster, leaving us less time to react.",
+    "plain_summary": "The US cyber agency says it has handled many attacks that used AI-driven hacking tools against government and critical services. These tools make attacks faster and larger.",
     "plain_title": "Attackers are using AI tools to break in faster",
     "severity": "critical",
     "story_id": "ee7a726909462928",
-    "title": "CISA warns of numerous AI-driven attacks on public bodies",
+    "title": "CISA reports numerous AI-driven offensive framework attacks on government and infrastructure",
     "urgency": "week"
    },
    {
-    "action": "Update Drupal to a fixed supported release, check for incomplete installs, and plan migration off end-of-life branches.",
-    "ask_for": "Ask for confirmation that every Drupal site is on a supported, updated version, or a plan to replace any that cannot be.",
+    "action": "Update Drupal core to a fixed 10.6, 11.3 or 11.4 release, check for incomplete installs, and plan migration off end-of-life branches.",
+    "ask_for": "Confirmation that every Drupal site is updated, and a list of any sites on older versions that cannot be fixed.",
     "ask_question": "Do any of our websites use Drupal?",
     "ask_who": "the web team",
     "cves": [
-     "CVE-2026-136716",
-     "CVE-2026-132165"
+     "CVE-2026-136716"
     ],
-    "detail": "Drupal warned of a highly critical core flaw being exploited to take over sites left in unusual or incomplete install states, remaining after the earlier Fail2Install fix. CISA added it to KEV; patches exist for supported 10.6, 11.3 and 11.4 branches, while older end-of-life branches get no fix.",
+    "detail": "Drupal warned of a highly critical core flaw that attackers are using to take over sites left in unusual or incomplete install states. It remains after an earlier fix, and CISA added it to its known exploited list. Updates exist for supported branches, but older end-of-life branches have no fix.",
     "facts": {
      "attacks": true,
      "cisa": true,
      "code": true,
      "ransomware": false
     },
-    "plain_impact": "Attackers could take control of our websites, deface them, steal data or use them to attack others.",
-    "plain_summary": "Drupal, the website software, has a serious flaw that attackers are using now. Fixes exist for current versions, but older versions will not get one.",
+    "plain_impact": "A taken-over website could be defaced, used to attack our visitors, or used as a way into other systems.",
+    "plain_summary": "Drupal, the website software, has a serious flaw that attackers are already using. Updates exist for current versions, but older versions will not get a fix.",
     "plain_title": "Attackers are taking over websites built with Drupal",
     "severity": "critical",
     "story_id": "457c08cf27ea6f55",
-    "title": "Drupal core flaw under active exploitation for site takeover",
+    "title": "Drupal core flaw under active exploitation enables site takeover",
     "urgency": "today"
    },
    {
-    "action": "Patch Mitel MiCollab, Vates Xen Orchestra and Juniper Session Smart, hunt for web shells, and isolate Danfoss AK-SM devices from the internet.",
-    "ask_for": "Ask for confirmation that affected products are updated or cut off from the internet, and that someone has checked for signs of break-in.",
+    "action": "Patch affected Mitel, Vates, Juniper and Danfoss products, hunt for web shells on MiCollab, and isolate exposed Danfoss AK-SM devices.",
+    "ask_for": "Confirmation of which of these products we run, and that each has been updated or isolated.",
     "ask_question": "Do we use Mitel MiCollab, Juniper Session Smart, Xen Orchestra or Danfoss AK-SM?",
     "ask_who": "the IT team",
     "cves": [
-     "CVE-2025-41450",
-     "CVE-2026-103406",
-     "CVE-2026-133469",
-     "CVE-2023-25914"
+     "CVE-2026-103406"
     ],
-    "detail": "CISA added 10 flaws to KEV, including five Mitel MiCollab bugs that Accenture says may have been exploited as zero-days in a suspected AI-assisted data theft campaign. At one victim, attackers dropped a web shell, got root within 30 minutes and authenticated to a domain controller within 32 minutes. CISA also warned of a new unpatched critical Danfoss AK-SM 8xxA flaw.",
+    "detail": "CISA added 10 flaws to its known exploited list, including five in Mitel MiCollab that an unknown actor may have used as zero-days. Accenture saw a web shell, root access within 30 minutes and domain controller authentication within 32 minutes at one victim. The list also covers Vates Xen Orchestra, HPE Juniper Session Smart and Danfoss AK-SM, and CISA warned of a new unpatched critical Danfoss flaw.",
     "facts": {
      "attacks": true,
      "cisa": true,
      "code": true,
      "ransomware": false
     },
-    "plain_impact": "Attackers could steal company data and reach our central systems very quickly, or interfere with building and refrigeration controls.",
-    "plain_summary": "Several products, including Mitel's business phone and collaboration software, are being attacked. In one case attackers reached core systems in about half an hour. One Danfoss flaw has no fix yet.",
-    "plain_title": "Attackers are breaking into phone, network and building control systems",
+    "plain_impact": "Attackers could steal company data and take control of core systems within minutes of getting in.",
+    "plain_summary": "Several business products, including Mitel's phone and collaboration software, are being attacked. In one case attackers gained deep control in about half an hour. Not all have fixes.",
+    "plain_title": "Attackers are breaking into phone and network systems very quickly",
     "severity": "critical",
     "story_id": "1d57aa7ac03a11fd",
-    "title": "Mitel, Juniper, Vates and Danfoss flaws exploited; Mitel linked to AI-assisted theft",
+    "title": "Mitel MiCollab and other flaws exploited in suspected AI-assisted data theft",
     "urgency": "today"
    },
    {
-    "action": "Update WP Rocket to 3.24.2 or later and review WordPress sites for signs of compromise.",
-    "ask_for": "Ask for confirmation that WP Rocket is updated to the fixed version on every site, and that the sites were checked for tampering.",
-    "ask_question": "Do any of our WordPress websites use the WP Rocket plugin?",
+    "action": "Apply fixes for PingIDM and Azure APIM, and rotate credentials and secrets for any exposed APIM instances.",
+    "ask_for": "Confirmation that both products are updated and that any exposed passwords and keys have been changed.",
+    "ask_question": "Do we use PingIDM or Azure API Management?",
+    "ask_who": "the cloud team",
+    "cves": [
+     "CVE-2026-80325",
+     "CVE-2026-80326",
+     "CVE-2026-139934"
+    ],
+    "detail": "CISA added two PingIDM flaws and one Microsoft Azure API Management flaw to its known exploited list. The Azure flaw was reportedly used against Norwegian energy companies. Microsoft advises rotating credentials and secrets for exposed instances, since the fix does not invalidate credentials that were already exposed.",
+    "facts": {
+     "attacks": true,
+     "cisa": true,
+     "code": false,
+     "ransomware": false
+    },
+    "plain_impact": "Attackers could gain access to accounts and stolen passwords or keys could still be used after an update.",
+    "plain_summary": "Ping Identity's PingIDM, an identity management product, and Microsoft Azure API Management, a cloud service, have flaws being attacked. Fixes exist, but passwords and keys may need changing too.",
+    "plain_title": "Attackers are abusing flaws in login and cloud connection software",
+    "severity": "critical",
+    "story_id": "a1ce6eda0fee6ace",
+    "title": "Ping Identity PingIDM and Azure API Management flaws exploited",
+    "urgency": "today"
+   },
+   {
+    "action": "Update WP Rocket to 3.24.2 or later and check WordPress sites for signs of compromise.",
+    "ask_for": "Confirmation that every WP Rocket plugin is updated to the fixed version and the sites have been checked.",
+    "ask_question": "Do any of our WordPress sites use the WP Rocket plugin?",
     "ask_who": "the web team",
     "cves": [
      "CVE-2026-125812"
     ],
-    "detail": "Attackers began exploiting a critical unauthenticated code execution flaw in WP Rocket 3.15 through 3.24.1 six days after the 3.24.2 patch. Patchstack saw automated campaigns from several independent operators, with tens of thousands of blocked attempts on one day.",
+    "detail": "Attackers began exploiting an unauthenticated remote code execution flaw in WP Rocket versions 3.15 through 3.24.1 six days after the 3.24.2 fix. Patchstack saw automated campaigns from several operators with tens of thousands of blocked attempts in one day.",
     "facts": {
      "attacks": true,
      "cisa": false,
      "code": true,
      "ransomware": false
     },
-    "plain_impact": "Attackers could take over our websites, putting customer trust, data and online sales at risk.",
-    "plain_summary": "WP Rocket, a plugin that speeds up WordPress websites, has a serious flaw under heavy attack. A fixed version is available.",
-    "plain_title": "Attackers are targeting a popular WordPress speed plugin",
+    "plain_impact": "Our websites could be taken over, leading to defacement, customer data exposure or downtime.",
+    "plain_summary": "WP Rocket, a WordPress plugin that speeds up websites, has a serious flaw that attackers are using in large automated attacks. A fixed version is available.",
+    "plain_title": "Attackers are rapidly targeting a popular WordPress speed plugin",
     "severity": "critical",
     "story_id": "8704d1021947f4b3",
-    "title": "WP Rocket flaw exploited within days of patch",
+    "title": "WP Rocket WordPress flaw exploited within days of patch",
     "urgency": "today"
    },
    {
-    "action": "Update ScreenConnect host clients to 26.6.5 or later and review guest session and run-file logs.",
-    "ask_for": "Ask for confirmation that ScreenConnect is updated to the fixed version and that recent guest activity has been checked.",
-    "ask_question": "Do we or our IT supplier use ScreenConnect for remote support?",
-    "ask_who": "our IT supplier",
-    "cves": [
-     "CVE-2026-84869"
-    ],
-    "detail": "A ScreenConnect client flaw lets a malicious guest push and run files on an MSP technician's workstation without any prompt. Huntress saw over 688,000 run-file requests against 42 servers and fake guest sessions on 118 servers; fixed in host client 26.6.5 or later.",
-    "facts": {
-     "attacks": true,
-     "cisa": true,
-     "code": false,
-     "ransomware": false
-    },
-    "plain_impact": "A compromised technician computer could give attackers a way into our systems and those of other customers of our supplier.",
-    "plain_summary": "ScreenConnect, remote support software, has a flaw that lets attackers run programs on a technician's computer without warning. A fix exists.",
-    "plain_title": "Attackers are hijacking IT support staff computers through ScreenConnect",
-    "severity": "high",
-    "story_id": "33d65726f50ee8a4",
-    "title": "ScreenConnect flaw lets attackers run files on technician PCs",
-    "urgency": "week"
-   },
-   {
-    "action": "Audit new MFA device enrolments, restrict helpdesk-driven resets, and monitor for unusual bulk cloud data downloads.",
-    "ask_for": "Ask for confirmation that new sign-in devices need extra checks and that staff are warned about these phone scams.",
-    "ask_question": "Could a caller persuade our staff or helpdesk to hand over logins or add a new sign-in device?",
+    "action": "Audit recent MFA device enrollments, restrict self-service MFA registration, and train help desk and staff on vishing.",
+    "ask_for": "Confirmation that new sign-in device enrollments are checked, and that staff have been warned about phone scams.",
+    "ask_question": "Could a caller persuade our staff or help desk to share logins or add a new sign-in device?",
     "ask_who": "the IT team",
     "cves": [],
-    "detail": "Unit 42 reports waves of voice-phishing since August 2026 by Com-affiliated clusters using AiTM kits to steal credentials and session tokens and enrol rogue MFA devices. They steal data from Microsoft 365 and SaaS platforms to extort finance, healthcare and legal firms in the US, UK and Australia.",
+    "detail": "Unit 42 reports waves of phone-based phishing since August 2026 by Com-affiliated clusters using adversary-in-the-middle kits to steal credentials and session tokens. They enroll rogue MFA devices and steal data from Microsoft 365 and SaaS platforms. Targets include financial, healthcare and legal firms in the US, UK and Australia.",
     "facts": {
      "attacks": false,
      "cisa": false,
      "code": false,
      "ransomware": false
     },
-    "plain_impact": "Customer or company data could be stolen and used to pressure us for money, with legal and reputational harm.",
-    "plain_summary": "Attackers call employees, trick them into giving up logins, then steal data from cloud services like Microsoft 365 and demand payment.",
-    "plain_title": "Criminals are phoning staff to steal cloud accounts and data",
+    "plain_impact": "Customer or company data could be stolen and used to demand money, with no ransomware needed.",
+    "plain_summary": "Attackers call employees, trick them into giving up logins, and then steal data from cloud services like Microsoft 365. They then demand payment to keep it private.",
+    "plain_title": "Criminals are phoning staff to steal cloud accounts and extort firms",
     "severity": "high",
     "story_id": "7a5ea8907df3325d",
-    "title": "Com-linked vishing campaigns hijack cloud accounts for extortion",
+    "title": "Com-affiliated vishing campaigns hijack cloud accounts for extortion",
     "urgency": "week"
    }
   ],
-  "overview": "CISA says it has responded to numerous incidents involving AI-driven offensive frameworks, and Accenture suspects AI-assisted data theft in the Mitel MiCollab campaign. Several widely used web and remote-access products are being exploited in the wild, including Drupal, WP Rocket and ScreenConnect, with the Drupal and Mitel flaws also added to CISA's KEV catalog. Attackers are moving fast, with root access within 30 minutes in one case and WP Rocket exploitation six days after its patch, so quick updating and identity controls matter.",
-  "plain_headline": "Attackers are using AI tools and moving fast against common website and support software.",
-  "plain_overview": "Several popular products that organisations rely on are being attacked right now, and some attacks use AI to move faster. We should check quickly whether we use these products and whether fixes are in place."
+  "overview": "CISA reports numerous incidents involving AI-driven offensive frameworks, while several critical flaws (Drupal, Mitel, PingIDM, Azure APIM, WP Rocket) are being exploited quickly. Edge and web-facing software is the common target, and the Mitel case also suggests AI-assisted intrusion with very fast privilege escalation. Identity and cloud access are another thread: Com-affiliated vishing groups steal sessions and enroll rogue MFA devices to extort victims.",
+  "plain_headline": "Attackers are moving faster, using AI tools and quickly abusing flaws in common business software.",
+  "plain_overview": "Several widely used products are being attacked now, and some attackers use AI to move faster. Organisations need to quickly check what they run and confirm that updates are done."
  },
  "runs": [
   {
@@ -25202,6 +25509,19 @@
     "calls": 0,
     "input_tokens": 0,
     "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-05T08:05:17.098267+00:00",
+   "seconds": 83.0,
+   "stats": {
+    "ai": 4
+   },
+   "usage": {
+    "cache_read_input_tokens": 12381,
+    "calls": 5,
+    "input_tokens": 6055,
+    "output_tokens": 2318
    }
   }
  ]
