@@ -4705,36 +4705,6 @@
    "title": "The Good Chocolate",
    "url": "https://blog.talosintelligence.com/the-good-chocolate/"
   },
-  "36782d65b106d12c": {
-   "collected": "2026-11-30T20:17:46.422246+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": false,
-    "sectors": [],
-    "severity": "low",
-    "summary": "Vendor blog post announcing the integration of Zimperium Mobile Threat Defense with the Sekoia SOC platform and its Elevate AI agents. It is product marketing; the EvilTokens device code phishing scenario is only a hypothetical use case, not new threat reporting.",
-    "techniques": [],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-21T10:03:00+00:00",
-   "source": "Sekoia",
-   "title": "Sekoia + Zimperium: Investigate Mobile Threats In Your SOC",
-   "url": "https://www.sekoia.com/blog/from-mobile-threat-detection-to-autonomous-investigation-connecting-zimperium-with-sekoia"
-  },
   "36ca70b15eec0f2f": {
    "collected": "2026-11-30T20:16:42.769573+00:00",
    "extraction": {
@@ -8470,6 +8440,36 @@
    "title": "Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap",
    "url": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html"
   },
+  "615036abdf2c70e1": {
+   "collected": "2026-12-05T13:05:23.424929+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
+    "severity": "low",
+    "summary": "Sponsored industry report profiling vendors in AI-era cybersecurity (formal verification, SecOps, identity, agentic AI governance, cloud security). It contains no specific threat activity, actors, vulnerabilities or indicators.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-05T11:16:48+00:00",
+   "source": "The Hacker News",
+   "title": "The State of Cybersecurity in the Age of AI",
+   "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+  },
   "63a9d84153c98879": {
    "collected": "2026-12-03T08:28:43.535671+00:00",
    "extraction": {
@@ -10305,7 +10305,8 @@
       "attribution": "suspected",
       "evidence": "Positive Technologies has attributed the July 2026 ViPNet attack to IAmTheKing.",
       "motivation": "unknown",
-      "name": "IAmTheKing"
+      "name": "IAmTheKing",
+      "verified": false
      },
      {
       "aliases": [],
@@ -14465,62 +14466,6 @@
    "source": "The Hacker News",
    "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
    "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html"
-  },
-  "9a22d2d44c0e5107": {
-   "collected": "2026-12-01T15:21:37.657265+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "PHP",
-      "vendor": "PHP Group",
-      "versions": "All versions"
-     }
-    ],
-    "countries": [
-     "United Kingdom"
-    ],
-    "cves": [
-     "CVE-2026-109618",
-     "CVE-2026-109619"
-    ],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "web application",
-     "Linux",
-     "Windows"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [],
-    "severity": "high",
-    "summary": "The NCSC warns of two critical PHP vulnerabilities (CVE-2026-109618 and CVE-2026-109619) in which out-of-memory handling can cause memory corruption and, under certain conditions, unauthenticated remote code execution on web servers. PHP has released fixes and the NCSC urges UK organisations to identify and patch all PHP installations, prioritising internet-facing systems.",
-    "techniques": [
-     {
-      "attack_id": "T1190",
-      "behaviour": "Exploit memory corruption in internet-facing PHP web servers for unauthenticated remote code execution"
-     }
-    ],
-    "victims": [
-     {
-      "country": "United Kingdom",
-      "organisation": "UK organisations running PHP",
-      "sector": ""
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-21T12:00:00+00:00",
-   "source": "NCSC (UK)",
-   "title": "Critical security issue affecting PHP",
-   "url": "https://www.ncsc.gov.uk/news/critical-security-issue-affecting-php"
   },
   "9ab725d45d3e5052": {
    "collected": "2026-12-02T08:49:12.456582+00:00",
@@ -20604,6 +20549,80 @@
    "title": "Siemens SIMATIC WinCC",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-09"
   },
+  "d4d78b40951e2af8": {
+   "collected": "2026-12-05T13:05:26.690251+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Service Provider Console",
+      "vendor": "Veeam",
+      "versions": "before 9.3.0.35057"
+     },
+     {
+      "product": "OpenEMR",
+      "vendor": "OpenEMR",
+      "versions": "before 8.5.0"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-58072",
+     "CVE-2026-58073",
+     "CVE-2026-24849",
+     "CVE-2026-32238",
+     "CVE-2026-126443",
+     "CVE-2026-124446",
+     "CVE-2026-124450",
+     "CVE-2026-124469",
+     "CVE-2026-124488",
+     "CVE-2026-124490"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "web application",
+     "Linux"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "healthcare"
+    ],
+    "severity": "high",
+    "summary": "The Canadian Cyber Centre warned that two patched Veeam Service Provider Console flaws (CVE-2026-58072, CVE-2026-58073) are being exploited in the wild. VulnCheck also observed over 1,000 attacks on its honeypots exploiting eight OpenEMR flaws to steal database credentials, deploy web shells and install an implant with an SSH backdoor.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploiting public-facing OpenEMR and Veeam vulnerabilities"
+     },
+     {
+      "attack_id": "T1505.003",
+      "behaviour": "Deploying web shells on targeted servers"
+     },
+     {
+      "attack_id": "T1552",
+      "behaviour": "Stealing database credentials"
+     },
+     {
+      "attack_id": "T1098.004",
+      "behaviour": "SSH backdoor and persistence via SSH keys"
+     }
+    ],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-05T11:04:59+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+  },
   "d52512d72b3d3b7a": {
    "collected": "2026-11-30T20:17:15.258137+00:00",
    "extraction": {
@@ -25522,6 +25541,19 @@
     "calls": 5,
     "input_tokens": 6055,
     "output_tokens": 2318
+   }
+  },
+  {
+   "at": "2026-12-05T13:05:19.388430+00:00",
+   "seconds": 79.9,
+   "stats": {
+    "ai": 2
+   },
+   "usage": {
+    "cache_read_input_tokens": 4127,
+    "calls": 2,
+    "input_tokens": 3933,
+    "output_tokens": 807
    }
   }
  ]

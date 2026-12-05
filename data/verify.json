@@ -1,50 +1,5 @@
 {
-"pending": {
-"batch_id": "msgbatch_014wzCe9srbbrP5eezCZYaU8",
-"submitted_at": "2026-12-05T08:06:19+00:00",
-"items": {
-"story-0": {
-"kind": "story",
-"sig": "642416095970f9db"
-},
-"story-1": {
-"kind": "story",
-"sig": "56270fb1405e4cab"
-},
-"story-2": {
-"kind": "story",
-"sig": "073f30856f13c37c"
-},
-"attribution-3": {
-"kind": "attribution",
-"key": "7609e1ac9654ef9f|IAmTheKing"
-},
-"attribution-4": {
-"kind": "attribution",
-"key": "4edf83fff5e5c78c|Unnamed pro-Russian hacktivist alliance"
-},
-"attribution-5": {
-"kind": "attribution",
-"key": "4edf83fff5e5c78c|Chinese-speaking threat actor"
-},
-"ioc-6": {
-"kind": "ioc",
-"key": "domain:teams.codes-team.com"
-},
-"ioc-7": {
-"kind": "ioc",
-"key": "domain:teamsmac.codes-team.com"
-},
-"ioc-8": {
-"kind": "ioc",
-"key": "domain:teams-bing.codes-team.com"
-},
-"ioc-9": {
-"kind": "ioc",
-"key": "domain:mail.c1a2.top"
-}
-}
-},
+"pending": null,
 "stories": {
 "8136241381b63eea": {
 "same_event": true,
@@ -352,6 +307,28 @@
 ],
 "reason": "The common thread is AI agentic offensive frameworks (ARTEX, CAIRN, CyberStrikeAI) in reports 2bfe74fb19d503b2, b504084c2aeb5af3, b8540618d0f1ba44 and 3a51881186ac34b4, while the rest cover unrelated events: ShadowCloud espionage, TeamCity CVE, UK ransomware ban, Foxconn/Accenture breaches, and post-quantum cryptography.",
 "checked_at": "2026-12-04"
+},
+"073f30856f13c37c": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports cover Kaspersky's research on the EAGERBEE backdoor, its HiveMind plugin, and links to ShadowRelay, PhantomNet and HelloNet in attacks on Russia and Belarus.",
+"checked_at": "2026-12-05"
+},
+"56270fb1405e4cab": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports cover CISA's addition of the same three PingIDM and Azure API Management flaws to the KEV catalog.",
+"checked_at": "2026-12-05"
+},
+"642416095970f9db": {
+"same_event": true,
+"outliers": [
+"457c08cf27ea6f55",
+"d52cc031d711c026",
+"31afdc96e80bb016"
+],
+"reason": "Most reports cover the Optimizely-based OPTIMJACK campaign delivering Coruna/DarkSword iOS exploit kits, while the Drupal and ASP.NET Anti-CSRF reports describe separate vulnerabilities.",
+"checked_at": "2026-12-05"
 }
 },
 "attribution": {
@@ -564,6 +541,21 @@
 "supported": "yes",
 "reason": "The title and summary describe the 80,409 espionage commands as part of Operation ShadowCloud, which is the actor named, and the quote supports Chinese-speaking operators.",
 "checked_at": "2026-12-04"
+},
+"4edf83fff5e5c78c|Chinese-speaking threat actor": {
+"supported": "yes",
+"reason": "The quote states ESET links the activity with medium confidence to a Chinese-speaking threat actor, though the excerpt does not name which item (likely TZRat) it refers to.",
+"checked_at": "2026-12-05"
+},
+"7609e1ac9654ef9f|IAmTheKing": {
+"supported": "no",
+"reason": "The activity (EAGERBEE/HiveMind) is assessed as unique to CoughingDown; IAmTheKing is mentioned only for a separate, partially linked ViPNet attack.",
+"checked_at": "2026-12-05"
+},
+"4edf83fff5e5c78c|Unnamed pro-Russian hacktivist alliance": {
+"supported": "unclear",
+"reason": "The quote only says 'Russia-linked hackers' defaced the DTEK Kyiv site; it never mentions a pro-Russian hacktivist alliance, so a link to that actor is not established.",
+"checked_at": "2026-12-05"
 }
 },
 "spot": [],
@@ -1074,12 +1066,32 @@
 "verdict": "unclear",
 "reason": "The IP appears only in a report on WP Rocket exploitation with no stated role or linked actor, so there is not enough context to judge it malicious or benign.",
 "checked_at": "2026-12-04"
+},
+"domain:mail.c1a2.top": {
+"verdict": "malicious",
+"reason": "The domain is linked to a Python RAT and a trojanized Q-Dir updater in a report on trojanized software downloads, and its odd .top domain with a mail subdomain fits attacker C2 rather than a legitimate service.",
+"checked_at": "2026-12-05"
+},
+"domain:teamsmac.codes-team.com": {
+"verdict": "malicious",
+"reason": "The domain is linked to Setup Assistant and Vinci RAT in a report about malware delivered via a Microsoft Store app, and its lookalike 'teamsmac' subdomain on a generic 'codes-team' domain suggests attacker-controlled infrastructure.",
+"checked_at": "2026-12-05"
+},
+"domain:teams.codes-team.com": {
+"verdict": "malicious",
+"reason": "The domain imitates Microsoft Teams and is linked to Setup Assistant and Vinci RAT in a report on a Microsoft Store app delivering a remote-control trojan, so it is plausibly attacker infrastructure.",
+"checked_at": "2026-12-05"
+},
+"domain:teams-bing.codes-team.com": {
+"verdict": "malicious",
+"reason": "The domain is linked to Setup Assistant and Vinci RAT in a report on malware delivered via a Microsoft Store app, and its Teams/Bing-themed subdomain on a different parent domain looks like impersonation.",
+"checked_at": "2026-12-05"
 }
 },
 "usage": {
-"input_tokens": 168648,
-"output_tokens": 23338,
-"requests": 291
+"input_tokens": 176695,
+"output_tokens": 24251,
+"requests": 301
 },
 "victims": {}
 }
