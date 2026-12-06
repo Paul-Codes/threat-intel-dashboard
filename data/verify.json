@@ -1,18 +1,5 @@
 {
-"pending": {
-"batch_id": "msgbatch_01NkE6iDbcFKqKey28cebAmZ",
-"submitted_at": "2026-12-06T08:05:46+00:00",
-"items": {
-"story-0": {
-"kind": "story",
-"sig": "6c376912be3ce438"
-},
-"story-1": {
-"kind": "story",
-"sig": "8670c0b1c9bfc4a8"
-}
-}
-},
+"pending": null,
 "stories": {
 "8136241381b63eea": {
 "same_event": true,
@@ -342,6 +329,30 @@
 ],
 "reason": "Most reports cover the Optimizely-based OPTIMJACK campaign delivering Coruna/DarkSword iOS exploit kits, while the Drupal and ASP.NET Anti-CSRF reports describe separate vulnerabilities.",
 "checked_at": "2026-12-05"
+},
+"6c376912be3ce438": {
+"same_event": false,
+"outliers": [
+"ee7a726909462928",
+"9b96157153da3bcc",
+"7af80f27f51e5828",
+"1390fd428f673aca",
+"f826bc33c8c8176e",
+"bc8757e404d2053e",
+"d872f2acc57e1353",
+"1264dbf91ab382fa"
+],
+"reason": "The common thread is autonomous AI offensive frameworks (ARTEX, CAIRN) in the FBI/CISA guidance, ARTEX takedown, Perplexity attack and SecurityWeek CISA reports; the rest cover ShadowCloud espionage, TeamCity CVE, UK ransomware ban, Foxconn/Accenture breaches and a cryptography assessment.",
+"checked_at": "2026-12-06"
+},
+"8670c0b1c9bfc4a8": {
+"same_event": true,
+"outliers": [
+"50b8b790f8a4be80",
+"a3cef9df02f8e3a4"
+],
+"reason": "Most reports cover the CVE-2026-114938 'Java4Shell' OpenJDK flaw (including the Talos newsletter that mentions it), while the Thanksgiving newsletter and the UAT-12643 actor report cover unrelated topics.",
+"checked_at": "2026-12-06"
 }
 },
 "attribution": {
@@ -1103,9 +1114,9 @@
 }
 },
 "usage": {
-"input_tokens": 176695,
-"output_tokens": 24251,
-"requests": 301
+"input_tokens": 181038,
+"output_tokens": 24625,
+"requests": 303
 },
 "victims": {}
 }

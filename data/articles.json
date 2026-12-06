@@ -917,51 +917,6 @@
    "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
    "url": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/"
   },
-  "0f99c7d91b253489": {
-   "collected": "2026-12-01T15:21:20.734632+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Community Edition and Enterprise Edition",
-      "vendor": "GitLab",
-      "versions": "from 7.0 before 18.11.13; 19.0 before 19.0.10; 19.1 before 19.1.9; 19.2 before 19.2.9; 19.3 before 19.3.6; 19.4 before 19.4.3; 19.5 before 19.5.1"
-     }
-    ],
-    "countries": [],
-    "cves": [
-     "CVE-2026-110264"
-    ],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "web application"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [],
-    "severity": "critical",
-    "summary": "GitLab published a security advisory on 21 October 2026 fixing CVE-2026-110264, a CVSS 10 integer overflow in the regular expression compiler that lets an unauthenticated user execute arbitrary code on a GitLab server. CERT-EU advises prompt patching, prioritising internet-facing assets, and running a compromise assessment using GitLab's two detection rules.",
-    "techniques": [
-     {
-      "attack_id": "T1190",
-      "behaviour": "Unauthenticated remote code execution on GitLab server via integer overflow in regex compiler"
-     }
-    ],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-22T11:14:22+00:00",
-   "source": "CERT-EU",
-   "title": "2026-019: Critical Vulnerability in GitLab Community and Enterprise Editions",
-   "url": "https://cert.europa.eu/publications/security-advisories/2026-019/"
-  },
   "101af1ca8d1b00b2": {
    "collected": "2026-11-30T20:17:45.149934+00:00",
    "extraction": {
@@ -7060,167 +7015,6 @@
    "source": "Securelist",
    "title": "Citrus Ransomware: VLESS for traffic, Sn00py for encryption, and LLMs lending a hand",
    "url": "https://securelist.com/citrus-ransomware/121879/"
-  },
-  "4eda8a69789bd7de": {
-   "collected": "2026-11-30T20:17:46.063547+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": "Russia",
-      "attribution": "confirmed",
-      "evidence": "UAC-0099 gained initial access on July 16th, 2025 and handed it off to Sandworm",
-      "motivation": "espionage",
-      "name": "UAC-0099"
-     },
-     {
-      "aliases": [
-       "GRU Unit 74455"
-      ],
-      "attributed_country": "Russia",
-      "attribution": "confirmed",
-      "evidence": "We attribute the data-wiping activity observed two months later to Sandworm, also with high confidence",
-      "motivation": "destructive",
-      "name": "Sandworm"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "Russia",
-      "attribution": "mentioned",
-      "evidence": "Russia-aligned Gamaredon collaborated with Turla, another Russia-aligned threat actor",
-      "motivation": "espionage",
-      "name": "Gamaredon"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "Russia",
-      "attribution": "mentioned",
-      "evidence": "Russia-aligned Gamaredon collaborated with Turla, another Russia-aligned threat actor",
-      "motivation": "espionage",
-      "name": "Turla"
-     },
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "attribution": "mentioned",
-      "evidence": "Gamaredon collaborated with a threat actor that we discovered and named InvisiMole",
-      "motivation": "espionage",
-      "name": "InvisiMole"
-     }
-    ],
-    "affected": [],
-    "countries": [
-     "Ukraine"
-    ],
-    "cves": [],
-    "iocs": [
-     {
-      "role": "c2",
-      "type": "domain",
-      "value": "uztickets[.]com"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "url",
-      "value": "https://egyptanimals[.]com/animals/photoalbum"
-     }
-    ],
-    "malware": [
-     "MythicRatatoskr",
-     "MATCHBOIL",
-     "MATCHWOK",
-     "SDelete",
-     "LONEPAGE",
-     "SOCKS5 server",
-     "Yggdrasil",
-     "yggstack"
-    ],
-    "platforms": [
-     "Windows",
-     "Linux"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "no",
-     "user_interaction": "yes"
-    },
-    "regions": [
-     "Europe"
-    ],
-    "relevant": true,
-    "sectors": [
-     "logistics",
-     "agriculture",
-     "government",
-     "finance",
-     "media"
-    ],
-    "severity": "high",
-    "summary": "ESET describes how UAC-0099 gained access to a Ukrainian grain logistics company via spearphishing in July 2025, deployed the new Go backdoor MythicRatatoskr (C&C hosted inside the Yggdrasil mesh network), and handed access to Sandworm, which carried out a data-wiping attack in September 2025. The report assesses with high confidence that UAC-0099 acts as an initial access group for Sandworm.",
-    "techniques": [
-     {
-      "attack_id": "T1566.001",
-      "behaviour": "Spearphishing email with malicious attachment"
-     },
-     {
-      "attack_id": "T1053.005",
-      "behaviour": "Scheduled task pdfopentask executed PowerShell payload"
-     },
-     {
-      "attack_id": "T1059.001",
-      "behaviour": "PowerShell payload executed from temporarydoc.txt"
-     },
-     {
-      "attack_id": "T1547.001",
-      "behaviour": "Registry Run key UpdateMonitor persists MATCHWOK"
-     },
-     {
-      "attack_id": "T1543.003",
-      "behaviour": "MythicRatatoskr started as Windows service ieupdate"
-     },
-     {
-      "attack_id": "T1021.004",
-      "behaviour": "OpenSSH SFTP server used to deploy samples to other machines"
-     },
-     {
-      "attack_id": "T1090",
-      "behaviour": "SOCKS5 server deployed as proxy"
-     },
-     {
-      "attack_id": "T1041",
-      "behaviour": "Exfiltration of files and screenshots over C&C via HTTPS through Yggdrasil"
-     },
-     {
-      "attack_id": "T1561",
-      "behaviour": "Data wiping with SDelete deployed via Group Policy"
-     },
-     {
-      "attack_id": "T1484.001",
-      "behaviour": "Active Directory Group Policy used to deploy wiper"
-     },
-     {
-      "attack_id": "T1113",
-      "behaviour": "Screenshot capture by backdoor"
-     },
-     {
-      "attack_id": "T1497",
-      "behaviour": "10-minute startup delay to evade detection"
-     }
-    ],
-    "victims": [
-     {
-      "country": "Ukraine",
-      "organisation": "Grain logistics company",
-      "sector": "logistics"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-22T08:45:00+00:00",
-   "source": "ESET WeLiveSecurity",
-   "title": "MythicRatatoskr: An Yggdrasil-enabled backdoor deployed in a UAC-0099-Sandworm collaboration",
-   "url": "https://www.welivesecurity.com/en/eset-research/mythicratatoskr-yggdrasil-enabled-backdoor-deployed-uac0099-sandworm-collaboration/"
   },
   "4edf83fff5e5c78c": {
    "collected": "2026-12-04T18:05:47.981611+00:00",
@@ -25701,6 +25495,17 @@
     "calls": 4,
     "input_tokens": 4424,
     "output_tokens": 1610
+   }
+  },
+  {
+   "at": "2026-12-06T13:05:22.817371+00:00",
+   "seconds": 13.9,
+   "stats": {},
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
    }
   }
  ]
