@@ -917,59 +917,6 @@
    "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
    "url": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/"
   },
-  "101af1ca8d1b00b2": {
-   "collected": "2026-11-30T20:17:45.149934+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Intermediate CA certificates (eight)",
-      "vendor": "eMudhra",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "other"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [],
-    "severity": "high",
-    "summary": "Eight intermediate CA private keys belonging to Indian CA eMudhra were compromised because of insufficient randomness during key generation, letting third parties derive the keys from the public certificates. This could allow signing of unauthorized TLS certificates and MitM interception; eMudhra has revoked the certificates and major browser and OS vendors have revoked or untrusted them.",
-    "techniques": [
-     {
-      "attack_id": "T1557",
-      "behaviour": "Meddler-in-the-middle traffic interception using rogue certificates signed with derived CA keys"
-     },
-     {
-      "attack_id": "T1649",
-      "behaviour": "Forging unauthorized public TLS certificates by deriving intermediate CA private keys"
-     }
-    ],
-    "victims": [
-     {
-      "country": "India",
-      "organisation": "eMudhra Limited",
-      "sector": "certificate authority"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-22T17:15:32+00:00",
-   "source": "Unit 42",
-   "title": "EMudhra Intermediate CA Certificates Compromised",
-   "url": "https://unit42.paloaltonetworks.com/emudhra-certificate-compromise/"
-  },
   "122413bd849f4f44": {
    "collected": "2026-11-30T20:17:31.461005+00:00",
    "extraction": {
@@ -6339,36 +6286,6 @@
    "source": "The Record",
    "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
    "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs"
-  },
-  "446f6023adc91c53": {
-   "collected": "2026-11-30T20:17:45.603806+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": false,
-    "sectors": [],
-    "severity": "low",
-    "summary": "A podcast transcript with Sekoia's Chief Solution Officer on AI agents in the SOC, Gartner's ISOC category, analyst training and SOC metrics. It contains no specific threat activity, actors, malware or vulnerabilities.",
-    "techniques": [],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-22T13:14:00+00:00",
-   "source": "Sekoia",
-   "title": "ISOC, AI Agents, And The New Shape Of Security Operations",
-   "url": "https://www.sekoia.com/blog/isoc-ai-agents-and-the-changing-role-of-the-analyst"
   },
   "457c08cf27ea6f55": {
    "collected": "2026-11-30T20:17:06.858618+00:00",
@@ -18842,33 +18759,6 @@
    "title": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
    "url": "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/"
   },
-  "ca5fc9dc16b17ee4": {
-   "collected": "2026-11-30T20:17:45.352756+00:00",
-   "extraction": {
-    "actors": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "relevant": true,
-    "sectors": [
-     "defense",
-     "finance",
-     "retail",
-     "technology",
-     "transportation"
-    ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
-   },
-   "kind": "research",
-   "method": "heuristic",
-   "published": "2026-10-22T17:00:25+00:00",
-   "source": "Unit 42",
-   "title": "The Current Landscape of OAuth Attacks",
-   "url": "https://unit42.paloaltonetworks.com/current-landscape-oauth-attacks/"
-  },
   "ca72045b083c31c9": {
    "collected": "2026-11-30T20:17:24.487418+00:00",
    "extraction": {
@@ -25500,6 +25390,17 @@
   {
    "at": "2026-12-06T13:05:22.817371+00:00",
    "seconds": 13.9,
+   "stats": {},
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-06T18:05:25.464466+00:00",
+   "seconds": 23.9,
    "stats": {},
    "usage": {
     "cache_read_input_tokens": 0,
