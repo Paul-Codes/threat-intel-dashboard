@@ -211,6 +211,10 @@
 "vendor": "ConnectWise",
 "product": "ConnectWise application credentials"
 },
+"ConnectWise|ConnectWise applications": {
+"vendor": "ConnectWise",
+"product": "ConnectWise applications"
+},
 "ConnectWise|ScreenConnect RMM+ extension": {
 "vendor": "ConnectWise",
 "product": "ScreenConnect"

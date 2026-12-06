@@ -2138,18 +2138,6 @@
 },
 "otx_checked": "2026-12-01T15:27:03.156400+00:00"
 },
-"hash:a31f222fc283227f5e7988d1ad9c0aecd66d58bb7b4d8518ae23e110308dbf91": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-01T15:27:05.230741+00:00",
-"otx": {
-"pulses": 50,
-"url": "https://otx.alienvault.com/indicator/file/a31f222fc283227f5e7988d1ad9c0aecd66d58bb7b4d8518ae23e110308dbf91"
-},
-"otx_checked": "2026-12-01T15:27:20.843390+00:00"
-},
 "ip:2.26.80.51": {
 "vendor": null,
 "threatfox": null,
