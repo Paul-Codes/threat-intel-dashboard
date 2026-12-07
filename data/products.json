@@ -375,6 +375,14 @@
 "vendor": "Government of Canada",
 "product": "Online export permit system"
 },
+"Greek government|Taxisnet": {
+"vendor": "Greek General Secretariat of Information Systems",
+"product": "Taxisnet"
+},
+"Greek government|myAADE tax portal": {
+"vendor": "Independent Authority for Public Revenue (AADE)",
+"product": "myAADE"
+},
 "HPE Networking|Central On-Premises (COP)": {
 "vendor": "Hewlett Packard Enterprise",
 "product": "Aruba Central On-Premises"
@@ -410,6 +418,10 @@
 "Kissmetrics|Kissmetrics": {
 "vendor": "Kissmetrics",
 "product": "Kissmetrics"
+},
+"LG CNS|Virtual desktop infrastructure": {
+"vendor": "LG CNS",
+"product": "Virtual Desktop Infrastructure"
 },
 "Level Infinite / Shift Up|Goddess of Victory: NIKKE PC launcher": {
 "vendor": "Level Infinite",
@@ -1131,6 +1143,18 @@
 "vendor": "Talend",
 "product": "Talend integration servers"
 },
+"TeamViewer|TeamViewer ONE": {
+"vendor": "TeamViewer",
+"product": "TeamViewer ONE"
+},
+"TeamViewer|TeamViewer Remote": {
+"vendor": "TeamViewer",
+"product": "TeamViewer Remote"
+},
+"TeamViewer|TeamViewer Tensor": {
+"vendor": "TeamViewer",
+"product": "TeamViewer Tensor"
+},
 "Telegram|Telegram": {
 "vendor": "Telegram",
 "product": "Telegram"
@@ -1154,6 +1178,10 @@
 "Tyler Technologies|Enterprise Justice (Odyssey)": {
 "vendor": "Tyler Technologies",
 "product": "Enterprise Justice"
+},
+"UNHCR|Integrated Refugee Health Information System (iRHIS)": {
+"vendor": "UNHCR",
+"product": "Integrated Refugee Health Information System"
 },
 "Unknown|Router in AISI Zero Energy cyber range": {
 "vendor": "Unknown",

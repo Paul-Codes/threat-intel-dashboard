@@ -1064,6 +1064,36 @@
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog"
   },
+  "138887a2efe225e6": {
+   "collected": "2026-12-07T18:05:59.057914+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
+    "severity": "low",
+    "summary": "Sponsored article from Corelight arguing that multi-layer and multi-stage network detection is needed to catch AI-driven, low-and-slow attacks that evade single-stage detections. It is largely product marketing and describes no specific threat campaign, actor, or vulnerability.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-07T13:44:30+00:00",
+   "source": "The Hacker News",
+   "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+   "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html"
+  },
   "1390fd428f673aca": {
    "collected": "2026-12-03T08:28:31.902361+00:00",
    "extraction": {
@@ -2014,6 +2044,77 @@
    "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
    "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/"
   },
+  "1e1c5e767d5c3687": {
+   "collected": "2026-12-07T18:05:35.806077+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Integrated Refugee Health Information System (iRHIS)",
+      "vendor": "UNHCR",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "Bangladesh",
+     "Burkina Faso",
+     "Burundi",
+     "Cameroon",
+     "Democratic Republic of the Congo",
+     "Ethiopia",
+     "Kenya",
+     "Republic of the Congo",
+     "Rwanda",
+     "South Sudan",
+     "Tanzania"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [
+     "Africa"
+    ],
+    "relevant": true,
+    "sectors": [
+     "humanitarian",
+     "healthcare",
+     "international organisation"
+    ],
+    "severity": "high",
+    "summary": "UNHCR disclosed that a vulnerability in its Integrated Refugee Health Information System (iRHIS) was exploited, exposing personal data of 660,000 people across at least 11 countries, including health data for 140,000. The date of the attack and the perpetrator are unknown, and no group has claimed responsibility.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Breach of iRHIS platform through a vulnerability"
+     },
+     {
+      "attack_id": "T1005",
+      "behaviour": "Theft of personal and health data from the platform"
+     }
+    ],
+    "victims": [
+     {
+      "country": "Switzerland",
+      "organisation": "UNHCR (UN Refugee Agency) and refugees whose data was held in iRHIS",
+      "sector": "humanitarian"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-07T16:22:00+00:00",
+   "source": "The Record",
+   "title": "UN Refugee Agency says 660,000 impacted by data breach",
+   "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees"
+  },
   "1e6bab83f990ca0c": {
    "collected": "2026-12-04T08:05:22.338185+00:00",
    "extraction": {
@@ -2838,6 +2939,148 @@
    "source": "Unit 42",
    "title": "Threat Brief: Critical Vulnerabilities in PHP: CVE-2026-109618, CVE-2026-109619 (Updated November 19)",
    "url": "https://unit42.paloaltonetworks.com/cve-2026-109618-cve-2026-109619/"
+  },
+  "2859342fb0cec9d5": {
+   "collected": "2026-12-07T18:05:40.668576+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Exchange Server",
+      "vendor": "Microsoft",
+      "versions": ""
+     },
+     {
+      "product": "iOS",
+      "vendor": "Apple",
+      "versions": "older versions"
+     },
+     {
+      "product": "Claude",
+      "vendor": "Anthropic",
+      "versions": ""
+     },
+     {
+      "product": "Cursor",
+      "vendor": "Cursor",
+      "versions": ""
+     },
+     {
+      "product": "Spaces",
+      "vendor": "Hugging Face",
+      "versions": ""
+     },
+     {
+      "product": "GitHub",
+      "vendor": "GitHub",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-145693",
+     "CVE-2026-42897",
+     "CVE-2026-124286",
+     "CVE-2026-97631",
+     "CVE-2026-125958",
+     "CVE-2026-98232",
+     "CVE-2026-136998",
+     "CVE-2026-121229",
+     "CVE-2026-141687",
+     "CVE-2026-141690"
+    ],
+    "iocs": [],
+    "malware": [
+     "Beretta",
+     "Coruna",
+     "DarkSword",
+     "ARTEX",
+     "CAIRN",
+     "CyberStrikeAI",
+     "Peroxide Script GUI"
+    ],
+    "platforms": [
+     "Windows",
+     "iOS",
+     "web application",
+     "SaaS",
+     "Linux"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "yes"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "law enforcement",
+     "critical infrastructure",
+     "cryptocurrency",
+     "gaming",
+     "technology"
+    ],
+    "severity": "high",
+    "summary": "Weekly recap led by active exploitation of a critical Microsoft Exchange spoofing zero-day (CVE-2026-145693), alongside leaked iOS exploit kits (Coruna, DarkSword), AI-enabled agentic attacks (ARTEX), and malicious MCP servers and fake game-cheat repos distributing stealers. It also covers AI-found cryptography weaknesses driving PQC transition and the UK plan to ban ransom payments by public sector and CNI.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploiting Exchange Server spoofing vulnerability via crafted email"
+     },
+     {
+      "attack_id": "T1189",
+      "behaviour": "Drive-by compromise of iPhones via compromised websites hosting exploit kits"
+     },
+     {
+      "attack_id": "T1204",
+      "behaviour": "ClickFix-style lures trick users into installing an infostealer"
+     },
+     {
+      "attack_id": "T1195",
+      "behaviour": "Fake MCP servers on GitHub delivering stealer and clipboard hijacker"
+     },
+     {
+      "attack_id": "T1115",
+      "behaviour": "Clipboard hijacker used to steal crypto"
+     },
+     {
+      "attack_id": "T1555.003",
+      "behaviour": "Stealing browser credentials"
+     },
+     {
+      "attack_id": "T1539",
+      "behaviour": "Stealing session cookies"
+     },
+     {
+      "attack_id": "T1041",
+      "behaviour": "AI-enabled intrusions through to data exfiltration"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Organizations across critical infrastructure sectors targeted by SI-enabled campaigns",
+      "sector": "government and law enforcement"
+     },
+     {
+      "country": "",
+      "organisation": "Crypto traders using Lighter and Aster exchanges",
+      "sector": "cryptocurrency"
+     },
+     {
+      "country": "",
+      "organisation": "Roblox and game cheat users",
+      "sector": "gaming"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-07T16:12:42+00:00",
+   "source": "The Hacker News",
+   "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
   },
   "29a693f72c663e01": {
    "collected": "2026-12-01T14:20:19.702473+00:00",
@@ -6963,6 +7206,81 @@
    "title": "Japan’s JERA power company says it was hacked",
    "url": "https://therecord.media/japan-jera-cyberattack-energy"
   },
+  "4df7c60d90c6e996": {
+   "collected": "2026-12-07T18:06:04.694726+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "mentioned",
+      "evidence": "The Akira ransomware group claimed at the time to have stolen approximately 1.7 terabytes of internal company data.",
+      "motivation": "financial",
+      "name": "Akira"
+     }
+    ],
+    "affected": [
+     {
+      "product": "Virtual desktop infrastructure",
+      "vendor": "LG CNS",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "South Korea",
+     "United States"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "Windows",
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "manufacturing",
+     "batteries",
+     "IT services"
+    ],
+    "severity": "high",
+    "summary": "LG Energy Solution halted global manufacturing after a cyberattack detected early Sunday, suspected by Korean media to be ransomware, and has restarted seven of 15 facilities (all in the U.S.) after security checks. A suspected breach of LG CNS virtual desktop infrastructure used by LG affiliates occurred at the same time, though a link between the incidents is unconfirmed.",
+    "techniques": [
+     {
+      "attack_id": "T1486",
+      "behaviour": "Suspected ransomware attack halting production"
+     },
+     {
+      "attack_id": "T1489",
+      "behaviour": "Systems shut down as a precaution, halting manufacturing operations"
+     }
+    ],
+    "victims": [
+     {
+      "country": "South Korea",
+      "organisation": "LG Energy Solution",
+      "sector": "manufacturing"
+     },
+     {
+      "country": "South Korea",
+      "organisation": "LG CNS",
+      "sector": "IT services"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-07T13:00:00+00:00",
+   "source": "The Record",
+   "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+   "url": "https://therecord.media/lg-energy-cyberattack-factories"
+  },
   "4e594d410ebb9bad": {
    "collected": "2026-11-30T20:17:39.539134+00:00",
    "extraction": {
@@ -9541,6 +9859,36 @@
    "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
    "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html"
   },
+  "70d763dd112b1947": {
+   "collected": "2026-12-07T18:05:54.666398+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
+    "severity": "low",
+    "summary": "Reddit has withdrawn its appeal against a £14.4 million (~$19 million) fine from the UK ICO for allegedly failing to use children's personal data lawfully and lacking robust age checks. This is a regulatory and privacy compliance matter, not a cyber threat or attack.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-07T14:30:00+00:00",
+   "source": "The Record",
+   "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+   "url": "https://therecord.media/reddit-online-safety-uk-fine"
+  },
   "7194980f82683f60": {
    "collected": "2026-11-30T20:17:12.520799+00:00",
    "extraction": {
@@ -10325,6 +10673,36 @@
    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
    "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
   },
+  "770d9dc18d4eb772": {
+   "collected": "2026-12-07T18:05:57.405237+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
+    "severity": "low",
+    "summary": "Method Security raised a $140 million Series B at a $1.4 billion valuation to expand its AI-driven cyber mission platform. The article is funding news and describes no specific threat activity.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-07T14:26:42+00:00",
+   "source": "SecurityWeek",
+   "title": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+   "url": "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/"
+  },
   "7713251e8a62058a": {
    "collected": "2026-12-03T08:28:36.291566+00:00",
    "extraction": {
@@ -10668,6 +11046,66 @@
    "source": "Microsoft Security",
    "title": "SCKit abuses ScreenConnect to deploy remote access and target technician sessions",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/"
+  },
+  "784b61805197065e": {
+   "collected": "2026-12-07T18:05:52.119041+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "myAADE tax portal",
+      "vendor": "Greek government",
+      "versions": ""
+     },
+     {
+      "product": "Taxisnet",
+      "vendor": "Greek government",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "Greece"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [
+     "Europe"
+    ],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "high",
+    "summary": "Greek authorities are investigating an ongoing cyberattack, detected Friday, on state IT infrastructure supporting online tax services and hundreds of government applications. The myAADE tax portal was briefly taken offline, no data leak has been found, and citizens were advised to change Taxisnet passwords.",
+    "techniques": [],
+    "victims": [
+     {
+      "country": "Greece",
+      "organisation": "Greek state IT infrastructure supporting government applications",
+      "sector": "government"
+     },
+     {
+      "country": "Greece",
+      "organisation": "myAADE online tax portal",
+      "sector": "government"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-07T14:32:00+00:00",
+   "source": "The Record",
+   "title": "Greece takes tax portal offline amid investigation into cyberattack",
+   "url": "https://therecord.media/greece-tax-portal-myaade-disruption"
   },
   "788cf6f110d4a1bf": {
    "collected": "2026-12-01T07:20:11.025535+00:00",
@@ -13958,6 +14396,60 @@
    "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
    "url": "https://therecord.media/cryptography-google-chrome-security"
   },
+  "96c0b2e9bea558cc": {
+   "collected": "2026-12-07T18:06:08.403573+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "TeamViewer Remote",
+      "vendor": "TeamViewer",
+      "versions": ""
+     },
+     {
+      "product": "TeamViewer Tensor",
+      "vendor": "TeamViewer",
+      "versions": ""
+     },
+     {
+      "product": "TeamViewer ONE",
+      "vendor": "TeamViewer",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-125690"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "Windows",
+     "macOS",
+     "Linux",
+     "Android",
+     "iOS"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "yes",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "high",
+    "summary": "TeamViewer released updates for all supported platforms fixing CVE-2026-125690, a CVSS 10.0 vulnerability chain that could allow network-based code execution on affected devices. The company reports no evidence of exploitation, has applied a server-side mitigation limiting connections, and is withholding technical details until users update.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-07T12:56:26+00:00",
+   "source": "The Hacker News",
+   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
+  },
   "98bf0c432201829a": {
    "collected": "2026-11-30T20:17:08.172776+00:00",
    "extraction": {
@@ -16621,6 +17113,71 @@
    "title": "Outsourced IT? Make Cyber Essentials easier",
    "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier"
   },
+  "ad2550513709891e": {
+   "collected": "2026-12-07T18:05:48.447451+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Exchange Server Subscription Edition",
+      "vendor": "Microsoft",
+      "versions": "any update level"
+     },
+     {
+      "product": "Exchange Server 2016",
+      "vendor": "Microsoft",
+      "versions": "out of support, no fix"
+     },
+     {
+      "product": "Exchange Server 2019",
+      "vendor": "Microsoft",
+      "versions": "out of support, no fix"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-145693",
+     "CVE-2026-42897"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "web application",
+     "Windows"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "yes"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "high",
+    "summary": "Microsoft disclosed CVE-2026-145693, a CVSS 9.3 cross-site scripting (spoofing) zero-day in Exchange Server Outlook Web Access that lets a crafted email run arbitrary JavaScript in the user's browser. No permanent patch exists yet, so CERT-EU urges applying the CSP-based mitigation (M2.1.0) on Exchange SE and migrating off unsupported 2016/2019.",
+    "techniques": [
+     {
+      "attack_id": "T1566",
+      "behaviour": "Specially crafted email sent to user, exploited when opened in OWA"
+     },
+     {
+      "attack_id": "T1059.007",
+      "behaviour": "Arbitrary JavaScript executed in the user's browser context"
+     },
+     {
+      "attack_id": "T1114",
+      "behaviour": "Attacker could read or send mail as the user"
+     }
+    ],
+    "victims": []
+   },
+   "kind": "research",
+   "method": "ai",
+   "published": "2026-12-07T15:16:17+00:00",
+   "source": "CERT-EU",
+   "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-023/"
+  },
   "ade8d39d12cc983f": {
    "collected": "2026-12-07T13:05:41.878241+00:00",
    "extraction": {
@@ -17689,6 +18246,36 @@
    "source": "Securelist",
    "title": "Ransomware at the hypervisor layer: how attackers use ESXi and vCenter features for malicious purposes",
    "url": "https://securelist.com/esxi-ransomware/121959/"
+  },
+  "b9d4193a2377062f": {
+   "collected": "2026-12-07T18:06:02.423867+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
+    "severity": "low",
+    "summary": "The US DOJ issued guidance on how prosecutors will assess corporate AI security controls and oversight in cases of AI misconduct. It sets no new legal obligations and describes no specific threat activity, actor, or incident.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-07T13:25:47+00:00",
+   "source": "SecurityWeek",
+   "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+   "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/"
   },
   "bad1ff8f8e4f5561": {
    "collected": "2026-12-05T08:05:30.898444+00:00",
@@ -24290,49 +24877,6 @@
    "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
    "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
   },
-  "f28520fa17de590c": {
-   "collected": "2026-12-01T15:21:09.366246+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "PHP",
-      "vendor": "PHP",
-      "versions": "versions prior to 8.5.12, 8.4.27, 8.3.36 and 8.2.35"
-     }
-    ],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "web application"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [],
-    "severity": "high",
-    "summary": "The PHP project released fixes on 21 October 2026 in versions 8.5.12, 8.4.27, 8.3.36 and 8.2.35 for two critical vulnerabilities that can allow unauthenticated remote code execution. Technical details and initial PoCs are circulating publicly, raising the likelihood of exploitation, and a further RCE disclosed on 23 October affects only unusually configured web applications and will be mitigated rather than patched out-of-band.",
-    "techniques": [
-     {
-      "attack_id": "T1190",
-      "behaviour": "Exploit unauthenticated RCE in internet-facing PHP applications"
-     }
-    ],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-23T16:36:26+00:00",
-   "source": "CERT-EU",
-   "title": "2026-018: Critical Vulnerabilities in PHP",
-   "url": "https://cert.europa.eu/publications/security-advisories/2026-018/"
-  },
   "f2cd3341b495386e": {
    "collected": "2026-11-30T20:17:32.775676+00:00",
    "extraction": {
@@ -26227,6 +26771,19 @@
     "calls": 8,
     "input_tokens": 9850,
     "output_tokens": 4388
+   }
+  },
+  {
+   "at": "2026-12-07T18:05:32.566779+00:00",
+   "seconds": 79.9,
+   "stats": {
+    "ai": 10
+   },
+   "usage": {
+    "cache_read_input_tokens": 37143,
+    "calls": 11,
+    "input_tokens": 14814,
+    "output_tokens": 4270
    }
   }
  ]

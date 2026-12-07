@@ -1,31 +1,15 @@
 {
 "pending": {
-"batch_id": "msgbatch_01Ftg1j6AL7FTzjv2twnQy5o",
-"submitted_at": "2026-12-07T13:06:16+00:00",
+"batch_id": "msgbatch_01X4CyhqkuaJ2LDkqv4RkWeM",
+"submitted_at": "2026-12-07T18:06:52+00:00",
 "items": {
 "story-0": {
 "kind": "story",
-"sig": "dce5eab56b5c986d"
+"sig": "1c218abb1b5c12bd"
 },
 "story-1": {
 "kind": "story",
-"sig": "bbca223ce80efe75"
-},
-"story-2": {
-"kind": "story",
-"sig": "81f9f9a34e921986"
-},
-"story-3": {
-"kind": "story",
-"sig": "3bce4d5566f8b91a"
-},
-"attribution-4": {
-"kind": "attribution",
-"key": "7e60609c372dfc05|LockBit"
-},
-"ioc-5": {
-"kind": "ioc",
-"key": "domain:wtechnote.org"
+"sig": "8c598fe4b87d0bd9"
 }
 }
 },
@@ -396,6 +380,43 @@
 "outliers": [],
 "reason": "Both reports cover the actively exploited Exchange Server OWA zero-day CVE-2026-145693 with no patch available.",
 "checked_at": "2026-12-07"
+},
+"3bce4d5566f8b91a": {
+"same_event": false,
+"outliers": [
+"db23bb79b94288d4"
+],
+"reason": "The first report covers a specific Patchwork BADNEWS campaign against 123 organizations, while the Sekoia piece is a broad review of India-China espionage activity rather than that incident.",
+"checked_at": "2026-12-07"
+},
+"dce5eab56b5c986d": {
+"same_event": false,
+"outliers": [
+"7e60609c372dfc05",
+"ee7a726909462928",
+"7af80f27f51e5828",
+"f826bc33c8c8176e",
+"bc8757e404d2053e",
+"9b96157153da3bcc",
+"b504084c2aeb5af3",
+"1390fd428f673aca",
+"d872f2acc57e1353",
+"1264dbf91ab382fa"
+],
+"reason": "The set is a mix of unrelated stories, with only two ARTEX reports, two ShadowCloud reports, two TeamCity reports and two Foxconn reports forming small pairs, so no single event covers most reports.",
+"checked_at": "2026-12-07"
+},
+"bbca223ce80efe75": {
+"same_event": true,
+"outliers": [],
+"reason": "All four reports cover CISA's single KEV catalog addition of the PingIDM and Azure API Management flaws, with two reports covering only one part of it.",
+"checked_at": "2026-12-07"
+},
+"81f9f9a34e921986": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports cover Polish PM Tusk's statement that NSO Group had full access to data collected via Pegasus under the former PiS government.",
+"checked_at": "2026-12-07"
 }
 },
 "attribution": {
@@ -623,6 +644,11 @@
 "supported": "unclear",
 "reason": "The quote only says 'Russia-linked hackers' defaced the DTEK Kyiv site; it never mentions a pro-Russian hacktivist alliance, so a link to that actor is not established.",
 "checked_at": "2026-12-05"
+},
+"7e60609c372dfc05|LockBit": {
+"supported": "unclear",
+"reason": "LockBit listed Direct Energy on its leak site, but NRG has not confirmed any ransomware link, so the material does not firmly attribute the data theft to LockBit.",
+"checked_at": "2026-12-07"
 }
 },
 "spot": [],
@@ -633,7 +659,7 @@
 "2026-12-04": 40,
 "2026-12-05": 10,
 "2026-12-06": 2,
-"2026-12-07": 8
+"2026-12-07": 10
 },
 "iocs": {
 "domain:oskeysetup.com": {
@@ -1155,12 +1181,17 @@
 "verdict": "malicious",
 "reason": "The domain is linked to Setup Assistant and Vinci RAT in a report on malware delivered via a Microsoft Store app, and its Teams/Bing-themed subdomain on a different parent domain looks like impersonation.",
 "checked_at": "2026-12-05"
+},
+"domain:wtechnote.org": {
+"verdict": "malicious",
+"reason": "The reports label this domain as C2 and tie it to Patchwork and the BADNEWS backdoor campaign, and nothing suggests it is a legitimate service.",
+"checked_at": "2026-12-07"
 }
 },
 "usage": {
-"input_tokens": 183124,
-"output_tokens": 24782,
-"requests": 305
+"input_tokens": 189934,
+"output_tokens": 25363,
+"requests": 311
 },
 "victims": {}
 }
