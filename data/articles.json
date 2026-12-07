@@ -2072,6 +2072,83 @@
    "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
    "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
   },
+  "21cec637880ad0d7": {
+   "collected": "2026-12-07T08:05:30.555586+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [
+       "Void Blizzard"
+      ],
+      "attributed_country": "Russia",
+      "attribution": "mentioned",
+      "evidence": "a Russia-aligned group it tracks as TA488, also called Void Blizzard, exploited the May flaw",
+      "motivation": "espionage",
+      "name": "TA488"
+     }
+    ],
+    "affected": [
+     {
+      "product": "Exchange Server Subscription Edition",
+      "vendor": "Microsoft",
+      "versions": "any update level"
+     },
+     {
+      "product": "Exchange Server 2016",
+      "vendor": "Microsoft",
+      "versions": "out of support, no fix"
+     },
+     {
+      "product": "Exchange Server 2019",
+      "vendor": "Microsoft",
+      "versions": "out of support, no fix"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-145693",
+     "CVE-2026-42897"
+    ],
+    "iocs": [],
+    "malware": [
+     "OWAReaper"
+    ],
+    "platforms": [
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "yes"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "critical",
+    "summary": "Microsoft disclosed an actively exploited zero-day XSS flaw (CVE-2026-145693, CVSS 9.3) in Outlook Web Access on on-premises Exchange Server Subscription Edition, with no patch yet; a previously used temporary mitigation has been re-enabled. Exploitation is via crafted emails that run JavaScript in the reader's webmail session; no actor, victims or regions have been named for the new attacks.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploiting XSS vulnerability in Outlook Web Access"
+     },
+     {
+      "attack_id": "T1566",
+      "behaviour": "Crafted email delivering malicious JavaScript to webmail reader"
+     },
+     {
+      "attack_id": "T1059.007",
+      "behaviour": "Malicious JavaScript running in victim's webmail session"
+     }
+    ],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-07T06:16:21+00:00",
+   "source": "The Hacker News",
+   "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+   "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+  },
   "21dc163c1f757f4d": {
    "collected": "2026-11-30T20:17:33.110093+00:00",
    "extraction": {
@@ -15747,6 +15824,70 @@
    "title": "Exchange for breakfast: Turla’s Cereal tricks are not for kids",
    "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
   },
+  "a8d91b3007eaadab": {
+   "collected": "2026-12-07T08:05:37.780257+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Submarine",
+      "vendor": "Apache",
+      "versions": "all versions"
+     },
+     {
+      "product": "HTTP Server (mod_http2)",
+      "vendor": "Apache",
+      "versions": ""
+     },
+     {
+      "product": "Axis",
+      "vendor": "Apache",
+      "versions": ""
+     },
+     {
+      "product": "Roller",
+      "vendor": "Apache",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-129817",
+     "CVE-2026-119618",
+     "CVE-2026-90436",
+     "CVE-2026-129448"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "web application",
+     "Linux"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "high",
+    "summary": "Apache disclosed CVE-2026-129817 (CVSS 9.8), an improper authentication flaw in the retired Apache Submarine ML platform that lets attackers bypass API authorization; no patch will be released because the project is in the Apache Attic. Separately, a critical mod_http2 flaw in Apache HTTP Server was fixed, and Apache Axis and Roller flaws are under active exploitation.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploit authentication bypass in public-facing Submarine API to perform unauthorized operations"
+     }
+    ],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-07T05:42:14+00:00",
+   "source": "The Hacker News",
+   "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+   "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+  },
   "a9b2747b83a3e347": {
    "collected": "2026-11-30T20:17:38.181167+00:00",
    "extraction": {
@@ -17424,6 +17565,67 @@
    "source": "Bitdefender Labs",
    "title": "Attackers turn NIKKE’s game launcher into malware",
    "url": "https://www.bitdefender.com/en-us/blog/labs/nikke-game-launcher-malware"
+  },
+  "bd7c44a80819f426": {
+   "collected": "2026-12-07T08:05:23.527269+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Exchange Server Subscription Edition",
+      "vendor": "Microsoft",
+      "versions": "All on-premises deployments"
+     },
+     {
+      "product": "Exchange Server 2016",
+      "vendor": "Microsoft",
+      "versions": "unsupported releases"
+     },
+     {
+      "product": "Exchange Server 2019",
+      "vendor": "Microsoft",
+      "versions": "unsupported releases"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-145693",
+     "CVE-2026-42897"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "Windows",
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "yes"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "critical",
+    "summary": "Microsoft warned that a new Exchange Server spoofing zero-day, CVE-2026-145693 (CVSS 9.3), is being exploited in the wild via crafted emails that run JavaScript when opened in Outlook Web Access. No patch exists yet, but the mitigation used for CVE-2026-42897 also covers it.",
+    "techniques": [
+     {
+      "attack_id": "T1566",
+      "behaviour": "Crafted email sent to user containing JavaScript executed in Outlook Web Access"
+     },
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploitation of Exchange Server vulnerability in the wild"
+     }
+    ],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-07T07:48:45+00:00",
+   "source": "SecurityWeek",
+   "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+   "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
   },
   "bdba96d745bb1de4": {
    "collected": "2026-11-30T20:17:03.704380+00:00",
@@ -24815,81 +25017,105 @@
   }
  },
  "briefing": {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T08:06:08.177309+00:00",
-  "headline": "AI-driven attack tools surge as Drupal, Mitel, Azure and WordPress flaws are exploited",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T08:06:29.951731+00:00",
+  "headline": "AI-driven attack tools and fast-exploited flaws in web, identity, mail and cloud products dominate",
   "items": [
    {
-    "action": "Review CISA's advisory, shorten patch and response timelines for internet-facing systems, and hunt for rapid automated reconnaissance and exploitation activity.",
-    "ask_for": "A short briefing on how our defences and response times hold up against faster, AI-assisted attacks.",
-    "ask_question": "Have we reviewed the latest CISA advisory on AI-driven attack tools?",
+    "action": "Review the CISA advisory, tighten detection and response speed, and hunt for rapid automated reconnaissance and lateral movement on exposed systems.",
+    "ask_for": "A short summary of how quickly we can spot and stop a break-in, including out of hours.",
+    "ask_question": "Would we notice and respond to a fast, automated break-in outside working hours?",
     "ask_who": "the security team",
     "cves": [],
-    "detail": "CISA says it has responded to many incidents involving agentic offensive frameworks such as Artex and Cairn against federal, state/local and critical infrastructure targets. The tools speed up and scale intrusions, and Microsoft, Amazon and Google report Chinese state-backed groups using them. Defenders should expect faster intrusion timelines.",
+    "detail": "CISA's advisory says it has responded to many incidents involving agentic offensive frameworks such as Artex and Cairn, targeting federal, state/local and critical infrastructure. The tools speed up and scale intrusions, and Microsoft, Amazon and Google report Chinese state-backed groups using them. Defenders should expect faster attack timelines.",
     "facts": {
      "attacks": false,
      "cisa": false,
      "code": false,
      "ransomware": false
     },
-    "plain_impact": "Attacks may happen faster and at larger scale, leaving less time to react before data or services are affected.",
-    "plain_summary": "The US cyber agency says it has handled many attacks where AI-driven tools, such as Artex and Cairn, were used against government and essential services. Reports say state-backed groups use them.",
+    "plain_impact": "Attacks could move from first entry to stolen data or disrupted services much faster than our teams are used to reacting.",
+    "plain_summary": "US authorities say they have dealt with many attacks that use AI-driven hacking tools against government and key services. These tools make break-ins faster and easier to repeat at scale.",
     "plain_title": "Attackers are using AI tools to break in faster",
     "severity": "critical",
     "story_id": "ee7a726909462928",
-    "title": "CISA warns of numerous AI-driven agentic attack framework incidents",
+    "title": "CISA reports numerous AI-driven attacks on government and infrastructure",
     "urgency": "week"
    },
    {
-    "action": "Update Drupal core to the fixed release on supported branches and plan migration off end-of-life versions; check for unexpected admin accounts or install pages.",
-    "ask_for": "Confirmation that every Drupal site is updated, and a list of any sites on old versions with no fix.",
+    "action": "Update Drupal to a fixed supported release, check for incomplete install states, and plan migration off end-of-life branches.",
+    "ask_for": "Confirmation that every Drupal site is updated to a supported version, and a list of any sites on old versions.",
     "ask_question": "Do any of our websites use Drupal?",
     "ask_who": "the web team",
     "cves": [
      "CVE-2026-136716",
      "CVE-2026-132165"
     ],
-    "detail": "Drupal warned of a highly critical core flaw being exploited to take over sites in unusual or incomplete install states, remaining after an earlier fix. CISA added it to its KEV catalog. Fixes exist for supported branches, but older end-of-life branches get none.",
+    "detail": "Drupal warned of a highly critical core flaw being exploited to take over sites left in unusual or incomplete install states, remaining after the fix for the earlier Fail2Install issue. CISA added it to KEV. Fixes exist for supported 10.6, 11.3 and 11.4 branches, while older end-of-life branches have none.",
     "facts": {
      "attacks": true,
      "cisa": true,
      "code": true,
      "ransomware": false
     },
-    "plain_impact": "A taken-over website could be defaced, used to attack our customers, or used to steal data.",
-    "plain_summary": "Drupal, the website software, has a serious weakness that attackers are using now to take over sites. A fix exists for current versions, but older versions will not get one.",
+    "plain_impact": "Attackers could take control of our websites, defacing them, stealing data or using them to attack others.",
+    "plain_summary": "Drupal, the website software, has a serious flaw that attackers are using to take over sites. A fix exists for current versions, but older versions will not get one.",
     "plain_title": "Attackers are taking over websites built with Drupal",
     "severity": "critical",
     "story_id": "457c08cf27ea6f55",
-    "title": "Drupal core flaw exploited to take over sites",
+    "title": "Drupal core flaw under active exploitation; older versions get no fix",
     "urgency": "today"
    },
    {
-    "action": "Apply fixes for Mitel MiCollab, Xen Orchestra and Juniper Session Smart, hunt for web shells, and restrict internet exposure of Danfoss AK-SM.",
-    "ask_for": "Confirmation that any of these products we use are updated and checked for signs of break-in.",
-    "ask_question": "Do we use Mitel MiCollab, Xen Orchestra, Juniper Session Smart or Danfoss AK-SM?",
+    "action": "Apply Microsoft's mitigation for CVE-2026-42897 on all Exchange servers and monitor for suspicious OWA activity until a patch ships.",
+    "ask_for": "Confirmation that Microsoft's protective step is applied on every Exchange server we run.",
+    "ask_question": "Do we run our own Microsoft Exchange email servers?",
     "ask_who": "the IT team",
     "cves": [
-     "CVE-2026-103406"
+     "CVE-2026-145693",
+     "CVE-2026-42897"
     ],
-    "detail": "CISA added 10 flaws to its KEV catalog, including five Mitel MiCollab bugs that an unknown actor may have used as zero-days in a suspected AI-assisted theft campaign. Accenture saw root access within 30 minutes and domain controller authentication within 32 minutes at one victim. Vates Xen Orchestra, HPE Juniper Session Smart and Danfoss AK-SM are also affected, and a new Danfoss flaw is unpatched.",
+    "detail": "Microsoft says a new Exchange Server spoofing flaw is being exploited in the wild. Crafted emails run JavaScript when opened in Outlook Web Access. No patch exists, but the mitigation used for CVE-2026-42897 also covers it.",
     "facts": {
      "attacks": true,
      "cisa": true,
      "code": true,
      "ransomware": false
     },
-    "plain_impact": "Attackers could steal company data and reach our main internal systems within minutes.",
-    "plain_summary": "Mitel's MiCollab, the business calling and collaboration software, and several other products are being attacked. At one victim, attackers gained full control within 30 minutes. One Danfoss flaw has no fix yet.",
-    "plain_title": "Attackers are breaking into phone and network products quickly",
+    "plain_impact": "Staff opening a malicious email in web mail could have their mailbox accessed, exposing sensitive messages and data.",
+    "plain_summary": "Microsoft Exchange, the email server software, has a flaw attackers are using through booby-trapped emails. No full fix exists yet, but Microsoft has published a protective step.",
+    "plain_title": "Attackers are abusing a flaw in Microsoft Exchange email servers",
     "severity": "critical",
-    "story_id": "1d57aa7ac03a11fd",
-    "title": "Mitel MiCollab and other products exploited in data theft campaign",
+    "story_id": "bd7c44a80819f426",
+    "title": "Exchange Server zero-day exploited via crafted emails; no patch yet",
     "urgency": "today"
    },
    {
-    "action": "Apply the PingIDM and Azure APIM fixes and rotate credentials and secrets on any exposed instances.",
-    "ask_for": "Confirmation that these are updated and that all related passwords and keys have been changed.",
+    "action": "Patch the listed Mitel, Vates, Juniper and Danfoss products, hunt for web shells on MiCollab, and restrict exposure of Danfoss AK-SM.",
+    "ask_for": "Confirmation that each of these products is updated, or a list of any that cannot be.",
+    "ask_question": "Do we use Mitel MiCollab, Juniper Session Smart, Xen Orchestra or Danfoss AK-SM?",
+    "ask_who": "our IT supplier",
+    "cves": [
+     "CVE-2026-103406"
+    ],
+    "detail": "CISA added 10 flaws to KEV, including five Mitel MiCollab bugs that Accenture Apex Labs says an unknown actor may have used as zero-days in a suspected AI-assisted data theft campaign. At one victim, root access came within 30 minutes and domain controller authentication within 32 minutes. CISA also warned of a new unpatched critical Danfoss AK-SM 8xxA flaw.",
+    "facts": {
+     "attacks": true,
+     "cisa": true,
+     "code": true,
+     "ransomware": false
+    },
+    "plain_impact": "Attackers could steal data and reach our core systems very quickly, and building or refrigeration controls could be affected.",
+    "plain_summary": "Several products, including Mitel's business phone software, are being attacked. In one case attackers gained full control within about half an hour. One Danfoss flaw has no fix yet.",
+    "plain_title": "Attackers are breaking into phone, network and building control systems",
+    "severity": "critical",
+    "story_id": "1d57aa7ac03a11fd",
+    "title": "Mitel, Juniper, Vates and Danfoss flaws added to KEV; Mitel linked to AI-assisted theft",
+    "urgency": "today"
+   },
+   {
+    "action": "Patch PingIDM and Azure APIM, and rotate all credentials and secrets for any exposed APIM instance.",
+    "ask_for": "Confirmation that these products are updated and that passwords and keys have been replaced where needed.",
     "ask_question": "Do we use PingIDM or Azure API Management?",
     "ask_who": "the cloud team",
     "cves": [
@@ -24897,69 +25123,48 @@
      "CVE-2026-80326",
      "CVE-2026-139934"
     ],
-    "detail": "CISA added two PingIDM flaws and one Azure API Management flaw to its KEV catalog. The Azure flaw was reportedly used against Norwegian energy companies. Microsoft says its fix does not invalidate credentials already exposed, so secrets must be rotated.",
+    "detail": "CISA added two PingIDM flaws and one Azure API Management flaw to KEV. The Azure flaw was reportedly used against Norwegian energy companies. Microsoft advises rotating credentials and secrets for exposed instances because the fix does not invalidate previously exposed ones.",
     "facts": {
      "attacks": true,
      "cisa": true,
      "code": false,
      "ransomware": false
     },
-    "plain_impact": "Attackers could gain access to sensitive systems and stolen credentials could still work after updating.",
-    "plain_summary": "Ping Identity's PingIDM, an identity management product, and Microsoft's Azure API Management cloud service are being attacked. Fixes exist, but passwords and keys may already have been exposed.",
-    "plain_title": "Attackers are using flaws in login and cloud software",
+    "plain_impact": "Attackers could gain access to accounts and connected systems, and stolen keys may still work after an update.",
+    "plain_summary": "Ping Identity's PingIDM and Microsoft's Azure API Management, a cloud service connecting systems, have flaws being attacked. Updates exist, but old passwords and keys may already be exposed.",
+    "plain_title": "Attackers are targeting identity and cloud gateway software",
     "severity": "critical",
     "story_id": "a1ce6eda0fee6ace",
-    "title": "Ping Identity and Azure API Management flaws actively exploited",
+    "title": "Ping Identity and Azure API Management flaws exploited; rotate credentials",
     "urgency": "today"
    },
    {
-    "action": "Update WP Rocket to 3.24.2 or later and check WordPress sites for unexpected files or admin users.",
-    "ask_for": "Confirmation that every WP Rocket plugin is updated to the fixed version.",
-    "ask_question": "Do any of our WordPress sites use the WP Rocket plugin?",
+    "action": "Update WP Rocket to 3.24.2 or later and check WordPress sites for signs of compromise.",
+    "ask_for": "Confirmation that every WP Rocket plugin is on the fixed version and that those sites were checked for tampering.",
+    "ask_question": "Do any of our WordPress websites use WP Rocket?",
     "ask_who": "the web team",
     "cves": [
      "CVE-2026-125812"
     ],
-    "detail": "Attackers began exploiting a critical unauthenticated code execution flaw in WP Rocket 3.15 through 3.24.1 six days after the 3.24.2 fix. Patchstack saw tens of thousands of blocked attempts in one day from several operators.",
+    "detail": "Attackers began exploiting a critical unauthenticated code execution flaw in WP Rocket 3.15 through 3.24.1 six days after the 3.24.2 patch. Patchstack saw automated campaigns from several operators, with tens of thousands of blocked attempts on one day.",
     "facts": {
      "attacks": true,
      "cisa": false,
      "code": true,
      "ransomware": false
     },
-    "plain_impact": "Attackers could take over our websites, putting customer trust and website availability at risk.",
-    "plain_summary": "WP Rocket, a plugin that speeds up WordPress websites, has a serious flaw that is under heavy attack. A fixed version is available.",
-    "plain_title": "Attackers are targeting a popular WordPress speed plugin",
+    "plain_impact": "Attackers could take over our websites, steal visitor data or use them to spread malicious content.",
+    "plain_summary": "WP Rocket, a speed plugin for WordPress websites, has a serious flaw that attackers are using widely. A fixed version is available.",
+    "plain_title": "Attackers are taking over WordPress sites using WP Rocket",
     "severity": "critical",
     "story_id": "8704d1021947f4b3",
-    "title": "WP Rocket flaw exploited six days after patch",
+    "title": "WP Rocket flaw exploited within days of patch",
     "urgency": "today"
-   },
-   {
-    "action": "Audit recent MFA device enrollments, train help desk and staff on vishing, and restrict risky sign-ins and extension installs.",
-    "ask_for": "Confirmation that staff are trained on phone scams and that recently added login devices have been reviewed.",
-    "ask_question": "Could someone phone our staff and talk them into approving a new login device?",
-    "ask_who": "the IT helpdesk",
-    "cves": [],
-    "detail": "Unit 42 reports waves of voice phishing since August 2026 using phishing kits to steal credentials and session tokens, enroll rogue MFA devices, and exfiltrate Microsoft 365 and SaaS data. Targets include finance, healthcare and legal firms in the U.S., U.K. and Australia.",
-    "facts": {
-     "attacks": false,
-     "cisa": false,
-     "code": false,
-     "ransomware": false
-    },
-    "plain_impact": "Stolen data could be used to extort us, with costs, legal exposure and damage to customer trust.",
-    "plain_summary": "Criminal groups phone employees, steal their logins and add their own devices to accounts. They then copy company data from Microsoft 365 and demand payment.",
-    "plain_title": "Phone scammers are tricking staff into giving up cloud accounts",
-    "severity": "high",
-    "story_id": "7a5ea8907df3325d",
-    "title": "Com-affiliated vishing hijacks cloud accounts for extortion",
-    "urgency": "week"
    }
   ],
-  "overview": "CISA reports numerous incidents involving AI-driven offensive frameworks, while several internet-facing products (Drupal, Mitel MiCollab, Ping Identity PingIDM, Azure API Management, WP Rocket) are being actively exploited. Speed is a common thread: attackers reached root within 30 minutes at one Mitel victim and began exploiting WP Rocket six days after its fix. Identity and cloud access are also targeted, with Com-affiliated vishing groups hijacking Microsoft 365 accounts for extortion.",
-  "plain_headline": "Attackers are using AI tools and moving fast against websites, phone systems and cloud accounts.",
-  "plain_overview": "Several common products are being attacked right now, and attackers are getting in within minutes or days of a weakness becoming known. Checking what we run and confirming updates are done is the most useful step today."
+  "overview": "CISA says it has responded to numerous intrusions using AI-driven offensive frameworks, and several reports show attackers moving within minutes of gaining access. Actively exploited flaws affect Drupal, Mitel, Ping Identity PingIDM, Azure API Management, Exchange Server and WP Rocket, with CISA adding many to its KEV catalog. Separately, Com-affiliated groups are hijacking cloud accounts through vishing and AiTM phishing for data theft and extortion.",
+  "plain_headline": "Attackers are using faster, AI-assisted methods and quickly abusing flaws in widely used business software.",
+  "plain_overview": "Many of today's items involve attackers breaking into common products such as website, email and cloud software, often within days of a fix or before one exists. Speed matters because the time to check and update is getting shorter."
  },
  "runs": [
   {
@@ -25407,6 +25612,19 @@
     "calls": 0,
     "input_tokens": 0,
     "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-07T08:05:19.342633+00:00",
+   "seconds": 70.6,
+   "stats": {
+    "ai": 3
+   },
+   "usage": {
+    "cache_read_input_tokens": 8254,
+    "calls": 4,
+    "input_tokens": 3216,
+    "output_tokens": 1590
    }
   }
  ]

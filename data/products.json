@@ -95,6 +95,14 @@
 "vendor": "Anysphere",
 "product": "Cursor"
 },
+"Apache|HTTP Server (mod_http2)": {
+"vendor": "Apache Software Foundation",
+"product": "HTTP Server"
+},
+"Apache|Submarine": {
+"vendor": "Apache Software Foundation",
+"product": "Submarine"
+},
 "Apple|App Store": {
 "vendor": "Apple",
 "product": "App Store"
@@ -492,6 +500,18 @@
 "product": "Exchange Online"
 },
 "Microsoft|Exchange Server 2010": {
+"vendor": "Microsoft",
+"product": "Exchange Server"
+},
+"Microsoft|Exchange Server 2016": {
+"vendor": "Microsoft",
+"product": "Exchange Server"
+},
+"Microsoft|Exchange Server 2019": {
+"vendor": "Microsoft",
+"product": "Exchange Server"
+},
+"Microsoft|Exchange Server Subscription Edition": {
 "vendor": "Microsoft",
 "product": "Exchange Server"
 },

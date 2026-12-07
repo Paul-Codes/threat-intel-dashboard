@@ -1,5 +1,18 @@
 {
-"pending": null,
+"pending": {
+"batch_id": "msgbatch_01TPZ1dpsgyVw9DnWSEtpQuD",
+"submitted_at": "2026-12-07T08:06:08+00:00",
+"items": {
+"story-0": {
+"kind": "story",
+"sig": "747f40c18912c986"
+},
+"story-1": {
+"kind": "story",
+"sig": "39a3aaf4c52451a8"
+}
+}
+},
 "stories": {
 "8136241381b63eea": {
 "same_event": true,
@@ -589,7 +602,8 @@
 "2026-12-03": 40,
 "2026-12-04": 40,
 "2026-12-05": 10,
-"2026-12-06": 2
+"2026-12-06": 2,
+"2026-12-07": 2
 },
 "iocs": {
 "domain:oskeysetup.com": {
