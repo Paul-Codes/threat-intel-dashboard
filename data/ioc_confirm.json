@@ -2452,5 +2452,28 @@
 "url": "https://otx.alienvault.com/indicator/ipv4/5.39.253.206"
 },
 "otx_checked": "2026-12-04T18:07:03.065744+00:00"
+},
+"domain:wtechnote.org": {
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-07T13:06:11.051189+00:00",
+"otx": {
+"pulses": 4,
+"url": "https://otx.alienvault.com/indicator/domain/wtechnote.org"
+},
+"otx_checked": "2026-12-07T13:06:11.205759+00:00"
+},
+"domain:api.ipify.org": {
+"vendor": {
+"url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/f3d2ef8803c6dbc31f37b4b02dd2fdb961809d10/2026-11-05-Site-impersonating-rodecaster-distributes-Santa-Stealer.txt"
+},
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-07T13:06:13.271431+00:00",
+"otx": null,
+"otx_checked": "2026-12-07T13:06:13.307107+00:00"
 }
 }

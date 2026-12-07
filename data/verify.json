@@ -1,15 +1,31 @@
 {
 "pending": {
-"batch_id": "msgbatch_01TPZ1dpsgyVw9DnWSEtpQuD",
-"submitted_at": "2026-12-07T08:06:08+00:00",
+"batch_id": "msgbatch_01Ftg1j6AL7FTzjv2twnQy5o",
+"submitted_at": "2026-12-07T13:06:16+00:00",
 "items": {
 "story-0": {
 "kind": "story",
-"sig": "747f40c18912c986"
+"sig": "dce5eab56b5c986d"
 },
 "story-1": {
 "kind": "story",
-"sig": "39a3aaf4c52451a8"
+"sig": "bbca223ce80efe75"
+},
+"story-2": {
+"kind": "story",
+"sig": "81f9f9a34e921986"
+},
+"story-3": {
+"kind": "story",
+"sig": "3bce4d5566f8b91a"
+},
+"attribution-4": {
+"kind": "attribution",
+"key": "7e60609c372dfc05|LockBit"
+},
+"ioc-5": {
+"kind": "ioc",
+"key": "domain:wtechnote.org"
 }
 }
 },
@@ -366,6 +382,20 @@
 ],
 "reason": "Most reports cover the CVE-2026-114938 'Java4Shell' OpenJDK flaw (including the Talos newsletter that mentions it), while the Thanksgiving newsletter and the UAT-12643 actor report cover unrelated topics.",
 "checked_at": "2026-12-06"
+},
+"747f40c18912c986": {
+"same_event": true,
+"outliers": [
+"6da5018ecf07d4c0"
+],
+"reason": "Three reports concern exploitation of Danfoss AK-SM controllers, while the CyberAv3ngers report is about PLC/ICS attacks on water and energy systems.",
+"checked_at": "2026-12-07"
+},
+"39a3aaf4c52451a8": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports cover the actively exploited Exchange Server OWA zero-day CVE-2026-145693 with no patch available.",
+"checked_at": "2026-12-07"
 }
 },
 "attribution": {
@@ -603,7 +633,7 @@
 "2026-12-04": 40,
 "2026-12-05": 10,
 "2026-12-06": 2,
-"2026-12-07": 2
+"2026-12-07": 8
 },
 "iocs": {
 "domain:oskeysetup.com": {
@@ -1128,9 +1158,9 @@
 }
 },
 "usage": {
-"input_tokens": 181038,
-"output_tokens": 24625,
-"requests": 303
+"input_tokens": 183124,
+"output_tokens": 24782,
+"requests": 305
 },
 "victims": {}
 }

@@ -2072,6 +2072,76 @@
    "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
    "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
   },
+  "20a6c5ae21f5ffdb": {
+   "collected": "2026-12-07T13:05:37.617696+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Azure API Management",
+      "vendor": "Microsoft",
+      "versions": "Classic tiers"
+     }
+    ],
+    "countries": [
+     "Norway"
+    ],
+    "cves": [
+     "CVE-2026-139934"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "Azure"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [
+     "Europe"
+    ],
+    "relevant": true,
+    "sectors": [
+     "energy"
+    ],
+    "severity": "high",
+    "summary": "CISA added CVE-2026-139934, a critical incorrect-authorization flaw in Azure API Management Classic tiers, to its KEV catalog after exploitation against Norwegian organizations including Equinor and Skagerak Energi. Microsoft patched it on November 19 but the fix does not invalidate previously exposed credentials, so defenders must rotate all APIM secrets and disable the retired management API.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Sending crafted network requests to exploit incorrect authorization in an internet-exposed Azure APIM instance"
+     },
+     {
+      "attack_id": "T1078",
+      "behaviour": "Abusing the SharedAccessSignature token/tenant access key of the retired management endpoint to perform administrative operations"
+     },
+     {
+      "attack_id": "T1552",
+      "behaviour": "Accessing secrets and credentials stored in APIM and referenced Key Vault"
+     }
+    ],
+    "victims": [
+     {
+      "country": "Norway",
+      "organisation": "Equinor",
+      "sector": "energy"
+     },
+     {
+      "country": "Norway",
+      "organisation": "Skagerak Energi",
+      "sector": "energy"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-07T11:03:36+00:00",
+   "source": "SecurityWeek",
+   "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+   "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
+  },
   "21cec637880ad0d7": {
    "collected": "2026-12-07T08:05:30.555586+00:00",
    "extraction": {
@@ -4275,6 +4345,64 @@
    "source": "The Hacker News",
    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
    "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
+  },
+  "32fe12d25744d19e": {
+   "collected": "2026-12-07T13:05:45.592203+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Firefox",
+      "vendor": "Mozilla",
+      "versions": ""
+     },
+     {
+      "product": "Chrome",
+      "vendor": "Google",
+      "versions": ""
+     },
+     {
+      "product": "Edge",
+      "vendor": "Microsoft",
+      "versions": ""
+     },
+     {
+      "product": "Trusted Root Program for Windows",
+      "vendor": "Microsoft",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "Windows",
+     "web application",
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "technology",
+     "certificate authorities"
+    ],
+    "severity": "medium",
+    "summary": "OpenAI and Anthropic independently reported discovering mathematical weaknesses in existing cryptography (unnamed algorithms), prompting Mozilla, Google, Microsoft and Cloudflare to move away from P-256 and accelerate post-quantum migration. The NSA reportedly weighs restrictions on AI-assisted cryptography research, and no real-world exploitation has been reported.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-07T09:35:00+00:00",
+   "source": "SecurityWeek",
+   "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+   "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/"
   },
   "32fe209d75e3ffad": {
    "collected": "2026-11-30T20:17:40.420777+00:00",
@@ -10916,6 +11044,67 @@
    "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
    "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
   },
+  "7e60609c372dfc05": {
+   "collected": "2026-12-07T13:05:25.665863+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "suspected",
+      "evidence": "the LockBit ransomware group listed subsidiary Direct Energy on its leak website",
+      "motivation": "financial",
+      "name": "LockBit"
+     }
+    ],
+    "affected": [],
+    "countries": [
+     "United States"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [
+     "North America"
+    ],
+    "relevant": true,
+    "sectors": [
+     "energy"
+    ],
+    "severity": "medium",
+    "summary": "NRG Energy disclosed to the SEC that hackers stole company data, including names, addresses and dates of birth of customers and prospects, without affecting power generation. LockBit listed subsidiary Direct Energy on its leak site on November 30, but NRG has not confirmed any link to ransomware.",
+    "techniques": [
+     {
+      "attack_id": "T1657",
+      "behaviour": "Extortion threat to publish stolen data on leak site"
+     }
+    ],
+    "victims": [
+     {
+      "country": "United States",
+      "organisation": "NRG Energy",
+      "sector": "energy"
+     },
+     {
+      "country": "United States",
+      "organisation": "Direct Energy",
+      "sector": "energy"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-07T12:49:10+00:00",
+   "source": "SecurityWeek",
+   "title": "US Power Giant NRG Reveals Customer Data Theft",
+   "url": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/"
+  },
   "7f8f338723412135": {
    "collected": "2026-11-30T20:17:29.690183+00:00",
    "extraction": {
@@ -15369,6 +15558,195 @@
    "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
    "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
   },
+  "a4330164b88186ce": {
+   "collected": "2026-12-07T13:05:50.407784+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [
+       "Chinastrats",
+       "Dropping Elephant",
+       "Louse",
+       "Operation Hangover",
+       "Quilted Tiger",
+       "Zinc Emerson"
+      ],
+      "attributed_country": "India",
+      "attribution": "confirmed",
+      "evidence": "India-nexus threat actor dubbed Patchwork",
+      "motivation": "espionage",
+      "name": "Patchwork"
+     },
+     {
+      "aliases": [
+       "Manlinghua"
+      ],
+      "attributed_country": null,
+      "attribution": "mentioned",
+      "evidence": "another suspected South Asian cyber espionage threat group, called Bitter (aka Manlinghua)",
+      "motivation": "espionage",
+      "name": "Bitter"
+     }
+    ],
+    "affected": [
+     {
+      "product": "Smart Install",
+      "vendor": "Cisco",
+      "versions": ""
+     },
+     {
+      "product": "Roundcube",
+      "vendor": "Roundcube",
+      "versions": ""
+     },
+     {
+      "product": "Zimbra",
+      "vendor": "Zimbra",
+      "versions": ""
+     },
+     {
+      "product": "Control Web Panel",
+      "vendor": "Control Web Panel",
+      "versions": ""
+     },
+     {
+      "product": "GeoServer",
+      "vendor": "GeoServer",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "Pakistan",
+     "China",
+     "Sri Lanka"
+    ],
+    "cves": [],
+    "iocs": [
+     {
+      "role": "c2",
+      "type": "domain",
+      "value": "wtechnote[.]org"
+     },
+     {
+      "role": "compromised_or_legitimate",
+      "type": "domain",
+      "value": "api.ipify[.]org"
+     }
+    ],
+    "malware": [
+     "BADNEWS",
+     "Quasar RAT",
+     "Brute Ratel C4",
+     "xRAT",
+     "NDiskMonitor",
+     "EyeShell",
+     "PGoShell",
+     "Protego",
+     "VajraSpy",
+     "GodPotato"
+    ],
+    "platforms": [
+     "Windows",
+     "network appliance",
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "yes"
+    },
+    "regions": [
+     "South Asia"
+    ],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "telecommunications",
+     "internet service providers",
+     "education",
+     "research",
+     "aerospace",
+     "energy",
+     "military"
+    ],
+    "severity": "medium",
+    "summary": "Group-IB disclosed Patchwork (India-nexus) spear-phishing espionage campaigns delivering the BADNEWS backdoor against 123 organizations, mostly government, telecom and ISPs in Pakistan, plus targets in China and Sri Lanka. Exposed operator workspaces revealed password spraying, exploitation attempts against public-facing apps and Cisco Smart Install abuse.",
+    "techniques": [
+     {
+      "attack_id": "T1566.001",
+      "behaviour": "Spear-phishing with password-protected RAR containing malicious LNK"
+     },
+     {
+      "attack_id": "T1059.001",
+      "behaviour": "Obfuscated PowerShell launched by LNK"
+     },
+     {
+      "attack_id": "T1574.002",
+      "behaviour": "DLL sideloading to run BADNEWS"
+     },
+     {
+      "attack_id": "T1053.005",
+      "behaviour": "Scheduled task masquerading as Google/Microsoft updates"
+     },
+     {
+      "attack_id": "T1110.003",
+      "behaviour": "Password spraying against mailboxes"
+     },
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploitation attempts against public-facing systems like Roundcube, Zimbra, GeoServer"
+     },
+     {
+      "attack_id": "T1505.003",
+      "behaviour": "Web shell upload attempts"
+     },
+     {
+      "attack_id": "T1113",
+      "behaviour": "BADNEWS takes screenshots"
+     },
+     {
+      "attack_id": "T1056.001",
+      "behaviour": "BADNEWS logs keystrokes"
+     },
+     {
+      "attack_id": "T1071.001",
+      "behaviour": "C2 over HTTPS"
+     },
+     {
+      "attack_id": "T1078",
+      "behaviour": "Use of compromised mailboxes to send phishing"
+     }
+    ],
+    "victims": [
+     {
+      "country": "Pakistan",
+      "organisation": "Government entities, telecoms and ISPs",
+      "sector": "government/telecommunications"
+     },
+     {
+      "country": "China",
+      "organisation": "Universities, research institutions, aerospace and energy companies",
+      "sector": "education/aerospace/energy"
+     },
+     {
+      "country": "Sri Lanka",
+      "organisation": "Armed forces personnel",
+      "sector": "military"
+     },
+     {
+      "country": "Pakistan",
+      "organisation": "Zong (lure document source)",
+      "sector": "telecommunications"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-07T08:28:10+00:00",
+   "source": "The Hacker News",
+   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
+  },
   "a44ba87e2d30880e": {
    "collected": "2026-11-30T20:17:31.667383+00:00",
    "extraction": {
@@ -16242,6 +16620,60 @@
    "source": "NCSC (UK)",
    "title": "Outsourced IT? Make Cyber Essentials easier",
    "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier"
+  },
+  "ade8d39d12cc983f": {
+   "collected": "2026-12-07T13:05:41.878241+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "PingIDM (formerly ForgeRock Identity Management)",
+      "vendor": "Ping Identity",
+      "versions": "7.3.x through 8.1.x (CVE-2026-80325); all releases since 7.0.0 (CVE-2026-80326)"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-80325",
+     "CVE-2026-80326"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "yes",
+     "internet_facing": "unknown",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "high",
+    "summary": "CISA added two critical Ping Identity PingIDM flaws (CVE-2026-80325 script execution and CVE-2026-80326 privilege escalation, both CVSS 9.3) to its KEV catalog after threat actors exploited them. No details on the exploitation have been released, and federal agencies must patch within three days and perform forensic triage.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploiting vulnerabilities in PingIDM application"
+     },
+     {
+      "attack_id": "T1068",
+      "behaviour": "Privilege escalation via managed object copying bypassing field-level access controls"
+     },
+     {
+      "attack_id": "T1059",
+      "behaviour": "Executing arbitrary scripts on the IDM server via policy object validation"
+     }
+    ],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-07T10:49:47+00:00",
+   "source": "SecurityWeek",
+   "title": "Critical PingIDM Vulnerabilities Exploited in Attacks",
+   "url": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/"
   },
   "adfec11ac3ac94f2": {
    "collected": "2026-12-06T08:05:28.711523+00:00",
@@ -20508,6 +20940,63 @@
    "title": "CVE-2026-114938: Critical vulnerability in OpenJDK Java",
    "url": "https://blog.talosintelligence.com/java4shell/"
   },
+  "d3d95ed5dab4dd97": {
+   "collected": "2026-12-07T13:05:29.937958+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Mixpanel analytics platform",
+      "vendor": "Mixpanel",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "SaaS",
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "technology"
+    ],
+    "severity": "medium",
+    "summary": "Mixpanel reset customer and internal credentials after an attacker exploited a vulnerability in third-party open source software behind a media upload endpoint, starting November 26. The company blocked the attacker's IP, fixed the flaw on December 1, revoked pre-incident API secrets and OAuth access, and says only a subset of customers was impacted; it has not said whether customer data was compromised.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploited a vulnerability in third-party open source software via a media upload endpoint in the web application"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Mixpanel",
+      "sector": "technology"
+     },
+     {
+      "country": "",
+      "organisation": "Mixpanel customers (subset)",
+      "sector": "technology"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-07T12:00:38+00:00",
+   "source": "SecurityWeek",
+   "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+   "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/"
+  },
   "d4620a114430c7d2": {
    "collected": "2026-11-30T20:17:33.136772+00:00",
    "extraction": {
@@ -23224,6 +23713,106 @@
    "title": "What’s new in Microsoft Security: December 2026",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/"
   },
+  "ec95402e44e0fdfc": {
+   "collected": "2026-12-07T13:05:33.194485+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": "Israel",
+      "attribution": "confirmed",
+      "evidence": "NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data",
+      "motivation": "espionage",
+      "name": "NSO Group"
+     }
+    ],
+    "affected": [
+     {
+      "product": "iPhone",
+      "vendor": "Apple",
+      "versions": ""
+     },
+     {
+      "product": "WhatsApp",
+      "vendor": "Meta",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "Poland",
+     "Serbia",
+     "Germany"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Pegasus"
+    ],
+    "platforms": [
+     "iOS"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "unknown",
+     "user_interaction": "no"
+    },
+    "regions": [
+     "Europe"
+    ],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "politics",
+     "academia",
+     "legal",
+     "civil society"
+    ],
+    "severity": "high",
+    "summary": "Polish PM Donald Tusk said NSO Group had full access to data collected via Pegasus by the previous PiS government, which allegedly surveilled nearly 600 people between 2017 and 2022; nine former officials have been charged. Separately, Citizen Lab and SHARE Foundation found Pegasus and other spyware targeting Serbian civil society, and Apple sent new threat notifications to users in 99 countries.",
+    "techniques": [
+     {
+      "attack_id": "T1068",
+      "behaviour": "Zero-click exploit used to infect an iPhone with Pegasus"
+     },
+     {
+      "attack_id": "T1041",
+      "behaviour": "Data transmitted via an anonymizing network of servers managed by the vendor"
+     },
+     {
+      "attack_id": "T1566",
+      "behaviour": "Spear-phishing attempts linked to NSO Group targeting WhatsApp users"
+     }
+    ],
+    "victims": [
+     {
+      "country": "Poland",
+      "organisation": "Polish political opponents of PiS government, including Donald Tusk, his family and lawyer",
+      "sector": "government"
+     },
+     {
+      "country": "Serbia",
+      "organisation": "Vladan Đokić, rector of the University of Belgrade",
+      "sector": "academia"
+     },
+     {
+      "country": "Serbia",
+      "organisation": "Rade Bajić, lawyer at Serbia's Public Prosecutor's Office for Organized Crime",
+      "sector": "legal"
+     },
+     {
+      "country": "Germany",
+      "organisation": "Members of the German parliament and other public figures",
+      "sector": "government"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-07T11:39:40+00:00",
+   "source": "The Hacker News",
+   "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+   "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html"
+  },
   "eccc11dfc0f79146": {
    "collected": "2026-12-01T16:15:21.572362+00:00",
    "extraction": {
@@ -25625,6 +26214,19 @@
     "calls": 4,
     "input_tokens": 3216,
     "output_tokens": 1590
+   }
+  },
+  {
+   "at": "2026-12-07T13:05:22.593803+00:00",
+   "seconds": 54.4,
+   "stats": {
+    "ai": 7
+   },
+   "usage": {
+    "cache_read_input_tokens": 24762,
+    "calls": 8,
+    "input_tokens": 9850,
+    "output_tokens": 4388
    }
   }
  ]

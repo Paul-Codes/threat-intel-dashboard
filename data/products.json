@@ -115,6 +115,10 @@
 "vendor": "Apple",
 "product": "iOS, iPadOS, macOS, watchOS, visionOS"
 },
+"Apple|iPhone": {
+"vendor": "Apple",
+"product": "iPhone"
+},
 "Apple|iPhone and iPad (older, outdated devices)": {
 "vendor": "Apple",
 "product": "iPhone and iPad"
@@ -191,6 +195,10 @@
 "vendor": "Cisco",
 "product": "Secure Endpoint"
 },
+"Cisco|Smart Install": {
+"vendor": "Cisco",
+"product": "Smart Install"
+},
 "Citrix|NetScaler ADC": {
 "vendor": "Citrix",
 "product": "NetScaler ADC"
@@ -226,6 +234,10 @@
 "ConnectWise|ScreenConnect RMM+ extension": {
 "vendor": "ConnectWise",
 "product": "ScreenConnect"
+},
+"Control Web Panel|Control Web Panel": {
+"vendor": "Control Web Panel",
+"product": "Control Web Panel"
 },
 "Cursor|Cursor": {
 "vendor": "Anysphere",
@@ -302,6 +314,10 @@
 "Fortinet|FortiGate": {
 "vendor": "Fortinet",
 "product": "FortiGate"
+},
+"GeoServer|GeoServer": {
+"vendor": "GeoServer",
+"product": "GeoServer"
 },
 "GitHub|Actions": {
 "vendor": "GitHub",
@@ -451,6 +467,10 @@
 "vendor": "Meta",
 "product": "React"
 },
+"Meta|WhatsApp": {
+"vendor": "Meta",
+"product": "WhatsApp"
+},
 "Microsoft|Active Directory Certificate Services": {
 "vendor": "Microsoft",
 "product": "Active Directory Certificate Services"
@@ -559,6 +579,10 @@
 "vendor": "Microsoft",
 "product": "Teams"
 },
+"Microsoft|Trusted Root Program for Windows": {
+"vendor": "Microsoft",
+"product": "Trusted Root Program"
+},
 "Microsoft|Windows 11": {
 "vendor": "Microsoft",
 "product": "Windows"
@@ -602,6 +626,10 @@
 "Minute-ly|Minute-ly": {
 "vendor": "Minute-ly",
 "product": "Minute-ly"
+},
+"Mixpanel|Mixpanel analytics platform": {
+"vendor": "Mixpanel",
+"product": "Mixpanel"
 },
 "Multiple|Internet-exposed PLCs, HMIs and SCADA systems": {
 "vendor": "Multiple",
@@ -794,6 +822,10 @@
 "Rockstar Games|Grand Theft Auto VI": {
 "vendor": "Rockstar Games",
 "product": "Grand Theft Auto VI"
+},
+"Roundcube|Roundcube": {
+"vendor": "Roundcube",
+"product": "Roundcube"
 },
 "SAP|SapMachine": {
 "vendor": "SAP",
@@ -1202,6 +1234,10 @@
 "Zimbra|Collaboration Suite": {
 "vendor": "Zimbra",
 "product": "Collaboration Suite"
+},
+"Zimbra|Zimbra": {
+"vendor": "Zimbra",
+"product": "Zimbra Collaboration"
 },
 "Zoho|ManageEngine Endpoint Central": {
 "vendor": "Zoho",
