@@ -1,66 +1,5 @@
 {
-"pending": {
-"batch_id": "msgbatch_01HMa5HHP8e1MsCF7A8c6uEP",
-"submitted_at": "2026-12-08T13:17:16+00:00",
-"items": {
-"story-0": {
-"kind": "story",
-"sig": "e1ed13ccd2f4fdbf"
-},
-"story-1": {
-"kind": "story",
-"sig": "249219969f2f70d6"
-},
-"story-2": {
-"kind": "story",
-"sig": "950987db007161b3"
-},
-"attribution-3": {
-"kind": "attribution",
-"key": "346608930479876d|TA4922"
-},
-"attribution-4": {
-"kind": "attribution",
-"key": "346608930479876d|BlueMoon exploit kit users"
-},
-"attribution-5": {
-"kind": "attribution",
-"key": "6e42c3d280e3a07d|Unnamed Chinese-speaking financially motivated operator"
-},
-"attribution-6": {
-"kind": "attribution",
-"key": "6e42c3d280e3a07d|BOSSAI operator"
-},
-"attribution-7": {
-"kind": "attribution",
-"key": "6e42c3d280e3a07d|Skimming ring operator"
-},
-"attribution-8": {
-"kind": "attribution",
-"key": "00032581ffb5e2c7|Emperador"
-},
-"attribution-9": {
-"kind": "attribution",
-"key": "00032581ffb5e2c7|The Cabal"
-},
-"attribution-10": {
-"kind": "attribution",
-"key": "c3fe628fed1f679f|The Cabal"
-},
-"attribution-11": {
-"kind": "attribution",
-"key": "ba6d59a117e56993|Russia"
-},
-"ioc-12": {
-"kind": "ioc",
-"key": "ip:84.75.40.249"
-},
-"ioc-13": {
-"kind": "ioc",
-"key": "domain:euploading.com"
-}
-}
-},
+"pending": null,
 "stories": {
 "8136241381b63eea": {
 "same_event": true,
@@ -486,6 +425,35 @@
 "outliers": [],
 "reason": "All three reports cover the actively exploited Exchange Server OWA XSS zero-day CVE-2026-145693 with no patch available.",
 "checked_at": "2026-12-08"
+},
+"950987db007161b3": {
+"same_event": false,
+"outliers": [
+"2a3576b7db96929b"
+],
+"reason": "Proofpoint covers AI use across email cybercrime campaigns, while Microsoft describes a lab proof-of-concept of device code abuse against Copilot CLI that was not seen in the wild.",
+"checked_at": "2026-12-08"
+},
+"249219969f2f70d6": {
+"same_event": true,
+"outliers": [],
+"reason": "All four reports cover the actively exploited Exchange Server OWA XSS zero-day CVE-2026-145693 with no patch available.",
+"checked_at": "2026-12-08"
+},
+"e1ed13ccd2f4fdbf": {
+"same_event": false,
+"outliers": [
+"6e42c3d280e3a07d",
+"4df7c60d90c6e996",
+"7e60609c372dfc05",
+"adfec11ac3ac94f2",
+"2bfe74fb19d503b2",
+"f826bc33c8c8176e",
+"bc8757e404d2053e",
+"b504084c2aeb5af3"
+],
+"reason": "The set mixes several unrelated stories (GitDoor/ShadowCloud espionage, TeamCity CVE, ARTEX/AI agent tools, and separate breaches), with no single event covering most reports; the largest groups are only pairs (ShadowCloud, TeamCity), so I list everything outside the biggest pair as outliers.",
+"checked_at": "2026-12-08"
 }
 },
 "attribution": {
@@ -718,6 +686,51 @@
 "supported": "unclear",
 "reason": "LockBit listed Direct Energy on its leak site, but NRG has not confirmed any ransomware link, so the material does not firmly attribute the data theft to LockBit.",
 "checked_at": "2026-12-07"
+},
+"00032581ffb5e2c7|Emperador": {
+"supported": "yes",
+"reason": "The summary and quote state Emperador claimed to have stolen ~988,000 Nestle records and is demanding an $80 million ransom.",
+"checked_at": "2026-12-08"
+},
+"6e42c3d280e3a07d|BOSSAI operator": {
+"supported": "yes",
+"reason": "The quote explicitly describes BOSSAI as a system of 12 AI agents run by one operator in Taiwan, and the article lists BOSSAI among the frameworks used in the campaigns.",
+"checked_at": "2026-12-08"
+},
+"346608930479876d|TA4922": {
+"supported": "yes",
+"reason": "The summary explicitly credits TA4922 with LLM-assisted malware based on SparkRAT, and the quote about a Chinese-speaking group distributing new malware every two to three weeks plausibly refers to it.",
+"checked_at": "2026-12-08"
+},
+"6e42c3d280e3a07d|Unnamed Chinese-speaking financially motivated operator": {
+"supported": "yes",
+"reason": "The quoted text assesses with moderate confidence that the operator was Chinese-speaking and financially motivated, which matches this unnamed actor description.",
+"checked_at": "2026-12-08"
+},
+"c3fe628fed1f679f|The Cabal": {
+"supported": "yes",
+"reason": "The summary and quote say 'The Cabal' claimed the DoorDash theft and listed DoorDash on its Tor-based leak site, so the claim is attributed to the group (self-claimed, not independently confirmed).",
+"checked_at": "2026-12-08"
+},
+"346608930479876d|BlueMoon exploit kit users": {
+"supported": "yes",
+"reason": "The summary and quote say the BlueMoon exploit chain was used by several Chinese state-sponsored actors in August and September 2026, so BlueMoon users are directly tied to the activity.",
+"checked_at": "2026-12-08"
+},
+"6e42c3d280e3a07d|Skimming ring operator": {
+"supported": "yes",
+"reason": "The summary and quote describe a skimmed ecommerce ring affecting 27 companies and an operator who chained Strix and Cairn agent frameworks to find and exploit weaknesses, tying the activity to this skimming operator.",
+"checked_at": "2026-12-08"
+},
+"00032581ffb5e2c7|The Cabal": {
+"supported": "yes",
+"reason": "The summary and quote both state that The Cabal claimed the Nestle data theft, though this is a claim by the group rather than a confirmed attribution.",
+"checked_at": "2026-12-08"
+},
+"ba6d59a117e56993|Russia": {
+"supported": "unclear",
+"reason": "The quote only says Metreweli warned Russia may increase misinformation use with AI, which is a forward-looking warning rather than attribution of observed activity, and the summary frames the piece as general AI warfare.",
+"checked_at": "2026-12-08"
 }
 },
 "spot": [],
@@ -1261,12 +1274,22 @@
 "verdict": "malicious",
 "reason": "The reports label this IP as C2 for a custom Java toolkit used in the Apereo CAS breach that stole about 9,000 MFA secrets, so it is plausibly attacker infrastructure.",
 "checked_at": "2026-12-08"
+},
+"domain:euploading.com": {
+"verdict": "unclear",
+"reason": "The domain appears in a report on a HashiCorp CI attack, but no role or linked actor is given, so there is no evidence it is attacker infrastructure rather than incidental.",
+"checked_at": "2026-12-08"
+},
+"ip:84.75.40.249": {
+"verdict": "unclear",
+"reason": "The IP appears only in a report about a HashiCorp CI attack with no role, attribution, or context given, so it cannot be judged malicious or benign.",
+"checked_at": "2026-12-08"
 }
 },
 "usage": {
-"input_tokens": 194235,
-"output_tokens": 25731,
-"requests": 314
+"input_tokens": 205983,
+"output_tokens": 26958,
+"requests": 328
 },
 "victims": {}
 }

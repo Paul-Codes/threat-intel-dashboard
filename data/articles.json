@@ -4984,6 +4984,33 @@
    "title": "Cold Chain Attack: Unpatched Danfoss Controllers Exploited",
    "url": "https://www.sekoia.com/blog/the-cold-chain-on-fire-unpatched-danfoss-controllers-exploited"
   },
+  "33145c7fa3e2425c": {
+   "ai_failed": true,
+   "collected": "2026-12-08T18:05:35.347491+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-114938"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Siemens Industrial Edge Management Pro/Virtual",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07"
+  },
   "33d65726f50ee8a4": {
    "collected": "2026-11-30T20:17:24.054931+00:00",
    "extraction": {
@@ -8478,6 +8505,42 @@
    "title": "Siemens Simcenter Femap",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10"
   },
+  "5391739d3b081f29": {
+   "ai_failed": true,
+   "collected": "2026-12-08T18:05:32.522412+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-109795",
+     "CVE-2026-120161",
+     "CVE-2026-120164",
+     "CVE-2026-120166",
+     "CVE-2026-120171",
+     "CVE-2026-120172",
+     "CVE-2026-40477",
+     "CVE-2026-40478",
+     "CVE-2026-41901",
+     "CVE-2026-44756",
+     "CVE-2026-91403"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T15:02:56+00:00",
+   "source": "SecurityWeek",
+   "title": "SAP Patches Critical Flaws on December 2026 Patch Day",
+   "url": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/"
+  },
   "53c93a9854fb470c": {
    "collected": "2026-11-30T20:16:53.540257+00:00",
    "extraction": {
@@ -8596,6 +8659,39 @@
    "source": "The Hacker News",
    "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
    "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
+  },
+  "56266a2bf3d5ce1d": {
+   "ai_failed": true,
+   "collected": "2026-12-08T18:05:34.555858+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-117672",
+     "CVE-2026-129519",
+     "CVE-2026-130431",
+     "CVE-2026-131908",
+     "CVE-2026-133559",
+     "CVE-2026-133567",
+     "CVE-2026-134586",
+     "CVE-2026-134901",
+     "CVE-2026-140180",
+     "CVE-2026-140264"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "CISA Malcolm",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
   },
   "564b5565654ac562": {
    "collected": "2026-11-30T20:17:02.370177+00:00",
@@ -9520,6 +9616,33 @@
    "source": "Unit 42",
    "title": "Unwrapping Retail Peak Season Cyber Threats",
    "url": "https://unit42.paloaltonetworks.com/unwrapping-retail-cyber-threats/"
+  },
+  "68d3a67cdbd4ceee": {
+   "ai_failed": true,
+   "collected": "2026-12-08T18:05:34.386501+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-124981"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Siemens Mendix OIDC Provider",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08"
   },
   "6a8ceb0f7d1b2b64": {
    "collected": "2026-11-30T20:17:11.985134+00:00",
@@ -10996,6 +11119,28 @@
    "title": "Elecbrakes EB2, VM1, ELBC2000",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02"
   },
+  "747fb8ed275d27fa": {
+   "ai_failed": true,
+   "collected": "2026-12-08T18:05:32.216463+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T15:08:00+00:00",
+   "source": "The Record",
+   "title": "California lawmakers push aggressive new AI safety legislation",
+   "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation"
+  },
   "7533c27b713da020": {
    "collected": "2026-12-01T16:15:20.353795+00:00",
    "extraction": {
@@ -12073,6 +12218,33 @@
    "source": "SecurityWeek",
    "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
    "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+  },
+  "7da7fdd2dbb6e455": {
+   "ai_failed": true,
+   "collected": "2026-12-08T18:05:34.943202+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-114938"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Siemens Desigo CC, Siveillance Control",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05"
   },
   "7e60609c372dfc05": {
    "collected": "2026-12-07T13:05:25.665863+00:00",
@@ -13296,6 +13468,30 @@
    "source": "The Record",
    "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
    "url": "https://therecord.media/kazakhstan-bilimclass-second-breach"
+  },
+  "8c1a9f3f74bdfc5b": {
+   "ai_failed": true,
+   "collected": "2026-12-08T18:05:34.218695+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T12:00:00+00:00",
+   "source": "SecurityWeek",
+   "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+   "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/"
   },
   "8c3fb3d12f7f5e6b": {
    "collected": "2026-11-30T20:17:44.828983+00:00",
@@ -15026,6 +15222,60 @@
    "source": "The Hacker News",
    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
    "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+  },
+  "95c9b5a17f756fe7": {
+   "ai_failed": true,
+   "collected": "2026-12-08T18:05:35.121068+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-3414"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "healthcare",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "CEFALY Connected",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01"
+  },
+  "96005a4e359cd3ac": {
+   "ai_failed": true,
+   "collected": "2026-12-08T18:05:31.582052+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T15:45:00+00:00",
+   "source": "The Record",
+   "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+   "url": "https://therecord.media/agco-agriculture-company-ptx-hacked"
   },
   "9620fa574c60c8bb": {
    "collected": "2026-12-02T08:49:34.938552+00:00",
@@ -17921,6 +18171,33 @@
    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
    "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
   },
+  "ab5a942725c75eae": {
+   "ai_failed": true,
+   "collected": "2026-12-08T18:05:35.509351+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-114938"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Schneider Electric Oracle Java SE and OpenJDK",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04"
+  },
   "abe2cb94c351aff7": {
    "collected": "2026-11-30T21:21:49.651395+00:00",
    "extraction": {
@@ -18397,6 +18674,28 @@
    "source": "The Hacker News",
    "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
    "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+  },
+  "b31430f5926e1ebf": {
+   "ai_failed": true,
+   "collected": "2026-12-08T18:05:33.886077+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T13:29:32+00:00",
+   "source": "SecurityWeek",
+   "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+   "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
   },
   "b368c84bce94ed6c": {
    "collected": "2026-11-30T20:17:11.252942+00:00",
@@ -19552,6 +19851,32 @@
    "source": "Bitdefender Labs",
    "title": "Attackers turn NIKKE’s game launcher into malware",
    "url": "https://www.bitdefender.com/en-us/blog/labs/nikke-game-launcher-malware"
+  },
+  "bcbbb637782027ae": {
+   "ai_failed": true,
+   "collected": "2026-12-08T18:05:33.635131+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "REvil"
+    ],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T14:40:00+00:00",
+   "source": "The Record",
+   "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
+   "url": "https://therecord.media/munich-re-cyber-insurance-offline"
   },
   "bd7c44a80819f426": {
    "collected": "2026-12-07T08:05:23.527269+00:00",
@@ -22761,6 +23086,57 @@
    "title": "CVE-2026-114938: Critical vulnerability in OpenJDK Java",
    "url": "https://blog.talosintelligence.com/java4shell/"
   },
+  "d366bcc090590666": {
+   "ai_failed": true,
+   "collected": "2026-12-08T18:05:30.494689+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "healthcare",
+     "manufacturing",
+     "technology"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T16:29:40+00:00",
+   "source": "SecurityWeek",
+   "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+   "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/"
+  },
+  "d3b1f6b9d9fc5aac": {
+   "ai_failed": true,
+   "collected": "2026-12-08T18:05:35.854731+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Siemens Industrial Edge",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06"
+  },
   "d3d95ed5dab4dd97": {
    "collected": "2026-12-07T13:05:29.937958+00:00",
    "extraction": {
@@ -22817,6 +23193,33 @@
    "source": "SecurityWeek",
    "title": "Mixpanel Resets Credentials in Response to Cyberattack",
    "url": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/"
+  },
+  "d4561b9aded02ba4": {
+   "ai_failed": true,
+   "collected": "2026-12-08T18:05:35.698704+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-135278"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Siemens Mendix Runtime",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09"
   },
   "d4620a114430c7d2": {
    "collected": "2026-11-30T20:17:33.136772+00:00",
@@ -23082,6 +23485,28 @@
    "source": "The Hacker News",
    "title": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
    "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html"
+  },
+  "d5543be50fe9abfc": {
+   "ai_failed": true,
+   "collected": "2026-12-08T18:05:34.745721+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Hitachi Energy RTU500 series CMU",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
   },
   "d5b6592f6215bbb0": {
    "collected": "2026-12-04T18:05:33.712965+00:00",
@@ -23445,6 +23870,34 @@
    "source": "Unit 42",
    "title": "Perspectives on the Cryptographic Threat Horizon",
    "url": "https://unit42.paloaltonetworks.com/cryptographic-threat-horizon/"
+  },
+  "d87fe05e77143690": {
+   "ai_failed": true,
+   "collected": "2026-12-08T18:05:33.243661+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "INC Ransomware"
+    ],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "healthcare",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T14:41:00+00:00",
+   "source": "The Record",
+   "title": "NYC pension fund says vendor incident exposed member data",
+   "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data"
   },
   "d90d73473f8a4743": {
    "collected": "2026-12-04T08:05:26.658978+00:00",
@@ -25748,6 +26201,32 @@
    "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
    "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
   },
+  "ed639c0bb888dc1f": {
+   "ai_failed": true,
+   "collected": "2026-12-08T18:05:31.235071+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "healthcare",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T16:00:00+00:00",
+   "source": "SecurityWeek",
+   "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+   "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/"
+  },
   "ee7a726909462928": {
    "collected": "2026-12-04T13:05:25.072812+00:00",
    "extraction": {
@@ -27082,6 +27561,30 @@
    "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
   },
+  "fc4eb83ff2ec9991": {
+   "ai_failed": true,
+   "collected": "2026-12-08T18:05:32.890137+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Explosive"
+    ],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T14:47:00+00:00",
+   "source": "The Record",
+   "title": "South Africa port operator declares Force Majeure after cyberattack",
+   "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack"
+  },
   "fd0ccfc8354876b0": {
    "collected": "2026-11-30T20:17:29.599929+00:00",
    "extraction": {
@@ -28080,6 +28583,20 @@
     "calls": 17,
     "input_tokens": 27139,
     "output_tokens": 7959
+   }
+  },
+  {
+   "at": "2026-12-08T18:05:25.717381+00:00",
+   "seconds": 656.2,
+   "stats": {
+    "ai_failed": 19,
+    "heuristic": 19
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
    }
   }
  ]
