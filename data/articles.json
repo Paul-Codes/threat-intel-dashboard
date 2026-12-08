@@ -1,5 +1,80 @@
 {
  "articles": {
+  "00032581ffb5e2c7": {
+   "collected": "2026-12-08T13:06:03.423742+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "suspected",
+      "evidence": "Emperador is demanding an $80 million ransom in Bitcoin or Monero",
+      "motivation": "financial",
+      "name": "Emperador"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "suspected",
+      "evidence": "The cyberattack on Nestle was also claimed by the emerging hacking group The Cabal",
+      "motivation": "unknown",
+      "name": "The Cabal"
+     }
+    ],
+    "affected": [
+     {
+      "product": "Azure AD / Entra",
+      "vendor": "Microsoft",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "Switzerland"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "Azure",
+     "Microsoft 365"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "food and beverage"
+    ],
+    "severity": "high",
+    "summary": "Nestle is investigating a potential cyberattack after the groups Emperador and The Cabal each claimed to have stolen close to 988,000 employee and partner records from its Azure AD/Entra directory. Emperador demands an $80 million ransom by December 26, while Nestle reports no operational impact so far.",
+    "techniques": [
+     {
+      "attack_id": "T1567",
+      "behaviour": "Data theft from Azure AD/Entra directory claimed, with extortion via leak site"
+     },
+     {
+      "attack_id": "T1657",
+      "behaviour": "Ransom demand of $80 million in Bitcoin or Monero"
+     }
+    ],
+    "victims": [
+     {
+      "country": "Switzerland",
+      "organisation": "Nestle",
+      "sector": "food and beverage"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-08T10:30:19+00:00",
+   "source": "SecurityWeek",
+   "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+   "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/"
+  },
   "0082aba371822002": {
    "collected": "2026-11-30T20:17:40.468394+00:00",
    "extraction": {
@@ -59,6 +134,36 @@
    "source": "Proofpoint Threat Insight",
    "title": "BluePhishing: Initial Access via Third-Party Agent Blueprint Consent",
    "url": "https://www.proofpoint.com/us/blog/threat-insight/BluePhishing-Initial-Access-via-Third-Party-Agent-Blueprint-Consent"
+  },
+  "00a61c71635bc938": {
+   "collected": "2026-12-08T13:06:19.700804+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
+    "severity": "low",
+    "summary": "WhatsApp is rolling out Scam Alert, an optional on-device machine learning feature that warns users about likely scam messages while preserving end-to-end encryption. The article is a product announcement and describes no specific threat activity.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-08T07:44:42+00:00",
+   "source": "The Hacker News",
+   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+   "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html"
   },
   "00eb51171ea8a03c": {
    "collected": "2026-12-04T07:17:10.211095+00:00",
@@ -291,6 +396,52 @@
    "source": "CISA Advisories",
    "title": "Critical Java Vulnerability Requires Immediate Patching",
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching"
+  },
+  "053de5e9cbbec0b3": {
+   "collected": "2026-12-08T13:05:47.791802+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Linux kernel",
+      "vendor": "Linux",
+      "versions": "4.11 onward; fixed in 6.1.194, 6.6.164, 6.12.121, 6.18.67, 7.3.8"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-143532",
+     "CVE-2026-143295"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "Linux"
+    ],
+    "preconditions": {
+     "auth_required": "yes",
+     "internet_facing": "no",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "A nine-year-old Linux kernel flaw (CVE-2026-143532, since kernel 4.11) lets an unprivileged local user hijack a TCP port another user's service is listening on; a PoC is public and fixes are in stable kernels. The kernel CVE team also issued over 2,300 CVE notices in two weeks, reflecting automatic assignment rather than a rise in attacks, with no reported exploitation of the flaw.",
+    "techniques": [
+     {
+      "attack_id": "T1068",
+      "behaviour": "Local unprivileged user abuses kernel port-binding flaw to take over another user's listening TCP port"
+     }
+    ],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-08T11:20:18+00:00",
+   "source": "The Hacker News",
+   "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+   "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
   },
   "06ddd1a6880766e0": {
    "collected": "2026-11-30T20:17:20.443921+00:00",
@@ -4930,6 +5081,132 @@
    "title": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
    "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html"
   },
+  "346608930479876d": {
+   "collected": "2026-12-08T13:05:25.916940+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "confirmed",
+      "evidence": "TA4903 conducts credential phishing and business email compromise activities.",
+      "motivation": "financial",
+      "name": "TA4903"
+     },
+     {
+      "aliases": [],
+      "attributed_country": "China",
+      "attribution": "confirmed",
+      "evidence": "This Chinese-speaking cybercrime group distributes new malware on average every two to three weeks.",
+      "motivation": "financial",
+      "name": "TA4922"
+     },
+     {
+      "aliases": [],
+      "attributed_country": "China",
+      "attribution": "confirmed",
+      "evidence": "was used by several Chinese state-sponsored actors in August and September 2026",
+      "motivation": "espionage",
+      "name": "BlueMoon exploit kit users"
+     }
+    ],
+    "affected": [
+     {
+      "product": "Chrome",
+      "vendor": "Google",
+      "versions": "unpatched releases during Aug-Sep 2026"
+     },
+     {
+      "product": "Windows",
+      "vendor": "Microsoft",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "Iran"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "SparkRAT",
+     "EvilTokens",
+     "BlueMoon",
+     "RedteamC2"
+    ],
+    "platforms": [
+     "Windows",
+     "web application",
+     "Microsoft 365"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "yes"
+    },
+    "regions": [
+     "Europe",
+     "Africa",
+     "Middle East",
+     "South America",
+     "East Asia",
+     "Southeast Asia"
+    ],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "small business"
+    ],
+    "severity": "medium",
+    "summary": "Proofpoint reports that AI use is widespread across email-based cybercrime but often makes mid- and low-tier actors sloppier, with AI-tagged campaigns showing a lower click rate (0.35%) than campaigns overall (0.79%). Examples include TA4903's vibe-coded phishing panels and device code phishing, TA4922's LLM-assisted malware based on SparkRAT, and the BlueMoon exploit chain used by Chinese state-sponsored actors.",
+    "techniques": [
+     {
+      "attack_id": "T1566",
+      "behaviour": "Credential phishing and AI-generated lures via email"
+     },
+     {
+      "attack_id": "T1528",
+      "behaviour": "Device code phishing to steal tokens"
+     },
+     {
+      "attack_id": "T1534",
+      "behaviour": "BEC using stolen emails for internal targeting"
+     },
+     {
+      "attack_id": "T1189",
+      "behaviour": "Browser exploit chain against Chromium-based browsers"
+     },
+     {
+      "attack_id": "T1068",
+      "behaviour": "Windows kernel heap corruption privilege escalation"
+     },
+     {
+      "attack_id": "T1620",
+      "behaviour": "Reflective loading in shellcode and loaders"
+     },
+     {
+      "attack_id": "T1176",
+      "behaviour": "Installed a browser extension after Chrome escape"
+     },
+     {
+      "attack_id": "T1204.002",
+      "behaviour": "Malicious LNK file used to deliver custom implant"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Small businesses impersonated and email recipients in TA4903 campaigns",
+      "sector": "business"
+     }
+    ]
+   },
+   "kind": "research",
+   "method": "ai",
+   "published": "2026-12-08T16:27:35+00:00",
+   "source": "Proofpoint Threat Insight",
+   "title": "2026: The Year of AI Slop",
+   "url": "https://www.proofpoint.com/us/blog/threat-insight/2026-year-ai-slop"
+  },
   "3630b576233fce33": {
    "collected": "2026-12-04T07:17:21.199733+00:00",
    "extraction": {
@@ -6004,6 +6281,64 @@
    "source": "The Hacker News",
    "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
    "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+  },
+  "3da0b34c8060449f": {
+   "collected": "2026-12-08T13:06:21.393576+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Exchange Server",
+      "vendor": "Microsoft",
+      "versions": ""
+     },
+     {
+      "product": "Outlook Web Access",
+      "vendor": "Microsoft",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-145693",
+     "CVE-2026-42897"
+    ],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "Windows",
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "yes"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "high",
+    "summary": "CISA added CVE-2026-145693, a critical (CVSS 9.3) Exchange Server OWA spoofing/XSS flaw, to its KEV catalog after Microsoft confirmed in-the-wild exploitation. An unauthenticated attacker can send a crafted email that runs script in a user's OWA session to read or send mail, and only an emergency mitigation is available, not a permanent patch.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploiting crafted email to run script in OWA user session (public-facing application)"
+     },
+     {
+      "attack_id": "T1114",
+      "behaviour": "Read or send mail as the victim user via the hijacked OWA session"
+     }
+    ],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-08T06:10:57+00:00",
+   "source": "The Hacker News",
+   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
   },
   "3f6682cf94420c03": {
    "collected": "2026-11-30T20:17:29.679074+00:00",
@@ -9623,6 +9958,146 @@
    "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
    "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/"
   },
+  "6e42c3d280e3a07d": {
+   "collected": "2026-12-08T13:05:40.147515+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": "China",
+      "attribution": "suspected",
+      "evidence": "assessed with moderate confidence that the operator was Chinese-speaking and financially motivated",
+      "motivation": "financial",
+      "name": "Unnamed Chinese-speaking financially motivated operator"
+     },
+     {
+      "aliases": [],
+      "attributed_country": "Taiwan",
+      "attribution": "confirmed",
+      "evidence": "BOSSAI, a system of 12 configured AI agents run by one operator in Taiwan",
+      "motivation": "unknown",
+      "name": "BOSSAI operator"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "confirmed",
+      "evidence": "operator who chained three open-source agent frameworks: Strix to find weaknesses, Cairn to exploit them",
+      "motivation": "financial",
+      "name": "Skimming ring operator"
+     }
+    ],
+    "affected": [
+     {
+      "product": "Zammad helpdesk",
+      "vendor": "Zammad",
+      "versions": ""
+     },
+     {
+      "product": "PaperCut",
+      "vendor": "PaperCut",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "United States",
+     "Taiwan",
+     "South Korea",
+     "Netherlands"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Strix",
+     "Cairn",
+     "Hermes",
+     "ARTEX",
+     "BOSSAI",
+     "exploit_agent",
+     "Claude Code"
+    ],
+    "platforms": [
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "hospitality",
+     "retail",
+     "emergency services",
+     "finance",
+     "education",
+     "military",
+     "nonprofit",
+     "healthcare"
+    ],
+    "severity": "high",
+    "summary": "The article reviews five 2026 campaigns in which attackers used AI agents and repurposed open-source pentesting frameworks (Strix, Cairn, Hermes, ARTEX, BOSSAI, exploit_agent) to scan, exploit and steal data from web applications, APIs and portals. Victims include a skimmed ecommerce ring's 27 companies, Taiwanese emergency services, South Korean banks, the Dutch DIVD and organisations hit via PaperCut; the piece also promotes a Reflectiz testing product.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploited web applications and zero-days in Zammad helpdesk"
+     },
+     {
+      "attack_id": "T1595",
+      "behaviour": "AI agents scanned applications for weaknesses"
+     },
+     {
+      "attack_id": "T1059",
+      "behaviour": "Ran code on compromised helpdesk server"
+     },
+     {
+      "attack_id": "T1185",
+      "behaviour": "Hijacked admin sessions"
+     },
+     {
+      "attack_id": "T1041",
+      "behaviour": "Exfiltrated stolen data"
+     },
+     {
+      "attack_id": "T1485",
+      "behaviour": "Dropped database tables including backups"
+     },
+     {
+      "attack_id": "T1659",
+      "behaviour": "Planted card skimmers via jQuery and Google tags on victim sites"
+     }
+    ],
+    "victims": [
+     {
+      "country": "United States",
+      "organisation": "At least 27 companies incl. a Fortune 500 hospitality company",
+      "sector": "hospitality"
+     },
+     {
+      "country": "Taiwan",
+      "organisation": "Taipei emergency services and fire department platform",
+      "sector": "emergency services"
+     },
+     {
+      "country": "South Korea",
+      "organisation": "Shinhan Bank",
+      "sector": "finance"
+     },
+     {
+      "country": "Netherlands",
+      "organisation": "Dutch Institute for Vulnerability Disclosure (DIVD)",
+      "sector": "nonprofit"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-08T11:39:46+00:00",
+   "source": "The Hacker News",
+   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+   "url": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html"
+  },
   "6e430d660a7a7bd7": {
    "collected": "2026-12-04T13:05:52.480277+00:00",
    "extraction": {
@@ -10119,6 +10594,59 @@
    "source": "The Hacker News",
    "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
    "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
+  },
+  "723b6ba42dcbfe5d": {
+   "collected": "2026-12-08T13:05:52.795751+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [
+     "South Korea",
+     "United States",
+     "China",
+     "Poland"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "manufacturing",
+     "batteries",
+     "automotive supply chain",
+     "information technology"
+    ],
+    "severity": "high",
+    "summary": "LG Energy Solution suspended production at its global factories after detecting an external cyberattack on corporate systems, and had restarted 10 of 15 facilities by Monday. LG CNS reported a suspected intrusion into cloud-based systems used by some LG affiliates, with no confirmed data leaks and no stated attack type or attribution.",
+    "techniques": [],
+    "victims": [
+     {
+      "country": "South Korea",
+      "organisation": "LG Energy Solution",
+      "sector": "manufacturing"
+     },
+     {
+      "country": "South Korea",
+      "organisation": "LG CNS and some LG affiliates",
+      "sector": "information technology"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-08T10:50:20+00:00",
+   "source": "SecurityWeek",
+   "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+   "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/"
   },
   "72572082204e71dc": {
    "collected": "2026-11-30T20:17:33.198055+00:00",
@@ -12847,6 +13375,121 @@
    "title": "DoorDash says AI tools used to steal user data",
    "url": "https://therecord.media/doordash-data-breach-used-ai-tools"
   },
+  "8ca80c056943778e": {
+   "collected": "2026-12-08T13:06:12.443314+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Terraform",
+      "vendor": "HashiCorp",
+      "versions": ""
+     },
+     {
+      "product": "Vault",
+      "vendor": "HashiCorp",
+      "versions": ""
+     },
+     {
+      "product": "Packer",
+      "vendor": "HashiCorp",
+      "versions": ""
+     },
+     {
+      "product": "Terraform Registry",
+      "vendor": "HashiCorp",
+      "versions": ""
+     },
+     {
+      "product": "GitHub Actions",
+      "vendor": "GitHub",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [
+     {
+      "role": "unknown",
+      "type": "ip",
+      "value": "154.192.25[.]245"
+     },
+     {
+      "role": "unknown",
+      "type": "ip",
+      "value": "32.197.127[.]15"
+     },
+     {
+      "role": "unknown",
+      "type": "ip",
+      "value": "84.75.40[.]249"
+     },
+     {
+      "role": "unknown",
+      "type": "domain",
+      "value": "euploading[.]com"
+     },
+     {
+      "role": "unknown",
+      "type": "domain",
+      "value": "app.lhr[.]life"
+     }
+    ],
+    "malware": [],
+    "platforms": [
+     "SaaS",
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "yes",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "technology",
+     "software supply chain"
+    ],
+    "severity": "high",
+    "summary": "Attackers used two HashiCorp automation accounts to push branches to 12 GitHub repositories with workflow code that exfiltrated CI secrets, including release and signing credentials. HashiCorp restricted releases and urged users to pause automated upgrades of Terraform, Vault and other products while it investigates; no evidence yet that published releases were compromised.",
+    "techniques": [
+     {
+      "attack_id": "T1195.002",
+      "behaviour": "Supply chain compromise of software build/CI pipeline"
+     },
+     {
+      "attack_id": "T1078",
+      "behaviour": "Abused legitimate automation bot accounts to push branches"
+     },
+     {
+      "attack_id": "T1552",
+      "behaviour": "Malicious workflows read repository secrets and wrote them to artifacts and logs"
+     },
+     {
+      "attack_id": "T1041",
+      "behaviour": "Secrets sent to attacker-controlled servers from CI runs"
+     },
+     {
+      "attack_id": "T1070",
+      "behaviour": "Bots deleted malicious branches within minutes"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "HashiCorp",
+      "sector": "technology"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-08T08:48:17+00:00",
+   "source": "The Hacker News",
+   "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+   "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
+  },
   "8ca8ad8d11133602": {
    "collected": "2026-11-30T20:16:56.193703+00:00",
    "extraction": {
@@ -15474,6 +16117,64 @@
    "title": "WAGO OS Linux",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
   },
+  "9ece3c5e23a8c037": {
+   "collected": "2026-12-08T13:05:33.491790+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "telecommunications"
+    ],
+    "severity": "medium",
+    "summary": "The NCSC explains how SIM swap fraud lets criminals take over a victim's phone number by abusing the mobile provider's SIM transfer process, then intercept SMS and call security codes to access email, banking and other accounts. It lists warning signs and response steps, and recommends passkeys or authentication apps instead of phone-based codes.",
+    "techniques": [
+     {
+      "attack_id": "T1451",
+      "behaviour": "Criminal has the victim's phone number transferred to a SIM/eSIM they control by impersonating the victim to the mobile provider"
+     },
+     {
+      "attack_id": "T1111",
+      "behaviour": "Intercepting SMS and call-based one-time passwords and 2SV codes to bypass multi-factor authentication"
+     },
+     {
+      "attack_id": "T1078",
+      "behaviour": "Using access to the phone number to reset passwords and take over email, banking and social media accounts"
+     },
+     {
+      "attack_id": "T1110.004",
+      "behaviour": "Credential stuffing with passwords from breached services against other accounts"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Individuals whose phone numbers are linked to online accounts",
+      "sector": "general public"
+     }
+    ]
+   },
+   "kind": "research",
+   "method": "ai",
+   "published": "2026-12-08T12:00:00+00:00",
+   "source": "NCSC (UK)",
+   "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
+   "url": "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts"
+  },
   "9f03b9c501b63676": {
    "collected": "2026-11-30T20:17:43.949323+00:00",
    "extraction": {
@@ -16527,6 +17228,36 @@
    "source": "The Hacker News",
    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
    "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+  },
+  "a64ad851e6546bba": {
+   "collected": "2026-12-08T13:05:38.135098+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
+    "severity": "low",
+    "summary": "SecurityWeek's monthly roundup of 31 cybersecurity M&A deals announced in November 2026, including CrowdStrike's agreement to acquire Zscaler, Palo Alto Networks' purchase of Applied Compute and Vanta's acquisition of Pillar Security. It contains no threat activity, actors, vulnerabilities or indicators.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-08T11:53:13+00:00",
+   "source": "SecurityWeek",
+   "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+   "url": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/"
   },
   "a6d1c22ba81fb5cb": {
    "collected": "2026-12-08T08:05:26.145250+00:00",
@@ -17938,6 +18669,68 @@
    "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
    "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
   },
+  "b528e656b0ea9ea6": {
+   "collected": "2026-12-08T13:06:24.275040+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": "China",
+      "attribution": "mentioned",
+      "evidence": "several recent breaches involving the FBI, CIA and other federal agencies were done by hackers from China armed with powerful new AI hacking tools",
+      "motivation": "unknown",
+      "name": "Unnamed China-based hackers"
+     }
+    ],
+    "affected": [
+     {
+      "product": "Secure HTTP Internet File Transfer System (SHIFTS)",
+      "vendor": "U.S. State Department",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "United States"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "high",
+    "summary": "The State Department confirmed a cyberattack on SHIFTS, the system US embassies use to pay diplomats and overseas workers, which was taken offline about two weeks earlier. The department says the exploited vulnerability has been patched and payments continue via a workaround, while attackers remain unnamed and other federal breaches have reportedly been linked to China-based hackers using AI tools.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploited a vulnerability in the SHIFTS system, which was later patched"
+     }
+    ],
+    "victims": [
+     {
+      "country": "United States",
+      "organisation": "U.S. State Department (SHIFTS payment system)",
+      "sector": "government"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-08T00:00:00+00:00",
+   "source": "The Record",
+   "title": "State Department confirms cyberattack on diplomat payment system",
+   "url": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system"
+  },
   "b5e1ece521f345a8": {
    "collected": "2026-11-30T20:17:35.541064+00:00",
    "extraction": {
@@ -18409,6 +19202,48 @@
    "source": "SecurityWeek",
    "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
    "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/"
+  },
+  "ba6d59a117e56993": {
+   "collected": "2026-12-08T13:06:16.925905+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": "Russia",
+      "attribution": "suspected",
+      "evidence": "Metreweli warned that Russia may increase its use of misinformation, with AI making personalized manipulation easier to scale.",
+      "motivation": "unknown",
+      "name": "Russia"
+     }
+    ],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "critical infrastructure"
+    ],
+    "severity": "low",
+    "summary": "Sekoia discusses a warning from MI6 chief Blaise Metreweli at the Doha Forum about AI accelerating cyber operations, influence campaigns and cognitive warfare. It argues defenders need machine-speed, context-driven and sovereign security capabilities, with human oversight retained.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "research",
+   "method": "ai",
+   "published": "2026-12-08T08:10:00+00:00",
+   "source": "Sekoia",
+   "title": "MI6 Warns On AI Warfare: What It Means For Cyber Defense",
+   "url": "https://www.sekoia.com/blog/when-intelligence-becomes-the-threat-cyber-defense-must-evolve"
   },
   "bad1ff8f8e4f5561": {
    "collected": "2026-12-05T08:05:30.898444+00:00",
@@ -19549,6 +20384,73 @@
    "title": "Microsoft Patch Tuesday for November 2026 — Snort rules and prominent vulnerabilities",
    "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-november-2026/"
   },
+  "c3fe628fed1f679f": {
+   "collected": "2026-12-08T13:06:09.228748+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "suspected",
+      "evidence": "an emerging hacking group calling itself ‘The Cabal’ added DoorDash to its Tor-based leak site",
+      "motivation": "financial",
+      "name": "The Cabal"
+     }
+    ],
+    "affected": [
+     {
+      "product": "DoorDash platform",
+      "vendor": "DoorDash",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "United States"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "SaaS"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "food delivery",
+     "retail"
+    ],
+    "severity": "high",
+    "summary": "DoorDash disclosed a breach in which attackers accessed its systems between October 22 and November 25, exposing contact details such as names, emails, phone numbers and delivery addresses. A group calling itself 'The Cabal' claimed theft of over 300 million records, and HaveIBeenPwned received a file with about 274 million email addresses allegedly from DoorDash.",
+    "techniques": [
+     {
+      "attack_id": "T1530",
+      "behaviour": "Accessed and stole customer data from DoorDash systems"
+     },
+     {
+      "attack_id": "T1567",
+      "behaviour": "Published stolen data sample on Tor-based leak site"
+     }
+    ],
+    "victims": [
+     {
+      "country": "United States",
+      "organisation": "DoorDash",
+      "sector": "food delivery"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-08T08:57:35+00:00",
+   "source": "SecurityWeek",
+   "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+   "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/"
+  },
   "c51ad7ce4d32c740": {
    "collected": "2026-11-30T20:17:03.095729+00:00",
    "extraction": {
@@ -19747,6 +20649,36 @@
    "source": "NCSC (UK)",
    "title": "NCSC advises urgent action on migration to post-quantum cryptography",
    "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography"
+  },
+  "c80e2b296c3f2226": {
+   "collected": "2026-12-08T13:06:06.995351+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
+    "severity": "low",
+    "summary": "Interview with Sekoia's CTO/CPO on how CISOs should evaluate AI agents for security operations, with general remarks on attackers using AI at machine speed. It is product and opinion content with no specific threat activity, actors, or indicators.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "research",
+   "method": "ai",
+   "published": "2026-12-08T10:25:00+00:00",
+   "source": "Sekoia",
+   "title": "What CISOs Must Ask Before Handing Work To AI Agents",
+   "url": "https://www.sekoia.com/blog/what-cisos-should-ask-before-handing-work-to-ai-agents"
   },
   "c82145ccfda6a2fe": {
    "collected": "2026-11-30T20:17:29.337465+00:00",
@@ -21571,6 +22503,68 @@
    "source": "Cisco Talos",
    "title": "The Great Escape: Tradecraft insights from an agentic swarm",
    "url": "https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/"
+  },
+  "d17ec65392a223ed": {
+   "collected": "2026-12-08T13:05:59.179578+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Formbox",
+      "vendor": "Google",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "United States"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "web application",
+     "Google Cloud"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "technology"
+    ],
+    "severity": "medium",
+    "summary": "Researcher Simon Koeck earned a $75,000 Google bug bounty for a server-side template injection in Google's Formbox service that he chained into unauthenticated remote code execution via eval() on forged Datastore form definitions. The flaw exposed production credentials and a service account with 58 permissions in the google-formbox project; Google fixed it on November 26 after an August 31 report.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploited server-side template injection in public Formbox web forms"
+     },
+     {
+      "attack_id": "T1552",
+      "behaviour": "Read embedded production credentials and tokens from Formbox source and template context"
+     },
+     {
+      "attack_id": "T1059.006",
+      "behaviour": "Achieved code execution via Python eval() of stored form_definition"
+     }
+    ],
+    "victims": [
+     {
+      "country": "United States",
+      "organisation": "Google (Formbox on services.google.com and www.google.com)",
+      "sector": "technology"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-08T10:40:24+00:00",
+   "source": "SecurityWeek",
+   "title": "Researcher Earns $75,000 for Google.com Vulnerability",
+   "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/"
   },
   "d1b92d164acb5a89": {
    "collected": "2026-11-30T20:17:38.791054+00:00",
@@ -24957,6 +25951,46 @@
    "title": "ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know",
    "url": "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/"
   },
+  "ef865790853a259a": {
+   "collected": "2026-12-08T13:05:55.993033+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Android",
+      "vendor": "Google",
+      "versions": "Android 18 Beta 1"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "Android"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "Google released Android 18 Beta 1, adding granular NFC payment AID permissions to counter NFC relay attacks, a safer WebView content access default, and a Rust-based PNG codec in Skia to reduce memory-corruption risk. It also plans a global rollout of Android developer verification in January 2027, with a 24-hour advanced sideloading flow aimed at curbing social engineering scams.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-08T10:49:13+00:00",
+   "source": "The Hacker News",
+   "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+   "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html"
+  },
   "efdcd7b00458ccae": {
    "collected": "2026-11-30T20:17:38.505039+00:00",
    "extraction": {
@@ -27033,6 +28067,19 @@
     "calls": 6,
     "input_tokens": 7014,
     "output_tokens": 1908
+   }
+  },
+  {
+   "at": "2026-12-08T13:05:22.006039+00:00",
+   "seconds": 714.1,
+   "stats": {
+    "ai": 16
+   },
+   "usage": {
+    "cache_read_input_tokens": 61905,
+    "calls": 17,
+    "input_tokens": 27139,
+    "output_tokens": 7959
    }
   }
  ]

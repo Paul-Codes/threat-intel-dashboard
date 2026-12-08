@@ -279,6 +279,10 @@
 "vendor": "Docker",
 "product": "Docker Sandboxes"
 },
+"DoorDash|DoorDash platform": {
+"vendor": "DoorDash",
+"product": "DoorDash"
+},
 "Dorsett Controls|InfoScan": {
 "vendor": "Dorsett Controls",
 "product": "InfoScan"
@@ -363,6 +367,10 @@
 "vendor": "Google",
 "product": "Brotli"
 },
+"Google|Formbox": {
+"vendor": "Google",
+"product": "Formbox"
+},
 "Google|Gemini CLI and run-gemini-cli GitHub Action": {
 "vendor": "Google",
 "product": "Gemini CLI"
@@ -390,6 +398,22 @@
 "HPE Networking|Central On-Premises (COP)": {
 "vendor": "Hewlett Packard Enterprise",
 "product": "Aruba Central On-Premises"
+},
+"HashiCorp|Packer": {
+"vendor": "HashiCorp",
+"product": "Packer"
+},
+"HashiCorp|Terraform": {
+"vendor": "HashiCorp",
+"product": "Terraform"
+},
+"HashiCorp|Terraform Registry": {
+"vendor": "HashiCorp",
+"product": "Terraform Registry"
+},
+"HashiCorp|Vault": {
+"vendor": "HashiCorp",
+"product": "Vault"
 },
 "Hewlett Packard Enterprise|Networking Central On-Premises (COP)": {
 "vendor": "Hewlett Packard Enterprise",
@@ -495,6 +519,10 @@
 "vendor": "Microsoft",
 "product": "Active Directory Domain Services"
 },
+"Microsoft|Azure AD / Entra": {
+"vendor": "Microsoft",
+"product": "Entra ID"
+},
 "Microsoft|Azure API Management": {
 "vendor": "Microsoft",
 "product": "Azure API Management"
@@ -586,6 +614,10 @@
 "Microsoft|OneDrive/SharePoint": {
 "vendor": "Microsoft",
 "product": "OneDrive/SharePoint"
+},
+"Microsoft|Outlook Web Access": {
+"vendor": "Microsoft",
+"product": "Outlook Web Access"
 },
 "Microsoft|Quick Assist": {
 "vendor": "Microsoft",
@@ -790,6 +822,10 @@
 "PHP|PHP-CGI": {
 "vendor": "PHP Group",
 "product": "PHP"
+},
+"PaperCut|PaperCut": {
+"vendor": "PaperCut",
+"product": "PaperCut"
 },
 "Perplexity|Perplexity platform": {
 "vendor": "Perplexity AI",
@@ -1183,6 +1219,10 @@
 "vendor": "Tyler Technologies",
 "product": "Enterprise Justice"
 },
+"U.S. State Department|Secure HTTP Internet File Transfer System (SHIFTS)": {
+"vendor": "U.S. State Department",
+"product": "Secure HTTP Internet File Transfer System"
+},
 "UNHCR|Integrated Refugee Health Information System (iRHIS)": {
 "vendor": "UNHCR",
 "product": "Integrated Refugee Health Information System"
@@ -1258,6 +1298,10 @@
 "WordPress|WordPress": {
 "vendor": "WordPress",
 "product": "WordPress"
+},
+"Zammad|Zammad helpdesk": {
+"vendor": "Zammad",
+"product": "Zammad"
 },
 "ZeroSSL|P-256 CA intermediates": {
 "vendor": "ZeroSSL",

@@ -1,11 +1,63 @@
 {
 "pending": {
-"batch_id": "msgbatch_01AbvpxaVoQDhe7kaap613eQ",
-"submitted_at": "2026-12-08T08:13:28+00:00",
+"batch_id": "msgbatch_01HMa5HHP8e1MsCF7A8c6uEP",
+"submitted_at": "2026-12-08T13:17:16+00:00",
 "items": {
-"ioc-0": {
+"story-0": {
+"kind": "story",
+"sig": "e1ed13ccd2f4fdbf"
+},
+"story-1": {
+"kind": "story",
+"sig": "249219969f2f70d6"
+},
+"story-2": {
+"kind": "story",
+"sig": "950987db007161b3"
+},
+"attribution-3": {
+"kind": "attribution",
+"key": "346608930479876d|TA4922"
+},
+"attribution-4": {
+"kind": "attribution",
+"key": "346608930479876d|BlueMoon exploit kit users"
+},
+"attribution-5": {
+"kind": "attribution",
+"key": "6e42c3d280e3a07d|Unnamed Chinese-speaking financially motivated operator"
+},
+"attribution-6": {
+"kind": "attribution",
+"key": "6e42c3d280e3a07d|BOSSAI operator"
+},
+"attribution-7": {
+"kind": "attribution",
+"key": "6e42c3d280e3a07d|Skimming ring operator"
+},
+"attribution-8": {
+"kind": "attribution",
+"key": "00032581ffb5e2c7|Emperador"
+},
+"attribution-9": {
+"kind": "attribution",
+"key": "00032581ffb5e2c7|The Cabal"
+},
+"attribution-10": {
+"kind": "attribution",
+"key": "c3fe628fed1f679f|The Cabal"
+},
+"attribution-11": {
+"kind": "attribution",
+"key": "ba6d59a117e56993|Russia"
+},
+"ioc-12": {
 "kind": "ioc",
-"key": "ip:84.75.40.95"
+"key": "ip:84.75.40.249"
+},
+"ioc-13": {
+"kind": "ioc",
+"key": "domain:euploading.com"
 }
 }
 },
@@ -677,7 +729,7 @@
 "2026-12-05": 10,
 "2026-12-06": 2,
 "2026-12-07": 10,
-"2026-12-08": 1
+"2026-12-08": 15
 },
 "iocs": {
 "domain:oskeysetup.com": {
@@ -1204,12 +1256,17 @@
 "verdict": "malicious",
 "reason": "The reports label this domain as C2 and tie it to Patchwork and the BADNEWS backdoor campaign, and nothing suggests it is a legitimate service.",
 "checked_at": "2026-12-07"
+},
+"ip:84.75.40.95": {
+"verdict": "malicious",
+"reason": "The reports label this IP as C2 for a custom Java toolkit used in the Apereo CAS breach that stole about 9,000 MFA secrets, so it is plausibly attacker infrastructure.",
+"checked_at": "2026-12-08"
 }
 },
 "usage": {
-"input_tokens": 193658,
-"output_tokens": 25648,
-"requests": 313
+"input_tokens": 194235,
+"output_tokens": 25731,
+"requests": 314
 },
 "victims": {}
 }
