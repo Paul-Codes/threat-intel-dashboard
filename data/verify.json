@@ -1,15 +1,11 @@
 {
 "pending": {
-"batch_id": "msgbatch_01X4CyhqkuaJ2LDkqv4RkWeM",
-"submitted_at": "2026-12-07T18:06:52+00:00",
+"batch_id": "msgbatch_01AbvpxaVoQDhe7kaap613eQ",
+"submitted_at": "2026-12-08T08:13:28+00:00",
 "items": {
-"story-0": {
-"kind": "story",
-"sig": "1c218abb1b5c12bd"
-},
-"story-1": {
-"kind": "story",
-"sig": "8c598fe4b87d0bd9"
+"ioc-0": {
+"kind": "ioc",
+"key": "ip:84.75.40.95"
 }
 }
 },
@@ -417,6 +413,27 @@
 "outliers": [],
 "reason": "Both reports cover Polish PM Tusk's statement that NSO Group had full access to data collected via Pegasus under the former PiS government.",
 "checked_at": "2026-12-07"
+},
+"1c218abb1b5c12bd": {
+"same_event": false,
+"outliers": [
+"4df7c60d90c6e996",
+"7e60609c372dfc05",
+"adfec11ac3ac94f2",
+"2bfe74fb19d503b2",
+"f826bc33c8c8176e",
+"bc8757e404d2053e",
+"b504084c2aeb5af3",
+"d872f2acc57e1353"
+],
+"reason": "The reports mostly cover unrelated events; only the two ShadowCloud/GitDoor items (ee7a726909462928, 9b96157153da3bcc) and the two TeamCity CVE items (7af80f27f51e5828, 1390fd428f673aca) pair up, with no single event dominating.",
+"checked_at": "2026-12-08"
+},
+"8c598fe4b87d0bd9": {
+"same_event": true,
+"outliers": [],
+"reason": "All three reports cover the actively exploited Exchange Server OWA XSS zero-day CVE-2026-145693 with no patch available.",
+"checked_at": "2026-12-08"
 }
 },
 "attribution": {
@@ -659,7 +676,8 @@
 "2026-12-04": 40,
 "2026-12-05": 10,
 "2026-12-06": 2,
-"2026-12-07": 10
+"2026-12-07": 10,
+"2026-12-08": 1
 },
 "iocs": {
 "domain:oskeysetup.com": {
@@ -1189,9 +1207,9 @@
 }
 },
 "usage": {
-"input_tokens": 189934,
-"output_tokens": 25363,
-"requests": 311
+"input_tokens": 193658,
+"output_tokens": 25648,
+"requests": 313
 },
 "victims": {}
 }

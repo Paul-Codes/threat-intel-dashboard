@@ -103,6 +103,10 @@
 "vendor": "Apache Software Foundation",
 "product": "Submarine"
 },
+"Apereo|Central Authentication Service (CAS)": {
+"vendor": "Apereo",
+"product": "Central Authentication Service"
+},
 "Apple|App Store": {
 "vendor": "Apple",
 "product": "App Store"

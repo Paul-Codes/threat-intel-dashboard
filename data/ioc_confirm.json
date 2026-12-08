@@ -2475,5 +2475,17 @@
 "abuse_checked": "2026-12-07T13:06:13.271431+00:00",
 "otx": null,
 "otx_checked": "2026-12-07T13:06:13.307107+00:00"
+},
+"ip:84.75.40.95": {
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2026-12-08T08:13:25.720130+00:00",
+"otx": {
+"pulses": 1,
+"url": "https://otx.alienvault.com/indicator/ipv4/84.75.40.95"
+},
+"otx_checked": "2026-12-08T08:13:25.866254+00:00"
 }
 }
