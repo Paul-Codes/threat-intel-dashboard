@@ -1726,6 +1726,28 @@
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/13/cisa-adds-two-known-exploited-vulnerabilities-catalog"
   },
+  "1726a447b5551293": {
+   "ai_failed": true,
+   "collected": "2026-12-09T13:05:32.353609+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T11:07:42+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+   "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
+  },
   "1857708e01dda10e": {
    "collected": "2026-11-30T20:17:38.412746+00:00",
    "extraction": {
@@ -8855,6 +8877,31 @@
    "title": "100,000 Potentially Impacted by Colorado Data Breach",
    "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/"
   },
+  "5940eded0761777c": {
+   "ai_failed": true,
+   "collected": "2026-12-09T13:05:32.766392+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748",
+     "CVE-2026-145705"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-09T10:16:02+00:00",
+   "source": "CERT-EU",
+   "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-024/"
+  },
   "5a7ed17eceba38be": {
    "collected": "2026-11-30T20:17:15.846956+00:00",
    "extraction": {
@@ -9082,6 +9129,30 @@
    "source": "Cisco Talos",
    "title": "Appraisal by AI: Model-driven victim prioritization in the VOLTA infostealer",
    "url": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/"
+  },
+  "5c89b66aa0e548d8": {
+   "ai_failed": true,
+   "collected": "2026-12-09T13:05:30.809514+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-96812"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T12:40:00+00:00",
+   "source": "The Hacker News",
+   "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+   "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
   },
   "5ff0b7e6e14b44a1": {
    "collected": "2026-12-03T08:29:27.610872+00:00",
@@ -11216,6 +11287,30 @@
    "source": "The Hacker News",
    "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
    "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+  },
+  "738d16ee7a8154d2": {
+   "ai_failed": true,
+   "collected": "2026-12-09T13:05:31.996292+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T11:26:24+00:00",
+   "source": "The Hacker News",
+   "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+   "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
   },
   "73a48b4594df4cbe": {
    "collected": "2026-12-01T14:20:21.107216+00:00",
@@ -17191,6 +17286,28 @@
    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
    "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
   },
+  "a2e151f550fd42ad": {
+   "ai_failed": true,
+   "collected": "2026-12-09T13:05:31.278319+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T11:30:21+00:00",
+   "source": "SecurityWeek",
+   "title": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+   "url": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/"
+  },
   "a343d4849828a53b": {
    "collected": "2026-12-04T07:17:40.015724+00:00",
    "extraction": {
@@ -18538,6 +18655,30 @@
    "title": "Schneider Electric Oracle Java SE and OpenJDK",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04"
   },
+  "abac472325bad1fb": {
+   "ai_failed": true,
+   "collected": "2026-12-09T13:05:30.057261+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Cobalt Strike"
+    ],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T12:41:11+00:00",
+   "source": "SecurityWeek",
+   "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+   "url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/"
+  },
   "abe2cb94c351aff7": {
    "collected": "2026-11-30T21:21:49.651395+00:00",
    "extraction": {
@@ -18658,6 +18799,30 @@
    "source": "CERT-EU",
    "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
    "url": "https://cert.europa.eu/publications/security-advisories/2026-023/"
+  },
+  "ad756720ee5ccddd": {
+   "ai_failed": true,
+   "collected": "2026-12-09T13:05:31.031727+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T11:41:47+00:00",
+   "source": "SecurityWeek",
+   "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+   "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
   },
   "ade8d39d12cc983f": {
    "collected": "2026-12-07T13:05:41.878241+00:00",
@@ -24327,6 +24492,33 @@
    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
    "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
   },
+  "daf1d7ce4eb859c6": {
+   "ai_failed": true,
+   "collected": "2026-12-09T13:05:33.284302+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance",
+     "government",
+     "telecommunications"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T00:00:00+00:00",
+   "source": "The Record",
+   "title": "UK launches long-delayed National Cyber Action Plan",
+   "url": "https://therecord.media/uk-national-cyber-action-plan"
+  },
   "db22ce6bdf496569": {
    "collected": "2026-11-30T20:17:17.842965+00:00",
    "extraction": {
@@ -25222,6 +25414,30 @@
    "source": "CISA Advisories",
    "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02"
+  },
+  "e1edf236ba7235e9": {
+   "ai_failed": true,
+   "collected": "2026-12-09T13:05:31.672201+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "technology"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T11:30:00+00:00",
+   "source": "The Hacker News",
+   "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+   "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html"
   },
   "e1fee86de07a689e": {
    "collected": "2026-12-03T17:00:22.498295+00:00",
@@ -26642,6 +26858,28 @@
    "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
    "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/"
   },
+  "ee4180b5a24eff36": {
+   "ai_failed": true,
+   "collected": "2026-12-09T13:05:32.965001+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T09:11:10+00:00",
+   "source": "SecurityWeek",
+   "title": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+   "url": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/"
+  },
   "ee7a726909462928": {
    "collected": "2026-12-04T13:05:25.072812+00:00",
    "extraction": {
@@ -27355,6 +27593,30 @@
    "source": "The Hacker News",
    "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
    "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
+  },
+  "f4b69977e7ffee7e": {
+   "ai_failed": true,
+   "collected": "2026-12-09T13:05:32.639976+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T10:54:02+00:00",
+   "source": "SecurityWeek",
+   "title": "Cyberattacks Hit Several Munich Re Group Companies",
+   "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/"
   },
   "f5bcae1797f8c6cd": {
    "ai_failed": true,
@@ -28451,7 +28713,7 @@
     "facts": {
      "attacks": true,
      "cisa": true,
-     "code": false,
+     "code": true,
      "ransomware": false
     },
     "plain_impact": "Stolen keys and passwords could let attackers into our systems and customer data even after updating.",
@@ -29044,6 +29306,20 @@
    "stats": {
     "ai_failed": 15,
     "heuristic": 15
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-09T13:05:25.219754+00:00",
+   "seconds": 440.4,
+   "stats": {
+    "ai_failed": 11,
+    "heuristic": 11
    },
    "usage": {
     "cache_read_input_tokens": 0,
