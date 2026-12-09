@@ -1245,6 +1245,31 @@
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog"
   },
+  "134cf6f58fbcfa18": {
+   "ai_failed": true,
+   "collected": "2026-12-09T08:05:26.720687+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748",
+     "CVE-2026-145693"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T06:42:54+00:00",
+   "source": "The Hacker News",
+   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+   "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+  },
   "13730fa1db248c0d": {
    "collected": "2026-12-08T08:05:40.895663+00:00",
    "extraction": {
@@ -3958,6 +3983,30 @@
    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
   },
+  "2da8441cf1ff46d0": {
+   "ai_failed": true,
+   "collected": "2026-12-09T08:05:29.419770+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T16:41:03+00:00",
+   "source": "The Hacker News",
+   "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+   "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+  },
   "2def65af9a4a8cbe": {
    "collected": "2026-12-01T06:24:18.674500+00:00",
    "extraction": {
@@ -3978,6 +4027,30 @@
    "source": "The Record",
    "title": "Google to stop blocking search history for users who opt not to share it for AI training",
    "url": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training"
+  },
+  "2e324e0132d8fdfa": {
+   "ai_failed": true,
+   "collected": "2026-12-09T08:05:27.595767+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T04:52:38+00:00",
+   "source": "The Hacker News",
+   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+   "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"
   },
   "2e54985e07586244": {
    "collected": "2026-11-30T20:17:41.726820+00:00",
@@ -4468,6 +4541,39 @@
    "source": "Microsoft Security",
    "title": "High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/"
+  },
+  "31259a415776392d": {
+   "ai_failed": true,
+   "collected": "2026-12-09T08:05:27.314414+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-120164",
+     "CVE-2026-120171",
+     "CVE-2026-126124",
+     "CVE-2026-129093",
+     "CVE-2026-129183",
+     "CVE-2026-133164",
+     "CVE-2026-141275",
+     "CVE-2026-142393",
+     "CVE-2026-142511",
+     "CVE-2026-93887"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T06:22:09+00:00",
+   "source": "The Hacker News",
+   "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+   "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
   },
   "319b78cde3f8d11c": {
    "collected": "2026-11-30T20:17:33.587399+00:00",
@@ -8116,6 +8222,30 @@
    "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
    "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
   },
+  "4fa53557e6425b65": {
+   "ai_failed": true,
+   "collected": "2026-12-09T08:05:28.150214+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T21:30:00+00:00",
+   "source": "The Record",
+   "title": "UK unveils rules to ban children under 16 from social media starting in May",
+   "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media"
+  },
   "4faa48c4d2141f7b": {
    "collected": "2026-11-30T20:17:43.074212+00:00",
    "extraction": {
@@ -9162,6 +9292,33 @@
    "title": "The State of Cybersecurity in the Age of AI",
    "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
   },
+  "6348a63569da729d": {
+   "ai_failed": true,
+   "collected": "2026-12-09T08:05:26.029762+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748",
+     "CVE-2026-145705"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T07:04:21+00:00",
+   "source": "The Hacker News",
+   "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+   "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
+  },
   "63a9d84153c98879": {
    "collected": "2026-12-03T08:28:43.535671+00:00",
    "extraction": {
@@ -9643,6 +9800,114 @@
    "source": "CISA Advisories",
    "title": "Siemens Mendix OIDC Provider",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08"
+  },
+  "694b664bacc6069a": {
+   "ai_failed": true,
+   "collected": "2026-12-09T08:05:27.002680+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-135312",
+     "CVE-2026-139934",
+     "CVE-2026-142748",
+     "CVE-2026-145693",
+     "CVE-2026-145705",
+     "CVE-2026-20961"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T06:22:36+00:00",
+   "source": "The Hacker News",
+   "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+   "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
+  },
+  "69d7bd5c165b96de": {
+   "ai_failed": true,
+   "collected": "2026-12-09T08:05:27.869901+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-116709",
+     "CVE-2026-116711",
+     "CVE-2026-116713",
+     "CVE-2026-118121",
+     "CVE-2026-118281",
+     "CVE-2026-118284",
+     "CVE-2026-118743",
+     "CVE-2026-119973",
+     "CVE-2026-122200",
+     "CVE-2026-122201",
+     "CVE-2026-122203",
+     "CVE-2026-122209",
+     "CVE-2026-122212",
+     "CVE-2026-122214",
+     "CVE-2026-122215",
+     "CVE-2026-122216",
+     "CVE-2026-122217",
+     "CVE-2026-122218",
+     "CVE-2026-122272",
+     "CVE-2026-122273",
+     "CVE-2026-122275",
+     "CVE-2026-122277",
+     "CVE-2026-122804",
+     "CVE-2026-125601",
+     "CVE-2026-125605",
+     "CVE-2026-125609",
+     "CVE-2026-125610",
+     "CVE-2026-125611",
+     "CVE-2026-126507",
+     "CVE-2026-126517",
+     "CVE-2026-126520",
+     "CVE-2026-128272",
+     "CVE-2026-128282",
+     "CVE-2026-129197",
+     "CVE-2026-129199",
+     "CVE-2026-129213",
+     "CVE-2026-130095",
+     "CVE-2026-130098",
+     "CVE-2026-130134",
+     "CVE-2026-130196",
+     "CVE-2026-132569",
+     "CVE-2026-135327",
+     "CVE-2026-135353",
+     "CVE-2026-136561",
+     "CVE-2026-136562",
+     "CVE-2026-139934",
+     "CVE-2026-141661",
+     "CVE-2026-142731",
+     "CVE-2026-142748",
+     "CVE-2026-144367",
+     "CVE-2026-144368",
+     "CVE-2026-144369",
+     "CVE-2026-144371",
+     "CVE-2026-144372",
+     "CVE-2026-145330",
+     "CVE-2026-145693"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-08T21:47:53+00:00",
+   "source": "Cisco Talos",
+   "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+   "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/"
   },
   "6a8ceb0f7d1b2b64": {
    "collected": "2026-11-30T20:17:11.985134+00:00",
@@ -11204,6 +11469,32 @@
    "source": "The Hacker News",
    "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
    "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+  },
+  "7553aa309634ed79": {
+   "ai_failed": true,
+   "collected": "2026-12-09T08:05:29.716485+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Cobalt Strike"
+    ],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T13:31:48+00:00",
+   "source": "The Hacker News",
+   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+   "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
   },
   "759d50b40080dffe": {
    "collected": "2026-11-30T20:17:24.464292+00:00",
@@ -16800,6 +17091,33 @@
    "title": "Texas investigating cyberattack on state environmental agency",
    "url": "https://therecord.media/texas-cyberattack-environmental-outage"
   },
+  "a1a2256693cab4e7": {
+   "ai_failed": true,
+   "collected": "2026-12-09T08:05:27.729371+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-139934",
+     "CVE-2026-145693",
+     "CVE-2026-145705",
+     "CVE-2026-42897"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T00:42:14+00:00",
+   "source": "Krebs on Security",
+   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+  },
   "a1ce6eda0fee6ace": {
    "collected": "2026-12-05T08:05:27.160532+00:00",
    "extraction": {
@@ -17101,6 +17419,28 @@
    "source": "The Hacker News",
    "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
    "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
+  },
+  "a4097a314387145b": {
+   "ai_failed": true,
+   "collected": "2026-12-09T08:05:29.958032+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T12:50:20+00:00",
+   "source": "The Hacker News",
+   "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+   "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
   },
   "a4330164b88186ce": {
    "collected": "2026-12-07T13:05:50.407784+00:00",
@@ -20245,6 +20585,30 @@
    "source": "Unit 42",
    "title": "Recent Trends and Tactics of Agentic AI Attacks",
    "url": "https://unit42.paloaltonetworks.com/autonomous-ai-agent-threat-campaigns/"
+  },
+  "bf2f6d03dd8d3059": {
+   "ai_failed": true,
+   "collected": "2026-12-09T08:05:28.588759+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T19:23:00+00:00",
+   "source": "The Record",
+   "title": "Major cyber info-sharing law would get a brief reprieve under House spending bill",
+   "url": "https://therecord.media/cisa-2015-info-sharing-renewal-house-cr"
   },
   "bf5b1116b5d1b399": {
    "collected": "2026-12-05T08:05:19.740960+00:00",
@@ -24574,6 +24938,30 @@
    "title": "My IoT devices are no longer supported – is my smart home safe?",
    "url": "https://www.welivesecurity.com/en/internet-of-things/iot-devices-no-longer-supported-smart-home-safe/"
   },
+  "dedb8d5ba319d93c": {
+   "ai_failed": true,
+   "collected": "2026-12-09T08:05:28.282971+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-08T19:31:32+00:00",
+   "source": "Microsoft Security",
+   "title": "ClickFix campaign targets crypto users with AI coding agent",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+  },
   "df77ac038df7c033": {
    "collected": "2026-12-03T08:30:04.344160+00:00",
    "extraction": {
@@ -25188,6 +25576,33 @@
    "source": "CISA Advisories",
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+  },
+  "e6916d1668e271f7": {
+   "ai_failed": true,
+   "collected": "2026-12-09T08:05:28.832318+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-135312",
+     "CVE-2026-139934",
+     "CVE-2026-145693",
+     "CVE-2026-20961"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T18:58:50+00:00",
+   "source": "SecurityWeek",
+   "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+   "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
   },
   "e6e36879327c176a": {
    "collected": "2026-12-04T07:18:05.191849+00:00",
@@ -26941,6 +27356,30 @@
    "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
    "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
   },
+  "f5bcae1797f8c6cd": {
+   "ai_failed": true,
+   "collected": "2026-12-09T08:05:29.114151+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-08T18:08:00+00:00",
+   "source": "The Record",
+   "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data",
+   "url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached"
+  },
   "f5eee8a53f92f417": {
    "collected": "2026-11-30T20:17:04.944945+00:00",
    "extraction": {
@@ -27964,7 +28403,7 @@
     "facts": {
      "attacks": true,
      "cisa": true,
-     "code": false,
+     "code": true,
      "ransomware": false
     },
     "plain_impact": "Staff mailboxes could be taken over, exposing private emails and letting attackers impersonate our people.",
@@ -28591,6 +29030,20 @@
    "stats": {
     "ai_failed": 19,
     "heuristic": 19
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-09T08:05:21.358929+00:00",
+   "seconds": 430.9,
+   "stats": {
+    "ai_failed": 15,
+    "heuristic": 15
    },
    "usage": {
     "cache_read_input_tokens": 0,
