@@ -2369,12 +2369,12 @@
 "threatfox": null,
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-03T17:09:34.146022+00:00",
+"abuse_checked": "2026-12-10T18:20:30.557314+00:00",
 "otx": {
-"pulses": 13,
+"pulses": 14,
 "url": "https://otx.alienvault.com/indicator/ipv4/185.87.121.140"
 },
-"otx_checked": "2026-12-03T17:09:35.544436+00:00"
+"otx_checked": "2026-12-10T18:20:33.073285+00:00"
 },
 "hash:d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1": {
 "vendor": null,

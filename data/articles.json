@@ -1120,6 +1120,36 @@
    "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
    "url": "https://therecord.media/australia-under-16-social-media-ban-meta"
   },
+  "11bf59710d5ada24": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:34.654457+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-125935",
+     "CVE-2026-125936",
+     "CVE-2026-125937",
+     "CVE-2026-125938"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Sungrow Logger1000A",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04"
+  },
   "11f6e9ca51d75969": {
    "ai_failed": true,
    "collected": "2026-12-10T13:05:29.804416+00:00",
@@ -1434,6 +1464,34 @@
    "source": "The Hacker News",
    "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
    "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+  },
+  "13e6b789b77c0b8f": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:34.509559+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142466"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Systerel S2OPC",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06"
   },
   "14a00d8221c42a6b": {
    "collected": "2026-11-30T20:17:21.212072+00:00",
@@ -1825,6 +1883,35 @@
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/13/cisa-adds-two-known-exploited-vulnerabilities-catalog"
   },
+  "16825669975ff53c": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:34.974675+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-120992",
+     "CVE-2026-123004"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "healthcare",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
+  },
   "1726a447b5551293": {
    "ai_failed": true,
    "collected": "2026-12-09T13:05:32.353609+00:00",
@@ -2197,6 +2284,35 @@
    "title": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
    "url": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html"
   },
+  "1cd8bdcd92662058": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:33.235837+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [
+     "Cobalt Strike"
+    ],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T14:00:57+00:00",
+   "source": "The Hacker News",
+   "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+   "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"
+  },
   "1d57aa7ac03a11fd": {
    "collected": "2026-11-30T20:17:07.240300+00:00",
    "extraction": {
@@ -2311,52 +2427,6 @@
    "source": "The Hacker News",
    "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
    "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html"
-  },
-  "1d721fa902295cc1": {
-   "collected": "2026-11-30T20:17:44.987200+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "PHP",
-      "vendor": "PHP Project",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [
-     "CVE-2026-109618",
-     "CVE-2026-109619"
-    ],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "web application"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [],
-    "severity": "high",
-    "summary": "Two critical PHP vulnerabilities (CVE-2026-109618 and CVE-2026-109619), dubbed PHP2Shell, allow unauthenticated remote code execution on unpatched servers. Government agencies issued advisories, some sites went offline as a precaution, and initial exploitation attempts have already been observed.",
-    "techniques": [
-     {
-      "attack_id": "T1190",
-      "behaviour": "Exploiting PHP flaws on unpatched servers to run code without logging in"
-     }
-    ],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-26T13:25:00+00:00",
-   "source": "ESET WeLiveSecurity",
-   "title": "PHP2Shell: What to know about two critical PHP flaws",
-   "url": "https://www.welivesecurity.com/en/videos/php2shell-what-know-two-critical-php-flaws/"
   },
   "1df0688043f64ecf": {
    "collected": "2026-12-01T09:30:42.876746+00:00",
@@ -7515,6 +7585,30 @@
    "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
    "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
   },
+  "47cfcce55aebdc67": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:31.601160+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-145717"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-10T14:35:33+00:00",
+   "source": "CERT-EU",
+   "title": "2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-025/"
+  },
   "486c0d881ec9a13f": {
    "collected": "2026-12-01T15:13:29.542001+00:00",
    "extraction": {
@@ -8918,6 +9012,36 @@
    "title": "Siemens Simcenter Femap",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10"
   },
+  "53777930c58a18b7": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:34.809073+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-126927",
+     "CVE-2026-126928",
+     "CVE-2026-126929",
+     "CVE-2026-126930"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Dynon SkyView HDX EFIS",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03"
+  },
   "5391739d3b081f29": {
    "ai_failed": true,
    "collected": "2026-12-08T18:05:32.522412+00:00",
@@ -9439,6 +9563,28 @@
    "source": "SecurityWeek",
    "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
    "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"
+  },
+  "5e6ed66deb37afcc": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:35.292660+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01"
   },
   "5ff0b7e6e14b44a1": {
    "collected": "2026-12-03T08:29:27.610872+00:00",
@@ -11196,6 +11342,33 @@
    "source": "The Record",
    "title": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
    "url": "https://therecord.media/reddit-online-safety-uk-fine"
+  },
+  "711e55af460527a6": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:32.909292+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance",
+     "government",
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-10T14:01:00+00:00",
+   "source": "Sekoia",
+   "title": "ARTEX and Agentic Attacks: What Defenders Must Change",
+   "url": "https://www.sekoia.com/blog/artex-and-the-rise-of-autonomous-attacks-what-i-saw-and-what-we-should-do"
   },
   "7194980f82683f60": {
    "collected": "2026-11-30T20:17:12.520799+00:00",
@@ -12993,6 +13166,31 @@
    "title": "Siemens Desigo CC, Siveillance Control",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05"
   },
+  "7e2d51d3e332304e": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:29.071242+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-143204",
+     "CVE-2026-143466"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T16:23:21+00:00",
+   "source": "The Hacker News",
+   "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
+   "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html"
+  },
   "7e60609c372dfc05": {
    "collected": "2026-12-07T13:05:25.665863+00:00",
    "extraction": {
@@ -13509,6 +13707,30 @@
    "source": "Cisco Talos",
    "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
    "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/"
+  },
+  "82e3c5a66d328a2c": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:32.630691+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T14:10:00+00:00",
+   "source": "The Record",
+   "title": "Major Australian grocery chain takes down online platforms following cyber incident",
+   "url": "https://therecord.media/major-australian-grocery-chain-takes-down-online-platforms"
   },
   "8335e08d488f22a9": {
    "collected": "2026-12-01T15:11:57.717492+00:00",
@@ -14918,6 +15140,35 @@
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
    "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
   },
+  "913a412e7d9f6607": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:29.553659+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748",
+     "CVE-2026-145705"
+    ],
+    "iocs": [],
+    "malware": [
+     "Cobalt Strike"
+    ],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T15:31:31+00:00",
+   "source": "SecurityWeek",
+   "title": "Exploitation of NemesIIS .NET Framework Flaw Surges",
+   "url": "https://www.securityweek.com/exploitation-of-nemesiis-net-framework-flaw-surges/"
+  },
   "914e107a13d7e4ad": {
    "collected": "2026-12-01T15:13:02.621195+00:00",
    "extraction": {
@@ -15725,6 +15976,32 @@
    "source": "ESET WeLiveSecurity",
    "title": "Gorbag: Orcs at the border harvesting intelligence from Ukraine",
    "url": "https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/"
+  },
+  "9330b5f9d1ccbb1d": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:35.666573+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"
   },
   "9364f9baac682a40": {
    "collected": "2026-11-30T20:17:39.610599+00:00",
@@ -17068,6 +17345,36 @@
    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
    "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
   },
+  "9c1670c01a95be81": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:35.490921+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2021-36380",
+     "CVE-2026-105819",
+     "CVE-2026-112350",
+     "CVE-2026-112351",
+     "CVE-2026-112352",
+     "CVE-2026-119676",
+     "CVE-2026-91031"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Sunhillo Sureline",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
+  },
   "9c30a7e47502a9e3": {
    "ai_failed": true,
    "collected": "2026-12-10T13:05:30.711251+00:00",
@@ -17767,6 +18074,28 @@
    "source": "Krebs on Security",
    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
    "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+  },
+  "a1bae5baed158a01": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:35.141603+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01"
   },
   "a1ce6eda0fee6ace": {
    "collected": "2026-12-05T08:05:27.160532+00:00",
@@ -19208,6 +19537,30 @@
    "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
    "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
   },
+  "aaf0b90572f2548e": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:34.365363+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Cobalt Strike"
+    ],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T13:25:16+00:00",
+   "source": "SecurityWeek",
+   "title": "Nestle Confirms Hackers Accessed Employee and Consumer Data",
+   "url": "https://www.securityweek.com/nestle-confirms-hackers-accessed-employee-and-consumer-data/"
+  },
   "ab5a942725c75eae": {
    "ai_failed": true,
    "collected": "2026-12-08T18:05:35.509351+00:00",
@@ -20276,6 +20629,38 @@
    "source": "Google Threat Intelligence",
    "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
    "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"
+  },
+  "b602cb807d4eb619": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:28.157220+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "ShinyHunters"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T17:09:00+00:00",
+   "source": "The Record",
+   "title": "Raskin demands answers from FBI director over hacks that compromised sensitive data",
+   "url": "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches"
   },
   "b66418eba9c48f7d": {
    "collected": "2026-12-02T08:49:06.559482+00:00",
@@ -26038,6 +26423,35 @@
    "title": "Intelligence Asymmetry: The Strategic Case For Autonomous Defensive Intelligence",
    "url": "https://www.sekoia.com/blog/the-intelligence-asymmetry-the-strategic-case-for-autonomous-defensive-intelligence"
   },
+  "e0da2740761a6f8e": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:32.010065+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-131530",
+     "CVE-2026-142748",
+     "CVE-2026-144435",
+     "CVE-2026-145717",
+     "CVE-2026-23871",
+     "CVE-2026-52910"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T14:28:05+00:00",
+   "source": "SecurityWeek",
+   "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+   "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/"
+  },
   "e1d559ef09a52fd4": {
    "collected": "2026-12-04T07:17:54.437316+00:00",
    "extraction": {
@@ -26514,6 +26928,30 @@
    "title": "The challenge of defending against bulletproof dead drops on public blockchains",
    "url": "https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/"
   },
+  "e4915617cbe5d4fa": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:32.316755+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T14:21:00+00:00",
+   "source": "The Record",
+   "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+   "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack"
+  },
   "e5bffe57f495b981": {
    "collected": "2026-12-05T08:05:33.963801+00:00",
    "extraction": {
@@ -26703,6 +27141,30 @@
    "source": "Unit 42",
    "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
    "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/"
+  },
+  "e8a306d3c5fd790b": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:33.736081+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T13:30:00+00:00",
+   "source": "The Record",
+   "title": "GCHQ’s recruitment problem is getting worse, watchdog figures show",
+   "url": "https://therecord.media/gchq-recruitment-problem-getting-worse"
   },
   "e8de38078ddac041": {
    "collected": "2026-11-30T20:17:33.520965+00:00",
@@ -26997,6 +27459,30 @@
    "source": "SecurityWeek",
    "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
    "url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/"
+  },
+  "eb249068d1e7de31": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:30.690092+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-131530"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-10T14:36:06+00:00",
+   "source": "CERT-EU",
+   "title": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-026/"
   },
   "eb9de4818ae16063": {
    "collected": "2026-11-30T20:17:35.747667+00:00",
@@ -28658,6 +29144,33 @@
    "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
    "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html"
   },
+  "f6bf0aa00d33e392": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:34.025746+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Chaos"
+    ],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T13:30:00+00:00",
+   "source": "The Record",
+   "title": "German police dismantle Chaos ransomware network, four arrested in Ukraine",
+   "url": "https://therecord.media/germany-ransomware-blacksuit-chaos"
+  },
   "f6fca8acd2d6416a": {
    "collected": "2026-12-02T08:48:56.795124+00:00",
    "extraction": {
@@ -29388,6 +29901,33 @@
    "source": "The Record",
    "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
    "url": "https://therecord.media/spyware-pegasus-poland-israel"
+  },
+  "ffaf797e8ad1f9bc": {
+   "ai_failed": true,
+   "collected": "2026-12-10T18:05:33.401309+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [
+     "certutil",
+     "schtasks"
+    ],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-10T14:00:31+00:00",
+   "source": "Securelist",
+   "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
+   "url": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/"
   },
   "ffbe770cafe2be84": {
    "collected": "2026-12-01T15:18:27.889251+00:00",
@@ -30167,6 +30707,20 @@
    "stats": {
     "ai_failed": 9,
     "heuristic": 9
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-10T18:05:23.370215+00:00",
+   "seconds": 913.6,
+   "stats": {
+    "ai_failed": 22,
+    "heuristic": 22
    },
    "usage": {
     "cache_read_input_tokens": 0,
