@@ -2182,30 +2182,6 @@
 },
 "otx_checked": "2026-12-08T18:16:12.019084+00:00"
 },
-"ip:178.83.226.215": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-08T18:16:13.629677+00:00",
-"otx": {
-"pulses": 4,
-"url": "https://otx.alienvault.com/indicator/ipv4/178.83.226.215"
-},
-"otx_checked": "2026-12-08T18:16:14.729425+00:00"
-},
-"ip:37.16.75.128": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-08T18:16:16.655031+00:00",
-"otx": {
-"pulses": 4,
-"url": "https://otx.alienvault.com/indicator/ipv4/37.16.75.128"
-},
-"otx_checked": "2026-12-08T18:16:17.549618+00:00"
-},
 "ip:2.26.80.51": {
 "vendor": null,
 "threatfox": null,

@@ -1559,6 +1559,33 @@
    "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
    "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/"
   },
+  "151c951ed8f922ff": {
+   "ai_failed": true,
+   "collected": "2026-12-10T08:05:28.823146+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748",
+     "CVE-2026-145705"
+    ],
+    "iocs": [],
+    "malware": [
+     "Cobalt Strike"
+    ],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-10T00:22:19+00:00",
+   "source": "Cisco Talos",
+   "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
+   "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/"
+  },
   "153407077dbd1977": {
    "collected": "2026-11-30T20:17:19.419428+00:00",
    "extraction": {
@@ -2681,6 +2708,30 @@
    "source": "CISA Advisories",
    "title": "Defense Critical Infrastructure Community Coordination Guide",
    "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide"
+  },
+  "226662514f447c08": {
+   "ai_failed": true,
+   "collected": "2026-12-10T08:05:28.686446+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-131530"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T06:20:08+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
   },
   "2319b562f8e886ec": {
    "collected": "2026-12-01T07:20:13.264354+00:00",
@@ -5527,6 +5578,28 @@
    "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
    "url": "https://therecord.media/cyberattack-college-board-ai"
   },
+  "3748abd0ec64ba6e": {
+   "ai_failed": true,
+   "collected": "2026-12-10T08:05:30.679771+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
+  },
   "381eed988952007f": {
    "collected": "2026-12-03T16:59:56.223898+00:00",
    "extraction": {
@@ -6856,6 +6929,32 @@
    "source": "The Hacker News",
    "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
    "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html"
+  },
+  "421b0cb417cb95d5": {
+   "ai_failed": true,
+   "collected": "2026-12-10T08:05:27.092258+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-131530",
+     "CVE-2026-76461",
+     "CVE-2026-76519"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T07:40:54+00:00",
+   "source": "SecurityWeek",
+   "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+   "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
   },
   "4400201e3866f7fb": {
    "collected": "2026-11-30T20:17:44.548291+00:00",
@@ -8384,6 +8483,35 @@
    "source": "SecurityWeek",
    "title": "Boston Scientific Data Breach Exposes 177,000 People",
    "url": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/"
+  },
+  "5023c3acf983c4e7": {
+   "ai_failed": true,
+   "collected": "2026-12-10T08:05:28.101099+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-126124",
+     "CVE-2026-126125",
+     "CVE-2026-126126",
+     "CVE-2026-126127",
+     "CVE-2026-12744",
+     "CVE-2026-12745"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T06:41:22+00:00",
+   "source": "The Hacker News",
+   "title": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+   "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
   },
   "50afcaf81d82fd0a": {
    "collected": "2026-12-06T08:05:24.741453+00:00",
@@ -10979,6 +11107,33 @@
    "source": "Cisco Talos",
    "title": "Securing Grandma's groceries with Pierre Cadieux",
    "url": "https://blog.talosintelligence.com/securing-grandmas-groceries-with-pierre-cadieux/"
+  },
+  "71c51444667fa767": {
+   "ai_failed": true,
+   "collected": "2026-12-10T08:05:30.195273+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T19:51:56+00:00",
+   "source": "The Record",
+   "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+   "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record"
   },
   "72366b3fa03c2c2b": {
    "collected": "2026-12-02T08:49:19.033492+00:00",
@@ -14995,6 +15150,32 @@
    "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
    "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html"
   },
+  "921bc8301b099a2b": {
+   "ai_failed": true,
+   "collected": "2026-12-10T08:05:27.767316+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-119618",
+     "CVE-2026-130807",
+     "CVE-2026-137827"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T07:27:01+00:00",
+   "source": "The Hacker News",
+   "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+   "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+  },
   "92333b5b9c3bfc02": {
    "collected": "2026-12-01T15:13:24.170023+00:00",
    "extraction": {
@@ -15987,6 +16168,32 @@
    "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
    "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
   },
+  "96c47fcb07e8706c": {
+   "ai_failed": true,
+   "collected": "2026-12-10T08:05:29.569400+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-09T22:30:29+00:00",
+   "source": "Unit 42",
+   "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
+   "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+  },
   "98bf0c432201829a": {
    "collected": "2026-11-30T20:17:08.172776+00:00",
    "extraction": {
@@ -16717,6 +16924,39 @@
    "source": "SecurityWeek",
    "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
    "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/"
+  },
+  "9bb4bb039a5deb8e": {
+   "ai_failed": true,
+   "collected": "2026-12-10T08:05:30.514636+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "APT28"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T17:28:54+00:00",
+   "source": "The Hacker News",
+   "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+   "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
   },
   "9c3818e954e8d173": {
    "collected": "2026-11-30T20:17:33.060875+00:00",
@@ -19004,6 +19244,28 @@
    "source": "SecurityWeek",
    "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
    "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
+  },
+  "adc3903af75a5c91": {
+   "ai_failed": true,
+   "collected": "2026-12-10T08:05:29.887679+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T21:32:00+00:00",
+   "source": "The Record",
+   "title": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
+   "url": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling"
   },
   "ade8d39d12cc983f": {
    "collected": "2026-12-07T13:05:41.878241+00:00",
@@ -24748,6 +25010,31 @@
    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
    "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
   },
+  "d9556e38583ac45e": {
+   "ai_failed": true,
+   "collected": "2026-12-10T08:05:28.381547+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-144435",
+     "CVE-2026-145717"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T06:25:53+00:00",
+   "source": "The Hacker News",
+   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+   "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+  },
   "daf1d7ce4eb859c6": {
    "ai_failed": true,
    "collected": "2026-12-09T13:05:33.284302+00:00",
@@ -25745,6 +26032,28 @@
    "source": "SecurityWeek",
    "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
    "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+  },
+  "e21152bc5a031d80": {
+   "ai_failed": true,
+   "collected": "2026-12-10T08:05:29.168614+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-09T23:00:00+00:00",
+   "source": "SecurityWeek",
+   "title": "The Hidden Cost of Bias in Cybersecurity",
+   "url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/"
   },
   "e293edf88b4e6655": {
    "collected": "2026-11-30T20:17:42.248504+00:00",
@@ -29590,6 +29899,20 @@
    "stats": {
     "ai_failed": 10,
     "heuristic": 10
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-10T08:05:22.474374+00:00",
+   "seconds": 435.3,
+   "stats": {
+    "ai_failed": 12,
+    "heuristic": 12
    },
    "usage": {
     "cache_read_input_tokens": 0,
