@@ -1120,6 +1120,28 @@
    "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
    "url": "https://therecord.media/australia-under-16-social-media-ban-meta"
   },
+  "11f6e9ca51d75969": {
+   "ai_failed": true,
+   "collected": "2026-12-10T13:05:29.804416+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T11:19:29+00:00",
+   "source": "The Hacker News",
+   "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+   "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html"
+  },
   "122413bd849f4f44": {
    "collected": "2026-11-30T20:17:31.461005+00:00",
    "extraction": {
@@ -1585,6 +1607,34 @@
    "source": "Cisco Talos",
    "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
    "url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/"
+  },
+  "1522cb50efcf24ac": {
+   "ai_failed": true,
+   "collected": "2026-12-10T13:05:29.353856+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142383",
+     "CVE-2026-147577",
+     "CVE-2026-149137",
+     "CVE-2026-149138",
+     "CVE-2026-49975"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T11:32:54+00:00",
+   "source": "SecurityWeek",
+   "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+   "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/"
   },
   "153407077dbd1977": {
    "collected": "2026-11-30T20:17:19.419428+00:00",
@@ -7874,6 +7924,41 @@
    "title": "Never be afraid to ask questions",
    "url": "https://blog.talosintelligence.com/never-be-afraid-to-ask-questions/"
   },
+  "4c244b9db28a04e5": {
+   "ai_failed": true,
+   "collected": "2026-12-10T13:05:31.377765+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "APT28"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "energy",
+     "government",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T00:00:00+00:00",
+   "source": "The Record",
+   "title": "Russia-linked cyber spies target defense and energy organizations in Kazakhstan and Uzbekistan",
+   "url": "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan"
+  },
   "4de0291cd7ca7ce3": {
    "collected": "2026-11-30T20:16:47.063817+00:00",
    "extraction": {
@@ -9329,6 +9414,31 @@
    "source": "The Hacker News",
    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
    "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
+  },
+  "5e146d23aaed2edd": {
+   "ai_failed": true,
+   "collected": "2026-12-10T13:05:30.353019+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-144435",
+     "CVE-2026-145717"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T10:47:11+00:00",
+   "source": "SecurityWeek",
+   "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+   "url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/"
   },
   "5ff0b7e6e14b44a1": {
    "collected": "2026-12-03T08:29:27.610872+00:00",
@@ -16958,6 +17068,30 @@
    "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
    "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
   },
+  "9c30a7e47502a9e3": {
+   "ai_failed": true,
+   "collected": "2026-12-10T13:05:30.711251+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T10:45:54+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs",
+   "url": "https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"
+  },
   "9c3818e954e8d173": {
    "collected": "2026-11-30T20:17:33.060875+00:00",
    "extraction": {
@@ -18357,6 +18491,31 @@
    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
    "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
   },
+  "a52a5978c310e8d8": {
+   "ai_failed": true,
+   "collected": "2026-12-10T13:05:28.349935+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T12:29:25+00:00",
+   "source": "SecurityWeek",
+   "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+   "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
+  },
   "a64ad851e6546bba": {
    "collected": "2026-12-08T13:05:38.135098+00:00",
    "extraction": {
@@ -19622,6 +19781,31 @@
    "source": "The Hacker News",
    "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
    "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
+  },
+  "b26483ad620782ba": {
+   "ai_failed": true,
+   "collected": "2026-12-10T13:05:31.025376+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "energy",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T10:00:00+00:00",
+   "source": "SecurityWeek",
+   "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
+   "url": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/"
   },
   "b31430f5926e1ebf": {
    "ai_failed": true,
@@ -24086,6 +24270,30 @@
    "title": "How to protect against preinstalled Android malware",
    "url": "https://securelist.com/tr/how-to-protect-against-preinstalled-android-malware/122093/"
   },
+  "d315ea190eeb86a1": {
+   "ai_failed": true,
+   "collected": "2026-12-10T13:05:30.065438+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T11:00:00+00:00",
+   "source": "SecurityWeek",
+   "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
+   "url": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/"
+  },
   "d365ad8c28621b79": {
    "collected": "2026-11-30T20:17:31.760374+00:00",
    "extraction": {
@@ -24159,6 +24367,38 @@
    "source": "SecurityWeek",
    "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
    "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/"
+  },
+  "d398c690e39d4399": {
+   "ai_failed": true,
+   "collected": "2026-12-10T13:05:29.056615+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Stuxnet",
+     "Backdoor.Oldrea",
+     "BlackEnergy",
+     "Industroyer",
+     "Industroyer2"
+    ],
+    "relevant": true,
+    "sectors": [
+     "energy",
+     "government",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T12:14:25+00:00",
+   "source": "SecurityWeek",
+   "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+   "url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/"
   },
   "d3b1f6b9d9fc5aac": {
    "ai_failed": true,
@@ -29913,6 +30153,20 @@
    "stats": {
     "ai_failed": 12,
     "heuristic": 12
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-10T13:05:24.042353+00:00",
+   "seconds": 482.8,
+   "stats": {
+    "ai_failed": 9,
+    "heuristic": 9
    },
    "usage": {
     "cache_read_input_tokens": 0,
