@@ -2149,39 +2149,6 @@
 "otx": null,
 "otx_checked": "2026-12-08T18:16:06.453566+00:00"
 },
-"ip:91.210.109.118": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-08T18:16:08.398030+00:00",
-"otx": {
-"pulses": 4,
-"url": "https://otx.alienvault.com/indicator/ipv4/91.210.109.118"
-},
-"otx_checked": "2026-12-08T18:16:08.504877+00:00"
-},
-"domain:mirror.yandex.ru": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-08T18:16:10.161326+00:00",
-"otx": null,
-"otx_checked": "2026-12-08T18:16:10.197578+00:00"
-},
-"domain:yastatic.net": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-08T18:16:11.813230+00:00",
-"otx": {
-"pulses": 42,
-"url": "https://otx.alienvault.com/indicator/domain/yastatic.net"
-},
-"otx_checked": "2026-12-08T18:16:12.019084+00:00"
-},
 "ip:2.26.80.51": {
 "vendor": null,
 "threatfox": null,

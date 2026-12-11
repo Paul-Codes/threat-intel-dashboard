@@ -1120,6 +1120,32 @@
    "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
    "url": "https://therecord.media/australia-under-16-social-media-ban-meta"
   },
+  "1108d4cb65c7c097": {
+   "ai_failed": true,
+   "collected": "2026-12-11T13:05:33.637764+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-56164"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "telecommunications"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T09:19:37+00:00",
+   "source": "The Hacker News",
+   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+   "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+  },
   "11bf59710d5ada24": {
    "ai_failed": true,
    "collected": "2026-12-10T18:05:34.654457+00:00",
@@ -3569,6 +3595,28 @@
    "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
    "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html"
   },
+  "290638ca8dee859f": {
+   "ai_failed": true,
+   "collected": "2026-12-11T13:05:33.130655+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-11T10:00:07+00:00",
+   "source": "Securelist",
+   "title": "How we use ML tools to detect lateral movement",
+   "url": "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/"
+  },
   "29a693f72c663e01": {
    "collected": "2026-12-01T14:20:19.702473+00:00",
    "extraction": {
@@ -4667,6 +4715,48 @@
    "source": "The Hacker News",
    "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
    "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html"
+  },
+  "3049ecb46af97488": {
+   "ai_failed": true,
+   "collected": "2026-12-11T13:05:32.177775+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "MuddyWater"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Scattered Spider"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Chaos",
+     "Royal"
+    ],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T12:15:28+00:00",
+   "source": "SecurityWeek",
+   "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
+   "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/"
   },
   "3099ffeb8eda387c": {
    "collected": "2026-11-30T20:17:33.645864+00:00",
@@ -6609,6 +6699,38 @@
    "title": "The global socket: how threat actors are weaponizing GSocket for stealthy C2",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/11/global-socket-how-threat-actors-weaponizing-gsocket-stealthy-c2/"
   },
+  "3ca338a17dbacf65": {
+   "ai_failed": true,
+   "collected": "2026-12-11T13:05:35.073909+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "ShinyHunters"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T08:15:39+00:00",
+   "source": "SecurityWeek",
+   "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+   "url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/"
+  },
   "3d04164c61d01ae6": {
    "collected": "2026-12-04T18:06:05.696308+00:00",
    "extraction": {
@@ -7664,6 +7786,30 @@
    "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
    "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
   },
+  "4682b140e99c03d8": {
+   "ai_failed": true,
+   "collected": "2026-12-11T13:05:33.842049+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-105519"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T08:56:38+00:00",
+   "source": "SecurityWeek",
+   "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
+   "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
+  },
   "47cfcce55aebdc67": {
    "ai_failed": true,
    "collected": "2026-12-10T18:05:31.601160+00:00",
@@ -7899,6 +8045,31 @@
    "source": "The Hacker News",
    "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
    "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html"
+  },
+  "4939b7216228d009": {
+   "ai_failed": true,
+   "collected": "2026-12-11T13:05:32.693716+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T11:54:55+00:00",
+   "source": "SecurityWeek",
+   "title": "Avant Data Breach Impacts Close to 11 Million People",
+   "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/"
   },
   "49bf8b366c47018c": {
    "collected": "2026-11-30T20:17:40.810197+00:00",
@@ -14743,36 +14914,6 @@
    "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
    "url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/"
   },
-  "8c3fb3d12f7f5e6b": {
-   "collected": "2026-11-30T20:17:44.828983+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": false,
-    "sectors": [],
-    "severity": "low",
-    "summary": "Vendor-authored article on principles for self-hosted SOC platforms (secure deployment, signed updates, current detection content, ownership, release transparency). It describes no specific threat activity, actors or vulnerabilities and ends with a product plug.",
-    "techniques": [],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-27T09:54:00+00:00",
-   "source": "Sekoia",
-   "title": "Self-Hosted SOC Platforms Can Keep Pace With Modern Threats",
-   "url": "https://www.sekoia.com/blog/self-hosted-soc-platform-principles"
-  },
   "8c7df99845ca3be9": {
    "collected": "2026-12-04T18:05:36.678158+00:00",
    "extraction": {
@@ -16800,6 +16941,30 @@
    "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
    "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
   },
+  "968842a2ced480f2": {
+   "ai_failed": true,
+   "collected": "2026-12-11T13:05:32.901606+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-0342"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T10:42:05+00:00",
+   "source": "SecurityWeek",
+   "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+   "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
+  },
   "96c0b2e9bea558cc": {
    "collected": "2026-12-07T18:06:08.403573+00:00",
    "extraction": {
@@ -18287,6 +18452,28 @@
    "source": "CISA Advisories",
    "title": "Siemens ROS#",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-06"
+  },
+  "a10399d12c891ef2": {
+   "ai_failed": true,
+   "collected": "2026-12-11T13:05:35.354670+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T08:13:21+00:00",
+   "source": "The Hacker News",
+   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+   "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
   },
   "a16a22d0776552f0": {
    "collected": "2026-12-04T18:05:55.847096+00:00",
@@ -20367,6 +20554,32 @@
    "source": "The Record",
    "title": "European Commission: Meta likely broke the law by allowing scam ads",
    "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads"
+  },
+  "b002b83678acb386": {
+   "ai_failed": true,
+   "collected": "2026-12-11T13:05:33.347992+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2024-23497"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "technology"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T09:33:14+00:00",
+   "source": "SecurityWeek",
+   "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+   "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/"
   },
   "b1fc74a6628a0ef6": {
    "collected": "2026-11-30T20:16:43.124828+00:00",
@@ -26458,36 +26671,6 @@
    "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02"
   },
-  "dc39db0185706a70": {
-   "collected": "2026-12-01T15:20:56.166534+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": false,
-    "sectors": [],
-    "severity": "low",
-    "summary": "NCSC blog describing how industry, the NCSC and the FCA collaborated to clarify that sharing cyber incident information with the NCSC and trusted communities can be compatible with UK Market Abuse Regulation obligations. It is policy and guidance content with no specific threat activity, actors or indicators.",
-    "techniques": [],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-27T12:00:00+00:00",
-   "source": "NCSC (UK)",
-   "title": "From industry concern to practical action: the value of working with regulators",
-   "url": "https://www.ncsc.gov.uk/blogs/industry-concern-practical-action-value-working-regulators"
-  },
   "dcf404bafbf05c03": {
    "collected": "2026-12-03T08:30:24.334173+00:00",
    "extraction": {
@@ -28954,6 +29137,41 @@
    "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
    "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
   },
+  "f0e9c2128744a038": {
+   "ai_failed": true,
+   "collected": "2026-12-11T13:05:36.643687+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-141110",
+     "CVE-2026-141111",
+     "CVE-2026-141112",
+     "CVE-2026-141113",
+     "CVE-2026-141114",
+     "CVE-2026-141115",
+     "CVE-2026-141116",
+     "CVE-2026-141117",
+     "CVE-2026-141118",
+     "CVE-2026-141119",
+     "CVE-2026-141120",
+     "CVE-2026-141121"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-10T23:19:17+00:00",
+   "source": "CERT-EU",
+   "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-027/"
+  },
   "f2cd3341b495386e": {
    "collected": "2026-11-30T20:17:32.775676+00:00",
    "extraction": {
@@ -29633,6 +29851,38 @@
    "source": "Unit 42",
    "title": "Black October and This Moment in Cybersecurity",
    "url": "https://unit42.paloaltonetworks.com/black-october/"
+  },
+  "f77d132eb64100a3": {
+   "ai_failed": true,
+   "collected": "2026-12-11T13:05:35.678958+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "APT3"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T00:00:00+00:00",
+   "source": "The Record",
+   "title": "Cyberattack on Czech Interior Ministry disrupts public services nationwide",
+   "url": "https://therecord.media/cyberattack-hits-czech-interior-ministry"
   },
   "f826bc33c8c8176e": {
    "collected": "2026-12-04T07:17:04.892265+00:00",
@@ -30525,15 +30775,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-30T20:24:09.011435+00:00",
-   "seconds": 66.0,
-   "stats": {
-    "heuristic": 198,
-    "left_for_next_run": 0
-   },
-   "usage": null
-  },
-  {
    "at": "2026-11-30T20:32:20.931152+00:00",
    "seconds": 52.8,
    "stats": {
@@ -31131,6 +31372,20 @@
    "stats": {
     "ai_failed": 15,
     "heuristic": 15
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-11T13:05:28.809594+00:00",
+   "seconds": 130.8,
+   "stats": {
+    "ai_failed": 11,
+    "heuristic": 11
    },
    "usage": {
     "cache_read_input_tokens": 0,
