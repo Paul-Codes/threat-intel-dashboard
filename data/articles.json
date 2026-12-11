@@ -2572,6 +2572,31 @@
    "title": "UN Refugee Agency says 660,000 impacted by data breach",
    "url": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees"
   },
+  "1e4f01741d7fcdfd": {
+   "ai_failed": true,
+   "collected": "2026-12-11T18:05:26.663066+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T14:15:00+00:00",
+   "source": "SecurityWeek",
+   "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+   "url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/"
+  },
   "1e6bab83f990ca0c": {
    "collected": "2026-12-04T08:05:22.338185+00:00",
    "extraction": {
@@ -3964,6 +3989,31 @@
    "source": "SecurityWeek",
    "title": "Mint Security Emerges From Stealth With $35 Million in Funding",
    "url": "https://www.securityweek.com/mint-security-emerges-from-stealth-with-35-million-in-funding/"
+  },
+  "2b7c6bbbd66de77b": {
+   "ai_failed": true,
+   "collected": "2026-12-11T18:05:27.312292+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T14:00:00+00:00",
+   "source": "SecurityWeek",
+   "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+   "url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/"
   },
   "2bc53ab48fabfa98": {
    "collected": "2026-11-30T20:17:08.251468+00:00",
@@ -5863,6 +5913,38 @@
    "source": "CISA Advisories",
    "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
+  },
+  "374d4439d3e6d69c": {
+   "ai_failed": true,
+   "collected": "2026-12-11T18:05:24.026764+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Turla"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Kazuar"
+    ],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-11T17:00:00+00:00",
+   "source": "Microsoft Security",
+   "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
   },
   "381eed988952007f": {
    "collected": "2026-12-03T16:59:56.223898+00:00",
@@ -8148,6 +8230,43 @@
    "title": "Want to Rent an Internet Address at the White House?",
    "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/"
   },
+  "4a02f970000f6943": {
+   "ai_failed": true,
+   "collected": "2026-12-11T18:05:25.779871+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Inception"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education",
+     "government",
+     "healthcare",
+     "manufacturing",
+     "transportation"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T15:25:18+00:00",
+   "source": "SecurityWeek",
+   "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+   "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/"
+  },
   "4b0b066cf2183599": {
    "collected": "2026-11-30T20:17:38.155551+00:00",
    "extraction": {
@@ -9447,6 +9566,40 @@
    "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
    "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
   },
+  "54802469835836f7": {
+   "ai_failed": true,
+   "collected": "2026-12-11T18:05:28.015288+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Inception"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government",
+     "retail"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T13:07:34+00:00",
+   "source": "Krebs on Security",
+   "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+   "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/"
+  },
   "56266a2bf3d5ce1d": {
    "ai_failed": true,
    "collected": "2026-12-08T18:05:34.555858+00:00",
@@ -10338,6 +10491,38 @@
    "source": "ESET WeLiveSecurity",
    "title": "When confusion reigns, trusted vendors must guide their SMB customers",
    "url": "https://www.welivesecurity.com/en/business-security/when-confusion-reigns-trusted-vendors-guide-smb-customers/"
+  },
+  "6751ced816978c61": {
+   "ai_failed": true,
+   "collected": "2026-12-11T18:05:27.858397+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "TeamPCP"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Cobalt Strike"
+    ],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T13:32:50+00:00",
+   "source": "SecurityWeek",
+   "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+   "url": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/"
   },
   "67b632145e3e6801": {
    "collected": "2026-12-03T08:29:14.612151+00:00",
@@ -14194,6 +14379,32 @@
    "title": "NCSC statement on recent post-quantum cryptography research",
    "url": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research"
   },
+  "84420e3b9d5b88c6": {
+   "ai_failed": true,
+   "collected": "2026-12-11T18:05:27.603178+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-105519",
+     "CVE-2026-142748",
+     "CVE-2026-145705"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T13:37:18+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
+   "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
+  },
   "8448104dc2b835a4": {
    "collected": "2026-12-03T08:30:12.789429+00:00",
    "extraction": {
@@ -14832,6 +15043,30 @@
    "source": "The Record",
    "title": "Tech startup founders get FBI warning about emerging crypto theft scam",
    "url": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning"
+  },
+  "890cda0046bce597": {
+   "ai_failed": true,
+   "collected": "2026-12-11T18:05:28.350587+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "retail"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T12:40:00+00:00",
+   "source": "The Hacker News",
+   "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+   "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html"
   },
   "8ba2d9ec8f472eba": {
    "collected": "2026-11-30T20:16:44.735164+00:00",
@@ -18656,6 +18891,33 @@
    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
    "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
   },
+  "a248d9f05fd70f8f": {
+   "ai_failed": true,
+   "collected": "2026-12-11T18:05:28.847928+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-105519",
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching"
+  },
   "a2e151f550fd42ad": {
    "ai_failed": true,
    "collected": "2026-12-09T13:05:31.278319+00:00",
@@ -20801,6 +21063,38 @@
    "source": "SecurityWeek",
    "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
    "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/"
+  },
+  "b3ddc07874c36089": {
+   "ai_failed": true,
+   "collected": "2026-12-11T18:05:28.683696+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "TeamPCP"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-48027"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T12:00:03+00:00",
+   "source": "The Hacker News",
+   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+   "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
   },
   "b4ac4b64127006b2": {
    "collected": "2026-11-30T21:18:32.670033+00:00",
@@ -25152,6 +25446,30 @@
    "title": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
    "url": "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/"
   },
+  "d2ceeede0576e6be": {
+   "ai_failed": true,
+   "collected": "2026-12-11T18:05:25.511072+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T16:28:00+00:00",
+   "source": "The Record",
+   "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+   "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare"
+  },
   "d30b01c02498baa6": {
    "collected": "2026-11-30T20:17:13.510705+00:00",
    "extraction": {
@@ -27362,6 +27680,31 @@
    "title": "This month in security with Tony Anscombe – October 2026 edition",
    "url": "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-october-2026/"
   },
+  "e2ed7054b505b42b": {
+   "ai_failed": true,
+   "collected": "2026-12-11T18:05:27.044341+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "retail"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T14:11:00+00:00",
+   "source": "The Record",
+   "title": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
+   "url": "https://therecord.media/runa-britain-gift-card-cyberattacks"
+  },
   "e3a15fa83a765550": {
    "collected": "2026-12-03T16:59:59.115090+00:00",
    "extraction": {
@@ -28202,6 +28545,32 @@
    "source": "Securelist",
    "title": "A USB worm’s second life: Retadup spreading CoffeeLoader",
    "url": "https://securelist.com/retadup-delivers-coffeeloader/121908/"
+  },
+  "ebb69547bdd2af6d": {
+   "ai_failed": true,
+   "collected": "2026-12-11T18:05:24.795654+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-140097"
+    ],
+    "iocs": [],
+    "malware": [
+     "Havoc"
+    ],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T16:41:37+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
   },
   "ec3643e6e571f139": {
    "collected": "2026-11-30T20:17:26.252393+00:00",
@@ -29742,6 +30111,30 @@
    "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
    "url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html"
   },
+  "f603c02950817d10": {
+   "ai_failed": true,
+   "collected": "2026-12-11T18:05:26.176483+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T15:19:00+00:00",
+   "source": "The Record",
+   "title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
+   "url": "https://therecord.media/key-cyber-nominees-clear-senate-panel"
+  },
   "f6bf0aa00d33e392": {
    "ai_failed": true,
    "collected": "2026-12-10T18:05:34.025746+00:00",
@@ -30775,15 +31168,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-30T20:32:20.931152+00:00",
-   "seconds": 52.8,
-   "stats": {
-    "heuristic": 197,
-    "left_for_next_run": 0
-   },
-   "usage": null
-  },
-  {
    "at": "2026-11-30T20:33:25.755573+00:00",
    "seconds": 6.6,
    "stats": {
@@ -31386,6 +31770,20 @@
    "stats": {
     "ai_failed": 11,
     "heuristic": 11
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-11T18:05:20.408216+00:00",
+   "seconds": 32.3,
+   "stats": {
+    "ai_failed": 14,
+    "heuristic": 14
    },
    "usage": {
     "cache_read_input_tokens": 0,
