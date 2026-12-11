@@ -3537,6 +3537,38 @@
    "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
    "url": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html"
   },
+  "2871dee3b19355ff": {
+   "ai_failed": true,
+   "collected": "2026-12-11T08:05:29.238881+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-24224"
+    ],
+    "iocs": [],
+    "malware": [
+     "Quick Assist"
+    ],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "finance",
+     "government",
+     "healthcare",
+     "technology"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T18:07:02+00:00",
+   "source": "The Hacker News",
+   "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html"
+  },
   "29a693f72c663e01": {
    "collected": "2026-12-01T14:20:19.702473+00:00",
    "extraction": {
@@ -3832,6 +3864,28 @@
    "source": "Microsoft Security",
    "title": "The risks of device code authentication for AI coding agents",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/"
+  },
+  "2ab185040f3732ef": {
+   "ai_failed": true,
+   "collected": "2026-12-11T08:05:29.652891+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog"
   },
   "2b5083e27f043a30": {
    "collected": "2026-12-03T08:29:40.522117+00:00",
@@ -7390,6 +7444,31 @@
    "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
    "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/"
   },
+  "4426a994c5ff4258": {
+   "ai_failed": true,
+   "collected": "2026-12-11T08:05:27.494730+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-105519",
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-11T01:30:30+00:00",
+   "source": "Cisco Talos",
+   "title": "Microsoft Releases Update to Address CVE-2026-105519",
+   "url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/"
+  },
   "443d24a5841debfc": {
    "collected": "2026-12-03T08:28:20.299700+00:00",
    "extraction": {
@@ -9262,6 +9341,36 @@
    "title": "100,000 Potentially Impacted by Colorado Data Breach",
    "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/"
   },
+  "5788999d8be2ccbc": {
+   "ai_failed": true,
+   "collected": "2026-12-11T08:05:29.513521+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-111182",
+     "CVE-2026-111186",
+     "CVE-2026-111189",
+     "CVE-2026-120505",
+     "CVE-2026-120506"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T17:43:18+00:00",
+   "source": "The Hacker News",
+   "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+   "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
+  },
   "5940eded0761777c": {
    "ai_failed": true,
    "collected": "2026-12-09T13:05:32.766392+00:00",
@@ -9375,6 +9484,46 @@
    "source": "CERT-EU",
    "title": "2026-020: Critical Vulnerabilities in Citrix NetScaler ADC and NetScaler Gateway",
    "url": "https://cert.europa.eu/publications/security-advisories/2026-020/"
+  },
+  "5b9b6a026643be80": {
+   "ai_failed": true,
+   "collected": "2026-12-11T08:05:27.993099+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "The Gentlemen"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-139934",
+     "CVE-2026-145693",
+     "CVE-2026-145705"
+    ],
+    "iocs": [],
+    "malware": [
+     "Qilin"
+    ],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education",
+     "finance"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-10T19:00:00+00:00",
+   "source": "Cisco Talos",
+   "title": "Planning for the holidays, and your next cybersecurity event",
+   "url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/"
   },
   "5be14df72cefaec0": {
    "collected": "2026-11-30T20:17:42.039320+00:00",
@@ -11313,6 +11462,34 @@
    "title": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
    "url": "https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html"
   },
+  "70cdbce553f25735": {
+   "ai_failed": true,
+   "collected": "2026-12-11T08:05:29.782673+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-56164"
+    ],
+    "iocs": [],
+    "malware": [
+     "reGeorg"
+    ],
+    "relevant": true,
+    "sectors": [
+     "telecommunications"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-10T10:00:00+00:00",
+   "source": "Google Threat Intelligence",
+   "title": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+   "url": "https://cloud.google.com/blog/topics/threat-intelligence/from-edge-appliances-to-fileless-windows-residency-plume-castle-deploys-flashhill-bootkit-and-coldstart-memory-only-framework/"
+  },
   "70d763dd112b1947": {
    "collected": "2026-12-07T18:05:54.666398+00:00",
    "extraction": {
@@ -11417,6 +11594,31 @@
    "source": "The Record",
    "title": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
    "url": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record"
+  },
+  "7206042e032f4b61": {
+   "ai_failed": true,
+   "collected": "2026-12-11T08:05:27.706769+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T22:01:00+00:00",
+   "source": "The Record",
+   "title": "Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping",
+   "url": "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand"
   },
   "72366b3fa03c2c2b": {
    "collected": "2026-12-02T08:49:19.033492+00:00",
@@ -12576,6 +12778,30 @@
    "title": "SAT Administrator College Board Breached in AI-Assisted Attack",
    "url": "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/"
   },
+  "781c85401a2df1e7": {
+   "ai_failed": true,
+   "collected": "2026-12-11T08:05:28.965533+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-0342"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T18:18:28+00:00",
+   "source": "The Hacker News",
+   "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+   "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
+  },
   "78498214505c5f31": {
    "collected": "2026-11-30T20:17:36.440843+00:00",
    "extraction": {
@@ -12805,6 +13031,30 @@
    "source": "The Hacker News",
    "title": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
    "url": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html"
+  },
+  "7a2c7fe020c7b7e6": {
+   "ai_failed": true,
+   "collected": "2026-12-11T08:05:27.129011+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T06:35:13+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+   "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html"
   },
   "7a5ea8907df3325d": {
    "collected": "2026-11-30T20:17:14.818356+00:00",
@@ -15068,6 +15318,30 @@
    "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
    "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
   },
+  "901aa98df3c5d5a8": {
+   "ai_failed": true,
+   "collected": "2026-12-11T08:05:27.841443+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-10T20:37:18+00:00",
+   "source": "Microsoft Security",
+   "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+   "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424"
+  },
   "90ac76e5f96e3e84": {
    "collected": "2026-12-03T08:29:22.032101+00:00",
    "extraction": {
@@ -16500,6 +16774,31 @@
    "source": "The Record",
    "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
    "url": "https://therecord.media/cryptography-google-chrome-security"
+  },
+  "9675ffafb6dabb79": {
+   "ai_failed": true,
+   "collected": "2026-12-11T08:05:27.373862+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-105519",
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T05:03:54+00:00",
+   "source": "The Hacker News",
+   "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+   "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
   },
   "96c0b2e9bea558cc": {
    "collected": "2026-12-07T18:06:08.403573+00:00",
@@ -18820,6 +19119,35 @@
    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
    "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
   },
+  "a51ebae2e51f3e13": {
+   "ai_failed": true,
+   "collected": "2026-12-11T08:05:26.888681+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-141110",
+     "CVE-2026-141111",
+     "CVE-2026-141112",
+     "CVE-2026-141113",
+     "CVE-2026-141122",
+     "CVE-2026-141123"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T07:06:30+00:00",
+   "source": "The Hacker News",
+   "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+   "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html"
+  },
   "a52a5978c310e8d8": {
    "ai_failed": true,
    "collected": "2026-12-10T13:05:28.349935+00:00",
@@ -20856,6 +21184,32 @@
    "source": "SecurityWeek",
    "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
    "url": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/"
+  },
+  "b8d2019336fb97bc": {
+   "ai_failed": true,
+   "collected": "2026-12-11T08:05:26.312470+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T07:19:57+00:00",
+   "source": "The Hacker News",
+   "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+   "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
   },
   "b955104ed90db8b9": {
    "collected": "2026-11-30T20:17:37.558252+00:00",
@@ -26393,6 +26747,32 @@
    "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
    "url": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/"
   },
+  "e05dc292a20c9694": {
+   "ai_failed": true,
+   "collected": "2026-12-11T08:05:28.694504+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142383",
+     "CVE-2026-147577",
+     "CVE-2026-149137"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T18:44:25+00:00",
+   "source": "The Hacker News",
+   "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+   "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
+  },
   "e0667294f1c0536e": {
    "collected": "2026-11-30T20:17:38.759126+00:00",
    "extraction": {
@@ -29715,6 +30095,31 @@
    "title": "ARMORY CASTLE Exploits vSphere",
    "url": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere/"
   },
+  "fd233be8ebdc6e91": {
+   "ai_failed": true,
+   "collected": "2026-12-11T08:05:28.245137+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-10T18:45:00+00:00",
+   "source": "The Record",
+   "title": "Trump cyber chief nominee vows to address escalating threats, dodges questions about 2020 election",
+   "url": "https://therecord.media/national-cyber-director-trump"
+  },
   "fdf3bdd688a1cdd5": {
    "collected": "2026-12-03T08:29:12.175520+00:00",
    "extraction": {
@@ -30119,15 +30524,6 @@
   "plain_overview": "Attackers are moving faster, using AI tools and flaws in everyday products like email, websites and identity systems. Quick checks of what we run can show where we may be exposed."
  },
  "runs": [
-  {
-   "at": "2026-11-30T20:16:34.558827+00:00",
-   "seconds": 117.2,
-   "stats": {
-    "heuristic": 465,
-    "left_for_next_run": 0
-   },
-   "usage": null
-  },
   {
    "at": "2026-11-30T20:24:09.011435+00:00",
    "seconds": 66.0,
@@ -30721,6 +31117,20 @@
    "stats": {
     "ai_failed": 22,
     "heuristic": 22
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-11T08:05:21.458593+00:00",
+   "seconds": 242.4,
+   "stats": {
+    "ai_failed": 15,
+    "heuristic": 15
    },
    "usage": {
     "cache_read_input_tokens": 0,

@@ -92,7 +92,7 @@
     "2026-12-09": 0.99497,
     "2026-12-10": 0.99497
    },
-   "last_tracked": "2026-12-10T18:20:26.263909+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516825+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -111,7 +111,7 @@
     "published": "2017-04-12T14:59:01.157",
     "status": "Analyzed"
    },
-   "nvd_fetched": "2026-12-01T14:21:51.455716+00:00",
+   "nvd_fetched": "2026-12-11T08:09:05.274518+00:00",
    "pocs": [
     {
      "created": "2017-04-17T08:10:07Z",
@@ -239,7 +239,7 @@
     "2026-12-09": 0.99945,
     "2026-12-10": 0.99945
    },
-   "last_tracked": "2026-12-10T18:20:26.263934+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516830+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -260,7 +260,7 @@
     "published": "2017-11-15T03:29:01.890",
     "status": "Analyzed"
    },
-   "nvd_fetched": "2026-12-01T14:21:44.849082+00:00",
+   "nvd_fetched": "2026-12-11T08:08:52.119052+00:00",
    "pocs": [
     {
      "created": "2017-11-21T05:55:53Z",
@@ -468,7 +468,7 @@
     "2026-12-09": 0.99999,
     "2026-12-10": 0.99999
    },
-   "last_tracked": "2026-12-10T18:20:26.263937+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516833+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -489,7 +489,7 @@
     "published": "2017-06-27T17:29:00.177",
     "status": "Analyzed"
    },
-   "nvd_fetched": "2026-12-01T09:34:29.547303+00:00",
+   "nvd_fetched": "2026-12-11T08:08:58.686088+00:00",
    "pocs": [
     {
      "created": "2020-05-18T20:55:05Z",
@@ -617,7 +617,7 @@
     "2026-12-09": 0.93289,
     "2026-12-10": 0.93289
    },
-   "last_tracked": "2026-12-10T18:20:26.263939+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516834+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -638,7 +638,7 @@
     "published": "2018-01-10T01:29:00.820",
     "status": "Analyzed"
    },
-   "nvd_fetched": "2026-12-01T14:21:38.203570+00:00",
+   "nvd_fetched": "2026-12-11T08:08:45.558679+00:00",
    "pocs": [
     {
      "created": "2018-01-11T09:43:46Z",
@@ -703,7 +703,7 @@
     "2026-12-09": 0.52199,
     "2026-12-10": 0.52199
    },
-   "last_tracked": "2026-12-10T18:20:26.263940+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516836+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -847,7 +847,7 @@
     "2026-12-09": 0.99733,
     "2026-12-10": 0.99733
    },
-   "last_tracked": "2026-12-10T18:20:26.263942+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516838+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -992,7 +992,7 @@
     "2026-12-09": 0.99955,
     "2026-12-10": 0.99955
    },
-   "last_tracked": "2026-12-10T18:20:26.263944+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516840+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -1161,7 +1161,7 @@
     "2026-12-09": 0.14184,
     "2026-12-10": 0.14184
    },
-   "last_tracked": "2026-12-10T18:20:26.263946+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516842+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -1277,7 +1277,7 @@
     "2026-12-09": 0.99389,
     "2026-12-10": 0.99389
    },
-   "last_tracked": "2026-12-10T18:20:26.263948+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516843+00:00",
    "nvd": {
     "cvss": {
      "score": 5.5,
@@ -1468,7 +1468,7 @@
     "2026-12-09": 0.99865,
     "2026-12-10": 0.99865
    },
-   "last_tracked": "2026-12-10T18:20:26.263950+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516845+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -1621,7 +1621,7 @@
     "2026-12-09": 0.45063,
     "2026-12-10": 0.45063
    },
-   "last_tracked": "2026-12-10T18:20:26.263952+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516846+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -1718,7 +1718,7 @@
     "2026-12-09": 0.99999,
     "2026-12-10": 0.99999
    },
-   "last_tracked": "2026-12-10T18:20:26.263954+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516848+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -1841,7 +1841,7 @@
     "2026-12-09": 0.99999,
     "2026-12-10": 0.99999
    },
-   "last_tracked": "2026-12-10T18:20:26.263955+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516849+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -1969,7 +1969,7 @@
     "2026-12-09": 0.78684,
     "2026-12-10": 0.78684
    },
-   "last_tracked": "2026-12-10T18:20:26.263957+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516851+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -2118,7 +2118,7 @@
     "2026-12-09": 0.99996,
     "2026-12-10": 0.99996
    },
-   "last_tracked": "2026-12-10T18:20:26.263959+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516853+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -2311,7 +2311,7 @@
     "2026-12-09": 0.99999,
     "2026-12-10": 0.99999
    },
-   "last_tracked": "2026-12-10T18:20:26.263960+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516854+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -2425,7 +2425,7 @@
    "epss_history": {
     "2026-12-10": 0.97832
    },
-   "last_tracked": "2026-12-10T18:20:26.263962+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516856+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -2472,7 +2472,7 @@
     "2026-12-09": 0.011,
     "2026-12-10": 0.011
    },
-   "last_tracked": "2026-12-10T18:20:26.263964+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516857+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -2512,7 +2512,7 @@
     "2026-12-09": 0.9723,
     "2026-12-10": 0.9723
    },
-   "last_tracked": "2026-12-10T18:20:26.263966+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516859+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -2585,7 +2585,7 @@
     "2026-12-09": 0.92795,
     "2026-12-10": 0.92795
    },
-   "last_tracked": "2026-12-10T18:20:26.263967+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516861+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -2734,7 +2734,7 @@
     "2026-12-09": 0.01665,
     "2026-12-10": 0.01665
    },
-   "last_tracked": "2026-12-10T18:20:26.263969+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516862+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -2775,7 +2775,7 @@
     "2026-12-09": 0.99781,
     "2026-12-10": 0.99781
    },
-   "last_tracked": "2026-12-10T18:20:26.263971+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516864+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -2924,7 +2924,7 @@
     "2026-12-09": 0.02202,
     "2026-12-10": 0.22055
    },
-   "last_tracked": "2026-12-10T18:20:26.263972+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516865+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -2967,7 +2967,7 @@
     "2026-12-09": 0.02964,
     "2026-12-10": 0.28316
    },
-   "last_tracked": "2026-12-10T18:20:26.263974+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516867+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -3010,7 +3010,7 @@
     "2026-12-09": 0.13348,
     "2026-12-10": 0.13348
    },
-   "last_tracked": "2026-12-10T18:20:26.263976+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516868+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -3107,7 +3107,7 @@
     "2026-12-09": 0.99234,
     "2026-12-10": 0.99234
    },
-   "last_tracked": "2026-12-10T18:20:26.263977+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516870+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -3162,7 +3162,7 @@
     "2026-12-09": 0.9978,
     "2026-12-10": 0.9978
    },
-   "last_tracked": "2026-12-10T18:20:26.263979+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516871+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -3309,7 +3309,7 @@
     "2026-12-09": 0.99998,
     "2026-12-10": 0.99998
    },
-   "last_tracked": "2026-12-10T18:20:26.263981+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516872+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -3455,7 +3455,69 @@
     "2026-12-09": 0.63769,
     "2026-12-10": 0.63769
    },
-   "last_tracked": "2026-12-10T18:20:26.263982+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516874+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 7.8,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-122",
+     "CWE-787"
+    ],
+    "description": "A buffer overflow was discovered in the GNU C Library's dynamic loader ld.so while processing the GLIBC_TUNABLES environment variable. This issue could allow a local attacker to use maliciously crafted GLIBC_TUNABLES environment variables when launching binaries with SUID permission to execute code with elevated privileges.",
+    "products": [
+     {
+      "product": "Red Hat Enterprise Linux 8",
+      "vendor": "Red Hat"
+     },
+     {
+      "product": "Red Hat Enterprise Linux 8.6 Extended Update Support",
+      "vendor": "Red Hat"
+     },
+     {
+      "product": "Red Hat Enterprise Linux 9",
+      "vendor": "Red Hat"
+     },
+     {
+      "product": "Red Hat Enterprise Linux 9.0 Extended Update Support",
+      "vendor": "Red Hat"
+     },
+     {
+      "product": "Red Hat Virtualization 4 for Red Hat Enterprise Linux 8",
+      "vendor": "Red Hat"
+     },
+     {
+      "product": "Red Hat Enterprise Linux 6",
+      "vendor": "Red Hat"
+     },
+     {
+      "product": "Red Hat Enterprise Linux 7",
+      "vendor": "Red Hat"
+     },
+     {
+      "product": "SIMATIC S7-1500 CPU 1518-4 PN/DP MFP",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "SIMATIC S7-1500 CPU 1518F-4 PN/DP MFP",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "SIMATIC S7-1500 TM MFP - GNU/Linux subsystem",
+      "vendor": "Siemens"
+     },
+     {
+      "product": "SIPLUS S7-1500 CPU 1518-4 PN/DP MFP",
+      "vendor": "Siemens"
+     }
+    ],
+    "published": "2023-10-03T18:15:10.463",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-11T08:08:38.964173+00:00",
    "pocs": [
     {
      "created": "2023-10-04T14:12:16Z",
@@ -3583,7 +3645,7 @@
     "2026-12-09": 0.99999,
     "2026-12-10": 0.99999
    },
-   "last_tracked": "2026-12-10T18:20:26.263984+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516875+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -3608,7 +3670,7 @@
     "published": "2023-10-10T14:15:10.977",
     "status": "Analyzed"
    },
-   "nvd_fetched": "2026-12-01T07:26:32.385472+00:00",
+   "nvd_fetched": "2026-12-11T08:08:32.394562+00:00",
    "pocs": [
     {
      "created": "2023-10-24T17:19:32Z",
@@ -3729,7 +3791,7 @@
     "2026-12-09": 0.0309,
     "2026-12-10": 0.0309
    },
-   "last_tracked": "2026-12-10T18:20:26.263986+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516877+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -3798,7 +3860,7 @@
     "2026-12-09": 0.99999,
     "2026-12-10": 0.99999
    },
-   "last_tracked": "2026-12-10T18:20:26.263987+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516878+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -3922,7 +3984,7 @@
     "2026-12-09": 0.99813,
     "2026-12-10": 0.99813
    },
-   "last_tracked": "2026-12-10T18:20:26.263989+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516880+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -4072,7 +4134,7 @@
     "2026-12-09": 0.2677,
     "2026-12-10": 0.2677
    },
-   "last_tracked": "2026-12-10T18:20:26.263991+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516881+00:00",
    "nvd": {
     "cvss": {
      "score": 7.2,
@@ -4150,7 +4212,7 @@
     "2026-12-09": 0.54571,
     "2026-12-10": 0.54571
    },
-   "last_tracked": "2026-12-10T18:20:26.263992+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516883+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -4205,7 +4267,7 @@
     "2026-12-09": 0.17355,
     "2026-12-10": 0.17355
    },
-   "last_tracked": "2026-12-10T18:20:26.263994+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516884+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -4258,7 +4320,7 @@
     "2026-12-09": 0.99985,
     "2026-12-10": 0.99985
    },
-   "last_tracked": "2026-12-10T18:20:26.263996+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516886+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -4408,7 +4470,7 @@
     "2026-12-09": 0.85992,
     "2026-12-10": 0.85992
    },
-   "last_tracked": "2026-12-10T18:20:26.263997+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516888+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -4527,7 +4589,7 @@
     "2026-12-09": 0.02419,
     "2026-12-10": 0.02419
    },
-   "last_tracked": "2026-12-10T18:20:26.263999+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516890+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -4586,7 +4648,7 @@
     "2026-12-09": 0.01018,
     "2026-12-10": 0.01018
    },
-   "last_tracked": "2026-12-10T18:20:26.264001+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516891+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -4641,7 +4703,7 @@
     "2026-12-09": 0.02371,
     "2026-12-10": 0.02371
    },
-   "last_tracked": "2026-12-10T18:20:26.264003+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516893+00:00",
    "nvd": {
     "cvss": {
      "score": 6.0,
@@ -4704,7 +4766,7 @@
     "2026-12-09": 0.98924,
     "2026-12-10": 0.98924
    },
-   "last_tracked": "2026-12-10T18:20:26.264004+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516894+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -4853,7 +4915,7 @@
     "2026-12-09": 0.99992,
     "2026-12-10": 0.99992
    },
-   "last_tracked": "2026-12-10T18:20:26.264006+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516896+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -5003,7 +5065,7 @@
     "2026-12-09": 0.05092,
     "2026-12-10": 0.05092
    },
-   "last_tracked": "2026-12-10T18:20:26.264007+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516897+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -5068,7 +5130,7 @@
     "2026-12-09": 0.01102,
     "2026-12-10": 0.01102
    },
-   "last_tracked": "2026-12-10T18:20:26.264009+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516899+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -5119,7 +5181,7 @@
     "2026-12-09": 0.99731,
     "2026-12-10": 0.99731
    },
-   "last_tracked": "2026-12-10T18:20:26.264011+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516900+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -5276,7 +5338,7 @@
     "2026-12-09": 0.99922,
     "2026-12-10": 0.99922
    },
-   "last_tracked": "2026-12-10T18:20:26.264012+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516902+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -5499,7 +5561,7 @@
     "2026-12-09": 0.98795,
     "2026-12-10": 0.98795
    },
-   "last_tracked": "2026-12-10T18:20:26.264014+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516904+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -5585,7 +5647,7 @@
     "2026-12-09": 0.94287,
     "2026-12-10": 0.94287
    },
-   "last_tracked": "2026-12-10T18:20:26.264016+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516905+00:00",
    "nvd": {
     "cvss": {
      "score": 8.4,
@@ -5734,7 +5796,7 @@
     "2026-12-09": 0.96119,
     "2026-12-10": 0.96119
    },
-   "last_tracked": "2026-12-10T18:20:26.264017+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516906+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -5838,7 +5900,7 @@
     "2026-12-09": 0.00645,
     "2026-12-10": 0.00645
    },
-   "last_tracked": "2026-12-10T18:20:26.264020+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516908+00:00",
    "nvd": {
     "cvss": {
      "score": 6.1,
@@ -5880,7 +5942,7 @@
    "epss_history": {
     "2026-12-10": 0.00701
    },
-   "last_tracked": "2026-12-10T18:20:26.264022+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516910+00:00",
    "nvd": {
     "cvss": {
      "score": 6.3,
@@ -5914,7 +5976,7 @@
    "epss_history": {
     "2026-12-10": 0.00426
    },
-   "last_tracked": "2026-12-10T18:20:26.264023+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516911+00:00",
    "nvd": {
     "cvss": {
      "score": 8.3,
@@ -5956,7 +6018,7 @@
    "epss_history": {
     "2026-12-10": 0.00597
    },
-   "last_tracked": "2026-12-10T18:20:26.264025+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516913+00:00",
    "nvd": {
     "cvss": {
      "score": 6.1,
@@ -6053,7 +6115,7 @@
     "2026-12-09": 0.60662,
     "2026-12-10": 0.60662
    },
-   "last_tracked": "2026-12-10T18:20:26.264027+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516914+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -6191,7 +6253,7 @@
     "2026-12-09": 0.01822,
     "2026-12-10": 0.01822
    },
-   "last_tracked": "2026-12-10T18:20:26.264029+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516916+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -6248,7 +6310,7 @@
     "2026-12-09": 0.00709,
     "2026-12-10": 0.00709
    },
-   "last_tracked": "2026-12-10T18:20:26.264031+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516918+00:00",
    "nvd": {
     "cvss": {
      "score": 7.4,
@@ -6312,7 +6374,7 @@
     "2026-12-09": 0.01744,
     "2026-12-10": 0.01744
    },
-   "last_tracked": "2026-12-10T18:20:26.264033+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516919+00:00",
    "nvd": {
     "cvss": {
      "score": 7.4,
@@ -6423,6 +6485,91 @@
    "pocs": [],
    "pocs_fetched": "2026-11-30T21:28:48.803584+00:00"
   },
+  "CVE-2026-105519": {
+   "last_tracked": "2026-12-11T08:09:06.516920+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-41"
+    ],
+    "description": "Improper resolution of path equivalence in Microsoft Internet Information Services allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Windows 10 Version 1607",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 1809",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 21H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 10 Version 22H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 24H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 25H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 version 26H1",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows 11 Version 26H2",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2016 (Server Core installation)",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Windows Server 2019 (Server Core installation)",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-12-10T20:17:48.760",
+    "status": "Undergoing Analysis"
+   },
+   "nvd_fetched": "2026-12-11T08:07:39.655363+00:00",
+   "pocs": [
+    {
+     "created": "2026-12-11T06:36:55Z",
+     "description": "CVE-2026-105519 PoC: IIS protected-source disclosure and conditional machineKey-to-ViewState RCE. Authorized testing only.",
+     "repo": "dinosn/CVE-2026-105519",
+     "stars": 2,
+     "url": "https://github.com/dinosn/CVE-2026-105519"
+    },
+    {
+     "created": "2026-12-10T20:38:02Z",
+     "description": "PDQ playbook for the 10 Dec 2026 IIS out-of-band update (CVE-2026-105519).",
+     "repo": "leetnooblet/iis-oob-pdq",
+     "stars": 0,
+     "url": "https://github.com/leetnooblet/iis-oob-pdq"
+    }
+   ],
+   "pocs_fetched": "2026-12-11T08:09:05.381110+00:00"
+  },
   "CVE-2026-105524": {
    "epss": {
     "date": "2026-11-30",
@@ -6502,7 +6649,7 @@
    "pocs_fetched": "2026-11-30T21:28:49.026517+00:00"
   },
   "CVE-2026-105819": {
-   "last_tracked": "2026-12-10T18:20:26.264035+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516922+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-10T18:11:08.987972+00:00",
    "pocs": [],
@@ -6525,7 +6672,7 @@
     "2026-12-09": 0.00441,
     "2026-12-10": 0.00441
    },
-   "last_tracked": "2026-12-10T18:20:26.264036+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516924+00:00",
    "nvd": {
     "cvss": {
      "score": 7.4,
@@ -6576,7 +6723,7 @@
     "2026-12-09": 0.00141,
     "2026-12-10": 0.00141
    },
-   "last_tracked": "2026-12-10T18:20:26.264038+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516925+00:00",
    "nvd": {
     "cvss": {
      "score": 2.3,
@@ -6671,7 +6818,7 @@
     "2026-12-09": 0.00398,
     "2026-12-10": 0.00398
    },
-   "last_tracked": "2026-12-10T18:20:26.264040+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516927+00:00",
    "nvd": {
     "cvss": {
      "score": 9.5,
@@ -6718,7 +6865,7 @@
     "2026-12-09": 0.00779,
     "2026-12-10": 0.00779
    },
-   "last_tracked": "2026-12-10T18:20:26.264041+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516928+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -6867,7 +7014,7 @@
     "2026-12-09": 0.00169,
     "2026-12-10": 0.00169
    },
-   "last_tracked": "2026-12-10T18:20:26.264043+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516930+00:00",
    "nvd": {
     "cvss": {
      "score": 8.6,
@@ -7465,7 +7612,7 @@
     "2026-12-09": 0.99999,
     "2026-12-10": 0.99999
    },
-   "last_tracked": "2026-12-10T18:20:26.264048+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516931+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -7661,7 +7808,7 @@
     "2026-12-09": 0.99999,
     "2026-12-10": 0.99999
    },
-   "last_tracked": "2026-12-10T18:20:26.264050+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516933+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -7850,7 +7997,7 @@
     "2026-12-09": 0.00543,
     "2026-12-10": 0.00543
    },
-   "last_tracked": "2026-12-10T18:20:26.264051+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516934+00:00",
    "nvd": {
     "cvss": {
      "score": 9.9,
@@ -7893,7 +8040,7 @@
     "2026-12-09": 0.00178,
     "2026-12-10": 0.00178
    },
-   "last_tracked": "2026-12-10T18:20:26.264053+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516936+00:00",
    "nvd": {
     "cvss": {
      "score": 7.0,
@@ -8140,6 +8287,78 @@
    "pocs": [],
    "pocs_fetched": "2026-12-09T18:20:24.799234+00:00"
   },
+  "CVE-2026-111182": {
+   "last_tracked": "2026-12-11T08:09:06.516937+00:00",
+   "nvd": {
+    "cvss": null,
+    "cwes": [
+     "CWE-1025",
+     "CWE-328"
+    ],
+    "description": "Affects orjson 2.0.10 through 3.13.0. orjson.loads() caches JSON object keys by their 64-bit hashes. Releases beginning with 3.10.6 use XXH3, while earlier releases use WyHash or AHash; none of these hash functions are cryptographically secure. In all affected versions, the decoder reuses a cached key on a hash match without comparing the key strings. An attacker can supply a colliding key and thus poison the cache, causing the decoder to assign a value to the wrong field within the same document or in a later request handled by the same process. This can overwrite or hide a field used for authorization, potentially bypassing access controls even when the application first verifies a signature over the byte-level contents as in a JWT.\n\nUnfixed in upstream orjson as of 3.13.0. We are not aware of evidence of exploitation in the wild.",
+    "products": [
+     {
+      "product": "orjson",
+      "vendor": "ijl"
+     }
+    ],
+    "published": "2026-12-10T13:17:41.833",
+    "status": "Received"
+   },
+   "nvd_fetched": "2026-12-11T08:07:33.081609+00:00",
+   "pocs": [
+    {
+     "created": "2026-12-10T19:08:02Z",
+     "description": "Zero-Unsafe (#![forbid(unsafe_code)]) Safe Rust JSON engine & deterministic CVE regression suite mitigating CVE-2026-111182 & CVE-2026-111186 (orjson <= 3.13.0 ",
+     "repo": "coboliqcom/cve-2026-111182-orjson-safe-rust",
+     "stars": 0,
+     "url": "https://github.com/coboliqcom/cve-2026-111182-orjson-safe-rust"
+    }
+   ],
+   "pocs_fetched": "2026-12-11T08:09:05.444003+00:00"
+  },
+  "CVE-2026-111186": {
+   "last_tracked": "2026-12-11T08:09:06.516939+00:00",
+   "nvd": {
+    "cvss": null,
+    "cwes": [
+     "CWE-122"
+    ],
+    "description": "Affects orjson 3.12.0 and 3.13.0. The default compact serializer reserves output space for a Python list or tuple before writing its elements. Encoded strings can consume the space reserved for subsequent numbers, which the serializer writes without rechecking the remaining capacity in release builds. An attacker who can cause a service to serialize a crafted list of strings followed by numbers with orjson.dumps() can trigger a heap buffer overflow. The overflow can crash the process or disclose data from an earlier request in the returned JSON. With a suitable heap layout, subsequent use of a corrupted object can also allow the attacker to execute arbitrary code.\n\nUnfixed in upstream orjson as of 3.13.0. We are not aware of evidence of exploitation in the wild.",
+    "products": [
+     {
+      "product": "orjson",
+      "vendor": "ijl"
+     }
+    ],
+    "published": "2026-12-10T13:17:41.950",
+    "status": "Received"
+   },
+   "nvd_fetched": "2026-12-11T08:07:26.513351+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-11T08:09:05.506955+00:00"
+  },
+  "CVE-2026-111189": {
+   "last_tracked": "2026-12-11T08:09:06.516941+00:00",
+   "nvd": {
+    "cvss": null,
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "Affects orjson 3.5.0 through 3.13.0. orjson.loads() reads the buffer address and length from a C-contiguous memoryview without checking whether the view has been released. If an application erroneously passes a released view after its backing storage has been freed, the decoder reads through a dangling pointer. This can crash the process or, if the allocator has reused the storage for another request, disclose that request’s data to the caller.\n\nUnfixed in upstream orjson as of 3.13.0. We are not aware of evidence of exploitation in the wild.",
+    "products": [
+     {
+      "product": "orjson",
+      "vendor": "ijl"
+     }
+    ],
+    "published": "2026-12-10T13:17:42.067",
+    "status": "Received"
+   },
+   "nvd_fetched": "2026-12-11T08:07:19.942928+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-11T08:09:05.579164+00:00"
+  },
   "CVE-2026-111285": {
    "epss": {
     "date": "2026-11-30",
@@ -8317,7 +8536,7 @@
     "2026-12-09": 0.99998,
     "2026-12-10": 0.99998
    },
-   "last_tracked": "2026-12-10T18:20:26.264060+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516942+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -8646,7 +8865,7 @@
     "2026-12-09": 0.00314,
     "2026-12-10": 0.00314
    },
-   "last_tracked": "2026-12-10T18:20:26.264064+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516944+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -8693,7 +8912,7 @@
     "2026-12-09": 0.00125,
     "2026-12-10": 0.00125
    },
-   "last_tracked": "2026-12-10T18:20:26.264066+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516946+00:00",
    "nvd": {
     "cvss": {
      "score": 5.1,
@@ -8731,7 +8950,7 @@
    "epss_history": {
     "2026-12-10": 0.01197
    },
-   "last_tracked": "2026-12-10T18:20:26.264068+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516947+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -8765,7 +8984,7 @@
    "epss_history": {
     "2026-12-10": 0.02683
    },
-   "last_tracked": "2026-12-10T18:20:26.264070+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516949+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -8799,7 +9018,7 @@
    "epss_history": {
     "2026-12-10": 0.01717
    },
-   "last_tracked": "2026-12-10T18:20:26.264071+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516950+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -9193,7 +9412,7 @@
     "2026-12-09": 0.14872,
     "2026-12-10": 0.14872
    },
-   "last_tracked": "2026-12-10T18:20:26.264075+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516952+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -10374,7 +10593,7 @@
     "2026-12-09": 0.10202,
     "2026-12-10": 0.10202
    },
-   "last_tracked": "2026-12-10T18:20:26.264084+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516953+00:00",
    "nvd": {
     "cvss": {
      "score": 7.7,
@@ -10446,7 +10665,7 @@
     "2026-12-09": 0.00506,
     "2026-12-10": 0.00506
    },
-   "last_tracked": "2026-12-10T18:20:26.264086+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516955+00:00",
    "nvd": {
     "cvss": {
      "score": 9.9,
@@ -10489,7 +10708,7 @@
     "2026-12-09": 0.72539,
     "2026-12-10": 0.72539
    },
-   "last_tracked": "2026-12-10T18:20:26.264088+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516956+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -10787,7 +11006,7 @@
     "2026-12-09": 0.12579,
     "2026-12-10": 0.12579
    },
-   "last_tracked": "2026-12-10T18:20:26.264089+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516958+00:00",
    "nvd": {
     "cvss": {
      "score": 9.4,
@@ -10843,7 +11062,7 @@
     "2026-12-09": 0.00544,
     "2026-12-10": 0.00544
    },
-   "last_tracked": "2026-12-10T18:20:26.264091+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516959+00:00",
    "nvd": {
     "cvss": {
      "score": 5.1,
@@ -10943,7 +11162,7 @@
     "2026-12-09": 0.00349,
     "2026-12-10": 0.00349
    },
-   "last_tracked": "2026-12-10T18:20:26.264094+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516961+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -11100,7 +11319,7 @@
     "2026-12-09": 0.00356,
     "2026-12-10": 0.00356
    },
-   "last_tracked": "2026-12-10T18:20:26.264096+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516963+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -11179,7 +11398,7 @@
     "2026-12-09": 0.00361,
     "2026-12-10": 0.00361
    },
-   "last_tracked": "2026-12-10T18:20:26.264097+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516965+00:00",
    "nvd": {
     "cvss": {
      "score": 7.2,
@@ -11454,7 +11673,7 @@
     "2026-12-09": 0.00765,
     "2026-12-10": 0.00765
    },
-   "last_tracked": "2026-12-10T18:20:26.264101+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516966+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -11484,7 +11703,7 @@
    "pocs_fetched": "2026-12-09T18:20:26.222337+00:00"
   },
   "CVE-2026-117672": {
-   "last_tracked": "2026-12-10T18:20:26.264102+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516968+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T18:17:27.578087+00:00",
    "pocs": [],
@@ -11500,7 +11719,7 @@
     "2026-12-09": 0.00642,
     "2026-12-10": 0.00642
    },
-   "last_tracked": "2026-12-10T18:20:26.264104+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516969+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -11829,6 +12048,40 @@
    ],
    "pocs_fetched": "2026-12-09T18:20:26.364016+00:00"
   },
+  "CVE-2026-118158": {
+   "epss": {
+    "date": "2026-12-10",
+    "percentile": 0.93131,
+    "score": 0.0554
+   },
+   "epss_history": {
+    "2026-12-10": 0.0554
+   },
+   "last_tracked": "2026-12-11T08:09:06.516971+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft Exchange Server Subscription Edition RTM",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-12-08T18:18:48.563",
+    "status": "Undergoing Analysis"
+   },
+   "nvd_fetched": "2026-12-11T08:07:13.350051+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-11T08:09:05.640673+00:00"
+  },
   "CVE-2026-118207": {
    "epss": {
     "date": "2026-12-10",
@@ -11882,7 +12135,7 @@
     "2026-12-09": 0.00356,
     "2026-12-10": 0.00356
    },
-   "last_tracked": "2026-12-10T18:20:26.264111+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516972+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -11961,7 +12214,7 @@
     "2026-12-09": 0.00642,
     "2026-12-10": 0.00642
    },
-   "last_tracked": "2026-12-10T18:20:26.264113+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516974+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -12859,7 +13112,7 @@
     "2026-12-09": 0.11185,
     "2026-12-10": 0.11185
    },
-   "last_tracked": "2026-12-10T18:20:26.264115+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516975+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -13267,7 +13520,7 @@
     "2026-12-09": 0.01145,
     "2026-12-10": 0.01463
    },
-   "last_tracked": "2026-12-10T18:20:26.264116+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516977+00:00",
    "nvd": {
     "cvss": {
      "score": 9.6,
@@ -13309,7 +13562,7 @@
     "2026-12-09": 0.04478,
     "2026-12-10": 0.04478
    },
-   "last_tracked": "2026-12-10T18:20:26.264118+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516979+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -13364,7 +13617,7 @@
     "2026-12-09": 0.00184,
     "2026-12-10": 0.00184
    },
-   "last_tracked": "2026-12-10T18:20:26.264120+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516980+00:00",
    "nvd": {
     "cvss": {
      "score": 4.6,
@@ -13485,7 +13738,7 @@
     "2026-12-09": 0.28224,
     "2026-12-10": 0.28224
    },
-   "last_tracked": "2026-12-10T18:20:26.264122+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516981+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -13617,7 +13870,7 @@
    "pocs_fetched": "2026-12-09T18:20:26.750988+00:00"
   },
   "CVE-2026-119676": {
-   "last_tracked": "2026-12-10T18:20:26.264123+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516983+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-10T18:09:28.857868+00:00",
    "pocs": [],
@@ -14602,7 +14855,7 @@
     "2026-12-09": 0.00356,
     "2026-12-10": 0.00356
    },
-   "last_tracked": "2026-12-10T18:20:26.264130+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516985+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -14943,7 +15196,7 @@
     "2026-12-09": 0.00729,
     "2026-12-10": 0.00729
    },
-   "last_tracked": "2026-12-10T18:20:26.264133+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516986+00:00",
    "nvd": {
     "cvss": {
      "score": 9.0,
@@ -14979,7 +15232,7 @@
     "2026-12-09": 0.01243,
     "2026-12-10": 0.01243
    },
-   "last_tracked": "2026-12-10T18:20:26.264134+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516988+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -15015,7 +15268,7 @@
     "2026-12-09": 0.0095,
     "2026-12-10": 0.0095
    },
-   "last_tracked": "2026-12-10T18:20:26.264136+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516989+00:00",
    "nvd": {
     "cvss": {
      "score": 9.6,
@@ -15051,7 +15304,7 @@
     "2026-12-09": 0.00598,
     "2026-12-10": 0.00598
    },
-   "last_tracked": "2026-12-10T18:20:26.264138+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516991+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -15087,7 +15340,7 @@
     "2026-12-09": 0.0108,
     "2026-12-10": 0.0108
    },
-   "last_tracked": "2026-12-10T18:20:26.264140+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516992+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -15227,6 +15480,40 @@
    "pocs": [],
    "pocs_fetched": "2026-12-03T08:37:59.964403+00:00"
   },
+  "CVE-2026-120505": {
+   "last_tracked": "2026-12-11T08:09:06.516994+00:00",
+   "nvd": {},
+   "nvd_fetched": "2026-12-11T08:07:06.781185+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-11T08:09:05.720520+00:00"
+  },
+  "CVE-2026-120506": {
+   "epss": {
+    "date": "2026-12-10",
+    "percentile": 0.37148,
+    "score": 0.00409
+   },
+   "epss_history": {
+    "2026-12-10": 0.00409
+   },
+   "last_tracked": "2026-12-11T08:09:06.516995+00:00",
+   "nvd": {
+    "cvss": null,
+    "cwes": [],
+    "description": "Out-of-bounds write in the compact serializer of orjson. In affected releases through 3.11.9 the flaw is in Formatter::end_array; in versions 3.12.0 and 3.13.0 it is in CompactFormatter::array_close. Affected versions include orjson 3.10.6 through 3.13.0 on all platforms, together with certain 3.8.x wheels published on PyPI: 3.8.4 through 3.8.9 on macOS and glibc-based Linux (manylinux), 3.8.4 through 3.8.6 on musl-based Linux (musllinux), and 3.8.4 and 3.8.6 on Windows. In versions 3.10.6 through 3.13.0 the buffer-capacity checks performed before writing each closing ] are implemented as debug_assert! calls, which are compiled out in release builds and provide no protection; the affected 3.8.x wheels omit the capacity check entirely. When nested JSON arrays are serialized, they can consume the pre-reserved buffer space, causing closing brackets to be written beyond the allocated buffer boundary and producing a heap buffer overflow.",
+    "products": [
+     {
+      "product": "orjson",
+      "vendor": "orjson"
+     }
+    ],
+    "published": "2026-12-08T18:18:51.940",
+    "status": "Received"
+   },
+   "nvd_fetched": "2026-12-11T08:07:00.191557+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-11T08:09:05.796352+00:00"
+  },
   "CVE-2026-120704": {
    "epss": {
     "date": "2026-12-10",
@@ -15237,7 +15524,7 @@
     "2026-12-09": 0.01597,
     "2026-12-10": 0.01597
    },
-   "last_tracked": "2026-12-10T18:20:26.264141+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516997+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T08:12:19.796589+00:00",
    "pocs": [],
@@ -15260,7 +15547,7 @@
     "2026-12-09": 0.40193,
     "2026-12-10": 0.40193
    },
-   "last_tracked": "2026-12-10T18:20:26.264143+00:00",
+   "last_tracked": "2026-12-11T08:09:06.516998+00:00",
    "nvd": {
     "cvss": {
      "score": 8.6,
@@ -15311,7 +15598,7 @@
     "2026-12-09": 0.00391,
     "2026-12-10": 0.00391
    },
-   "last_tracked": "2026-12-10T18:20:26.264144+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517000+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -15571,7 +15858,7 @@
     "2026-12-09": 0.00407,
     "2026-12-10": 0.00407
    },
-   "last_tracked": "2026-12-10T18:20:26.264146+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517002+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -15617,7 +15904,7 @@
     "2026-12-09": 0.00466,
     "2026-12-10": 0.00466
    },
-   "last_tracked": "2026-12-10T18:20:26.264147+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517003+00:00",
    "nvd": {
     "cvss": {
      "score": 6.3,
@@ -15642,7 +15929,7 @@
     "published": "2026-11-18T16:18:03.300",
     "status": "Awaiting Analysis"
    },
-   "nvd_fetched": "2026-12-03T17:01:58.723143+00:00",
+   "nvd_fetched": "2026-12-11T08:06:53.629092+00:00",
    "pocs": [
     {
      "created": "2026-11-23T22:42:48Z",
@@ -15655,7 +15942,7 @@
    "pocs_fetched": "2026-12-09T18:20:27.343805+00:00"
   },
   "CVE-2026-120992": {
-   "last_tracked": "2026-12-10T18:20:26.264149+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517005+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-10T18:09:13.665152+00:00",
    "pocs": [],
@@ -15678,7 +15965,7 @@
     "2026-12-09": 0.01988,
     "2026-12-10": 0.01988
    },
-   "last_tracked": "2026-12-10T18:20:26.264151+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517006+00:00",
    "nvd": {
     "cvss": {
      "score": 6.9,
@@ -16736,7 +17023,7 @@
     "2026-12-09": 0.0033,
     "2026-12-10": 0.0033
    },
-   "last_tracked": "2026-12-10T18:20:26.264152+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517008+00:00",
    "nvd": {
     "cvss": {
      "score": 7.4,
@@ -16812,7 +17099,7 @@
     "2026-12-09": 0.00575,
     "2026-12-10": 0.00575
    },
-   "last_tracked": "2026-12-10T18:20:26.264154+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517010+00:00",
    "nvd": {
     "cvss": {
      "score": 9.6,
@@ -16897,7 +17184,7 @@
     "2026-12-09": 0.17334,
     "2026-12-10": 0.17334
    },
-   "last_tracked": "2026-12-10T18:20:26.264156+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517011+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -17061,7 +17348,7 @@
     "2026-12-09": 0.00282,
     "2026-12-10": 0.00282
    },
-   "last_tracked": "2026-12-10T18:20:26.264159+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517012+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -17140,7 +17427,7 @@
     "2026-12-09": 0.00615,
     "2026-12-10": 0.00615
    },
-   "last_tracked": "2026-12-10T18:20:26.264161+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517014+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -17219,7 +17506,7 @@
     "2026-12-09": 0.00282,
     "2026-12-10": 0.00282
    },
-   "last_tracked": "2026-12-10T18:20:26.264163+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517015+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -17298,7 +17585,7 @@
     "2026-12-09": 0.00642,
     "2026-12-10": 0.00642
    },
-   "last_tracked": "2026-12-10T18:20:26.264165+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517017+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -17373,7 +17660,7 @@
     "2026-12-09": 0.00282,
     "2026-12-10": 0.00282
    },
-   "last_tracked": "2026-12-10T18:20:26.264166+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517018+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -17452,7 +17739,7 @@
     "2026-12-09": 0.00282,
     "2026-12-10": 0.00282
    },
-   "last_tracked": "2026-12-10T18:20:26.264168+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517020+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -17531,7 +17818,7 @@
     "2026-12-09": 0.0071,
     "2026-12-10": 0.0071
    },
-   "last_tracked": "2026-12-10T18:20:26.264170+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517021+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -17610,7 +17897,7 @@
     "2026-12-09": 0.00216,
     "2026-12-10": 0.00216
    },
-   "last_tracked": "2026-12-10T18:20:26.264171+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517023+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -17665,7 +17952,7 @@
     "2026-12-09": 0.00723,
     "2026-12-10": 0.00723
    },
-   "last_tracked": "2026-12-10T18:20:26.264173+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517024+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -17744,7 +18031,7 @@
     "2026-12-09": 0.00642,
     "2026-12-10": 0.00642
    },
-   "last_tracked": "2026-12-10T18:20:26.264174+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517026+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -17823,7 +18110,7 @@
     "2026-12-09": 0.00207,
     "2026-12-10": 0.00207
    },
-   "last_tracked": "2026-12-10T18:20:26.264176+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517027+00:00",
    "nvd": {
     "cvss": {
      "score": 7.0,
@@ -17879,7 +18166,7 @@
     "2026-12-09": 0.00621,
     "2026-12-10": 0.00621
    },
-   "last_tracked": "2026-12-10T18:20:26.264177+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517029+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -17958,7 +18245,7 @@
     "2026-12-09": 0.00723,
     "2026-12-10": 0.00723
    },
-   "last_tracked": "2026-12-10T18:20:26.264179+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517030+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -18037,7 +18324,7 @@
     "2026-12-09": 0.00723,
     "2026-12-10": 0.00723
    },
-   "last_tracked": "2026-12-10T18:20:26.264181+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517032+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -18180,7 +18467,7 @@
     "2026-12-09": 0.00477,
     "2026-12-10": 0.00477
    },
-   "last_tracked": "2026-12-10T18:20:26.264184+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517033+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -18214,7 +18501,7 @@
    "pocs_fetched": "2026-12-09T08:12:18.064526+00:00"
   },
   "CVE-2026-123004": {
-   "last_tracked": "2026-12-10T18:20:26.264185+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517035+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-10T18:08:55.120905+00:00",
    "pocs": [],
@@ -18238,7 +18525,7 @@
     "2026-12-09": 0.4884,
     "2026-12-10": 0.4884
    },
-   "last_tracked": "2026-12-10T18:20:26.264187+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517036+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -18432,7 +18719,7 @@
     "2026-12-09": 0.03269,
     "2026-12-10": 0.03269
    },
-   "last_tracked": "2026-12-10T18:20:26.264189+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517038+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -18700,7 +18987,7 @@
     "2026-12-09": 0.24259,
     "2026-12-10": 0.24259
    },
-   "last_tracked": "2026-12-10T18:20:26.264191+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517040+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -18858,7 +19145,7 @@
     "2026-12-09": 0.18333,
     "2026-12-10": 0.18333
    },
-   "last_tracked": "2026-12-10T18:20:26.264192+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517041+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -18986,7 +19273,7 @@
     "2026-12-09": 0.00684,
     "2026-12-10": 0.00684
    },
-   "last_tracked": "2026-12-10T18:20:26.264194+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517043+00:00",
    "nvd": {
     "cvss": {
      "score": 6.9,
@@ -19048,7 +19335,7 @@
     "2026-12-09": 0.0493,
     "2026-12-10": 0.0493
    },
-   "last_tracked": "2026-12-10T18:20:26.264196+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517044+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -19163,7 +19450,7 @@
     "2026-12-09": 0.20709,
     "2026-12-10": 0.20709
    },
-   "last_tracked": "2026-12-10T18:20:26.264197+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517046+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -19240,7 +19527,7 @@
     "2026-12-09": 0.01167,
     "2026-12-10": 0.01167
    },
-   "last_tracked": "2026-12-10T18:20:26.264199+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517047+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -19295,7 +19582,7 @@
     "2026-12-09": 0.01192,
     "2026-12-10": 0.01192
    },
-   "last_tracked": "2026-12-10T18:20:26.264201+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517049+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -19350,7 +19637,7 @@
     "2026-12-09": 0.0119,
     "2026-12-10": 0.0119
    },
-   "last_tracked": "2026-12-10T18:20:26.264202+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517051+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -19405,7 +19692,7 @@
     "2026-12-09": 0.0119,
     "2026-12-10": 0.0119
    },
-   "last_tracked": "2026-12-10T18:20:26.264204+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517052+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -19560,7 +19847,7 @@
     "2026-12-09": 0.24894,
     "2026-12-10": 0.24894
    },
-   "last_tracked": "2026-12-10T18:20:26.264205+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517054+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -19692,7 +19979,7 @@
     "2026-12-09": 0.00365,
     "2026-12-10": 0.00365
    },
-   "last_tracked": "2026-12-10T18:20:26.264207+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517055+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -19743,7 +20030,7 @@
     "2026-12-09": 0.04937,
     "2026-12-10": 0.04937
    },
-   "last_tracked": "2026-12-10T18:20:26.264209+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517057+00:00",
    "nvd": {
     "cvss": {
      "score": 8.9,
@@ -19787,7 +20074,7 @@
     "2026-12-09": 0.00862,
     "2026-12-10": 0.00862
    },
-   "last_tracked": "2026-12-10T18:20:26.264210+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517058+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -19834,7 +20121,7 @@
     "2026-12-09": 0.00535,
     "2026-12-10": 0.00535
    },
-   "last_tracked": "2026-12-10T18:20:26.264212+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517060+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -19873,7 +20160,7 @@
     "2026-12-09": 0.03597,
     "2026-12-10": 0.03597
    },
-   "last_tracked": "2026-12-10T18:20:26.264214+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517062+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -19920,7 +20207,7 @@
     "2026-12-09": 0.00473,
     "2026-12-10": 0.00473
    },
-   "last_tracked": "2026-12-10T18:20:26.264216+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517063+00:00",
    "nvd": {
     "cvss": {
      "score": 9.4,
@@ -19959,7 +20246,7 @@
     "2026-12-09": 0.00393,
     "2026-12-10": 0.00393
    },
-   "last_tracked": "2026-12-10T18:20:26.264218+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517064+00:00",
    "nvd": {
     "cvss": {
      "score": 8.6,
@@ -19998,7 +20285,7 @@
     "2026-12-09": 0.00701,
     "2026-12-10": 0.00701
    },
-   "last_tracked": "2026-12-10T18:20:26.264219+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517066+00:00",
    "nvd": {
     "cvss": {
      "score": 9.4,
@@ -20041,7 +20328,7 @@
     "2026-12-09": 0.00643,
     "2026-12-10": 0.00643
    },
-   "last_tracked": "2026-12-10T18:20:26.264221+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517068+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -20081,7 +20368,7 @@
     "2026-12-09": 0.03348,
     "2026-12-10": 0.03348
    },
-   "last_tracked": "2026-12-10T18:20:26.264223+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517069+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -20167,7 +20454,7 @@
     "2026-12-09": 0.00385,
     "2026-12-10": 0.00385
    },
-   "last_tracked": "2026-12-10T18:20:26.264224+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517070+00:00",
    "nvd": {
     "cvss": {
      "score": 9.4,
@@ -20216,7 +20503,7 @@
     "2026-12-09": 0.00337,
     "2026-12-10": 0.00337
    },
-   "last_tracked": "2026-12-10T18:20:26.264226+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517072+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -20259,7 +20546,7 @@
     "2026-12-09": 0.00838,
     "2026-12-10": 0.00838
    },
-   "last_tracked": "2026-12-10T18:20:26.264228+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517073+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -20531,7 +20818,7 @@
     "2026-12-09": 0.0092,
     "2026-12-10": 0.0092
    },
-   "last_tracked": "2026-12-10T18:20:26.264229+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517075+00:00",
    "nvd": {
     "cvss": {
      "score": 6.3,
@@ -20574,7 +20861,7 @@
     "2026-12-09": 0.00513,
     "2026-12-10": 0.00513
    },
-   "last_tracked": "2026-12-10T18:20:26.264231+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517076+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -20617,7 +20904,7 @@
     "2026-12-09": 0.00452,
     "2026-12-10": 0.00452
    },
-   "last_tracked": "2026-12-10T18:20:26.264233+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517078+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -20668,7 +20955,7 @@
     "2026-12-09": 0.0058,
     "2026-12-10": 0.0058
    },
-   "last_tracked": "2026-12-10T18:20:26.264234+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517079+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -20714,7 +21001,7 @@
     "2026-12-09": 0.01593,
     "2026-12-10": 0.01593
    },
-   "last_tracked": "2026-12-10T18:20:26.264236+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517081+00:00",
    "nvd": {
     "cvss": {
      "score": 6.9,
@@ -20810,7 +21097,7 @@
     "2026-12-09": 0.068,
     "2026-12-10": 0.068
    },
-   "last_tracked": "2026-12-10T18:20:26.264238+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517082+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -20896,7 +21183,7 @@
     "2026-12-09": 0.00475,
     "2026-12-10": 0.00475
    },
-   "last_tracked": "2026-12-10T18:20:26.264239+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517084+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -20995,7 +21282,7 @@
     "2026-12-09": 0.00282,
     "2026-12-10": 0.00282
    },
-   "last_tracked": "2026-12-10T18:20:26.264241+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517085+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -21074,7 +21361,7 @@
     "2026-12-09": 0.00282,
     "2026-12-10": 0.00282
    },
-   "last_tracked": "2026-12-10T18:20:26.264243+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517087+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -21154,7 +21441,7 @@
     "2026-12-09": 0.00361,
     "2026-12-10": 0.00361
    },
-   "last_tracked": "2026-12-10T18:20:26.264244+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517088+00:00",
    "nvd": {
     "cvss": {
      "score": 7.2,
@@ -21233,7 +21520,7 @@
     "2026-12-09": 0.00282,
     "2026-12-10": 0.00282
    },
-   "last_tracked": "2026-12-10T18:20:26.264246+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517090+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -21312,7 +21599,7 @@
     "2026-12-09": 0.0027,
     "2026-12-10": 0.0027
    },
-   "last_tracked": "2026-12-10T18:20:26.264247+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517091+00:00",
    "nvd": {
     "cvss": {
      "score": 7.0,
@@ -21397,7 +21684,7 @@
     "2026-12-09": 0.00617,
     "2026-12-10": 0.00617
    },
-   "last_tracked": "2026-12-10T18:20:26.264249+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517093+00:00",
    "nvd": {
     "cvss": {
      "score": 6.3,
@@ -21433,7 +21720,7 @@
     "2026-12-09": 0.0742,
     "2026-12-10": 0.0742
    },
-   "last_tracked": "2026-12-10T18:20:26.264251+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517094+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -21554,7 +21841,7 @@
     "2026-12-09": 0.50443,
     "2026-12-10": 0.47223
    },
-   "last_tracked": "2026-12-10T18:20:26.264252+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517096+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -21623,28 +21910,28 @@
    "pocs_fetched": "2026-12-09T18:20:29.688259+00:00"
   },
   "CVE-2026-125935": {
-   "last_tracked": "2026-12-10T18:20:26.264254+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517097+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-10T18:08:38.176223+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-10T18:20:11.156646+00:00"
   },
   "CVE-2026-125936": {
-   "last_tracked": "2026-12-10T18:20:26.264256+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517099+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-10T18:08:23.848051+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-10T18:20:11.276292+00:00"
   },
   "CVE-2026-125937": {
-   "last_tracked": "2026-12-10T18:20:26.264257+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517100+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-10T18:08:08.982695+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-10T18:20:11.386666+00:00"
   },
   "CVE-2026-125938": {
-   "last_tracked": "2026-12-10T18:20:26.264259+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517102+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-10T18:07:55.270996+00:00",
    "pocs": [],
@@ -21662,7 +21949,7 @@
     "2026-12-09": 0.00207,
     "2026-12-10": 0.00207
    },
-   "last_tracked": "2026-12-10T18:20:26.264261+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517103+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -21705,7 +21992,7 @@
     "2026-12-09": 0.00268,
     "2026-12-10": 0.00268
    },
-   "last_tracked": "2026-12-10T18:20:26.264262+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517105+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -21740,7 +22027,7 @@
     "2026-12-09": 0.02989,
     "2026-12-10": 0.0386
    },
-   "last_tracked": "2026-12-10T18:20:26.264264+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517107+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -21779,7 +22066,7 @@
     "2026-12-09": 0.01565,
     "2026-12-10": 0.02341
    },
-   "last_tracked": "2026-12-10T18:20:26.264265+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517108+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -21818,7 +22105,7 @@
     "2026-12-09": 0.01312,
     "2026-12-10": 0.02129
    },
-   "last_tracked": "2026-12-10T18:20:26.264267+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517110+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -21857,7 +22144,7 @@
     "2026-12-09": 0.01598,
     "2026-12-10": 0.02508
    },
-   "last_tracked": "2026-12-10T18:20:26.264269+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517111+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -21934,7 +22221,7 @@
     "2026-12-09": 0.00379,
     "2026-12-10": 0.00379
    },
-   "last_tracked": "2026-12-10T18:20:26.264270+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517113+00:00",
    "nvd": {
     "cvss": {
      "score": 7.1,
@@ -21975,7 +22262,7 @@
     "2026-12-09": 0.00368,
     "2026-12-10": 0.00368
    },
-   "last_tracked": "2026-12-10T18:20:26.264272+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517115+00:00",
    "nvd": {
     "cvss": {
      "score": 6.0,
@@ -22010,7 +22297,7 @@
     "2026-12-09": 0.00216,
     "2026-12-10": 0.00216
    },
-   "last_tracked": "2026-12-10T18:20:26.264274+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517116+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -22078,7 +22365,7 @@
     "2026-12-09": 0.00282,
     "2026-12-10": 0.00282
    },
-   "last_tracked": "2026-12-10T18:20:26.264275+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517117+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -22157,7 +22444,7 @@
     "2026-12-09": 0.00315,
     "2026-12-10": 0.00315
    },
-   "last_tracked": "2026-12-10T18:20:26.264277+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517119+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -22254,7 +22541,7 @@
     "2026-12-09": 0.316,
     "2026-12-10": 0.316
    },
-   "last_tracked": "2026-12-10T18:20:26.264279+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517121+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -23256,28 +23543,28 @@
    "pocs_fetched": "2026-12-09T18:20:30.681307+00:00"
   },
   "CVE-2026-126927": {
-   "last_tracked": "2026-12-10T18:20:26.264280+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517123+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-10T18:07:42.723729+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-10T18:20:11.731289+00:00"
   },
   "CVE-2026-126928": {
-   "last_tracked": "2026-12-10T18:20:26.264282+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517124+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-10T18:07:33.693263+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-10T18:20:11.859445+00:00"
   },
   "CVE-2026-126929": {
-   "last_tracked": "2026-12-10T18:20:26.264283+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517126+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-10T18:07:14.103103+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-10T18:20:12.000823+00:00"
   },
   "CVE-2026-126930": {
-   "last_tracked": "2026-12-10T18:20:26.264285+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517128+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-10T18:06:56.268163+00:00",
    "pocs": [],
@@ -23298,7 +23585,7 @@
     "2026-12-09": 0.02503,
     "2026-12-10": 0.02503
    },
-   "last_tracked": "2026-12-10T18:20:26.264287+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517129+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -23363,7 +23650,7 @@
     "published": "2026-11-30T09:17:19.433",
     "status": "Deferred"
    },
-   "nvd_fetched": "2026-12-04T07:18:40.440543+00:00",
+   "nvd_fetched": "2026-12-11T08:06:47.051178+00:00",
    "pocs": [
     {
      "created": "2026-12-01T12:08:11Z",
@@ -23399,7 +23686,7 @@
     "2026-12-09": 0.02255,
     "2026-12-10": 0.02255
    },
-   "last_tracked": "2026-12-10T18:20:26.264289+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517130+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -23434,7 +23721,7 @@
     "2026-12-09": 0.02179,
     "2026-12-10": 0.02179
    },
-   "last_tracked": "2026-12-10T18:20:26.264290+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517132+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -23475,7 +23762,7 @@
     "2026-12-09": 0.00858,
     "2026-12-10": 0.00858
    },
-   "last_tracked": "2026-12-10T18:20:26.264292+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517133+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -23524,7 +23811,7 @@
     "2026-12-09": 0.00198,
     "2026-12-10": 0.00198
    },
-   "last_tracked": "2026-12-10T18:20:26.264294+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517135+00:00",
    "nvd": {
     "cvss": {
      "score": 7.1,
@@ -23569,7 +23856,7 @@
     "2026-12-09": 0.00387,
     "2026-12-10": 0.00387
    },
-   "last_tracked": "2026-12-10T18:20:26.264295+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517136+00:00",
    "nvd": {
     "cvss": {
      "score": 6.9,
@@ -23612,7 +23899,7 @@
     "2026-12-09": 0.0474,
     "2026-12-10": 0.0474
    },
-   "last_tracked": "2026-12-10T18:20:26.264297+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517138+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T18:10:24.517483+00:00",
    "pocs": [],
@@ -23628,7 +23915,7 @@
     "2026-12-09": 0.00282,
     "2026-12-10": 0.00282
    },
-   "last_tracked": "2026-12-10T18:20:26.264299+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517139+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -23707,7 +23994,7 @@
     "2026-12-09": 0.00456,
     "2026-12-10": 0.00456
    },
-   "last_tracked": "2026-12-10T18:20:26.264300+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517141+00:00",
    "nvd": {
     "cvss": {
      "score": 7.7,
@@ -23786,7 +24073,7 @@
     "2026-12-09": 0.00357,
     "2026-12-10": 0.00357
    },
-   "last_tracked": "2026-12-10T18:20:26.264302+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517142+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -23865,7 +24152,7 @@
     "2026-12-09": 0.00627,
     "2026-12-10": 0.00627
    },
-   "last_tracked": "2026-12-10T18:20:26.264303+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517144+00:00",
    "nvd": {
     "cvss": {
      "score": 9.5,
@@ -23909,7 +24196,7 @@
     "2026-12-09": 0.00282,
     "2026-12-10": 0.00282
    },
-   "last_tracked": "2026-12-10T18:20:26.264305+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517146+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -23988,7 +24275,7 @@
     "2026-12-09": 0.00282,
     "2026-12-10": 0.00282
    },
-   "last_tracked": "2026-12-10T18:20:26.264306+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517147+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -24067,7 +24354,7 @@
     "2026-12-09": 0.00723,
     "2026-12-10": 0.00723
    },
-   "last_tracked": "2026-12-10T18:20:26.264308+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517149+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -24110,7 +24397,7 @@
     "2026-12-09": 0.03511,
     "2026-12-10": 0.03511
    },
-   "last_tracked": "2026-12-10T18:20:26.264310+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517150+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T08:08:25.790306+00:00",
    "pocs": [],
@@ -24133,7 +24420,7 @@
     "2026-12-09": 0.38507,
     "2026-12-10": 0.38507
    },
-   "last_tracked": "2026-12-10T18:20:26.264311+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517152+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -24168,7 +24455,7 @@
     "2026-12-09": 0.05621,
     "2026-12-10": 0.05621
    },
-   "last_tracked": "2026-12-10T18:20:26.264313+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517153+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T08:08:12.561790+00:00",
    "pocs": [
@@ -24192,7 +24479,7 @@
     "2026-12-09": 0.21634,
     "2026-12-10": 0.21634
    },
-   "last_tracked": "2026-12-10T18:20:26.264314+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517155+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T08:08:05.990460+00:00",
    "pocs": [
@@ -24289,7 +24576,7 @@
     "2026-12-09": 0.51769,
     "2026-12-10": 0.51769
    },
-   "last_tracked": "2026-12-10T18:20:26.264316+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517156+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -24531,7 +24818,7 @@
     "2026-12-09": 0.03206,
     "2026-12-10": 0.03206
    },
-   "last_tracked": "2026-12-10T18:20:26.264318+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517157+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -24565,7 +24852,7 @@
    "pocs_fetched": "2026-12-09T18:20:31.184195+00:00"
   },
   "CVE-2026-129519": {
-   "last_tracked": "2026-12-10T18:20:26.264320+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517159+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T18:10:11.189187+00:00",
    "pocs": [],
@@ -24589,7 +24876,7 @@
     "2026-12-09": 0.0197,
     "2026-12-10": 0.0197
    },
-   "last_tracked": "2026-12-10T18:20:26.264321+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517160+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -24635,7 +24922,7 @@
     "2026-12-09": 0.0183,
     "2026-12-10": 0.0183
    },
-   "last_tracked": "2026-12-10T18:20:26.264323+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517162+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -24747,7 +25034,7 @@
     "2026-12-09": 0.00996,
     "2026-12-10": 0.00996
    },
-   "last_tracked": "2026-12-10T18:20:26.264325+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517163+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -24790,7 +25077,7 @@
     "2026-12-09": 0.00996,
     "2026-12-10": 0.00996
    },
-   "last_tracked": "2026-12-10T18:20:26.264326+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517165+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -24833,7 +25120,7 @@
     "2026-12-09": 0.0263,
     "2026-12-10": 0.0263
    },
-   "last_tracked": "2026-12-10T18:20:26.264328+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517167+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -24876,7 +25163,7 @@
     "2026-12-09": 0.10783,
     "2026-12-10": 0.10783
    },
-   "last_tracked": "2026-12-10T18:20:26.264329+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517168+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -24919,7 +25206,7 @@
     "2026-12-09": 0.0123,
     "2026-12-10": 0.0123
    },
-   "last_tracked": "2026-12-10T18:20:26.264331+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517170+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -24945,14 +25232,14 @@
    "pocs_fetched": "2026-12-09T18:20:31.331947+00:00"
   },
   "CVE-2026-130431": {
-   "last_tracked": "2026-12-10T18:20:26.264333+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517171+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T18:10:04.551158+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-10T18:20:12.755846+00:00"
   },
   "CVE-2026-130807": {
-   "last_tracked": "2026-12-10T18:20:26.264334+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517173+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-10T08:05:56.450533+00:00",
    "pocs": [],
@@ -25696,7 +25983,7 @@
     "2026-12-09": 0.00378,
     "2026-12-10": 0.00378
    },
-   "last_tracked": "2026-12-10T18:20:26.264336+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517174+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -25847,7 +26134,7 @@
     "2026-12-09": 0.0038,
     "2026-12-10": 0.0038
    },
-   "last_tracked": "2026-12-10T18:20:26.264337+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517176+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -25990,14 +26277,14 @@
    "epss_history": {
     "2026-12-10": 0.02379
    },
-   "last_tracked": "2026-12-10T18:20:26.264339+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517177+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T18:06:49.580999+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-09T18:20:31.596124+00:00"
   },
   "CVE-2026-131908": {
-   "last_tracked": "2026-12-10T18:20:26.264341+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517179+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T18:09:37.904799+00:00",
    "pocs": [],
@@ -26021,7 +26308,7 @@
     "2026-12-09": 0.04238,
     "2026-12-10": 0.04238
    },
-   "last_tracked": "2026-12-10T18:20:26.264342+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517180+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -26097,7 +26384,7 @@
     "2026-12-09": 0.00735,
     "2026-12-10": 0.00735
    },
-   "last_tracked": "2026-12-10T18:20:26.264344+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517182+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -26148,7 +26435,7 @@
     "2026-12-09": 0.16849,
     "2026-12-10": 0.16849
    },
-   "last_tracked": "2026-12-10T18:20:26.264346+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517183+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -26241,7 +26528,7 @@
     "2026-12-09": 0.01121,
     "2026-12-10": 0.01121
    },
-   "last_tracked": "2026-12-10T18:20:26.264347+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517184+00:00",
    "nvd": {
     "cvss": {
      "score": 7.1,
@@ -26276,7 +26563,7 @@
     "2026-12-09": 0.02744,
     "2026-12-10": 0.02744
    },
-   "last_tracked": "2026-12-10T18:20:26.264349+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517186+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -26300,6 +26587,74 @@
    "nvd_fetched": "2026-12-09T08:11:43.510414+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-09T08:12:19.424116+00:00"
+  },
+  "CVE-2026-132572": {
+   "epss": {
+    "date": "2026-12-10",
+    "percentile": 0.77458,
+    "score": 0.01639
+   },
+   "epss_history": {
+    "2026-12-10": 0.01639
+   },
+   "last_tracked": "2026-12-11T08:09:06.517187+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 8.1,
+     "severity": "HIGH",
+     "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft Exchange Server Subscription Edition RTM",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-12-08T18:22:04.537",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-12-11T08:06:40.461161+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-11T08:09:05.869499+00:00"
+  },
+  "CVE-2026-132575": {
+   "epss": {
+    "date": "2026-12-10",
+    "percentile": 0.93131,
+    "score": 0.0554
+   },
+   "epss_history": {
+    "2026-12-10": 0.0554
+   },
+   "last_tracked": "2026-12-11T08:09:06.517189+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-416"
+    ],
+    "description": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
+    "products": [
+     {
+      "product": "Microsoft Exchange Server Subscription Edition RTM",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-12-08T18:22:04.877",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-12-11T08:06:33.878176+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-11T08:09:05.930662+00:00"
   },
   "CVE-2026-132798": {
    "epss": {
@@ -26353,7 +26708,7 @@
     "2026-12-09": 0.01973,
     "2026-12-10": 0.01973
    },
-   "last_tracked": "2026-12-10T18:20:26.264351+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517190+00:00",
    "nvd": {
     "cvss": {
      "score": 7.4,
@@ -26438,7 +26793,7 @@
     "2026-12-09": 0.01574,
     "2026-12-10": 0.01574
    },
-   "last_tracked": "2026-12-10T18:20:26.264352+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517192+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -26484,7 +26839,7 @@
     "2026-12-09": 0.00903,
     "2026-12-10": 0.00903
    },
-   "last_tracked": "2026-12-10T18:20:26.264354+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517193+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -26563,7 +26918,7 @@
     "2026-12-09": 0.01551,
     "2026-12-10": 0.01551
    },
-   "last_tracked": "2026-12-10T18:20:26.264356+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517195+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -26606,7 +26961,7 @@
     "2026-12-09": 0.01128,
     "2026-12-10": 0.01128
    },
-   "last_tracked": "2026-12-10T18:20:26.264357+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517196+00:00",
    "nvd": {
     "cvss": {
      "score": 5.9,
@@ -26649,7 +27004,7 @@
     "2026-12-09": 0.12422,
     "2026-12-10": 0.12422
    },
-   "last_tracked": "2026-12-10T18:20:26.264359+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517198+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -26714,7 +27069,7 @@
     "2026-12-09": 0.00973,
     "2026-12-10": 0.00973
    },
-   "last_tracked": "2026-12-10T18:20:26.264361+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517199+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -26757,7 +27112,7 @@
     "2026-12-09": 0.33324,
     "2026-12-10": 0.33324
    },
-   "last_tracked": "2026-12-10T18:20:26.264362+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517201+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -26820,7 +27175,7 @@
     "2026-12-09": 0.00474,
     "2026-12-10": 0.00474
    },
-   "last_tracked": "2026-12-10T18:20:26.264364+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517202+00:00",
    "nvd": {
     "cvss": {
      "score": 8.9,
@@ -26846,14 +27201,14 @@
    "pocs_fetched": "2026-12-09T18:20:32.319812+00:00"
   },
   "CVE-2026-133559": {
-   "last_tracked": "2026-12-10T18:20:26.264365+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517204+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T18:09:31.209028+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-10T18:20:13.191727+00:00"
   },
   "CVE-2026-133567": {
-   "last_tracked": "2026-12-10T18:20:26.264367+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517205+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T18:09:24.558662+00:00",
    "pocs": [],
@@ -26877,7 +27232,7 @@
     "2026-12-09": 0.62874,
     "2026-12-10": 0.78206
    },
-   "last_tracked": "2026-12-10T18:20:26.264369+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517207+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -26994,7 +27349,7 @@
    "pocs_fetched": "2026-12-07T18:06:41.314306+00:00"
   },
   "CVE-2026-134586": {
-   "last_tracked": "2026-12-10T18:20:26.264371+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517208+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T18:09:11.170132+00:00",
    "pocs": [],
@@ -27018,7 +27373,7 @@
     "2026-12-09": 0.0186,
     "2026-12-10": 0.0186
    },
-   "last_tracked": "2026-12-10T18:20:26.264372+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517210+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -27069,7 +27424,7 @@
     "2026-12-09": 0.02126,
     "2026-12-10": 0.02126
    },
-   "last_tracked": "2026-12-10T18:20:26.264374+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517211+00:00",
    "nvd": {
     "cvss": {
      "score": 9.2,
@@ -27117,7 +27472,7 @@
    "pocs_fetched": "2026-12-09T18:20:32.514157+00:00"
   },
   "CVE-2026-134901": {
-   "last_tracked": "2026-12-10T18:20:26.264376+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517213+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T18:09:04.477846+00:00",
    "pocs": [],
@@ -27141,7 +27496,7 @@
     "2026-12-09": 0.02672,
     "2026-12-10": 0.02672
    },
-   "last_tracked": "2026-12-10T18:20:26.264377+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517215+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -27205,7 +27560,7 @@
     "2026-12-09": 0.00359,
     "2026-12-10": 0.00359
    },
-   "last_tracked": "2026-12-10T18:20:26.264379+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517216+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -27256,7 +27611,7 @@
     "2026-12-09": 0.00741,
     "2026-12-10": 0.00827
    },
-   "last_tracked": "2026-12-10T18:20:26.264381+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517218+00:00",
    "nvd": {
     "cvss": {
      "score": 6.8,
@@ -27311,7 +27666,7 @@
     "2026-12-09": 0.00948,
     "2026-12-10": 0.00948
    },
-   "last_tracked": "2026-12-10T18:20:26.264382+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517219+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T18:08:50.892650+00:00",
    "pocs": [],
@@ -27327,7 +27682,7 @@
     "2026-12-09": 0.0027,
     "2026-12-10": 0.0027
    },
-   "last_tracked": "2026-12-10T18:20:26.264384+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517220+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -27455,7 +27810,7 @@
     "2026-12-09": 0.05589,
     "2026-12-10": 0.05589
    },
-   "last_tracked": "2026-12-10T18:20:26.264386+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517222+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T18:07:57.516078+00:00",
    "pocs": [],
@@ -27471,7 +27826,7 @@
     "2026-12-09": 0.00144,
     "2026-12-10": 0.00154
    },
-   "last_tracked": "2026-12-10T18:20:26.264387+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517224+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -27507,7 +27862,7 @@
     "2026-12-09": 0.02928,
     "2026-12-10": 0.02928
    },
-   "last_tracked": "2026-12-10T18:20:26.264389+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517225+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T18:07:50.848524+00:00",
    "pocs": [],
@@ -27523,7 +27878,7 @@
     "2026-12-09": 0.05414,
     "2026-12-10": 0.05414
    },
-   "last_tracked": "2026-12-10T18:20:26.264391+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517227+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T18:07:44.202553+00:00",
    "pocs": [],
@@ -27539,7 +27894,7 @@
     "2026-12-09": 0.00618,
     "2026-12-10": 0.00618
    },
-   "last_tracked": "2026-12-10T18:20:26.264392+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517228+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T18:07:37.530210+00:00",
    "pocs": [],
@@ -27579,7 +27934,7 @@
     "2026-12-09": 0.55343,
     "2026-12-10": 0.55343
    },
-   "last_tracked": "2026-12-10T18:20:26.264395+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517229+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -27634,7 +27989,7 @@
     "2026-12-09": 0.01662,
     "2026-12-10": 0.01662
    },
-   "last_tracked": "2026-12-10T18:20:26.264397+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517231+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -27683,7 +28038,7 @@
     "2026-12-09": 0.00298,
     "2026-12-10": 0.00455
    },
-   "last_tracked": "2026-12-10T18:20:26.264399+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517232+00:00",
    "nvd": {
     "cvss": {
      "score": 5.6,
@@ -27760,7 +28115,7 @@
     "2026-12-09": 0.00773,
     "2026-12-10": 0.00773
    },
-   "last_tracked": "2026-12-10T18:20:26.264400+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517234+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -27801,7 +28156,7 @@
     "2026-12-09": 0.00631,
     "2026-12-10": 0.00631
    },
-   "last_tracked": "2026-12-10T18:20:26.264402+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517235+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -27842,7 +28197,7 @@
     "2026-12-09": 0.00681,
     "2026-12-10": 0.00681
    },
-   "last_tracked": "2026-12-10T18:20:26.264404+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517236+00:00",
    "nvd": {
     "cvss": {
      "score": 9.9,
@@ -27883,7 +28238,7 @@
     "2026-12-09": 0.01187,
     "2026-12-10": 0.01187
    },
-   "last_tracked": "2026-12-10T18:20:26.264405+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517238+00:00",
    "nvd": {
     "cvss": {
      "score": 9.9,
@@ -27924,7 +28279,7 @@
     "2026-12-09": 0.00875,
     "2026-12-10": 0.00875
    },
-   "last_tracked": "2026-12-10T18:20:26.264407+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517240+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -27965,7 +28320,7 @@
     "2026-12-09": 0.00602,
     "2026-12-10": 0.00602
    },
-   "last_tracked": "2026-12-10T18:20:26.264409+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517241+00:00",
    "nvd": {
     "cvss": {
      "score": 9.6,
@@ -28006,7 +28361,7 @@
     "2026-12-09": 0.00736,
     "2026-12-10": 0.00736
    },
-   "last_tracked": "2026-12-10T18:20:26.264410+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517242+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -28047,7 +28402,7 @@
     "2026-12-09": 0.00387,
     "2026-12-10": 0.00387
    },
-   "last_tracked": "2026-12-10T18:20:26.264412+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517244+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -28088,7 +28443,7 @@
     "2026-12-09": 0.00736,
     "2026-12-10": 0.00736
    },
-   "last_tracked": "2026-12-10T18:20:26.264414+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517246+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -28129,7 +28484,7 @@
     "2026-12-09": 0.00718,
     "2026-12-10": 0.00718
    },
-   "last_tracked": "2026-12-10T18:20:26.264415+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517247+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -28170,7 +28525,7 @@
     "2026-12-09": 0.00841,
     "2026-12-10": 0.00841
    },
-   "last_tracked": "2026-12-10T18:20:26.264417+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517249+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -28211,7 +28566,7 @@
     "2026-12-09": 0.00806,
     "2026-12-10": 0.00806
    },
-   "last_tracked": "2026-12-10T18:20:26.264419+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517250+00:00",
    "nvd": {
     "cvss": {
      "score": 9.0,
@@ -28252,7 +28607,7 @@
     "2026-12-09": 0.01013,
     "2026-12-10": 0.01013
    },
-   "last_tracked": "2026-12-10T18:20:26.264420+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517252+00:00",
    "nvd": {
     "cvss": {
      "score": 8.3,
@@ -28292,7 +28647,7 @@
     "2026-12-09": 0.00624,
     "2026-12-10": 0.00624
    },
-   "last_tracked": "2026-12-10T18:20:26.264422+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517253+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -28340,7 +28695,7 @@
     "2026-12-09": 0.00444,
     "2026-12-10": 0.00444
    },
-   "last_tracked": "2026-12-10T18:20:26.264423+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517255+00:00",
    "nvd": {
     "cvss": {
      "score": 7.1,
@@ -28380,7 +28735,7 @@
     "2026-12-09": 0.02341,
     "2026-12-10": 0.02341
    },
-   "last_tracked": "2026-12-10T18:20:26.264425+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517256+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -28401,7 +28756,7 @@
     "published": "2026-12-02T17:17:25.510",
     "status": "Deferred"
    },
-   "nvd_fetched": "2026-12-04T07:18:27.210049+00:00",
+   "nvd_fetched": "2026-12-11T08:06:27.222868+00:00",
    "pocs": [
     {
      "created": "2026-12-03T10:47:58Z",
@@ -28435,7 +28790,7 @@
    "pocs_fetched": "2026-12-09T18:20:33.805731+00:00"
   },
   "CVE-2026-137827": {
-   "last_tracked": "2026-12-10T18:20:26.264427+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517258+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-10T08:05:49.766900+00:00",
    "pocs": [],
@@ -28455,7 +28810,7 @@
     "2026-12-09": 0.00698,
     "2026-12-10": 0.00698
    },
-   "last_tracked": "2026-12-10T18:20:26.264429+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517263+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -28495,7 +28850,7 @@
     "2026-12-09": 0.01762,
     "2026-12-10": 0.01762
    },
-   "last_tracked": "2026-12-10T18:20:26.264430+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517265+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -28514,7 +28869,7 @@
     "published": "2026-11-30T14:18:51.293",
     "status": "Received"
    },
-   "nvd_fetched": "2026-12-04T07:18:20.668888+00:00",
+   "nvd_fetched": "2026-12-11T08:06:20.629748+00:00",
    "pocs": [
     {
      "created": "2026-12-04T07:21:46Z",
@@ -28616,7 +28971,7 @@
     "2026-12-09": 0.09728,
     "2026-12-10": 0.09728
    },
-   "last_tracked": "2026-12-10T18:20:26.264436+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517266+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -28642,18 +28997,186 @@
    "pocs_fetched": "2026-12-09T13:12:34.918964+00:00"
   },
   "CVE-2026-140180": {
-   "last_tracked": "2026-12-10T18:20:26.264437+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517268+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T18:06:37.263277+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-10T18:20:14.778241+00:00"
   },
   "CVE-2026-140264": {
-   "last_tracked": "2026-12-10T18:20:26.264438+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517269+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T18:06:30.584844+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-10T18:20:14.880403+00:00"
+  },
+  "CVE-2026-141110": {
+   "last_tracked": "2026-12-11T08:09:06.517271+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.4,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-287"
+    ],
+    "description": "Vulnerability in Citrix NetScaler SVM.\n\nThis issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.",
+    "products": [
+     {
+      "product": "NetScaler SVM",
+      "vendor": "Citrix"
+     }
+    ],
+    "published": "2026-12-10T15:17:49.893",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-12-11T08:06:14.063291+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-11T08:09:06.070253+00:00"
+  },
+  "CVE-2026-141111": {
+   "last_tracked": "2026-12-11T08:09:06.517273+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.3,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-119"
+    ],
+    "description": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+    "products": [
+     {
+      "product": "NetScaler ADC",
+      "vendor": "Citrix"
+     },
+     {
+      "product": "NetScaler Gateway",
+      "vendor": "Citrix"
+     }
+    ],
+    "published": "2026-12-10T15:17:50.047",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-12-11T08:06:07.501455+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-11T08:09:06.126199+00:00"
+  },
+  "CVE-2026-141112": {
+   "last_tracked": "2026-12-11T08:09:06.517274+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.3,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-119"
+    ],
+    "description": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+    "products": [
+     {
+      "product": "NetScaler ADC",
+      "vendor": "Citrix"
+     },
+     {
+      "product": "NetScaler Gateway",
+      "vendor": "Citrix"
+     }
+    ],
+    "published": "2026-12-10T15:17:50.197",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-12-11T08:06:00.920437+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-11T08:09:06.191152+00:00"
+  },
+  "CVE-2026-141113": {
+   "last_tracked": "2026-12-11T08:09:06.517276+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.3,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:L/SI:L/SA:L/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-787"
+    ],
+    "description": "Out-of-bounds write vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.43.",
+    "products": [
+     {
+      "product": "NetScaler ADC",
+      "vendor": "Citrix"
+     },
+     {
+      "product": "NetScaler Gateway",
+      "vendor": "Citrix"
+     }
+    ],
+    "published": "2026-12-10T15:17:50.340",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-12-11T08:05:54.350261+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-11T08:09:06.255841+00:00"
+  },
+  "CVE-2026-141122": {
+   "last_tracked": "2026-12-11T08:09:06.517277+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.4,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-119"
+    ],
+    "description": "Vulnerability in Citrix NetScaler Console.\n\nThis issue affects NetScaler Console: before 14.1-74.36.",
+    "products": [
+     {
+      "product": "NetScaler Console",
+      "vendor": "Citrix"
+     }
+    ],
+    "published": "2026-12-10T16:17:34.710",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-12-11T08:05:47.763811+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-11T08:09:06.315431+00:00"
+  },
+  "CVE-2026-141123": {
+   "last_tracked": "2026-12-11T08:09:06.517279+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.4,
+     "severity": "CRITICAL",
+     "vector": "CVSS:4.0/AV:A/AC:L/AT:N/PR:L/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-74"
+    ],
+    "description": "Vulnerability in Citrix NetScaler Console.\n\nThis issue affects NetScaler Console: before 14.1-74.36.",
+    "products": [
+     {
+      "product": "NetScaler Console",
+      "vendor": "Citrix"
+     }
+    ],
+    "published": "2026-12-10T16:17:34.860",
+    "status": "Awaiting Analysis"
+   },
+   "nvd_fetched": "2026-12-11T08:05:41.200484+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-11T08:09:06.374557+00:00"
   },
   "CVE-2026-141275": {
    "epss": {
@@ -28665,7 +29188,7 @@
     "2026-12-09": 0.05121,
     "2026-12-10": 0.05121
    },
-   "last_tracked": "2026-12-10T18:20:26.264440+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517280+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -28728,7 +29251,7 @@
     "2026-12-09": 0.01036,
     "2026-12-10": 0.01036
    },
-   "last_tracked": "2026-12-10T18:20:26.264441+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517281+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -28771,7 +29294,7 @@
     "2026-12-09": 0.00363,
     "2026-12-10": 0.00363
    },
-   "last_tracked": "2026-12-10T18:20:26.264443+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517283+00:00",
    "nvd": {
     "cvss": {
      "score": 8.3,
@@ -28806,7 +29329,7 @@
     "2026-12-09": 0.00319,
     "2026-12-10": 0.00319
    },
-   "last_tracked": "2026-12-10T18:20:26.264444+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517285+00:00",
    "nvd": {
     "cvss": null,
     "cwes": [
@@ -28836,7 +29359,7 @@
     "2026-12-09": 0.00411,
     "2026-12-10": 0.00708
    },
-   "last_tracked": "2026-12-10T18:20:26.264446+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517286+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -28871,7 +29394,7 @@
     "2026-12-09": 0.00392,
     "2026-12-10": 0.00392
    },
-   "last_tracked": "2026-12-10T18:20:26.264447+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517288+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -28906,7 +29429,7 @@
     "2026-12-09": 0.00282,
     "2026-12-10": 0.00282
    },
-   "last_tracked": "2026-12-10T18:20:26.264449+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517289+00:00",
    "nvd": {
     "cvss": null,
     "cwes": [
@@ -28936,7 +29459,7 @@
     "2026-12-09": 0.0077,
     "2026-12-10": 0.0077
    },
-   "last_tracked": "2026-12-10T18:20:26.264450+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517291+00:00",
    "nvd": {
     "cvss": {
      "score": 9.6,
@@ -28971,7 +29494,7 @@
     "2026-12-09": 0.00414,
     "2026-12-10": 0.00414
    },
-   "last_tracked": "2026-12-10T18:20:26.264451+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517292+00:00",
    "nvd": {
     "cvss": {
      "score": 8.3,
@@ -29006,7 +29529,7 @@
     "2026-12-09": 0.00392,
     "2026-12-10": 0.00392
    },
-   "last_tracked": "2026-12-10T18:20:26.264453+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517305+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -29041,7 +29564,7 @@
     "2026-12-09": 0.00217,
     "2026-12-10": 0.00217
    },
-   "last_tracked": "2026-12-10T18:20:26.264454+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517306+00:00",
    "nvd": {
     "cvss": null,
     "cwes": [
@@ -29071,7 +29594,7 @@
     "2026-12-09": 0.00667,
     "2026-12-10": 0.00667
    },
-   "last_tracked": "2026-12-10T18:20:26.264455+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517308+00:00",
    "nvd": {
     "cvss": {
      "score": 8.3,
@@ -29106,7 +29629,7 @@
     "2026-12-09": 0.00366,
     "2026-12-10": 0.00366
    },
-   "last_tracked": "2026-12-10T18:20:26.264457+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517310+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:12:34.789150+00:00",
    "pocs": [],
@@ -29122,7 +29645,7 @@
     "2026-12-09": 0.00438,
     "2026-12-10": 0.00438
    },
-   "last_tracked": "2026-12-10T18:20:26.264458+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517311+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:12:28.164700+00:00",
    "pocs": [],
@@ -29138,7 +29661,7 @@
     "2026-12-09": 0.00404,
     "2026-12-10": 0.0047
    },
-   "last_tracked": "2026-12-10T18:20:26.264460+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517312+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:12:21.500827+00:00",
    "pocs": [],
@@ -29154,7 +29677,7 @@
     "2026-12-09": 0.00411,
     "2026-12-10": 0.00752
    },
-   "last_tracked": "2026-12-10T18:20:26.264462+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517314+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:12:14.832596+00:00",
    "pocs": [],
@@ -29170,7 +29693,7 @@
     "2026-12-09": 0.0033,
     "2026-12-10": 0.0033
    },
-   "last_tracked": "2026-12-10T18:20:26.264463+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517315+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:12:08.187015+00:00",
    "pocs": [],
@@ -29186,7 +29709,7 @@
     "2026-12-09": 0.00377,
     "2026-12-10": 0.0069
    },
-   "last_tracked": "2026-12-10T18:20:26.264464+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517317+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:12:01.468310+00:00",
    "pocs": [],
@@ -29202,7 +29725,7 @@
     "2026-12-09": 0.00411,
     "2026-12-10": 0.00708
    },
-   "last_tracked": "2026-12-10T18:20:26.264466+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517318+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:11:54.797505+00:00",
    "pocs": [],
@@ -29218,7 +29741,7 @@
     "2026-12-09": 0.00366,
     "2026-12-10": 0.00366
    },
-   "last_tracked": "2026-12-10T18:20:26.264467+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517319+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:11:48.177287+00:00",
    "pocs": [],
@@ -29234,7 +29757,7 @@
     "2026-12-09": 0.00612,
     "2026-12-10": 0.00452
    },
-   "last_tracked": "2026-12-10T18:20:26.264468+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517321+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:11:41.555146+00:00",
    "pocs": [],
@@ -29250,7 +29773,7 @@
     "2026-12-09": 0.00725,
     "2026-12-10": 0.00725
    },
-   "last_tracked": "2026-12-10T18:20:26.264470+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517322+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:11:34.857128+00:00",
    "pocs": [],
@@ -29266,7 +29789,7 @@
     "2026-12-09": 0.00377,
     "2026-12-10": 0.00377
    },
-   "last_tracked": "2026-12-10T18:20:26.264471+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517324+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:11:28.166993+00:00",
    "pocs": [],
@@ -29282,7 +29805,7 @@
     "2026-12-09": 0.00652,
     "2026-12-10": 0.00652
    },
-   "last_tracked": "2026-12-10T18:20:26.264472+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517326+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:11:21.516892+00:00",
    "pocs": [],
@@ -29298,7 +29821,7 @@
     "2026-12-09": 0.00306,
     "2026-12-10": 0.00306
    },
-   "last_tracked": "2026-12-10T18:20:26.264473+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517327+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:11:14.904417+00:00",
    "pocs": [],
@@ -29314,7 +29837,7 @@
     "2026-12-09": 0.00366,
     "2026-12-10": 0.00366
    },
-   "last_tracked": "2026-12-10T18:20:26.264475+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517328+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:11:08.274605+00:00",
    "pocs": [],
@@ -29330,7 +29853,7 @@
     "2026-12-09": 0.00306,
     "2026-12-10": 0.0044
    },
-   "last_tracked": "2026-12-10T18:20:26.264476+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517330+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:11:01.651699+00:00",
    "pocs": [],
@@ -29346,7 +29869,7 @@
     "2026-12-09": 0.00409,
     "2026-12-10": 0.00409
    },
-   "last_tracked": "2026-12-10T18:20:26.264477+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517331+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:10:54.773546+00:00",
    "pocs": [],
@@ -29362,7 +29885,7 @@
     "2026-12-09": 0.00366,
     "2026-12-10": 0.00366
    },
-   "last_tracked": "2026-12-10T18:20:26.264479+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517332+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:10:48.154475+00:00",
    "pocs": [],
@@ -29378,7 +29901,7 @@
     "2026-12-09": 0.00366,
     "2026-12-10": 0.00366
    },
-   "last_tracked": "2026-12-10T18:20:26.264480+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517333+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:10:41.537195+00:00",
    "pocs": [],
@@ -29394,7 +29917,7 @@
     "2026-12-09": 0.00408,
     "2026-12-10": 0.00408
    },
-   "last_tracked": "2026-12-10T18:20:26.264481+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517335+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:10:34.853704+00:00",
    "pocs": [],
@@ -29410,7 +29933,7 @@
     "2026-12-09": 0.00408,
     "2026-12-10": 0.00408
    },
-   "last_tracked": "2026-12-10T18:20:26.264483+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517336+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:10:28.231681+00:00",
    "pocs": [],
@@ -29426,7 +29949,7 @@
     "2026-12-09": 0.00378,
     "2026-12-10": 0.00378
    },
-   "last_tracked": "2026-12-10T18:20:26.264484+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517337+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:10:21.615190+00:00",
    "pocs": [],
@@ -29442,7 +29965,7 @@
     "2026-12-09": 0.00339,
     "2026-12-10": 0.00339
    },
-   "last_tracked": "2026-12-10T18:20:26.264486+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517338+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:10:14.719386+00:00",
    "pocs": [],
@@ -29458,7 +29981,7 @@
     "2026-12-09": 0.00409,
     "2026-12-10": 0.00409
    },
-   "last_tracked": "2026-12-10T18:20:26.264487+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517340+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:10:08.075610+00:00",
    "pocs": [],
@@ -29474,7 +29997,7 @@
     "2026-12-09": 0.00291,
     "2026-12-10": 0.00428
    },
-   "last_tracked": "2026-12-10T18:20:26.264489+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517341+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:10:00.871888+00:00",
    "pocs": [],
@@ -29490,7 +30013,7 @@
     "2026-12-09": 0.00376,
     "2026-12-10": 0.00392
    },
-   "last_tracked": "2026-12-10T18:20:26.264490+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517342+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:09:54.219610+00:00",
    "pocs": [],
@@ -29506,7 +30029,7 @@
     "2026-12-09": 0.00366,
     "2026-12-10": 0.00443
    },
-   "last_tracked": "2026-12-10T18:20:26.264491+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517344+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:09:47.572608+00:00",
    "pocs": [],
@@ -29522,7 +30045,7 @@
     "2026-12-09": 0.00378,
     "2026-12-10": 0.00433
    },
-   "last_tracked": "2026-12-10T18:20:26.264493+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517345+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:09:40.944991+00:00",
    "pocs": [],
@@ -29538,7 +30061,7 @@
     "2026-12-09": 0.00408,
     "2026-12-10": 0.0087
    },
-   "last_tracked": "2026-12-10T18:20:26.264494+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517346+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:09:34.313195+00:00",
    "pocs": [],
@@ -29554,7 +30077,7 @@
     "2026-12-09": 0.00366,
     "2026-12-10": 0.00443
    },
-   "last_tracked": "2026-12-10T18:20:26.264496+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517348+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:09:27.678455+00:00",
    "pocs": [],
@@ -29570,7 +30093,7 @@
     "2026-12-09": 0.00366,
     "2026-12-10": 0.00443
    },
-   "last_tracked": "2026-12-10T18:20:26.264497+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517349+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:09:21.054656+00:00",
    "pocs": [],
@@ -29586,7 +30109,7 @@
     "2026-12-09": 0.00409,
     "2026-12-10": 0.0087
    },
-   "last_tracked": "2026-12-10T18:20:26.264498+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517350+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:09:14.444946+00:00",
    "pocs": [],
@@ -29602,7 +30125,7 @@
     "2026-12-09": 0.00571,
     "2026-12-10": 0.00487
    },
-   "last_tracked": "2026-12-10T18:20:26.264500+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517352+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:09:07.777611+00:00",
    "pocs": [],
@@ -29618,7 +30141,7 @@
     "2026-12-09": 0.00338,
     "2026-12-10": 0.00409
    },
-   "last_tracked": "2026-12-10T18:20:26.264501+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517353+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:09:00.734445+00:00",
    "pocs": [],
@@ -29634,7 +30157,7 @@
     "2026-12-09": 0.00408,
     "2026-12-10": 0.00495
    },
-   "last_tracked": "2026-12-10T18:20:26.264502+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517355+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:08:34.560835+00:00",
    "pocs": [],
@@ -29650,7 +30173,7 @@
     "2026-12-09": 0.00305,
     "2026-12-10": 0.00305
    },
-   "last_tracked": "2026-12-10T18:20:26.264504+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517356+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:08:27.905030+00:00",
    "pocs": [],
@@ -29666,7 +30189,7 @@
     "2026-12-09": 0.00366,
     "2026-12-10": 0.00404
    },
-   "last_tracked": "2026-12-10T18:20:26.264505+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517358+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:08:21.238655+00:00",
    "pocs": [],
@@ -29682,7 +30205,7 @@
     "2026-12-09": 0.00366,
     "2026-12-10": 0.00404
    },
-   "last_tracked": "2026-12-10T18:20:26.264506+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517359+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:08:14.612800+00:00",
    "pocs": [],
@@ -29698,7 +30221,7 @@
     "2026-12-09": 0.00448,
     "2026-12-10": 0.00791
    },
-   "last_tracked": "2026-12-10T18:20:26.264508+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517360+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:08:07.992995+00:00",
    "pocs": [],
@@ -29714,7 +30237,7 @@
     "2026-12-09": 0.00324,
     "2026-12-10": 0.00324
    },
-   "last_tracked": "2026-12-10T18:20:26.264509+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517362+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:08:01.320110+00:00",
    "pocs": [],
@@ -29730,7 +30253,7 @@
     "2026-12-09": 0.00366,
     "2026-12-10": 0.00404
    },
-   "last_tracked": "2026-12-10T18:20:26.264510+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517363+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:07:54.438279+00:00",
    "pocs": [],
@@ -29746,7 +30269,7 @@
     "2026-12-09": 0.00407,
     "2026-12-10": 0.0043
    },
-   "last_tracked": "2026-12-10T18:20:26.264511+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517364+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:07:47.805212+00:00",
    "pocs": [],
@@ -29762,7 +30285,7 @@
     "2026-12-09": 0.00333,
     "2026-12-10": 0.00273
    },
-   "last_tracked": "2026-12-10T18:20:26.264513+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517366+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:07:41.151392+00:00",
    "pocs": [],
@@ -29778,7 +30301,7 @@
     "2026-12-09": 0.0048,
     "2026-12-10": 0.00884
    },
-   "last_tracked": "2026-12-10T18:20:26.264514+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517368+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:07:34.508909+00:00",
    "pocs": [],
@@ -29794,7 +30317,7 @@
     "2026-12-09": 0.00571,
     "2026-12-10": 0.00571
    },
-   "last_tracked": "2026-12-10T18:20:26.264515+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517369+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:07:27.876951+00:00",
    "pocs": [],
@@ -29810,7 +30333,7 @@
     "2026-12-09": 0.00378,
     "2026-12-10": 0.00368
    },
-   "last_tracked": "2026-12-10T18:20:26.264516+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517371+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:07:21.234620+00:00",
    "pocs": [],
@@ -29826,7 +30349,7 @@
     "2026-12-09": 0.00222,
     "2026-12-10": 0.00222
    },
-   "last_tracked": "2026-12-10T18:20:26.264518+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517373+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:07:14.524142+00:00",
    "pocs": [],
@@ -29842,7 +30365,7 @@
     "2026-12-09": 0.00333,
     "2026-12-10": 0.00308
    },
-   "last_tracked": "2026-12-10T18:20:26.264519+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517374+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:07:07.880996+00:00",
    "pocs": [],
@@ -29858,7 +30381,7 @@
     "2026-12-09": 0.00377,
     "2026-12-10": 0.00438
    },
-   "last_tracked": "2026-12-10T18:20:26.264520+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517376+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:07:01.179335+00:00",
    "pocs": [],
@@ -29874,7 +30397,7 @@
     "2026-12-09": 0.00571,
     "2026-12-10": 0.00571
    },
-   "last_tracked": "2026-12-10T18:20:26.264521+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517377+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:06:54.487643+00:00",
    "pocs": [],
@@ -29890,7 +30413,7 @@
     "2026-12-09": 0.0033,
     "2026-12-10": 0.0033
    },
-   "last_tracked": "2026-12-10T18:20:26.264523+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517379+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:06:47.844155+00:00",
    "pocs": [],
@@ -29906,7 +30429,7 @@
     "2026-12-09": 0.00366,
     "2026-12-10": 0.00366
    },
-   "last_tracked": "2026-12-10T18:20:26.264524+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517380+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:06:41.219182+00:00",
    "pocs": [],
@@ -29922,7 +30445,7 @@
     "2026-12-09": 0.00366,
     "2026-12-10": 0.00366
    },
-   "last_tracked": "2026-12-10T18:20:26.264525+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517381+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:06:34.389561+00:00",
    "pocs": [],
@@ -29938,7 +30461,7 @@
     "2026-12-09": 0.00411,
     "2026-12-10": 0.00752
    },
-   "last_tracked": "2026-12-10T18:20:26.264526+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517383+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:06:27.769428+00:00",
    "pocs": [],
@@ -29954,7 +30477,7 @@
     "2026-12-09": 0.00366,
     "2026-12-10": 0.00366
    },
-   "last_tracked": "2026-12-10T18:20:26.264528+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517384+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:06:21.121219+00:00",
    "pocs": [],
@@ -29970,7 +30493,7 @@
     "2026-12-09": 0.00306,
     "2026-12-10": 0.00306
    },
-   "last_tracked": "2026-12-10T18:20:26.264529+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517385+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:06:14.474039+00:00",
    "pocs": [],
@@ -29986,7 +30509,7 @@
     "2026-12-09": 0.00369,
     "2026-12-10": 0.00369
    },
-   "last_tracked": "2026-12-10T18:20:26.264530+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517387+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:10:58.598868+00:00",
    "pocs": [],
@@ -30002,7 +30525,7 @@
     "2026-12-09": 0.00324,
     "2026-12-10": 0.00324
    },
-   "last_tracked": "2026-12-10T18:20:26.264531+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517388+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:06:07.858290+00:00",
    "pocs": [],
@@ -30018,7 +30541,7 @@
     "2026-12-09": 0.00393,
     "2026-12-10": 0.00369
    },
-   "last_tracked": "2026-12-10T18:20:26.264533+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517390+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:06:01.216389+00:00",
    "pocs": [],
@@ -30034,7 +30557,7 @@
     "2026-12-09": 0.00294,
     "2026-12-10": 0.00281
    },
-   "last_tracked": "2026-12-10T18:20:26.264534+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517391+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:05:54.341052+00:00",
    "pocs": [],
@@ -30050,7 +30573,7 @@
     "2026-12-09": 0.00404,
     "2026-12-10": 0.00396
    },
-   "last_tracked": "2026-12-10T18:20:26.264535+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517392+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:05:47.692323+00:00",
    "pocs": [],
@@ -30066,7 +30589,7 @@
     "2026-12-09": 0.00649,
     "2026-12-10": 0.00649
    },
-   "last_tracked": "2026-12-10T18:20:26.264537+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517394+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:10:51.973971+00:00",
    "pocs": [],
@@ -30082,7 +30605,7 @@
     "2026-12-09": 0.00409,
     "2026-12-10": 0.00409
    },
-   "last_tracked": "2026-12-10T18:20:26.264538+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517395+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T13:05:40.998291+00:00",
    "pocs": [],
@@ -30098,7 +30621,7 @@
     "2026-12-09": 0.00725,
     "2026-12-10": 0.00725
    },
-   "last_tracked": "2026-12-10T18:20:26.264539+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517396+00:00",
    "nvd": {
     "cvss": {
      "score": 9.6,
@@ -30133,7 +30656,7 @@
     "2026-12-09": 0.00366,
     "2026-12-10": 0.00366
    },
-   "last_tracked": "2026-12-10T18:20:26.264541+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517398+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -30168,7 +30691,7 @@
     "2026-12-09": 0.00366,
     "2026-12-10": 0.00369
    },
-   "last_tracked": "2026-12-10T18:20:26.264542+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517399+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:10:45.392269+00:00",
    "pocs": [],
@@ -30184,7 +30707,7 @@
     "2026-12-09": 0.00366,
     "2026-12-10": 0.00366
    },
-   "last_tracked": "2026-12-10T18:20:26.264543+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517400+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -30219,7 +30742,7 @@
     "2026-12-09": 0.00305,
     "2026-12-10": 0.00305
    },
-   "last_tracked": "2026-12-10T18:20:26.264545+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517402+00:00",
    "nvd": {
     "cvss": null,
     "cwes": [
@@ -30248,7 +30771,7 @@
    "epss_history": {
     "2026-12-10": 0.0166
    },
-   "last_tracked": "2026-12-10T18:20:26.264546+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517403+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -30283,7 +30806,7 @@
     "2026-12-09": 0.03348,
     "2026-12-10": 0.03348
    },
-   "last_tracked": "2026-12-10T18:20:26.264547+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517404+00:00",
    "nvd": {
     "cvss": {
      "score": 7.2,
@@ -30309,7 +30832,28 @@
    "pocs_fetched": "2026-12-09T08:12:19.964330+00:00"
   },
   "CVE-2026-142466": {
-   "last_tracked": "2026-12-10T18:20:26.264549+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517406+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 6.9,
+     "severity": "MEDIUM",
+     "vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:N/VI:L/VA:L/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X",
+     "version": "4.0"
+    },
+    "cwes": [
+     "CWE-306"
+    ],
+    "description": "When S2OPC runs as a Discovery Server, RegisterServer2 is accepted on SecurityPolicy None channels, and the ServerUri is not checked against the caller's certificate.",
+    "products": [
+     {
+      "product": "S2OPC",
+      "vendor": "Systerel"
+     }
+    ],
+    "published": "2026-12-11T03:20:22.530",
+    "status": "Deferred"
+   },
+   "nvd_fetched": "2026-12-11T08:05:34.618626+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-10T18:20:22.535716+00:00"
   },
@@ -30323,7 +30867,7 @@
     "2026-12-09": 0.0138,
     "2026-12-10": 0.0138
    },
-   "last_tracked": "2026-12-10T18:20:26.264550+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517407+00:00",
    "nvd": {
     "cvss": {
      "score": 9.9,
@@ -30359,7 +30903,7 @@
     "2026-12-09": 0.00295,
     "2026-12-10": 0.00295
    },
-   "last_tracked": "2026-12-10T18:20:26.264551+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517409+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -30438,7 +30982,7 @@
     "2026-12-09": 0.09176,
     "2026-12-10": 0.99064
    },
-   "last_tracked": "2026-12-10T18:20:26.264553+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517410+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -30496,7 +31040,7 @@
    "epss_history": {
     "2026-12-10": 0.00164
    },
-   "last_tracked": "2026-12-10T18:20:26.264554+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517412+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -30520,7 +31064,7 @@
    "pocs_fetched": "2026-12-10T18:20:22.634805+00:00"
   },
   "CVE-2026-143295": {
-   "last_tracked": "2026-12-10T18:20:26.264556+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517413+00:00",
    "nvd": {
     "cvss": null,
     "cwes": [],
@@ -30542,7 +31086,7 @@
    "epss_history": {
     "2026-12-10": 0.00164
    },
-   "last_tracked": "2026-12-10T18:20:26.264558+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517414+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -30585,7 +31129,7 @@
     "2026-12-09": 0.00796,
     "2026-12-10": 0.00796
    },
-   "last_tracked": "2026-12-10T18:20:26.264559+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517416+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -30640,7 +31184,7 @@
     "2026-12-09": 0.0067,
     "2026-12-10": 0.0067
    },
-   "last_tracked": "2026-12-10T18:20:26.264561+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517417+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T18:05:57.323765+00:00",
    "pocs": [],
@@ -30656,7 +31200,7 @@
     "2026-12-09": 0.00377,
     "2026-12-10": 0.00377
    },
-   "last_tracked": "2026-12-10T18:20:26.264562+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517419+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T18:05:50.681179+00:00",
    "pocs": [],
@@ -30672,7 +31216,7 @@
     "2026-12-09": 0.00559,
     "2026-12-10": 0.00559
    },
-   "last_tracked": "2026-12-10T18:20:26.264563+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517420+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -30751,7 +31295,7 @@
     "2026-12-09": 0.00692,
     "2026-12-10": 0.00692
    },
-   "last_tracked": "2026-12-10T18:20:26.264565+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517422+00:00",
    "nvd": {
     "cvss": {
      "score": 8.0,
@@ -30830,7 +31374,7 @@
     "2026-12-09": 0.01333,
     "2026-12-10": 0.01333
    },
-   "last_tracked": "2026-12-10T18:20:26.264566+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517423+00:00",
    "nvd": {
     "cvss": {
      "score": 8.0,
@@ -30909,7 +31453,7 @@
     "2026-12-09": 0.01494,
     "2026-12-10": 0.01494
    },
-   "last_tracked": "2026-12-10T18:20:26.264567+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517425+00:00",
    "nvd": {
     "cvss": {
      "score": 9.0,
@@ -30988,7 +31532,7 @@
     "2026-12-09": 0.00282,
     "2026-12-10": 0.00282
    },
-   "last_tracked": "2026-12-10T18:20:26.264569+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517426+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -31042,7 +31586,7 @@
    "epss_history": {
     "2026-12-10": 0.0249
    },
-   "last_tracked": "2026-12-10T18:20:26.264570+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517427+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T18:06:19.670651+00:00",
    "pocs": [],
@@ -31058,7 +31602,7 @@
     "2026-12-09": 0.00388,
     "2026-12-10": 0.00388
    },
-   "last_tracked": "2026-12-10T18:20:26.264571+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517429+00:00",
    "nvd": {
     "cvss": {
      "score": 3.7,
@@ -31093,7 +31637,7 @@
     "2026-12-09": 0.00267,
     "2026-12-10": 0.00267
    },
-   "last_tracked": "2026-12-10T18:20:26.264572+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517430+00:00",
    "nvd": {
     "cvss": {
      "score": 8.2,
@@ -31173,7 +31717,7 @@
     "2026-12-09": 0.03058,
     "2026-12-10": 0.03058
    },
-   "last_tracked": "2026-12-10T18:20:26.264574+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517431+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-07T08:05:50.604861+00:00",
    "pocs": [
@@ -31204,7 +31748,7 @@
     "2026-12-09": 0.01317,
     "2026-12-10": 0.10903
    },
-   "last_tracked": "2026-12-10T18:20:26.264575+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517433+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -31283,7 +31827,7 @@
     "2026-12-09": 0.00408,
     "2026-12-10": 0.00408
    },
-   "last_tracked": "2026-12-10T18:20:26.264576+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517434+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-08T18:05:43.981782+00:00",
    "pocs": [],
@@ -31298,7 +31842,7 @@
    "epss_history": {
     "2026-12-10": 0.04357
    },
-   "last_tracked": "2026-12-10T18:20:26.264578+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517435+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T18:05:52.432512+00:00",
    "pocs": [],
@@ -31314,7 +31858,7 @@
     "2026-12-09": 0.00357,
     "2026-12-10": 0.00357
    },
-   "last_tracked": "2026-12-10T18:20:26.264579+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517437+00:00",
    "nvd": {
     "cvss": {
      "score": 7.0,
@@ -31349,7 +31893,7 @@
     "2026-12-09": 0.00198,
     "2026-12-10": 0.00198
    },
-   "last_tracked": "2026-12-10T18:20:26.264580+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517438+00:00",
    "nvd": {
     "cvss": {
      "score": 7.4,
@@ -31383,7 +31927,7 @@
    "epss_history": {
     "2026-12-10": 0.00991
    },
-   "last_tracked": "2026-12-10T18:20:26.264582+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517439+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -31430,7 +31974,7 @@
     "2026-12-09": 0.00267,
     "2026-12-10": 0.00401
    },
-   "last_tracked": "2026-12-10T18:20:26.264583+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517441+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:09:25.983068+00:00",
    "pocs": [],
@@ -31446,7 +31990,7 @@
     "2026-12-09": 0.00237,
     "2026-12-10": 0.00338
    },
-   "last_tracked": "2026-12-10T18:20:26.264584+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517442+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:09:19.354773+00:00",
    "pocs": [],
@@ -31462,7 +32006,7 @@
     "2026-12-09": 0.00427,
     "2026-12-10": 0.00419
    },
-   "last_tracked": "2026-12-10T18:20:26.264586+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517443+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:09:12.768330+00:00",
    "pocs": [],
@@ -31478,7 +32022,7 @@
     "2026-12-09": 0.00377,
     "2026-12-10": 0.00334
    },
-   "last_tracked": "2026-12-10T18:20:26.264587+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517444+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:09:06.183527+00:00",
    "pocs": [],
@@ -31494,7 +32038,7 @@
     "2026-12-09": 0.00237,
     "2026-12-10": 0.00241
    },
-   "last_tracked": "2026-12-10T18:20:26.264588+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517446+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:08:59.494072+00:00",
    "pocs": [],
@@ -31510,7 +32054,7 @@
     "2026-12-09": 0.00237,
     "2026-12-10": 0.00338
    },
-   "last_tracked": "2026-12-10T18:20:26.264589+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517447+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:08:52.921863+00:00",
    "pocs": [],
@@ -31526,7 +32070,7 @@
     "2026-12-09": 0.00209,
     "2026-12-10": 0.00256
    },
-   "last_tracked": "2026-12-10T18:20:26.264591+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517449+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:08:46.335740+00:00",
    "pocs": [],
@@ -31542,7 +32086,7 @@
     "2026-12-09": 0.00209,
     "2026-12-10": 0.00227
    },
-   "last_tracked": "2026-12-10T18:20:26.264592+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517450+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:08:39.746078+00:00",
    "pocs": [],
@@ -31558,7 +32102,7 @@
     "2026-12-09": 0.00237,
     "2026-12-10": 0.00338
    },
-   "last_tracked": "2026-12-10T18:20:26.264593+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517451+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:08:33.190485+00:00",
    "pocs": [],
@@ -31574,7 +32118,7 @@
     "2026-12-09": 0.00237,
     "2026-12-10": 0.00338
    },
-   "last_tracked": "2026-12-10T18:20:26.264595+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517452+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:08:26.475962+00:00",
    "pocs": [],
@@ -31590,7 +32134,7 @@
     "2026-12-09": 0.00237,
     "2026-12-10": 0.00338
    },
-   "last_tracked": "2026-12-10T18:20:26.264596+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517454+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:08:13.458384+00:00",
    "pocs": [],
@@ -31606,7 +32150,7 @@
     "2026-12-09": 0.00414,
     "2026-12-10": 0.00347
    },
-   "last_tracked": "2026-12-10T18:20:26.264597+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517455+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:08:06.877990+00:00",
    "pocs": [],
@@ -31622,7 +32166,7 @@
     "2026-12-09": 0.00237,
     "2026-12-10": 0.00338
    },
-   "last_tracked": "2026-12-10T18:20:26.264599+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517457+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:08:00.308775+00:00",
    "pocs": [],
@@ -31638,7 +32182,7 @@
     "2026-12-09": 0.0022,
     "2026-12-10": 0.0031
    },
-   "last_tracked": "2026-12-10T18:20:26.264600+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517458+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:07:53.742228+00:00",
    "pocs": [],
@@ -31654,7 +32198,7 @@
     "2026-12-09": 0.00356,
     "2026-12-10": 0.00356
    },
-   "last_tracked": "2026-12-10T18:20:26.264601+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517459+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:07:47.093925+00:00",
    "pocs": [],
@@ -31670,7 +32214,7 @@
     "2026-12-09": 0.00401,
     "2026-12-10": 0.00706
    },
-   "last_tracked": "2026-12-10T18:20:26.264602+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517460+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:07:40.474307+00:00",
    "pocs": [],
@@ -31686,7 +32230,7 @@
     "2026-12-09": 0.00237,
     "2026-12-10": 0.00338
    },
-   "last_tracked": "2026-12-10T18:20:26.264604+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517462+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:07:33.876725+00:00",
    "pocs": [],
@@ -31702,7 +32246,7 @@
     "2026-12-09": 0.00359,
     "2026-12-10": 0.00359
    },
-   "last_tracked": "2026-12-10T18:20:26.264605+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517463+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:07:27.272032+00:00",
    "pocs": [],
@@ -31718,7 +32262,7 @@
     "2026-12-09": 0.00317,
     "2026-12-10": 0.00241
    },
-   "last_tracked": "2026-12-10T18:20:26.264606+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517464+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:07:20.661377+00:00",
    "pocs": [],
@@ -31734,7 +32278,7 @@
     "2026-12-09": 0.00401,
     "2026-12-10": 0.00705
    },
-   "last_tracked": "2026-12-10T18:20:26.264607+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517465+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:07:14.024886+00:00",
    "pocs": [],
@@ -31750,7 +32294,7 @@
     "2026-12-09": 0.0024,
     "2026-12-10": 0.00257
    },
-   "last_tracked": "2026-12-10T18:20:26.264609+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517467+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:07:07.447535+00:00",
    "pocs": [],
@@ -31766,7 +32310,7 @@
     "2026-12-09": 0.00271,
     "2026-12-10": 0.00359
    },
-   "last_tracked": "2026-12-10T18:20:26.264610+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517468+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:07:00.860019+00:00",
    "pocs": [],
@@ -31782,7 +32326,7 @@
     "2026-12-09": 0.00401,
     "2026-12-10": 0.00706
    },
-   "last_tracked": "2026-12-10T18:20:26.264611+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517469+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:06:54.198489+00:00",
    "pocs": [],
@@ -31798,7 +32342,7 @@
     "2026-12-09": 0.00212,
     "2026-12-10": 0.00213
    },
-   "last_tracked": "2026-12-10T18:20:26.264612+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517471+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:06:47.623393+00:00",
    "pocs": [],
@@ -31814,7 +32358,7 @@
     "2026-12-09": 0.00294,
     "2026-12-10": 0.00394
    },
-   "last_tracked": "2026-12-10T18:20:26.264613+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517472+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:06:41.037156+00:00",
    "pocs": [],
@@ -31830,7 +32374,7 @@
     "2026-12-09": 0.00366,
     "2026-12-10": 0.00359
    },
-   "last_tracked": "2026-12-10T18:20:26.264615+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517473+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:06:34.451985+00:00",
    "pocs": [],
@@ -31846,7 +32390,7 @@
     "2026-12-09": 0.00267,
     "2026-12-10": 0.00392
    },
-   "last_tracked": "2026-12-10T18:20:26.264616+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517474+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:06:27.842423+00:00",
    "pocs": [],
@@ -31862,7 +32406,7 @@
     "2026-12-09": 0.00318,
     "2026-12-10": 0.00499
    },
-   "last_tracked": "2026-12-10T18:20:26.264617+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517476+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:06:21.203373+00:00",
    "pocs": [],
@@ -31878,7 +32422,7 @@
     "2026-12-09": 0.00377,
     "2026-12-10": 0.00371
    },
-   "last_tracked": "2026-12-10T18:20:26.264618+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517477+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:06:14.581441+00:00",
    "pocs": [],
@@ -31894,7 +32438,7 @@
     "2026-12-09": 0.0042,
     "2026-12-10": 0.0045
    },
-   "last_tracked": "2026-12-10T18:20:26.264620+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517479+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:06:08.012733+00:00",
    "pocs": [],
@@ -31910,7 +32454,7 @@
     "2026-12-09": 0.00209,
     "2026-12-10": 0.00227
    },
-   "last_tracked": "2026-12-10T18:20:26.264621+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517480+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:06:01.424796+00:00",
    "pocs": [],
@@ -31926,7 +32470,7 @@
     "2026-12-09": 0.00366,
     "2026-12-10": 0.00359
    },
-   "last_tracked": "2026-12-10T18:20:26.264622+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517482+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:05:54.819845+00:00",
    "pocs": [],
@@ -31942,7 +32486,7 @@
     "2026-12-09": 0.00225,
     "2026-12-10": 0.00317
    },
-   "last_tracked": "2026-12-10T18:20:26.264623+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517484+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:05:48.236328+00:00",
    "pocs": [],
@@ -31958,7 +32502,7 @@
     "2026-12-09": 0.00347,
     "2026-12-10": 0.00347
    },
-   "last_tracked": "2026-12-10T18:20:26.264625+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517485+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:05:41.580299+00:00",
    "pocs": [],
@@ -31974,7 +32518,7 @@
     "2026-12-09": 0.00225,
     "2026-12-10": 0.00318
    },
-   "last_tracked": "2026-12-10T18:20:26.264626+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517487+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-09T08:05:35.004260+00:00",
    "pocs": [],
@@ -31989,7 +32533,7 @@
    "epss_history": {
     "2026-12-10": 0.01031
    },
-   "last_tracked": "2026-12-10T18:20:26.264627+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517488+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -32035,7 +32579,7 @@
    "epss_history": {
     "2026-12-10": 0.00683
    },
-   "last_tracked": "2026-12-10T18:20:26.264629+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517490+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -32089,7 +32633,7 @@
     "2026-12-09": 0.01134,
     "2026-12-10": 0.01134
    },
-   "last_tracked": "2026-12-10T18:20:26.264630+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517492+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -32133,7 +32677,7 @@
     "2026-12-09": 0.91485,
     "2026-12-10": 0.91476
    },
-   "last_tracked": "2026-12-10T18:20:26.264631+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517493+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -32269,7 +32813,7 @@
     "2026-12-09": 0.79552,
     "2026-12-10": 0.79552
    },
-   "last_tracked": "2026-12-10T18:20:26.264633+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517494+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -32344,7 +32888,7 @@
     "2026-12-09": 0.93852,
     "2026-12-10": 0.93852
    },
-   "last_tracked": "2026-12-10T18:20:26.264634+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517496+00:00",
    "nvd": {
     "cvss": {
      "score": 9.9,
@@ -32566,7 +33110,7 @@
     "2026-12-09": 0.01036,
     "2026-12-10": 0.01036
    },
-   "last_tracked": "2026-12-10T18:20:26.264637+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517497+00:00",
    "nvd": {
     "cvss": {
      "score": 7.2,
@@ -32690,7 +33234,7 @@
     "2026-12-09": 0.0048,
     "2026-12-10": 0.01474
    },
-   "last_tracked": "2026-12-10T18:20:26.264639+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517499+00:00",
    "nvd": {
     "cvss": {
      "score": 3.5,
@@ -32719,6 +33263,40 @@
    "pocs": [],
    "pocs_fetched": "2026-12-09T18:20:34.656016+00:00"
   },
+  "CVE-2026-24224": {
+   "epss": {
+    "date": "2026-12-10",
+    "percentile": 0.85452,
+    "score": 0.02507
+   },
+   "epss_history": {
+    "2026-12-10": 0.02507
+   },
+   "last_tracked": "2026-12-11T08:09:06.517500+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-829"
+    ],
+    "description": "NVIDIA CUDA-Quantum contains a vulnerability where an attacker could cause an OS command injection. A successful exploit of this vulnerability might lead to code execution, escalation of privileges, information disclosure, data tampering, or denial of service.",
+    "products": [
+     {
+      "product": "CUDA-Quantum",
+      "vendor": "NVIDIA"
+     }
+    ],
+    "published": "2026-12-08T14:19:15.107",
+    "status": "Received"
+   },
+   "nvd_fetched": "2026-12-11T08:08:25.827612+00:00",
+   "pocs": [],
+   "pocs_fetched": "2026-12-11T08:09:06.436861+00:00"
+  },
   "CVE-2026-24849": {
    "epss": {
     "date": "2026-12-10",
@@ -32733,7 +33311,7 @@
     "2026-12-09": 0.02124,
     "2026-12-10": 0.02142
    },
-   "last_tracked": "2026-12-10T18:20:26.264640+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517502+00:00",
    "nvd": {
     "cvss": {
      "score": 6.5,
@@ -32781,7 +33359,7 @@
     "2026-12-09": 0.1002,
     "2026-12-10": 0.1002
    },
-   "last_tracked": "2026-12-10T18:20:26.264641+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517503+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -32803,7 +33381,7 @@
     "published": "2026-02-02T23:16:09.280",
     "status": "Deferred"
    },
-   "nvd_fetched": "2026-12-04T07:19:19.921881+00:00",
+   "nvd_fetched": "2026-12-11T08:08:19.256073+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-10T13:12:56.346844+00:00"
   },
@@ -32825,7 +33403,7 @@
     "2026-12-09": 0.00301,
     "2026-12-10": 0.00301
    },
-   "last_tracked": "2026-12-10T18:20:26.264643+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517505+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -32864,7 +33442,7 @@
     "2026-12-09": 0.02704,
     "2026-12-10": 0.02704
    },
-   "last_tracked": "2026-12-10T18:20:26.264644+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517506+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -32898,7 +33476,7 @@
    "pocs_fetched": "2026-12-09T18:20:34.948360+00:00"
   },
   "CVE-2026-3414": {
-   "last_tracked": "2026-12-10T18:20:26.264646+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517508+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-10T08:10:50.569555+00:00",
    "pocs": [],
@@ -32922,7 +33500,7 @@
     "2026-12-09": 0.84032,
     "2026-12-10": 0.84032
    },
-   "last_tracked": "2026-12-10T18:20:26.264647+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517510+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -32990,7 +33568,7 @@
     "2026-12-09": 0.00885,
     "2026-12-10": 0.00885
    },
-   "last_tracked": "2026-12-10T18:20:26.264648+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517511+00:00",
    "nvd": {
     "cvss": {
      "score": 9.0,
@@ -33071,7 +33649,7 @@
     "2026-12-09": 0.01146,
     "2026-12-10": 0.01146
    },
-   "last_tracked": "2026-12-10T18:20:26.264650+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517512+00:00",
    "nvd": {
     "cvss": {
      "score": 9.0,
@@ -33151,7 +33729,7 @@
     "2026-12-09": 0.7864,
     "2026-12-10": 0.7864
    },
-   "last_tracked": "2026-12-10T18:20:26.264651+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517514+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -33260,7 +33838,7 @@
     "2026-12-09": 0.00434,
     "2026-12-10": 0.00434
    },
-   "last_tracked": "2026-12-10T18:20:26.264653+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517515+00:00",
    "nvd": {
     "cvss": {
      "score": 9.0,
@@ -33309,7 +33887,7 @@
     "2026-12-09": 0.98728,
     "2026-12-10": 0.98728
    },
-   "last_tracked": "2026-12-10T18:20:26.264654+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517517+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -33461,7 +34039,7 @@
     "2026-12-09": 0.57963,
     "2026-12-10": 0.57963
    },
-   "last_tracked": "2026-12-10T18:20:26.264656+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517518+00:00",
    "nvd": {
     "cvss": {
      "score": 6.1,
@@ -33528,7 +34106,7 @@
     "2026-12-09": 0.07131,
     "2026-12-10": 0.07131
    },
-   "last_tracked": "2026-12-10T18:20:26.264657+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517520+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -33624,7 +34202,7 @@
     "2026-12-09": 0.99265,
     "2026-12-10": 0.99265
    },
-   "last_tracked": "2026-12-10T18:20:26.264659+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517521+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -33817,7 +34395,7 @@
     "2026-12-09": 0.00324,
     "2026-12-10": 0.00324
    },
-   "last_tracked": "2026-12-10T18:20:26.264660+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517523+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -33857,7 +34435,7 @@
     "2026-12-09": 0.01399,
     "2026-12-10": 0.01399
    },
-   "last_tracked": "2026-12-10T18:20:26.264662+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517524+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -33903,7 +34481,7 @@
     "2026-12-09": 0.00175,
     "2026-12-10": 0.00175
    },
-   "last_tracked": "2026-12-10T18:20:26.264663+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517526+00:00",
    "nvd": {
     "cvss": {
      "score": 8.4,
@@ -34015,7 +34593,7 @@
     "2026-12-09": 0.00252,
     "2026-12-10": 0.00252
    },
-   "last_tracked": "2026-12-10T18:20:26.264665+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517527+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -34050,7 +34628,7 @@
     "2026-12-09": 0.31693,
     "2026-12-10": 0.31693
    },
-   "last_tracked": "2026-12-10T18:20:26.264666+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517529+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -34268,7 +34846,7 @@
     "2026-12-09": 0.00157,
     "2026-12-10": 0.00407
    },
-   "last_tracked": "2026-12-10T18:20:26.264667+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517530+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -34373,7 +34951,7 @@
     "2026-12-09": 0.02256,
     "2026-12-10": 0.02256
    },
-   "last_tracked": "2026-12-10T18:20:26.264669+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517532+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -34559,7 +35137,7 @@
     "2026-12-09": 0.00284,
     "2026-12-10": 0.00284
    },
-   "last_tracked": "2026-12-10T18:20:26.264670+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517533+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -34584,6 +35162,63 @@
    "pocs": [],
    "pocs_fetched": "2026-12-09T18:20:35.696957+00:00"
   },
+  "CVE-2026-56164": {
+   "epss": {
+    "date": "2026-12-10",
+    "percentile": 0.99568,
+    "score": 0.77317
+   },
+   "epss_history": {
+    "2026-12-10": 0.77317
+   },
+   "last_tracked": "2026-12-11T08:09:06.517535+00:00",
+   "nvd": {
+    "cvss": {
+     "score": 9.8,
+     "severity": "CRITICAL",
+     "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+     "version": "3.1"
+    },
+    "cwes": [
+     "CWE-306"
+    ],
+    "description": "Missing authentication for critical function in Microsoft Office SharePoint allows an unauthorized attacker to elevate privileges over a network.",
+    "products": [
+     {
+      "product": "Microsoft SharePoint Enterprise Server 2016",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft SharePoint Server 2019",
+      "vendor": "Microsoft"
+     },
+     {
+      "product": "Microsoft SharePoint Server Subscription Edition",
+      "vendor": "Microsoft"
+     }
+    ],
+    "published": "2026-07-14T17:17:09.907",
+    "status": "Analyzed"
+   },
+   "nvd_fetched": "2026-12-11T08:08:12.644322+00:00",
+   "pocs": [
+    {
+     "created": "2026-08-06T13:30:07Z",
+     "description": "CVE-2026-56164 is a critical missing-authentication vulnerability affecting on-premises Microsoft SharePoint Server. It allows unauthenticated, remote attackers",
+     "repo": "sam00/POC-CVE-2026-56164-exploit",
+     "stars": 2,
+     "url": "https://github.com/sam00/POC-CVE-2026-56164-exploit"
+    },
+    {
+     "created": "2026-12-07T20:56:37Z",
+     "description": "RCE POC: scanner + exploit for CVE-2026-56164",
+     "repo": "Jonathan1010/CVE-2026-56164",
+     "stars": 0,
+     "url": "https://github.com/Jonathan1010/CVE-2026-56164"
+    }
+   ],
+   "pocs_fetched": "2026-12-11T08:09:06.516240+00:00"
+  },
   "CVE-2026-58072": {
    "epss": {
     "date": "2026-12-10",
@@ -34598,7 +35233,7 @@
     "2026-12-09": 0.00474,
     "2026-12-10": 0.00474
    },
-   "last_tracked": "2026-12-10T18:20:26.264672+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517536+00:00",
    "nvd": {
     "cvss": {
      "score": 9.0,
@@ -34637,7 +35272,7 @@
     "2026-12-09": 0.00317,
     "2026-12-10": 0.00317
    },
-   "last_tracked": "2026-12-10T18:20:26.264673+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517537+00:00",
    "nvd": {
     "cvss": {
      "score": 9.5,
@@ -34688,7 +35323,7 @@
     "2026-12-09": 0.00354,
     "2026-12-10": 0.00354
    },
-   "last_tracked": "2026-12-10T18:20:26.264675+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517538+00:00",
    "nvd": {
     "cvss": {
      "score": 7.7,
@@ -34775,7 +35410,7 @@
     "2026-12-09": 0.07508,
     "2026-12-10": 0.07508
    },
-   "last_tracked": "2026-12-10T18:20:26.264676+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517540+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -34831,7 +35466,7 @@
     "2026-12-09": 0.00619,
     "2026-12-10": 0.00619
    },
-   "last_tracked": "2026-12-10T18:20:26.264678+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517548+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -34872,7 +35507,7 @@
     "2026-12-09": 0.00627,
     "2026-12-10": 0.00627
    },
-   "last_tracked": "2026-12-10T18:20:26.264679+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517549+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -34914,7 +35549,7 @@
     "2026-12-09": 0.00419,
     "2026-12-10": 0.00419
    },
-   "last_tracked": "2026-12-10T18:20:26.264681+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517551+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -34957,7 +35592,7 @@
     "2026-12-09": 0.00171,
     "2026-12-10": 0.00171
    },
-   "last_tracked": "2026-12-10T18:20:26.264682+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517552+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -35008,7 +35643,7 @@
     "2026-12-09": 0.56032,
     "2026-12-10": 0.56032
    },
-   "last_tracked": "2026-12-10T18:20:26.264683+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517553+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -35176,7 +35811,7 @@
     "2026-12-09": 0.0053,
     "2026-12-10": 0.0053
    },
-   "last_tracked": "2026-12-10T18:20:26.264685+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517555+00:00",
    "nvd": {
     "cvss": {
      "score": 6.1,
@@ -35217,7 +35852,7 @@
     "2026-12-09": 0.89128,
     "2026-12-10": 0.89128
    },
-   "last_tracked": "2026-12-10T18:20:26.264686+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517556+00:00",
    "nvd": {
     "cvss": {
      "score": 5.9,
@@ -35238,7 +35873,7 @@
     "published": "2026-07-17T20:17:27.790",
     "status": "Analyzed"
    },
-   "nvd_fetched": "2026-12-04T07:19:13.324757+00:00",
+   "nvd_fetched": "2026-12-11T08:08:05.941478+00:00",
    "pocs": [
     {
      "created": "2026-07-21T17:49:41Z",
@@ -35324,7 +35959,7 @@
     "2026-12-09": 0.5532,
     "2026-12-10": 0.5532
    },
-   "last_tracked": "2026-12-10T18:20:26.264687+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517557+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -35393,7 +36028,7 @@
     "2026-12-09": 0.96261,
     "2026-12-10": 0.96261
    },
-   "last_tracked": "2026-12-10T18:20:26.264689+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517559+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -35414,7 +36049,7 @@
     "published": "2026-07-17T20:17:28.490",
     "status": "Analyzed"
    },
-   "nvd_fetched": "2026-12-04T07:19:06.730905+00:00",
+   "nvd_fetched": "2026-12-11T08:07:59.366733+00:00",
    "pocs": [
     {
      "created": "2026-07-17T20:18:33Z",
@@ -35542,7 +36177,7 @@
     "2026-12-09": 0.93936,
     "2026-12-10": 0.93936
    },
-   "last_tracked": "2026-12-10T18:20:26.264690+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517560+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -35635,7 +36270,7 @@
     "2026-12-09": 0.00437,
     "2026-12-10": 0.00437
    },
-   "last_tracked": "2026-12-10T18:20:26.264692+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517562+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -35707,7 +36342,7 @@
     "2026-12-09": 0.00296,
     "2026-12-10": 0.00296
    },
-   "last_tracked": "2026-12-10T18:20:26.264693+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517563+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -35786,7 +36421,7 @@
     "2026-12-09": 0.01546,
     "2026-12-10": 0.01546
    },
-   "last_tracked": "2026-12-10T18:20:26.264694+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517564+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -35865,7 +36500,7 @@
     "2026-12-09": 0.00467,
     "2026-12-10": 0.00467
    },
-   "last_tracked": "2026-12-10T18:20:26.264696+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517565+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -35979,7 +36614,7 @@
     "2026-12-09": 0.00127,
     "2026-12-10": 0.00127
    },
-   "last_tracked": "2026-12-10T18:20:26.264697+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517567+00:00",
    "nvd": {
     "cvss": {
      "score": 7.3,
@@ -36246,7 +36881,7 @@
     "2026-12-09": 0.00585,
     "2026-12-10": 0.00585
    },
-   "last_tracked": "2026-12-10T18:20:26.264699+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517568+00:00",
    "nvd": {
     "cvss": {
      "score": 8.1,
@@ -36330,7 +36965,7 @@
     "2026-12-09": 0.76619,
     "2026-12-10": 0.76619
    },
-   "last_tracked": "2026-12-10T18:20:26.264701+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517570+00:00",
    "nvd": {
     "cvss": {
      "score": 8.9,
@@ -36546,7 +37181,7 @@
     "2026-12-09": 0.4016,
     "2026-12-10": 0.4016
    },
-   "last_tracked": "2026-12-10T18:20:26.264702+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517571+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -36618,7 +37253,7 @@
     "2026-12-09": 0.02697,
     "2026-12-10": 0.02697
    },
-   "last_tracked": "2026-12-10T18:20:26.264703+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517572+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -36717,7 +37352,7 @@
     "2026-12-09": 0.06616,
     "2026-12-10": 0.06616
    },
-   "last_tracked": "2026-12-10T18:20:26.264705+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517574+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -36760,7 +37395,7 @@
     "2026-12-09": 0.29775,
     "2026-12-10": 0.29775
    },
-   "last_tracked": "2026-12-10T18:20:26.264706+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517575+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -36828,7 +37463,7 @@
     "2026-12-09": 0.32436,
     "2026-12-10": 0.32436
    },
-   "last_tracked": "2026-12-10T18:20:26.264708+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517576+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -36875,7 +37510,7 @@
     "2026-12-09": 0.02527,
     "2026-12-10": 0.02527
    },
-   "last_tracked": "2026-12-10T18:20:26.264709+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517578+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -36963,7 +37598,7 @@
     "2026-12-09": 0.01001,
     "2026-12-10": 0.01001
    },
-   "last_tracked": "2026-12-10T18:20:26.264711+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517579+00:00",
    "nvd": {
     "cvss": {
      "score": 7.1,
@@ -37006,7 +37641,7 @@
     "2026-12-09": 0.00947,
     "2026-12-10": 0.00947
    },
-   "last_tracked": "2026-12-10T18:20:26.264712+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517581+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -37049,7 +37684,7 @@
     "2026-12-09": 0.01317,
     "2026-12-10": 0.01317
    },
-   "last_tracked": "2026-12-10T18:20:26.264714+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517582+00:00",
    "nvd": {
     "cvss": {
      "score": 9.9,
@@ -37093,7 +37728,7 @@
     "2026-12-09": 0.0033,
     "2026-12-10": 0.0033
    },
-   "last_tracked": "2026-12-10T18:20:26.264715+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517583+00:00",
    "nvd": {
     "cvss": {
      "score": 8.7,
@@ -37136,7 +37771,7 @@
     "2026-12-09": 0.00109,
     "2026-12-10": 0.00109
    },
-   "last_tracked": "2026-12-10T18:20:26.264717+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517584+00:00",
    "nvd": {
     "cvss": {
      "score": 6.8,
@@ -37175,7 +37810,7 @@
     "2026-12-09": 0.00996,
     "2026-12-10": 0.00996
    },
-   "last_tracked": "2026-12-10T18:20:26.264718+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517586+00:00",
    "nvd": {
     "cvss": {
      "score": 10.0,
@@ -37392,7 +38027,7 @@
     "2026-12-09": 0.00161,
     "2026-12-10": 0.00161
    },
-   "last_tracked": "2026-12-10T18:20:26.264720+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517587+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -37432,7 +38067,7 @@
     "2026-12-09": 0.00295,
     "2026-12-10": 0.00295
    },
-   "last_tracked": "2026-12-10T18:20:26.264721+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517589+00:00",
    "nvd": {
     "cvss": {
      "score": 7.8,
@@ -37461,7 +38096,7 @@
     "published": "2026-09-17T23:18:53.763",
     "status": "Analyzed"
    },
-   "nvd_fetched": "2026-12-04T07:19:00.175176+00:00",
+   "nvd_fetched": "2026-12-11T08:07:52.806423+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-10T13:12:57.066478+00:00"
   },
@@ -37479,7 +38114,7 @@
     "2026-12-09": 0.04833,
     "2026-12-10": 0.04833
    },
-   "last_tracked": "2026-12-10T18:20:26.264722+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517590+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -37504,7 +38139,7 @@
     "published": "2026-12-03T15:17:16.633",
     "status": "Analyzed"
    },
-   "nvd_fetched": "2026-12-04T07:18:53.609920+00:00",
+   "nvd_fetched": "2026-12-11T08:07:46.232324+00:00",
    "pocs": [],
    "pocs_fetched": "2026-12-10T13:12:57.375875+00:00"
   },
@@ -37524,7 +38159,7 @@
     "2026-12-09": 0.00275,
     "2026-12-10": 0.00275
    },
-   "last_tracked": "2026-12-10T18:20:26.264724+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517593+00:00",
    "nvd": {
     "cvss": {
      "score": 6.9,
@@ -37871,7 +38506,7 @@
     "2026-12-09": 0.79097,
     "2026-12-10": 0.83116
    },
-   "last_tracked": "2026-12-10T18:20:26.264725+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517595+00:00",
    "nvd": {
     "cvss": {
      "score": 9.5,
@@ -38016,7 +38651,7 @@
     "2026-12-09": 0.76566,
     "2026-12-10": 0.76566
    },
-   "last_tracked": "2026-12-10T18:20:26.264727+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517597+00:00",
    "nvd": {
     "cvss": {
      "score": 9.5,
@@ -38092,7 +38727,7 @@
     "2026-12-09": 0.00498,
     "2026-12-10": 0.00498
    },
-   "last_tracked": "2026-12-10T18:20:26.264728+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517599+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -38135,7 +38770,7 @@
     "2026-12-09": 0.69493,
     "2026-12-10": 0.69493
    },
-   "last_tracked": "2026-12-10T18:20:26.264730+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517601+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -38228,7 +38863,7 @@
     "2026-12-09": 0.37584,
     "2026-12-10": 0.37584
    },
-   "last_tracked": "2026-12-10T18:20:26.264732+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517602+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -38322,7 +38957,7 @@
     "2026-12-09": 0.90766,
     "2026-12-10": 0.90766
    },
-   "last_tracked": "2026-12-10T18:20:26.264734+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517603+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -38433,7 +39068,7 @@
    "pocs_fetched": "2026-12-09T18:20:37.811970+00:00"
   },
   "CVE-2026-91031": {
-   "last_tracked": "2026-12-10T18:20:26.264735+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517605+00:00",
    "nvd": {},
    "nvd_fetched": "2026-12-10T18:12:09.904093+00:00",
    "pocs": [],
@@ -38450,7 +39085,7 @@
     "2026-12-09": 0.00422,
     "2026-12-10": 0.00422
    },
-   "last_tracked": "2026-12-10T18:20:26.264736+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517606+00:00",
    "nvd": {
     "cvss": {
      "score": 9.1,
@@ -38575,7 +39210,7 @@
     "2026-12-09": 0.00319,
     "2026-12-10": 0.00319
    },
-   "last_tracked": "2026-12-10T18:20:26.264738+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517608+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -38615,7 +39250,7 @@
     "2026-12-09": 0.00319,
     "2026-12-10": 0.00319
    },
-   "last_tracked": "2026-12-10T18:20:26.264739+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517609+00:00",
    "nvd": {
     "cvss": {
      "score": 5.3,
@@ -38655,7 +39290,7 @@
     "2026-12-09": 0.00344,
     "2026-12-10": 0.00344
    },
-   "last_tracked": "2026-12-10T18:20:26.264740+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517610+00:00",
    "nvd": {
     "cvss": {
      "score": 7.5,
@@ -38694,7 +39329,7 @@
     "2026-12-09": 0.02149,
     "2026-12-10": 0.02149
    },
-   "last_tracked": "2026-12-10T18:20:26.264742+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517612+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -38733,7 +39368,7 @@
     "2026-12-09": 0.00758,
     "2026-12-10": 0.00758
    },
-   "last_tracked": "2026-12-10T18:20:26.264743+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517613+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -38776,7 +39411,7 @@
     "2026-12-09": 0.01097,
     "2026-12-10": 0.01097
    },
-   "last_tracked": "2026-12-10T18:20:26.264745+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517614+00:00",
    "nvd": {
     "cvss": {
      "score": 9.0,
@@ -38811,7 +39446,7 @@
     "2026-12-09": 0.00949,
     "2026-12-10": 0.00949
    },
-   "last_tracked": "2026-12-10T18:20:26.264747+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517615+00:00",
    "nvd": {
     "cvss": {
      "score": 9.3,
@@ -39330,7 +39965,7 @@
     "2026-12-09": 0.01459,
     "2026-12-10": 0.01459
    },
-   "last_tracked": "2026-12-10T18:20:26.264748+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517617+00:00",
    "nvd": {
     "cvss": {
      "score": 8.5,
@@ -39374,7 +40009,7 @@
     "2026-12-09": 0.00152,
     "2026-12-10": 0.00152
    },
-   "last_tracked": "2026-12-10T18:20:26.264750+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517618+00:00",
    "nvd": {
     "cvss": {
      "score": 8.8,
@@ -39417,7 +40052,7 @@
     "2026-12-09": 0.01699,
     "2026-12-10": 0.01699
    },
-   "last_tracked": "2026-12-10T18:20:26.264751+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517620+00:00",
    "nvd": {
     "cvss": {
      "score": 9.5,
@@ -39491,7 +40126,7 @@
     "2026-12-09": 0.00479,
     "2026-12-10": 0.00479
    },
-   "last_tracked": "2026-12-10T18:20:26.264752+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517621+00:00",
    "nvd": {
     "cvss": null,
     "cwes": [],
@@ -39577,7 +40212,7 @@
     "2026-12-09": 0.86655,
     "2026-12-10": 0.86655
    },
-   "last_tracked": "2026-12-10T18:20:26.264754+00:00",
+   "last_tracked": "2026-12-11T08:09:06.517622+00:00",
    "nvd": {
     "cvss": {
      "score": 9.8,
@@ -39821,5 +40456,5 @@
    "pocs_fetched": "2026-11-30T21:29:59.641453+00:00"
   }
  },
- "epss_date": "2026-12-10"
+ "epss_date": "2026-12-11"
 }
