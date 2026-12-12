@@ -1938,6 +1938,30 @@
    "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
   },
+  "170d055c07313449": {
+   "ai_failed": true,
+   "collected": "2026-12-12T08:05:29.135235+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T21:22:00+00:00",
+   "source": "The Record",
+   "title": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+   "url": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies"
+  },
   "1726a447b5551293": {
    "ai_failed": true,
    "collected": "2026-12-09T13:05:32.353609+00:00",
@@ -4156,6 +4180,39 @@
    "source": "Sekoia",
    "title": "The Future Of The SOC Is Deployment Freedom",
    "url": "https://www.sekoia.com/blog/the-future-of-soc-deployment-freedom"
+  },
+  "2c53f46bb35d5397": {
+   "ai_failed": true,
+   "collected": "2026-12-12T08:05:29.973864+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "APT41"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T18:55:00+00:00",
+   "source": "The Record",
+   "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+   "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident"
   },
   "2cde4a64c5deb9d2": {
    "collected": "2026-11-30T20:17:04.511754+00:00",
@@ -8127,6 +8184,33 @@
    "source": "The Hacker News",
    "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
    "url": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html"
+  },
+  "48aed1f145d62d90": {
+   "ai_failed": true,
+   "collected": "2026-12-12T08:05:28.238869+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-105519",
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-12T03:20:24+00:00",
+   "source": "Microsoft Security",
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
   },
   "4939b7216228d009": {
    "ai_failed": true,
@@ -15488,6 +15572,31 @@
    "title": "Who Runs the Ransomware Group Qilin?",
    "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/"
   },
+  "8df47c6e1f14b2ae": {
+   "ai_failed": true,
+   "collected": "2026-12-12T08:05:29.413423+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T21:02:00+00:00",
+   "source": "The Record",
+   "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+   "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers"
+  },
   "8ec3d30069e3d515": {
    "collected": "2026-12-04T07:17:31.236876+00:00",
    "extraction": {
@@ -18313,6 +18422,31 @@
    "source": "CISA Advisories",
    "title": "WAGO OS Linux",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
+  },
+  "9def35a31bcaf6d1": {
+   "ai_failed": true,
+   "collected": "2026-12-12T08:05:29.706890+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T19:44:00+00:00",
+   "source": "The Record",
+   "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
+   "url": "https://therecord.media/nasem-report-rejects-idea-cyber-force"
   },
   "9ece3c5e23a8c037": {
    "collected": "2026-12-08T13:05:33.491790+00:00",
@@ -21879,6 +22013,28 @@
    "source": "SecurityWeek",
    "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
    "url": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/"
+  },
+  "ba3f53ba5ba504f6": {
+   "ai_failed": true,
+   "collected": "2026-12-12T08:05:30.130210+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-11T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog"
   },
   "ba6d59a117e56993": {
    "collected": "2026-12-08T13:06:16.925905+00:00",
@@ -26545,6 +26701,31 @@
    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
    "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
   },
+  "da14fd7895190653": {
+   "ai_failed": true,
+   "collected": "2026-12-12T08:05:28.813672+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-105519",
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-11T21:40:18+00:00",
+   "source": "Microsoft Security",
+   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+  },
   "daf1d7ce4eb859c6": {
    "ai_failed": true,
    "collected": "2026-12-09T13:05:33.284302+00:00",
@@ -31090,7 +31271,7 @@
     "severity": "critical",
     "story_id": "457c08cf27ea6f55",
     "title": "Drupal site takeover flaw under active exploitation",
-    "urgency": "today"
+    "urgency": "week"
    },
    {
     "action": "Patch both products and rotate all credentials and secrets on any exposed Azure APIM or PingIDM instance.",
@@ -31167,14 +31348,6 @@
   "plain_overview": "Attackers are moving faster, using AI tools and flaws in everyday products like email, websites and identity systems. Quick checks of what we run can show where we may be exposed."
  },
  "runs": [
-  {
-   "at": "2026-11-30T20:33:25.755573+00:00",
-   "seconds": 6.6,
-   "stats": {
-    "left_for_next_run": 0
-   },
-   "usage": null
-  },
   {
    "at": "2026-11-30T20:33:33.358920+00:00",
    "seconds": 7.2,
@@ -31784,6 +31957,20 @@
    "stats": {
     "ai_failed": 14,
     "heuristic": 14
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-12T08:05:23.517024+00:00",
+   "seconds": 90.5,
+   "stats": {
+    "ai_failed": 7,
+    "heuristic": 7
    },
    "usage": {
     "cache_read_input_tokens": 0,
