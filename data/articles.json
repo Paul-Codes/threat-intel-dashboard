@@ -861,6 +861,38 @@
    "title": "Siemens Building Automation and Energy Products",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-01"
   },
+  "0bfc6bbd43947e5f": {
+   "ai_failed": true,
+   "collected": "2026-12-12T13:05:25.593864+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Inception"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-3854"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-12T10:06:50+00:00",
+   "source": "SecurityWeek",
+   "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+   "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/"
+  },
   "0c4445d4ccaf59f7": {
    "collected": "2026-11-30T20:17:18.194713+00:00",
    "extraction": {
@@ -2112,103 +2144,6 @@
    "source": "Unit 42",
    "title": "Attackers Use Autonomous AI to Target Semiconductor, Defense and Civil Society Sectors",
    "url": "https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/"
-  },
-  "19c7ac7450e7a0b0": {
-   "collected": "2026-11-30T20:17:44.291921+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "PHP",
-      "vendor": "PHP",
-      "versions": "PHP 8.1 and older get no official updates; vulnerabilities present since 2012"
-     },
-     {
-      "product": "Brotli",
-      "vendor": "Google",
-      "versions": ""
-     }
-    ],
-    "countries": [
-     "Finland",
-     "Netherlands",
-     "France",
-     "Austria",
-     "Belgium"
-    ],
-    "cves": [
-     "CVE-2026-111497"
-    ],
-    "iocs": [],
-    "malware": [
-     "Mirai"
-    ],
-    "platforms": [
-     "web application",
-     "Linux"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [
-     "Europe"
-    ],
-    "relevant": true,
-    "sectors": [
-     "government",
-     "education",
-     "healthcare",
-     "media",
-     "manufacturing"
-    ],
-    "severity": "critical",
-    "summary": "Sekoia analyses PHP2Shell, two critical PHP core vulnerabilities exploited in the wild from October 17, four days before the October 21 patch, forcing government and institutional sites offline across Europe. It uses this and other cases to show the mean time to exploit is now negative, driven by patch diffing, continuous scanning, exploit commercialisation and AI-assisted vulnerability research.",
-    "techniques": [
-     {
-      "attack_id": "T1190",
-      "behaviour": "Exploitation of PHP core vulnerabilities on internet-facing systems before the patch was available"
-     },
-     {
-      "attack_id": "T1595.002",
-      "behaviour": "Mass scanning for vulnerable exposed PHP instances"
-     }
-    ],
-    "victims": [
-     {
-      "country": "Finland",
-      "organisation": "Government websites",
-      "sector": "government"
-     },
-     {
-      "country": "Netherlands",
-      "organisation": "Government websites",
-      "sector": "government"
-     },
-     {
-      "country": "France",
-      "organisation": "Government websites",
-      "sector": "government"
-     },
-     {
-      "country": "Austria",
-      "organisation": "Austrian universities, voestalpine, Burgenland state portal, Anexia",
-      "sector": "education, manufacturing, government, hosting"
-     },
-     {
-      "country": "Belgium",
-      "organisation": "DPG Media, VUB, several hospitals, national cyber security center website",
-      "sector": "media, education, healthcare, government"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-28T10:22:00+00:00",
-   "source": "Sekoia",
-   "title": "PHP2Shell Was Exploited Before the Patch",
-   "url": "https://www.sekoia.com/blog/php2shell-was-exploited-before-the-patch-expect-more-of-it"
   },
   "1a7aa26c3e9193a4": {
    "collected": "2026-11-30T20:16:51.739734+00:00",
@@ -7390,256 +7325,6 @@
    "source": "SecurityWeek",
    "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
    "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
-  },
-  "4400201e3866f7fb": {
-   "collected": "2026-11-30T20:17:44.548291+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": "China",
-      "attribution": "confirmed",
-      "evidence": "FamousSparrow kept up its monitoring in South America",
-      "motivation": "espionage",
-      "name": "FamousSparrow"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "China",
-      "attribution": "confirmed",
-      "evidence": "SlippyNunchucks deployed its DarkVigil toolset in Sri Lanka against Chinese-speaking individuals",
-      "motivation": "espionage",
-      "name": "SlippyNunchucks"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "Iran",
-      "attribution": "confirmed",
-      "evidence": "FilthyFeline, a subgroup of OilRig, and MuddyWater resumed operations after a quieter period",
-      "motivation": "espionage",
-      "name": "FilthyFeline"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "Iran",
-      "attribution": "confirmed",
-      "evidence": "FilthyFeline, a subgroup of OilRig, and MuddyWater resumed operations after a quieter period",
-      "motivation": "espionage",
-      "name": "MuddyWater"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "Iran",
-      "attribution": "confirmed",
-      "evidence": "previously been compromised by BladedFeline, another OilRig subgroup",
-      "motivation": "espionage",
-      "name": "BladedFeline"
-     },
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "attribution": "confirmed",
-      "evidence": "activity by Arid Viper, a Hamas-affiliated threat actor, against what appears to be the Palestinian Authority’s Ministry of Foreign Affairs",
-      "motivation": "espionage",
-      "name": "Arid Viper"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "North Korea",
-      "attribution": "confirmed",
-      "evidence": "Lazarus resumed targeting of the drone sector, typically using recruitment-themed social engineering",
-      "motivation": "espionage",
-      "name": "Lazarus"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "North Korea",
-      "attribution": "confirmed",
-      "evidence": "We also detected ScarCruft targeting an African country",
-      "motivation": "espionage",
-      "name": "ScarCruft"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "North Korea",
-      "attribution": "confirmed",
-      "evidence": "DeceptiveDevelopment moved from fake job-interview lures to broader software supply-chain compromises",
-      "motivation": "financial",
-      "name": "DeceptiveDevelopment"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "Russia",
-      "attribution": "confirmed",
-      "evidence": "Gamaredon updated its PteroBox file stealer and started using new tools such as PteroPSDoor",
-      "motivation": "espionage",
-      "name": "Gamaredon"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "Russia",
-      "attribution": "confirmed",
-      "evidence": "PhantomCaptcha attempted to deploy spyware, which we named PrincessSpy, on Android devices",
-      "motivation": "espionage",
-      "name": "PhantomCaptcha"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "Belarus",
-      "attribution": "confirmed",
-      "evidence": "FrostyNeighbor attacked a manufacturing company in Ukraine that plays an important role in the country’s transportation sector.",
-      "motivation": "destructive",
-      "name": "FrostyNeighbor"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "Russia",
-      "attribution": "confirmed",
-      "evidence": "Russia-aligned UAC-0099 inserted a decoy request for instructions on building a nuclear weapon into a script comment",
-      "motivation": "espionage",
-      "name": "UAC-0099"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "Iran",
-      "attribution": "mentioned",
-      "evidence": "FilthyFeline, a subgroup of OilRig",
-      "motivation": "espionage",
-      "name": "OilRig"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "Russia",
-      "attribution": "mentioned",
-      "evidence": "new tools such as PteroPSDoor and Turla’s VBScript Rezzuar",
-      "motivation": "espionage",
-      "name": "Turla"
-     }
-    ],
-    "affected": [
-     {
-      "product": "MDaemon mail server",
-      "vendor": "MDaemon",
-      "versions": ""
-     }
-    ],
-    "countries": [
-     "Ukraine",
-     "Israel",
-     "United States",
-     "Taiwan",
-     "Sri Lanka",
-     "Palau",
-     "Uzbekistan",
-     "South Korea",
-     "Palestinian Authority",
-     "South America"
-    ],
-    "cves": [],
-    "iocs": [],
-    "malware": [
-     "DarkVigil",
-     "PteroBox",
-     "PteroPSDoor",
-     "Rezzuar",
-     "PrincessSpy",
-     "HELLAGE",
-     "HELLTAG"
-    ],
-    "platforms": [
-     "Android",
-     "Windows"
-    ],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "yes"
-    },
-    "regions": [
-     "Europe",
-     "Southeast Asia",
-     "Oceania",
-     "Middle East",
-     "South America",
-     "Africa"
-    ],
-    "relevant": true,
-    "sectors": [
-     "government",
-     "defense",
-     "military",
-     "semiconductor",
-     "hospitality",
-     "technology",
-     "cryptocurrency",
-     "drone",
-     "manufacturing",
-     "telecommunications"
-    ],
-    "severity": "high",
-    "summary": "ESET's Q2-Q3 2026 APT report summarizes China-, Iran-, North Korea-, Russia- and Belarus-aligned activity, including intelligence collection, law-enforcement-linked surveillance, drone-sector targeting and the first documented destructive attack by a Belarus-aligned actor in Europe. It also notes APT groups using AI/LLMs to speed up malware development and decoy creation, without substantially reshaping the threat landscape.",
-    "techniques": [
-     {
-      "attack_id": "T1566",
-      "behaviour": "Recruitment-themed social engineering and phishing lures for initial access"
-     },
-     {
-      "attack_id": "T1195",
-      "behaviour": "Software supply-chain compromise injecting malicious code into source code repositories"
-     },
-     {
-      "attack_id": "T1190",
-      "behaviour": "Exploitation of MDaemon mail servers in Ukraine"
-     },
-     {
-      "attack_id": "T1485",
-      "behaviour": "Destructive attack on Ukrainian manufacturing company"
-     }
-    ],
-    "victims": [
-     {
-      "country": "Taiwan",
-      "organisation": "Taiwanese semiconductor organizations",
-      "sector": "semiconductor"
-     },
-     {
-      "country": "Palau",
-      "organisation": "Hotels in Palau",
-      "sector": "hospitality"
-     },
-     {
-      "country": "Sri Lanka",
-      "organisation": "Chinese-speaking individuals connected to fraud schemes",
-      "sector": "individuals"
-     },
-     {
-      "country": "Uzbekistan",
-      "organisation": "Cellular data service provider",
-      "sector": "telecommunications"
-     },
-     {
-      "country": "Palestinian Authority",
-      "organisation": "Palestinian Authority Ministry of Foreign Affairs and Expatriates (or affiliated entity)",
-      "sector": "government"
-     },
-     {
-      "country": "Ukraine",
-      "organisation": "Ukrainian manufacturing company in transportation sector",
-      "sector": "manufacturing"
-     },
-     {
-      "country": "",
-      "organisation": "Drone sector companies",
-      "sector": "drone"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-28T09:45:00+00:00",
-   "source": "ESET WeLiveSecurity",
-   "title": "ESET APT Activity Report Q2 2026–Q3 2026",
-   "url": "https://www.welivesecurity.com/en/eset-research/eset-apt-activity-report-q2-2026-q3-2026/"
   },
   "441d9def7ea5ce0a": {
    "collected": "2026-12-04T07:17:13.559368+00:00",
@@ -18506,137 +18191,27 @@
    "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
    "url": "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts"
   },
-  "9f03b9c501b63676": {
-   "collected": "2026-11-30T20:17:43.949323+00:00",
+  "9fa4544099130afd": {
+   "ai_failed": true,
+   "collected": "2026-12-12T13:05:24.532201+00:00",
    "extraction": {
     "actors": [],
-    "affected": [
-     {
-      "product": "PHP",
-      "vendor": "PHP",
-      "versions": "5.4 through 8.5.11"
-     },
-     {
-      "product": "Linux kernel KSMBD",
-      "vendor": "Linux",
-      "versions": ""
-     },
-     {
-      "product": "LiteLLM",
-      "vendor": "BerriAI",
-      "versions": "1.107.0"
-     },
-     {
-      "product": "Node.js",
-      "vendor": "Node.js",
-      "versions": "before 22.23.4, 24.22.1, 26.12.1"
-     },
-     {
-      "product": "Brotli",
-      "vendor": "Google",
-      "versions": "before 1.2.1"
-     },
-     {
-      "product": "GitLab self-managed",
-      "vendor": "GitLab",
-      "versions": "7.0 through versions prior to 19.5.1, 19.4.3, 19.3.6"
-     },
-     {
-      "product": "emSign intermediate CAs",
-      "vendor": "eMudhra",
-      "versions": ""
-     },
-     {
-      "product": "certifi/pip/uv",
-      "vendor": "Python Software Foundation",
-      "versions": "before certifi 2026.10.19, pip 26.2.2, uv 0.13.4"
-     }
-    ],
-    "countries": [
-     "Netherlands",
-     "Germany",
-     "France",
-     "United States"
-    ],
-    "cves": [
-     "CVE-2026-109618",
-     "CVE-2026-109619",
-     "CVE-2026-111497",
-     "CVE-2026-110264"
-    ],
+    "countries": [],
+    "cves": [],
     "iocs": [],
-    "malware": [
-     "LiteLLM malicious package 1.107.0",
-     "credential stealer",
-     "RAT"
-    ],
-    "platforms": [
-     "Linux",
-     "web application",
-     "other"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [
-     "Europe",
-     "North America"
-    ],
+    "malware": [],
     "relevant": true,
-    "sectors": [
-     "government",
-     "technology",
-     "software development"
-    ],
-    "severity": "high",
-    "summary": "In one week ending October 25, 2026, defenders faced critical flaws in PHP (PHP2Shell), the Linux kernel (KSMBD), Node.js/Brotli, and GitLab, plus a compromised LiteLLM PyPI release and an eMudhra/emSign CA key incident. Real-world exploitation of PHP2Shell was not observed despite 200+ PoCs, while the LiteLLM supply-chain compromise delivered a credential stealer and RAT.",
-    "techniques": [
-     {
-      "attack_id": "T1195.002",
-      "behaviour": "Compromised LiteLLM release pipeline to publish malicious PyPI version and container images"
-     },
-     {
-      "attack_id": "T1528",
-      "behaviour": "Stolen GitHub CLI tokens used to modify release workflow"
-     },
-     {
-      "attack_id": "T1546.018",
-      "behaviour": "Malicious .pth file executes payload at every Python startup"
-     },
-     {
-      "attack_id": "T1555",
-      "behaviour": "Credential stealer payload"
-     },
-     {
-      "attack_id": "T1190",
-      "behaviour": "Unauthenticated RCE in internet-facing PHP and GitLab servers"
-     },
-     {
-      "attack_id": "T1557",
-      "behaviour": "Potential MITM against TLS via compromised emSign intermediate CAs"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "LiteLLM project and users of version 1.107.0",
-      "sector": "technology"
-     },
-     {
-      "country": "Netherlands",
-      "organisation": "Government websites taken offline as a precaution",
-      "sector": "government"
-     }
-    ]
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
    },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-28T10:33:51+00:00",
-   "source": "ESET WeLiveSecurity",
-   "title": "Lessons from cybersecurity Black Week",
-   "url": "https://www.welivesecurity.com/en/business-security/lessons-cybersecurity-black-week/"
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-12T10:53:27+00:00",
+   "source": "The Hacker News",
+   "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+   "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
   },
   "a04bb0b61fc48ec7": {
    "collected": "2026-12-03T08:29:45.513643+00:00",
@@ -20148,6 +19723,31 @@
    "source": "The Hacker News",
    "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
    "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+  },
+  "a998381d83f78eed": {
+   "ai_failed": true,
+   "collected": "2026-12-12T13:05:25.320099+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-105519",
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-12T10:10:06+00:00",
+   "source": "The Hacker News",
+   "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+   "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
   },
   "a9b2747b83a3e347": {
    "collected": "2026-11-30T20:17:38.181167+00:00",
@@ -25625,6 +25225,42 @@
    "source": "The Record",
    "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
    "url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare"
+  },
+  "d304b035c868e58d": {
+   "ai_failed": true,
+   "collected": "2026-12-12T13:05:25.931211+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Turla"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Uroburos",
+     "Kazuar"
+    ],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-12T09:44:28+00:00",
+   "source": "The Hacker News",
+   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+   "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
   },
   "d30b01c02498baa6": {
    "collected": "2026-11-30T20:17:13.510705+00:00",
@@ -31349,14 +30985,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-30T20:33:33.358920+00:00",
-   "seconds": 7.2,
-   "stats": {
-    "left_for_next_run": 0
-   },
-   "usage": null
-  },
-  {
    "at": "2026-11-30T20:36:26.042870+00:00",
    "seconds": 2.8,
    "stats": {
@@ -31971,6 +31599,20 @@
    "stats": {
     "ai_failed": 7,
     "heuristic": 7
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-12T13:05:20.801459+00:00",
+   "seconds": 37.0,
+   "stats": {
+    "ai_failed": 4,
+    "heuristic": 4
    },
    "usage": {
     "cache_read_input_tokens": 0,
