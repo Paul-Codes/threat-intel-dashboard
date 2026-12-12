@@ -10412,169 +10412,6 @@
    "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
    "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet"
   },
-  "682371bfbe60c494": {
-   "collected": "2026-11-30T20:17:43.677927+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [
-       "TGR-CRI-1173"
-      ],
-      "attributed_country": null,
-      "attribution": "confirmed",
-      "evidence": "TGR-CRI-1173 (aka The Gentlemen)",
-      "motivation": "financial",
-      "name": "The Gentlemen"
-     },
-     {
-      "aliases": [
-       "Spikey Scorpius"
-      ],
-      "attributed_country": null,
-      "attribution": "confirmed",
-      "evidence": "Spikey Scorpius (aka Qilin)",
-      "motivation": "financial",
-      "name": "Qilin"
-     },
-     {
-      "aliases": [
-       "Howling Scorpius"
-      ],
-      "attributed_country": null,
-      "attribution": "confirmed",
-      "evidence": "Howling Scorpius (aka Akira)",
-      "motivation": "financial",
-      "name": "Akira"
-     },
-     {
-      "aliases": [
-       "Ambitious Scorpius"
-      ],
-      "attributed_country": null,
-      "attribution": "confirmed",
-      "evidence": "Ambitious Scorpius (aka ALPHV) stole millions of customer records from a victim",
-      "motivation": "financial",
-      "name": "ALPHV"
-     },
-     {
-      "aliases": [
-       "Bling Libra"
-      ],
-      "attributed_country": null,
-      "attribution": "confirmed",
-      "evidence": "Bling Libra stole hundreds of gigabytes of data from a victim.",
-      "motivation": "financial",
-      "name": "ShinyHunters"
-     },
-     {
-      "aliases": [
-       "Hazy Scorpius"
-      ],
-      "attributed_country": null,
-      "attribution": "confirmed",
-      "evidence": "Hazy Scorpius (aka CL0P) forgo ransomware",
-      "motivation": "financial",
-      "name": "CL0P"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "Russia",
-      "attribution": "confirmed",
-      "evidence": "pro-Russian hacktivist group Noname057(16) used the DDoSia botnet",
-      "motivation": "hacktivism",
-      "name": "Noname057(16)"
-     },
-     {
-      "aliases": [
-       "CL-CRI-1032",
-       "Jingle Thief"
-      ],
-      "attributed_country": null,
-      "attribution": "confirmed",
-      "evidence": "We continue to track this activity as CL‑CRI‑1032 (aka Storm-0539).",
-      "motivation": "financial",
-      "name": "Storm-0539"
-     }
-    ],
-    "affected": [
-     {
-      "product": "Magento (CosmicSting)",
-      "vendor": "Adobe",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [
-     "CVE-2024-34102"
-    ],
-    "iocs": [],
-    "malware": [
-     "DDoSia",
-     "Cairn"
-    ],
-    "platforms": [
-     "web application",
-     "SaaS",
-     "other"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "retail",
-     "e-commerce"
-    ],
-    "severity": "medium",
-    "summary": "Unit 42 outlines the main financially motivated threats facing retailers in the 2026 peak shopping season, including ransomware, data extortion, DDoS, digital skimming, account takeover, gift card fraud and AI-enabled autonomous attacks. It cites past peak-season incidents and named actors such as The Gentlemen, Qilin, Akira, ShinyHunters, CL0P, Noname057(16) and Storm-0539.",
-    "techniques": [
-     {
-      "attack_id": "T1486",
-      "behaviour": "Ransomware encryption of retail victims"
-     },
-     {
-      "attack_id": "T1498",
-      "behaviour": "TCP SYN and HTTP GET flood DDoS"
-     },
-     {
-      "attack_id": "T1190",
-      "behaviour": "Exploited CosmicSting vulnerability for remote code execution"
-     },
-     {
-      "attack_id": "T1059.007",
-      "behaviour": "JavaScript payment skimmers injected into checkout"
-     },
-     {
-      "attack_id": "T1110.004",
-      "behaviour": "Credential stuffing against loyalty accounts"
-     },
-     {
-      "attack_id": "T1566",
-      "behaviour": "Phishing and smishing of retail employees"
-     },
-     {
-      "attack_id": "T1567",
-      "behaviour": "Data theft and extortion"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Retail organizations",
-      "sector": "retail"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-28T18:00:10+00:00",
-   "source": "Unit 42",
-   "title": "Unwrapping Retail Peak Season Cyber Threats",
-   "url": "https://unit42.paloaltonetworks.com/unwrapping-retail-cyber-threats/"
-  },
   "68d3a67cdbd4ceee": {
    "ai_failed": true,
    "collected": "2026-12-08T18:05:34.386501+00:00",
@@ -28363,6 +28200,28 @@
    "title": "A USB worm’s second life: Retadup spreading CoffeeLoader",
    "url": "https://securelist.com/retadup-delivers-coffeeloader/121908/"
   },
+  "eb9f99f2e292be02": {
+   "ai_failed": true,
+   "collected": "2026-12-12T18:05:20.643686+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-12T11:48:35+00:00",
+   "source": "The Hacker News",
+   "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+   "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
+  },
   "ebb69547bdd2af6d": {
    "ai_failed": true,
    "collected": "2026-12-11T18:05:24.795654+00:00",
@@ -30985,14 +30844,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-30T20:36:26.042870+00:00",
-   "seconds": 2.8,
-   "stats": {
-    "left_for_next_run": 0
-   },
-   "usage": null
-  },
-  {
    "at": "2026-11-30T21:04:15.597063+00:00",
    "seconds": 205.1,
    "stats": {
@@ -31613,6 +31464,20 @@
    "stats": {
     "ai_failed": 4,
     "heuristic": 4
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-12T18:05:16.971006+00:00",
+   "seconds": 58.8,
+   "stats": {
+    "ai_failed": 1,
+    "heuristic": 1
    },
    "usage": {
     "cache_read_input_tokens": 0,
