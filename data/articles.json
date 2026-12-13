@@ -6013,116 +6013,6 @@
    "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
    "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html"
   },
-  "39f07fa6d531f4e0": {
-   "collected": "2026-11-30T20:17:43.416761+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Windows",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "OneDrive/SharePoint",
-      "vendor": "Microsoft",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [
-     "Amatera",
-     "ACR Stealer",
-     "GrMsk"
-    ],
-    "platforms": [
-     "Windows",
-     "Microsoft 365",
-     "web application"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "no",
-     "user_interaction": "yes"
-    },
-    "regions": [
-     "Latin America"
-    ],
-    "relevant": true,
-    "sectors": [
-     "developers",
-     "enterprise"
-    ],
-    "severity": "medium",
-    "summary": "Amatera is a C++ Windows infostealer sold as malware-as-a-service, likely a rebrand of ACR Stealer, which topped ESET's infostealer detections in Latin America in H1 2026. Affiliates distribute it through ClickFix variants (AI-fix, CrashFix, ConsentFix), compromised WordPress sites, malvertising and SEO poisoning, to steal credentials, cookies, tokens, crypto wallets and documents.",
-    "techniques": [
-     {
-      "attack_id": "T1204.004",
-      "behaviour": "ClickFix fake CAPTCHA tricks victims into copying and running commands"
-     },
-     {
-      "attack_id": "T1555.003",
-      "behaviour": "Steals credentials stored in web browsers"
-     },
-     {
-      "attack_id": "T1539",
-      "behaviour": "Steals session cookies and tokens"
-     },
-     {
-      "attack_id": "T1115",
-      "behaviour": "Manipulates clipboard to steal cryptocurrency wallet data"
-     },
-     {
-      "attack_id": "T1189",
-      "behaviour": "Delivery via compromised websites"
-     },
-     {
-      "attack_id": "T1583.008",
-      "behaviour": "Buys search engine ads / SEO poisoning to promote fake install pages"
-     },
-     {
-      "attack_id": "T1566",
-      "behaviour": "Targeted emails and fake documents"
-     },
-     {
-      "attack_id": "T1059.001",
-      "behaviour": "PowerShell execution of pasted commands"
-     },
-     {
-      "attack_id": "T1053.005",
-      "behaviour": "Creates scheduled tasks"
-     },
-     {
-      "attack_id": "T1070.003",
-      "behaviour": "Clears PowerShell history"
-     },
-     {
-      "attack_id": "T1005",
-      "behaviour": "Searches for and grabs sensitive documents and files"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Developers using AI tools",
-      "sector": "technology"
-     },
-     {
-      "country": "",
-      "organisation": "Latin American users",
-      "sector": "general"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-29T08:00:00+00:00",
-   "source": "ESET WeLiveSecurity",
-   "title": "Amatera: How the prolific infostealer works and spreads",
-   "url": "https://www.welivesecurity.com/en/malware/amatera-how-prolific-infostealer-works-spreads/"
-  },
   "3a51881186ac34b4": {
    "collected": "2026-12-02T08:48:39.640621+00:00",
    "extraction": {
@@ -9433,6 +9323,51 @@
    "source": "SecurityWeek",
    "title": "100,000 Potentially Impacted by Colorado Data Breach",
    "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/"
+  },
+  "56a924eb7a65c88e": {
+   "ai_failed": true,
+   "collected": "2026-12-13T08:05:25.251216+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Daggerfly"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "APT41"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Sliver",
+     "MacMa",
+     "Nightdoor",
+     "MgBot"
+    ],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-13T06:14:43+00:00",
+   "source": "The Hacker News",
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
   },
   "5788999d8be2ccbc": {
    "ai_failed": true,
@@ -30844,21 +30779,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-30T21:04:15.597063+00:00",
-   "seconds": 205.1,
-   "stats": {
-    "ai": 37,
-    "heuristic": 3,
-    "left_for_next_run": 228
-   },
-   "usage": {
-    "cache_read_input_tokens": 79308,
-    "calls": 37,
-    "input_tokens": 58121,
-    "output_tokens": 16123
-   }
-  },
-  {
    "at": "2026-11-30T21:18:27.212126+00:00",
    "seconds": 8.7,
    "stats": {
@@ -31475,6 +31395,20 @@
   {
    "at": "2026-12-12T18:05:16.971006+00:00",
    "seconds": 58.8,
+   "stats": {
+    "ai_failed": 1,
+    "heuristic": 1
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-13T08:05:20.546653+00:00",
+   "seconds": 19.8,
    "stats": {
     "ai_failed": 1,
     "heuristic": 1
