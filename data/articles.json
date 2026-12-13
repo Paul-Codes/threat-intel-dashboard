@@ -4086,36 +4086,6 @@
    "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
    "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
   },
-  "2c072b3c6540924d": {
-   "collected": "2026-11-30T20:17:43.038047+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": false,
-    "sectors": [],
-    "severity": "low",
-    "summary": "Vendor opinion and marketing piece arguing that SOC platforms should support cloud, on-premises, private cloud and hybrid deployment. It contains no threat activity, actors, vulnerabilities or indicators.",
-    "techniques": [],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-29T10:37:00+00:00",
-   "source": "Sekoia",
-   "title": "The Future Of The SOC Is Deployment Freedom",
-   "url": "https://www.sekoia.com/blog/the-future-of-soc-deployment-freedom"
-  },
   "2c53f46bb35d5397": {
    "ai_failed": true,
    "collected": "2026-12-12T08:05:29.973864+00:00",
@@ -8621,29 +8591,6 @@
    "source": "The Record",
    "title": "UK unveils rules to ban children under 16 from social media starting in May",
    "url": "https://therecord.media/uk-unveils-rules-to-ban-children-under-16-from-social-media"
-  },
-  "4faa48c4d2141f7b": {
-   "collected": "2026-11-30T20:17:43.074212+00:00",
-   "extraction": {
-    "actors": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "relevant": true,
-    "sectors": [
-     "defense"
-    ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
-   },
-   "kind": "research",
-   "method": "heuristic",
-   "published": "2026-10-29T10:00:00+00:00",
-   "source": "Cisco Talos",
-   "title": "NIK C2: The new AI-enabled command-and-control framework",
-   "url": "https://blog.talosintelligence.com/nik-c2-new-ai-enabled-framework/"
   },
   "4fbf34829f3683df": {
    "collected": "2026-11-30T20:16:52.670950+00:00",
@@ -30779,21 +30726,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-30T21:18:27.212126+00:00",
-   "seconds": 8.7,
-   "stats": {
-    "ai": 1,
-    "heuristic": 2,
-    "left_for_next_run": 229
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 1,
-    "input_tokens": 894,
-    "output_tokens": 225
-   }
-  },
-  {
    "at": "2026-11-30T21:21:41.762614+00:00",
    "seconds": 504.1,
    "stats": {
@@ -31413,6 +31345,17 @@
     "ai_failed": 1,
     "heuristic": 1
    },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-13T13:05:19.067301+00:00",
+   "seconds": 12.5,
+   "stats": {},
    "usage": {
     "cache_read_input_tokens": 0,
     "calls": 0,
