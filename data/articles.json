@@ -3141,132 +3141,6 @@
    "title": "easyDNS Data Breach Impacts Customer Information",
    "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/"
   },
-  "27b4ee16aef66244": {
-   "collected": "2026-11-30T20:17:42.644209+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "PHP core",
-      "vendor": "PHP",
-      "versions": ""
-     },
-     {
-      "product": "Brotli decoder",
-      "vendor": "Google",
-      "versions": ""
-     },
-     {
-      "product": "Node.js",
-      "vendor": "OpenJS Foundation",
-      "versions": ""
-     },
-     {
-      "product": "Actions",
-      "vendor": "GitHub",
-      "versions": ""
-     },
-     {
-      "product": "G3 root intermediate certificates",
-      "vendor": "eMudhra",
-      "versions": ""
-     }
-    ],
-    "countries": [
-     "Japan"
-    ],
-    "cves": [],
-    "iocs": [
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "73a25ff8893260418c2271b863c567e40e842adbab3c57023cb72de590ea377d"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "7fc50b69b56bfdfa9fc0a3e088ff13904587d6336a51e9edcc7919cba83d4e3f"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "fed979f93bcaf4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509ad2f"
-     }
-    ],
-    "malware": [
-     "NIK C2",
-     "KMSAuto++",
-     "KMSAuto Net",
-     "Gheist"
-    ],
-    "platforms": [
-     "Windows",
-     "web application"
-    ],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "finance",
-     "government"
-    ],
-    "severity": "high",
-    "summary": "Cisco Talos' weekly newsletter highlights NIK C2, a Go-based Windows implant and C2 framework that uses an integrated OpenAI model and hijacked victim API keys, alongside roundups of critical PHP RCEs added to CISA KEV, a Brotli flaw, GitHub token theft, and the GMO Internet data leak. It also notes compromised eMudhra intermediate certificates and lists file hashes for KMSAuto-related samples.",
-    "techniques": [
-     {
-      "attack_id": "T1003",
-      "behaviour": "Dump credentials from compromised hosts"
-     },
-     {
-      "attack_id": "T1056.001",
-      "behaviour": "Stream keystrokes"
-     },
-     {
-      "attack_id": "T1486",
-      "behaviour": "Deploy screen-locking ransomware"
-     },
-     {
-      "attack_id": "T1555.003",
-      "behaviour": "Access browser databases for credentials"
-     },
-     {
-      "attack_id": "T1059.001",
-      "behaviour": "Unexpected PowerShell executions"
-     },
-     {
-      "attack_id": "T1090",
-      "behaviour": "Local proxy routing"
-     }
-    ],
-    "victims": [
-     {
-      "country": "Japan",
-      "organisation": "GMO Internet (Onamae cloud desktop service)",
-      "sector": "technology/finance"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-29T18:00:00+00:00",
-   "source": "Cisco Talos",
-   "title": "A quiet week in infosec <.<",
-   "url": "https://blog.talosintelligence.com/a-quiet-week-in-infosec/"
-  },
   "27c41b73faa55f9a": {
    "collected": "2026-11-30T20:17:05.345510+00:00",
    "extraction": {
@@ -3332,78 +3206,6 @@
    "source": "The Hacker News",
    "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
    "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html"
-  },
-  "2810027585c5f3b5": {
-   "collected": "2026-11-30T20:17:42.597882+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "PHP",
-      "vendor": "PHP Group",
-      "versions": ""
-     },
-     {
-      "product": "PAN-OS",
-      "vendor": "Palo Alto Networks",
-      "versions": ""
-     }
-    ],
-    "countries": [
-     "United States"
-    ],
-    "cves": [
-     "CVE-2026-109618",
-     "CVE-2026-109619"
-    ],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "Linux",
-     "network appliance",
-     "web application"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "government"
-    ],
-    "severity": "critical",
-    "summary": "Unit 42 reports two critical PHP RCE vulnerabilities (CVE-2026-109618 and CVE-2026-109619, \"PHP2Shell\", CVSS 4.0 9.2) that are being actively exploited, including against internet-exposed PAN-OS management interfaces, with attackers chaining them with a Linux kernel privilege-escalation flaw to gain root. Cortex Xpanse sees over 22.6 million potentially exposed instances, and PHP later patched 18 further vulnerabilities, seven of them critical.",
-    "techniques": [
-     {
-      "attack_id": "T1190",
-      "behaviour": "Exploiting PHP2Shell RCE on internet-exposed PAN-OS management interfaces"
-     },
-     {
-      "attack_id": "T1068",
-      "behaviour": "Chaining with a Linux kernel privilege-escalation vulnerability to gain root"
-     }
-    ],
-    "victims": [
-     {
-      "country": "United States",
-      "organisation": "US Government servers (among 25 servers rooted in the Dream Research-reported campaign)",
-      "sector": "government"
-     },
-     {
-      "country": "",
-      "organisation": "Customers with internet-facing PAN-OS management interfaces (about 0.02% of installed base)",
-      "sector": "technology"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-29T18:00:34+00:00",
-   "source": "Unit 42",
-   "title": "Threat Brief: Critical Vulnerabilities in PHP: CVE-2026-109618, CVE-2026-109619 (Updated November 19)",
-   "url": "https://unit42.paloaltonetworks.com/cve-2026-109618-cve-2026-109619/"
   },
   "2859342fb0cec9d5": {
    "collected": "2026-12-07T18:05:40.668576+00:00",
@@ -25650,197 +25452,6 @@
    "title": "Cyberattack on British government was AI-enabled, Prime Minister says",
    "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM"
   },
-  "d8346a01fb6e259f": {
-   "collected": "2026-11-30T20:17:42.715205+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "attribution": "confirmed",
-      "evidence": "We observed Interlock ransomware actors making multiple attempts to impair endpoint detection EDR capabilities",
-      "motivation": "financial",
-      "name": "Interlock"
-     },
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "attribution": "confirmed",
-      "evidence": "we observed a ransomware variant called “VYPR” that we assess is relatively new and still operationally immature",
-      "motivation": "financial",
-      "name": "VYPR"
-     },
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "attribution": "confirmed",
-      "evidence": "Talos responded to attacks involving prolific... RaaS variants such as The Gentlemen, Qilin, and Rhysida",
-      "motivation": "financial",
-      "name": "Qilin"
-     },
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "attribution": "confirmed",
-      "evidence": "Talos responded to attacks involving prolific... RaaS variants such as The Gentlemen, Qilin, and Rhysida",
-      "motivation": "financial",
-      "name": "Rhysida"
-     },
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "attribution": "confirmed",
-      "evidence": "Talos responded to attacks involving prolific... RaaS variants such as The Gentlemen, Qilin, and Rhysida",
-      "motivation": "financial",
-      "name": "The Gentlemen"
-     }
-    ],
-    "affected": [
-     {
-      "product": "Secure Endpoint",
-      "vendor": "Cisco",
-      "versions": ""
-     },
-     {
-      "product": "Quick Assist",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Windows Defender Application Control",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Claude Code",
-      "vendor": "Anthropic",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [
-     "CVE-2023-20198"
-    ],
-    "iocs": [],
-    "malware": [
-     "VYPR",
-     "Interlock",
-     "Qilin",
-     "Rhysida",
-     "The Gentlemen",
-     "BadCandy",
-     "MeshAgent",
-     "Rclone",
-     "PsExec",
-     "Conti"
-    ],
-    "platforms": [
-     "Windows",
-     "macOS",
-     "network appliance"
-    ],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "yes",
-     "user_interaction": "yes"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "telecommunications",
-     "financial",
-     "public administration",
-     "healthcare"
-    ],
-    "severity": "high",
-    "summary": "Talos IR's Q3 2026 trends report shows phishing (37%) and public-facing application exploitation (33%) as top initial access vectors, with vishing and IT help desk impersonation used to gain RMM access. Ransomware and pre-ransomware activity rose to 27% of engagements (Interlock, Qilin, Rhysida, The Gentlemen, and the new VYPR), alongside persistent espionage against telecoms exploiting CVE-2023-20198 and new targeting of AI tool credentials.",
-    "techniques": [
-     {
-      "attack_id": "T1566",
-      "behaviour": "Phishing for initial access"
-     },
-     {
-      "attack_id": "T1566.004",
-      "behaviour": "Vishing impersonating IT help desk to get victim to start remote session"
-     },
-     {
-      "attack_id": "T1190",
-      "behaviour": "Exploiting public-facing applications and edge devices"
-     },
-     {
-      "attack_id": "T1078",
-      "behaviour": "Use of valid credentials for initial access"
-     },
-     {
-      "attack_id": "T1219",
-      "behaviour": "Abuse of RMM tools and Quick Assist for remote access"
-     },
-     {
-      "attack_id": "T1505.003",
-      "behaviour": "BadCandy web shell for persistence"
-     },
-     {
-      "attack_id": "T1562.001",
-      "behaviour": "Disabling or uninstalling EDR and Windows Defender"
-     },
-     {
-      "attack_id": "T1562.002",
-      "behaviour": "Disabling logging"
-     },
-     {
-      "attack_id": "T1070.001",
-      "behaviour": "Clearing event logs"
-     },
-     {
-      "attack_id": "T1068",
-      "behaviour": "BYOVD using vulnerable drivers to disable EDR"
-     },
-     {
-      "attack_id": "T1059.001",
-      "behaviour": "PowerShell used to download MSI package"
-     },
-     {
-      "attack_id": "T1567",
-      "behaviour": "Multi-day data exfiltration with Rclone"
-     },
-     {
-      "attack_id": "T1555.001",
-      "behaviour": "Scraping macOS keychain for Claude Code credentials"
-     },
-     {
-      "attack_id": "T1136",
-      "behaviour": "Creating privileged accounts"
-     },
-     {
-      "attack_id": "T1486",
-      "behaviour": "Ransomware encryption"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Telecommunications organizations",
-      "sector": "telecommunications"
-     },
-     {
-      "country": "",
-      "organisation": "Financial industry organizations",
-      "sector": "finance"
-     },
-     {
-      "country": "",
-      "organisation": "Public administration organizations",
-      "sector": "public administration"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-29T14:00:00+00:00",
-   "source": "Cisco Talos",
-   "title": "IR trends Q3 2026: Actors impersonate IT help desks in vishing attacks as ransomware activity increases",
-   "url": "https://blog.talosintelligence.com/ir-trends-q3-2026/"
-  },
   "d872f2acc57e1353": {
    "collected": "2026-12-03T08:28:52.301202+00:00",
    "extraction": {
@@ -30726,15 +30337,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-30T21:21:41.762614+00:00",
-   "seconds": 504.1,
-   "stats": {
-    "heuristic": 1,
-    "left_for_next_run": 0
-   },
-   "usage": null
-  },
-  {
    "at": "2026-11-30T21:30:36.460751+00:00",
    "seconds": 16.0,
    "stats": {
@@ -31355,6 +30957,17 @@
   {
    "at": "2026-12-13T13:05:19.067301+00:00",
    "seconds": 12.5,
+   "stats": {},
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-13T18:05:21.273553+00:00",
+   "seconds": 22.5,
    "stats": {},
    "usage": {
     "cache_read_input_tokens": 0,
