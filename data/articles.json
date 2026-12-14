@@ -1056,6 +1056,30 @@
    "title": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
    "url": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/"
   },
+  "0d972e5b3035891f": {
+   "ai_failed": true,
+   "collected": "2026-12-14T13:05:31.047059+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "transportation"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T09:02:47+00:00",
+   "source": "SecurityWeek",
+   "title": "Five European Airlines Disclose Customer Data Breaches",
+   "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/"
+  },
   "0e0d7bdcc4e24a02": {
    "collected": "2026-11-30T20:17:19.388361+00:00",
    "extraction": {
@@ -2268,6 +2292,32 @@
    "source": "The Hacker News",
    "title": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
    "url": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html"
+  },
+  "1ac1c1c88ca960d7": {
+   "ai_failed": true,
+   "collected": "2026-12-14T13:05:28.258395+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "healthcare",
+     "transportation"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T12:19:01+00:00",
+   "source": "SecurityWeek",
+   "title": "MedCom Solutions Data Breach Affects 500,000 People",
+   "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/"
   },
   "1cd8bdcd92662058": {
    "ai_failed": true,
@@ -6275,6 +6325,31 @@
    "title": "ARTEX and beyond: AI-enabled penetration testing platforms",
    "url": "https://blog.talosintelligence.com/artex-and-beyond/"
   },
+  "3c502d57a017c198": {
+   "ai_failed": true,
+   "collected": "2026-12-14T13:05:27.621928+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T12:53:15+00:00",
+   "source": "SecurityWeek",
+   "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+   "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/"
+  },
   "3c5e2d75ed5c2a87": {
    "collected": "2026-11-30T20:17:39.155445+00:00",
    "extraction": {
@@ -6621,6 +6696,30 @@
    "source": "The Hacker News",
    "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
    "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html"
+  },
+  "3e56e12bb5cf3228": {
+   "ai_failed": true,
+   "collected": "2026-12-14T13:05:31.414624+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-140097"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T07:57:25+00:00",
+   "source": "The Hacker News",
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
   },
   "3f6682cf94420c03": {
    "collected": "2026-11-30T20:17:29.679074+00:00",
@@ -6987,6 +7086,36 @@
    "source": "SecurityWeek",
    "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
    "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
+  },
+  "42c9ac6e168d1465": {
+   "ai_failed": true,
+   "collected": "2026-12-14T13:05:31.743800+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-133275",
+     "CVE-2026-133303",
+     "CVE-2026-133311",
+     "CVE-2026-133323",
+     "CVE-2026-133324"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T07:48:35+00:00",
+   "source": "The Hacker News",
+   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
   },
   "441d9def7ea5ce0a": {
    "collected": "2026-12-04T07:17:13.559368+00:00",
@@ -9642,6 +9771,34 @@
    "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
    "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
   },
+  "5ff47bf4859482d9": {
+   "ai_failed": true,
+   "collected": "2026-12-14T13:05:29.180100+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance",
+     "government"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T11:03:06+00:00",
+   "source": "SecurityWeek",
+   "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+   "url": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/"
+  },
   "6085ef54790f43b5": {
    "collected": "2026-11-30T20:17:18.581998+00:00",
    "extraction": {
@@ -10847,6 +11004,41 @@
    "source": "SecurityWeek",
    "title": "UK Advances Targeted Ransomware Payment Ban",
    "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/"
+  },
+  "6e879cc02750c3e2": {
+   "ai_failed": true,
+   "collected": "2026-12-14T13:05:28.503548+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "The Gentlemen"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "The Gentlemen Ransomware"
+    ],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "transportation"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T12:06:52+00:00",
+   "source": "SecurityWeek",
+   "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+   "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/"
   },
   "6f421f1330c72555": {
    "collected": "2026-11-30T20:17:42.255650+00:00",
@@ -13035,6 +13227,28 @@
    "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
    "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
   },
+  "7c671f72088225d3": {
+   "ai_failed": true,
+   "collected": "2026-12-14T13:05:28.894690+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T11:40:03+00:00",
+   "source": "The Hacker News",
+   "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+   "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html"
+  },
   "7da7fdd2dbb6e455": {
    "ai_failed": true,
    "collected": "2026-12-08T18:05:34.943202+00:00",
@@ -13237,6 +13451,28 @@
    "source": "The Record",
    "title": "Italian security firm fined for alleged secret tracking of workers’ geolocations",
    "url": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers"
+  },
+  "7ff28479fbe6fbd1": {
+   "ai_failed": true,
+   "collected": "2026-12-14T13:05:30.107159+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-14T10:00:49+00:00",
+   "source": "Securelist",
+   "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
+   "url": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/"
   },
   "80927b607c9d99a7": {
    "collected": "2026-11-30T20:17:25.758178+00:00",
@@ -17733,6 +17969,48 @@
    "source": "The Hacker News",
    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
    "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+  },
+  "a02c7138c441d42c": {
+   "ai_failed": true,
+   "collected": "2026-12-14T13:05:32.119507+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Dragonfly"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Turla"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education",
+     "energy",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T00:00:00+00:00",
+   "source": "The Record",
+   "title": "UK blames Russia’s FSB for cyberattack on energy sector, sanctions spy unit",
+   "url": "https://therecord.media/uk-blames-fsb-for-energy-cyberattack"
   },
   "a04bb0b61fc48ec7": {
    "collected": "2026-12-03T08:29:45.513643+00:00",
@@ -27195,6 +27473,53 @@
    "title": "Incident Response at a Tipping Point: Why Agentic Attacks Demand Faster Decisions",
    "url": "https://unit42.paloaltonetworks.com/incident-response-tipping-point/"
   },
+  "e783a32bf3059e9f": {
+   "ai_failed": true,
+   "collected": "2026-12-14T13:05:29.954007+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748",
+     "CVE-2026-145705"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T10:03:00+00:00",
+   "source": "The Hacker News",
+   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+   "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html"
+  },
+  "e79eb756a4d3f885": {
+   "ai_failed": true,
+   "collected": "2026-12-14T13:05:29.599767+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T10:59:08+00:00",
+   "source": "The Hacker News",
+   "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+   "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
+  },
   "e8a306d3c5fd790b": {
    "ai_failed": true,
    "collected": "2026-12-10T18:05:33.736081+00:00",
@@ -29304,6 +29629,31 @@
    "title": "Key cyber nominees clear Senate panel but face hurdles to confirmation",
    "url": "https://therecord.media/key-cyber-nominees-clear-senate-panel"
   },
+  "f6507bc35208c30a": {
+   "ai_failed": true,
+   "collected": "2026-12-14T13:05:30.784639+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T09:26:25+00:00",
+   "source": "SecurityWeek",
+   "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
+   "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/"
+  },
   "f6bf0aa00d33e392": {
    "ai_failed": true,
    "collected": "2026-12-10T18:05:34.025746+00:00",
@@ -29643,6 +29993,31 @@
    "source": "SecurityWeek",
    "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
    "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/"
+  },
+  "fc1e3e0a311a4030": {
+   "ai_failed": true,
+   "collected": "2026-12-14T13:05:30.528903+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "telecommunications"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T09:28:23+00:00",
+   "source": "The Hacker News",
+   "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+   "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html"
   },
   "fc1fe5cb80de4b70": {
    "collected": "2026-11-30T20:17:08.217825+00:00",
@@ -30337,19 +30712,6 @@
  },
  "runs": [
   {
-   "at": "2026-11-30T21:32:48.131141+00:00",
-   "seconds": 402.3,
-   "stats": {
-    "left_for_next_run": 231
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-01T06:24:10.592118+00:00",
    "seconds": 9.6,
    "stats": {
@@ -30971,6 +31333,20 @@
    "at": "2026-12-14T08:05:22.018132+00:00",
    "seconds": 13.1,
    "stats": {},
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-14T13:05:23.091025+00:00",
+   "seconds": 56.5,
+   "stats": {
+    "ai_failed": 14,
+    "heuristic": 14
+   },
    "usage": {
     "cache_read_input_tokens": 0,
     "calls": 0,
