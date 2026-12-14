@@ -30275,7 +30275,7 @@
     "facts": {
      "attacks": true,
      "cisa": true,
-     "code": true,
+     "code": false,
      "ransomware": false
     },
     "plain_impact": "Stolen keys and passwords could let attackers into our systems and customer data even after updating.",
@@ -30336,15 +30336,6 @@
   "plain_overview": "Attackers are moving faster, using AI tools and flaws in everyday products like email, websites and identity systems. Quick checks of what we run can show where we may be exposed."
  },
  "runs": [
-  {
-   "at": "2026-11-30T21:30:36.460751+00:00",
-   "seconds": 16.0,
-   "stats": {
-    "heuristic": 1,
-    "left_for_next_run": 0
-   },
-   "usage": null
-  },
   {
    "at": "2026-11-30T21:32:48.131141+00:00",
    "seconds": 402.3,
@@ -30968,6 +30959,17 @@
   {
    "at": "2026-12-13T18:05:21.273553+00:00",
    "seconds": 22.5,
+   "stats": {},
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-14T08:05:22.018132+00:00",
+   "seconds": 13.1,
    "stats": {},
    "usage": {
     "cache_read_input_tokens": 0,

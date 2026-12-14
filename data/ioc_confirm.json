@@ -1890,36 +1890,6 @@
 },
 "otx_checked": "2026-12-08T18:15:12.324966+00:00"
 },
-"domain:ns.mo7sen.dev": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-08T18:15:14.329676+00:00",
-"otx": null,
-"otx_checked": "2026-12-08T18:15:14.376043+00:00"
-},
-"domain:sc.payproofkit.com": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-08T18:15:16.062365+00:00",
-"otx": null,
-"otx_checked": "2026-12-08T18:15:16.104774+00:00"
-},
-"domain:cdn007-digitaldownloads.com": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-08T18:15:17.831390+00:00",
-"otx": {
-"pulses": 20,
-"url": "https://otx.alienvault.com/indicator/domain/cdn007-digitaldownloads.com"
-},
-"otx_checked": "2026-12-08T18:15:20.904986+00:00"
-},
 "ip:2.26.80.51": {
 "vendor": null,
 "threatfox": null,
