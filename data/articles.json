@@ -2664,6 +2664,40 @@
    "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
    "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
   },
+  "1f785d3760824dba": {
+   "ai_failed": true,
+   "collected": "2026-12-14T18:05:26.660254+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Akira"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Akira"
+    ],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T16:52:05+00:00",
+   "source": "The Hacker News",
+   "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+   "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+  },
   "20a6c5ae21f5ffdb": {
    "collected": "2026-12-07T13:05:37.617696+00:00",
    "extraction": {
@@ -3190,6 +3224,30 @@
    "source": "SecurityWeek",
    "title": "easyDNS Data Breach Impacts Customer Information",
    "url": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/"
+  },
+  "2695eb3bd9fb881e": {
+   "ai_failed": true,
+   "collected": "2026-12-14T18:05:31.280922+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+   "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises"
   },
   "27c41b73faa55f9a": {
    "collected": "2026-11-30T20:17:05.345510+00:00",
@@ -4233,6 +4291,43 @@
    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
    "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"
   },
+  "2e4e0e7733c5d12f": {
+   "ai_failed": true,
+   "collected": "2026-12-14T18:05:30.572597+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "APT29"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2024-5436"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education",
+     "finance",
+     "government"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T13:16:33+00:00",
+   "source": "The Hacker News",
+   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html"
+  },
   "2e54985e07586244": {
    "collected": "2026-11-30T20:17:41.726820+00:00",
    "extraction": {
@@ -5133,6 +5228,34 @@
    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
    "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
   },
+  "31e7110cd77f6797": {
+   "ai_failed": true,
+   "collected": "2026-12-14T18:05:29.886925+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-140097"
+    ],
+    "iocs": [],
+    "malware": [
+     "Havoc"
+    ],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T13:30:05+00:00",
+   "source": "SecurityWeek",
+   "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+   "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
+  },
   "32fe12d25744d19e": {
    "collected": "2026-12-07T13:05:45.592203+00:00",
    "extraction": {
@@ -5834,6 +5957,124 @@
    "source": "The Hacker News",
    "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
    "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html"
+  },
+  "3992292084d6774e": {
+   "ai_failed": true,
+   "collected": "2026-12-14T18:05:27.481268+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "TeamPCP"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Turla"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-103596",
+     "CVE-2026-105519",
+     "CVE-2026-109795",
+     "CVE-2026-111182",
+     "CVE-2026-111186",
+     "CVE-2026-111189",
+     "CVE-2026-120161",
+     "CVE-2026-120164",
+     "CVE-2026-120166",
+     "CVE-2026-120171",
+     "CVE-2026-120172",
+     "CVE-2026-120505",
+     "CVE-2026-120506",
+     "CVE-2026-122376",
+     "CVE-2026-124275",
+     "CVE-2026-126124",
+     "CVE-2026-126125",
+     "CVE-2026-126126",
+     "CVE-2026-126127",
+     "CVE-2026-126533",
+     "CVE-2026-127033",
+     "CVE-2026-129093",
+     "CVE-2026-129112",
+     "CVE-2026-129183",
+     "CVE-2026-129184",
+     "CVE-2026-129189",
+     "CVE-2026-130526",
+     "CVE-2026-132868",
+     "CVE-2026-132869",
+     "CVE-2026-132874",
+     "CVE-2026-133164",
+     "CVE-2026-13341",
+     "CVE-2026-136785",
+     "CVE-2026-136790",
+     "CVE-2026-136791",
+     "CVE-2026-136807",
+     "CVE-2026-136811",
+     "CVE-2026-136812",
+     "CVE-2026-136813",
+     "CVE-2026-136817",
+     "CVE-2026-138008",
+     "CVE-2026-138009",
+     "CVE-2026-138697",
+     "CVE-2026-138715",
+     "CVE-2026-138716",
+     "CVE-2026-138721",
+     "CVE-2026-138722",
+     "CVE-2026-138723",
+     "CVE-2026-140097",
+     "CVE-2026-141161",
+     "CVE-2026-141162",
+     "CVE-2026-141165",
+     "CVE-2026-141168",
+     "CVE-2026-141275",
+     "CVE-2026-141475",
+     "CVE-2026-141500",
+     "CVE-2026-141501",
+     "CVE-2026-142041",
+     "CVE-2026-142511",
+     "CVE-2026-142748",
+     "CVE-2026-143204",
+     "CVE-2026-143466",
+     "CVE-2026-143532",
+     "CVE-2026-145705",
+     "CVE-2026-147025",
+     "CVE-2026-147086",
+     "CVE-2026-147933",
+     "CVE-2026-147989",
+     "CVE-2026-148045",
+     "CVE-2026-40477",
+     "CVE-2026-84322",
+     "CVE-2026-86094",
+     "CVE-2026-86130",
+     "CVE-2026-91403",
+     "CVE-2026-93887"
+    ],
+    "iocs": [],
+    "malware": [
+     "Havoc"
+    ],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T15:37:39+00:00",
+   "source": "The Hacker News",
+   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+   "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
   },
   "3a51881186ac34b4": {
    "collected": "2026-12-02T08:48:39.640621+00:00",
@@ -7371,6 +7612,28 @@
    "source": "The Record",
    "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
    "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs"
+  },
+  "44d4ce5377d12013": {
+   "ai_failed": true,
+   "collected": "2026-12-14T18:05:30.911263+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T13:16:08+00:00",
+   "source": "The Hacker News",
+   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
   },
   "457c08cf27ea6f55": {
    "collected": "2026-11-30T20:17:06.858618+00:00",
@@ -9247,6 +9510,30 @@
    "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
    "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
   },
+  "56c1b8662fd7cc56": {
+   "ai_failed": true,
+   "collected": "2026-12-14T18:05:27.731706+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T14:45:00+00:00",
+   "source": "The Record",
+   "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
+   "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment"
+  },
   "5788999d8be2ccbc": {
    "ai_failed": true,
    "collected": "2026-12-11T08:05:29.513521+00:00",
@@ -10623,6 +10910,43 @@
    "title": "Iran-Aligned Volant Manticore Uses IPFS-Based KuboShell Backdoor in Espionage Campaigns",
    "url": "https://thehackernews.com/2026/11/iran-aligned-volant-manticore-uses-ipfs.html"
   },
+  "6be4848a93396b83": {
+   "ai_failed": true,
+   "collected": "2026-12-14T18:05:24.875705+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Akira"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Akira",
+     "Conti",
+     "Royal"
+    ],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T17:09:00+00:00",
+   "source": "The Record",
+   "title": "International law enforcement maneuver takes down Akira ransomware gang",
+   "url": "https://therecord.media/akira-ransomware-takedown"
+  },
   "6c6175be1a8db7fc": {
    "collected": "2026-12-01T14:20:19.872107+00:00",
    "extraction": {
@@ -11039,147 +11363,6 @@
    "source": "SecurityWeek",
    "title": "Deloitte Notifies US Employees of Payroll Data Breach",
    "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/"
-  },
-  "6f421f1330c72555": {
-   "collected": "2026-11-30T20:17:42.255650+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [
-       "STORM-0940"
-      ],
-      "attributed_country": "China",
-      "attribution": "suspected",
-      "evidence": "UNC7228, that overlaps with activity tracked by Microsoft as the PRC-nexus actor STORM-0940",
-      "motivation": "espionage",
-      "name": "UNC7228"
-     }
-    ],
-    "affected": [
-     {
-      "product": "Weaver OA",
-      "vendor": "Weaver",
-      "versions": ""
-     },
-     {
-      "product": "MySQL",
-      "vendor": "Oracle",
-      "versions": ""
-     }
-    ],
-    "countries": [
-     "United States",
-     "Asia"
-    ],
-    "cves": [],
-    "iocs": [],
-    "malware": [
-     "ARTEX",
-     "PentAGI",
-     "CAIRN",
-     "Hexstrike",
-     "ScopeWeaver",
-     "ARTEX PRO",
-     "JSP webshells"
-    ],
-    "platforms": [
-     "Linux",
-     "Windows",
-     "AWS",
-     "Azure",
-     "web application"
-    ],
-    "preconditions": {
-     "auth_required": "yes",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [
-     "US",
-     "Europe",
-     "Asia"
-    ],
-    "relevant": true,
-    "sectors": [
-     "government",
-     "technology",
-     "chemicals and materials",
-     "manufacturing",
-     "enterprise software",
-     "industrial automation",
-     "semiconductor",
-     "telecommunications",
-     "finance"
-    ],
-    "severity": "high",
-    "summary": "GTIG and Mandiant report that, since late August 2026, multiple threat actors have abused open-source agentic pentesting frameworks (ARTEX, PentAGI, CAIRN, Hexstrike) to run highly automated intrusions at machine speed, including recon, lateral movement, database exploitation and exfiltration preparation. Actors range from financially motivated extortion groups to suspected PRC-nexus espionage clusters, including UNC7228 (overlapping with STORM-0940), which targeted enterprise software, industrial automation, semiconductor and telecom entities in the US and Europe.",
-    "techniques": [
-     {
-      "attack_id": "T1078",
-      "behaviour": "Supplied compromised valid credentials to ARTEX to run later attack stages"
-     },
-     {
-      "attack_id": "T1190",
-      "behaviour": "Accessed external-facing Weaver OA web server and executed SQL commands via exposed API calls"
-     },
-     {
-      "attack_id": "T1505.003",
-      "behaviour": "Poisoned MySQL general log to write JSP webshells to web-accessible paths"
-     },
-     {
-      "attack_id": "T1595",
-      "behaviour": "Active vulnerability scanning and WHOIS asset mapping with PentAGI"
-     },
-     {
-      "attack_id": "T1087",
-      "behaviour": "Automated Active Directory reconnaissance"
-     },
-     {
-      "attack_id": "T1068",
-      "behaviour": "Automated privilege escalation"
-     },
-     {
-      "attack_id": "T1021",
-      "behaviour": "Lateral movement performed by agentic framework"
-     },
-     {
-      "attack_id": "T1090",
-      "behaviour": "Fell back to open proxies when initial infrastructure was blocked"
-     },
-     {
-      "attack_id": "T1530",
-      "behaviour": "Harvesting Azure storage keys and cloud profiling for data theft"
-     }
-    ],
-    "victims": [
-     {
-      "country": "United States",
-      "organisation": "Enterprise software, industrial automation, semiconductor and telecommunications entities",
-      "sector": "technology"
-     },
-     {
-      "country": "United States",
-      "organisation": "Government, technology, chemicals and materials, and manufacturing organizations",
-      "sector": "government"
-     },
-     {
-      "country": "Asia",
-      "organisation": "Financial sector organizations",
-      "sector": "finance"
-     },
-     {
-      "country": "Asia",
-      "organisation": "System integrators and major telecommunications firms",
-      "sector": "telecommunications"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-30T14:00:00+00:00",
-   "source": "Google Threat Intelligence",
-   "title": "ARTEX and Friends: Enter Agentic Offensive Frameworks",
-   "url": "https://cloud.google.com/blog/topics/threat-intelligence/artex-and-friends-enter-agentic-offensive-frameworks/"
   },
   "6fba50ef58cbfb94": {
    "collected": "2026-12-01T15:13:18.448839+00:00",
@@ -13398,6 +13581,32 @@
    "source": "Unit 42",
    "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
    "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/"
+  },
+  "7ee9d368aae004f3": {
+   "ai_failed": true,
+   "collected": "2026-12-14T18:05:31.848003+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "energy",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T11:00:00+00:00",
+   "source": "SecurityWeek",
+   "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+   "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/"
   },
   "7f8f338723412135": {
    "collected": "2026-11-30T20:17:29.690183+00:00",
@@ -17970,6 +18179,30 @@
    "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
    "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
   },
+  "9fcdb2188011bf2f": {
+   "ai_failed": true,
+   "collected": "2026-12-14T18:05:25.937667+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "transportation"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T17:01:55+00:00",
+   "source": "The Hacker News",
+   "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+   "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+  },
   "a02c7138c441d42c": {
    "ai_failed": true,
    "collected": "2026-12-14T13:05:32.119507+00:00",
@@ -20597,6 +20830,49 @@
    "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
    "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/"
   },
+  "b39a79c95080f1d2": {
+   "ai_failed": true,
+   "collected": "2026-12-14T18:05:28.576322+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "ShinyHunters"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Inception"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Chaos"
+    ],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "government",
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T14:27:10+00:00",
+   "source": "SecurityWeek",
+   "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+   "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/"
+  },
   "b3ddc07874c36089": {
    "ai_failed": true,
    "collected": "2026-12-11T18:05:28.683696+00:00",
@@ -21837,6 +22113,31 @@
    "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
    "url": "https://therecord.media/munich-re-cyber-insurance-offline"
   },
+  "bd2589ec1f3a06dd": {
+   "ai_failed": true,
+   "collected": "2026-12-14T18:05:31.126491+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "transportation"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T13:15:00+00:00",
+   "source": "The Record",
+   "title": "Poland’s national airline confirms data theft as cyberattacks hit European aviation",
+   "url": "https://therecord.media/poland-airline-cyberattack-europe"
+  },
   "bd7c44a80819f426": {
    "collected": "2026-12-07T08:05:23.527269+00:00",
    "extraction": {
@@ -22927,6 +23228,30 @@
    "source": "NCSC (UK)",
    "title": "Why threat hunting should matter to every board",
    "url": "https://www.ncsc.gov.uk/blogs/why-threat-hunting-should-matter-to-every-board"
+  },
+  "c66761e38d579d85": {
+   "ai_failed": true,
+   "collected": "2026-12-14T18:05:29.346797+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T14:20:20+00:00",
+   "source": "SecurityWeek",
+   "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+   "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/"
   },
   "c6f89aa6a7510e0e": {
    "collected": "2026-12-03T08:29:59.322285+00:00",
@@ -25686,6 +26011,32 @@
    "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
    "url": "https://therecord.media/artificial-intelligence-doj-regulation"
   },
+  "d696ab801f36e449": {
+   "ai_failed": true,
+   "collected": "2026-12-14T18:05:28.795796+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government",
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T14:24:00+00:00",
+   "source": "The Record",
+   "title": "Social Security Administration cuts links to state systems",
+   "url": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment"
+  },
   "d795f34684ade4cf": {
    "collected": "2026-12-01T14:20:20.896853+00:00",
    "extraction": {
@@ -27014,96 +27365,6 @@
    "source": "SecurityWeek",
    "title": "The Hidden Cost of Bias in Cybersecurity",
    "url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/"
-  },
-  "e293edf88b4e6655": {
-   "collected": "2026-11-30T20:17:42.248504+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "PHP",
-      "vendor": "PHP",
-      "versions": ""
-     },
-     {
-      "product": "Supermarket refrigeration controllers",
-      "vendor": "",
-      "versions": ""
-     },
-     {
-      "product": "Cheap Android phones",
-      "vendor": "",
-      "versions": ""
-     }
-    ],
-    "countries": [
-     "France",
-     "Denmark"
-    ],
-    "cves": [],
-    "iocs": [],
-    "malware": [
-     "PHP2Shell"
-    ],
-    "platforms": [
-     "web application",
-     "ICS/OT",
-     "Android"
-    ],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [
-     "Europe"
-    ],
-    "relevant": true,
-    "sectors": [
-     "retail",
-     "government",
-     "telecommunications"
-    ],
-    "severity": "high",
-    "summary": "ESET's October 2026 roundup covers two critical PHP vulnerabilities dubbed PHP2Shell, an attack on refrigeration controllers at up to 700 French supermarkets, and a breach of Denmark's Central Population Register exposing 8.8 million people. It also notes malware preinstalled on thousands of cheap Android phones that generates ad fraud and may enable botnets.",
-    "techniques": [
-     {
-      "attack_id": "T1078",
-      "behaviour": "Accessed Danish CPR via a third-party provider account protected by the password '123456'"
-     },
-     {
-      "attack_id": "T1565",
-      "behaviour": "Raised refrigerator and freezer temperatures by manipulating refrigeration controllers"
-     },
-     {
-      "attack_id": "T1496",
-      "behaviour": "Preinstalled Android malware generates fraudulent ad revenue"
-     }
-    ],
-    "victims": [
-     {
-      "country": "France",
-      "organisation": "French supermarkets",
-      "sector": "retail"
-     },
-     {
-      "country": "Denmark",
-      "organisation": "Denmark's Central Population Register (CPR)",
-      "sector": "government"
-     },
-     {
-      "country": "",
-      "organisation": "Users of cheap Android phones",
-      "sector": "consumer"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-10-30T15:03:14+00:00",
-   "source": "ESET WeLiveSecurity",
-   "title": "This month in security with Tony Anscombe – October 2026 edition",
-   "url": "https://www.welivesecurity.com/en/videos/month-security-tony-anscombe-october-2026/"
   },
   "e2ed7054b505b42b": {
    "ai_failed": true,
@@ -29035,6 +29296,32 @@
    "title": "2026-027: Critical Vulnerabilities in Citrix NetScaler Products",
    "url": "https://cert.europa.eu/publications/security-advisories/2026-027/"
   },
+  "f205f8addb90f2c6": {
+   "ai_failed": true,
+   "collected": "2026-12-14T18:05:27.971200+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T14:30:00+00:00",
+   "source": "The Record",
+   "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+   "url": "https://therecord.media/iran-cyberattacks-france-eu"
+  },
   "f2cd3341b495386e": {
    "collected": "2026-11-30T20:17:32.775676+00:00",
    "extraction": {
@@ -30712,15 +30999,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-01T06:24:10.592118+00:00",
-   "seconds": 9.6,
-   "stats": {
-    "heuristic": 9,
-    "left_for_next_run": 0
-   },
-   "usage": null
-  },
-  {
    "at": "2026-12-01T06:29:33.126128+00:00",
    "seconds": 6.7,
    "stats": {
@@ -31346,6 +31624,20 @@
    "stats": {
     "ai_failed": 14,
     "heuristic": 14
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-14T18:05:22.187475+00:00",
+   "seconds": 335.3,
+   "stats": {
+    "ai_failed": 15,
+    "heuristic": 15
    },
    "usage": {
     "cache_read_input_tokens": 0,
