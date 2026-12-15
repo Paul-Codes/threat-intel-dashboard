@@ -4291,6 +4291,30 @@
    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
    "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"
   },
+  "2e3d2a824b631c5c": {
+   "ai_failed": true,
+   "collected": "2026-12-15T08:05:22.222100+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-14T18:45:07+00:00",
+   "source": "Microsoft Security",
+   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+  },
   "2e4e0e7733c5d12f": {
    "ai_failed": true,
    "collected": "2026-12-14T18:05:30.572597+00:00",
@@ -23199,6 +23223,35 @@
    "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
    "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/"
   },
+  "c5bd04e3d0a0d901": {
+   "ai_failed": true,
+   "collected": "2026-12-15T08:05:19.635367+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education",
+     "energy",
+     "finance",
+     "healthcare",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T07:56:38+00:00",
+   "source": "SecurityWeek",
+   "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+   "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/"
+  },
   "c6273e63d3e47815": {
    "collected": "2026-12-01T15:13:36.631194+00:00",
    "extraction": {
@@ -26295,6 +26348,34 @@
    "source": "The Hacker News",
    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
    "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
+  },
+  "d982b6e35cee3bdd": {
+   "ai_failed": true,
+   "collected": "2026-12-15T08:05:21.621281+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education",
+     "finance",
+     "government",
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-14T23:00:26+00:00",
+   "source": "Unit 42",
+   "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+   "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/"
   },
   "da14fd7895190653": {
    "ai_failed": true,
@@ -30781,6 +30862,43 @@
    "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
    "url": "https://therecord.media/spyware-pegasus-poland-israel"
   },
+  "ff6e448e6386d31e": {
+   "ai_failed": true,
+   "collected": "2026-12-15T08:05:21.878681+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Akira"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Akira",
+     "Chaos"
+    ],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government",
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-14T20:00:00+00:00",
+   "source": "The Record",
+   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+   "url": "https://therecord.media/ransomware-kazu-morocco-arrest"
+  },
   "ffaf797e8ad1f9bc": {
    "ai_failed": true,
    "collected": "2026-12-10T18:05:33.401309+00:00",
@@ -30998,14 +31116,6 @@
   "plain_overview": "Attackers are moving faster, using AI tools and flaws in everyday products like email, websites and identity systems. Quick checks of what we run can show where we may be exposed."
  },
  "runs": [
-  {
-   "at": "2026-12-01T06:29:33.126128+00:00",
-   "seconds": 6.7,
-   "stats": {
-    "left_for_next_run": 0
-   },
-   "usage": null
-  },
   {
    "at": "2026-12-01T06:40:35.092084+00:00",
    "seconds": 7.0,
@@ -31638,6 +31748,20 @@
    "stats": {
     "ai_failed": 15,
     "heuristic": 15
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-15T08:05:17.006183+00:00",
+   "seconds": 32.4,
+   "stats": {
+    "ai_failed": 4,
+    "heuristic": 4
    },
    "usage": {
     "cache_read_input_tokens": 0,
