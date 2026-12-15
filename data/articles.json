@@ -353,6 +353,28 @@
    "title": "Shutting the Door on the XCPE Botnet",
    "url": "https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet/"
   },
+  "04a7cf3ac94ce53e": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:34.919603+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Siemens SIMATIC S7 PLCs Web Server",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13"
+  },
   "04fced3604e31ac8": {
    "collected": "2026-11-30T20:17:33.145606+00:00",
    "extraction": {
@@ -1823,6 +1845,34 @@
    "title": "Danfoss AK-SM 8xxA Series",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03"
   },
+  "15555283e1b44143": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:36.030652+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-146700"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "healthcare",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Advance Care IP Nurse Call System",
+   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01"
+  },
   "159ce0fc46d88fb5": {
    "collected": "2026-11-30T20:16:45.578887+00:00",
    "extraction": {
@@ -2018,6 +2068,79 @@
    "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02"
   },
+  "16cdedc1bf5df620": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:31.754243+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-65352"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T14:27:17+00:00",
+   "source": "The Hacker News",
+   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+   "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
+  },
+  "16dcfae38f7ede32": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:29.145792+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T16:11:00+00:00",
+   "source": "The Record",
+   "title": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
+   "url": "https://therecord.media/radnet-radiology-company-reports-cyberattacks"
+  },
+  "170308b97a45ad56": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:32.052240+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T14:05:00+00:00",
+   "source": "The Record",
+   "title": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
+   "url": "https://therecord.media/ukraine-sbu-operation-against-scam-centers"
+  },
   "170d055c07313449": {
    "ai_failed": true,
    "collected": "2026-12-12T08:05:29.135235+00:00",
@@ -2192,6 +2315,33 @@
    "source": "Unit 42",
    "title": "Attackers Use Autonomous AI to Target Semiconductor, Defense and Civil Society Sectors",
    "url": "https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/"
+  },
+  "193061f2018e2962": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:34.757190+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-98432"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11"
   },
   "1a7aa26c3e9193a4": {
    "collected": "2026-11-30T20:16:51.739734+00:00",
@@ -7227,6 +7377,28 @@
    "title": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
    "url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"
   },
+  "409c5507b52377e2": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:36.498013+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Siemens SIMATIC S7-1500",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15"
+  },
   "40bad18be2db30e0": {
    "collected": "2026-12-03T17:00:01.377540+00:00",
    "extraction": {
@@ -9287,6 +9459,31 @@
    "title": "Siemens Simcenter Femap",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-10"
   },
+  "5276f906dc4f2ced": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:29.541740+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T16:10:25+00:00",
+   "source": "The Hacker News",
+   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+   "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html"
+  },
   "53777930c58a18b7": {
    "ai_failed": true,
    "collected": "2026-12-10T18:05:34.809073+00:00",
@@ -9728,6 +9925,33 @@
    "title": "NGINX HTTP/2 Use-After-Free: CVE-2026-123633",
    "url": "https://unit42.paloaltonetworks.com/cve-2026-123633-nginx-http2-vulnerability/"
   },
+  "5ace6f632b7e7e18": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:32.703181+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "finance",
+     "government",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T13:19:29+00:00",
+   "source": "SecurityWeek",
+   "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+   "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/"
+  },
   "5b7ba4bfaff87f4d": {
    "collected": "2026-12-01T15:15:07.787175+00:00",
    "extraction": {
@@ -9894,6 +10118,28 @@
    "source": "CISA Advisories",
    "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01"
+  },
+  "5e88928fac8897fd": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:28.513682+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T16:32:56+00:00",
+   "source": "SecurityWeek",
+   "title": "Aurascape Raises $55 Million in Series B Funding",
+   "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/"
   },
   "5ff0b7e6e14b44a1": {
    "collected": "2026-12-03T08:29:27.610872+00:00",
@@ -10102,6 +10348,33 @@
    "title": "Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap",
    "url": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html"
   },
+  "6094a408a0c15d60": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:36.337928+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-114938"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Siemens Private Mendix Platform",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09"
+  },
   "615036abdf2c70e1": {
    "collected": "2026-12-05T13:05:23.424929+00:00",
    "extraction": {
@@ -10155,6 +10428,30 @@
    "source": "The Hacker News",
    "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
    "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html"
+  },
+  "62d3a9ee5217b02e": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:33.989723+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-141110"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:35:00+00:00",
+   "source": "The Hacker News",
+   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+   "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
   },
   "6348a63569da729d": {
    "ai_failed": true,
@@ -10380,6 +10677,37 @@
    "title": "When confusion reigns, trusted vendors must guide their SMB customers",
    "url": "https://www.welivesecurity.com/en/business-security/when-confusion-reigns-trusted-vendors-guide-smb-customers/"
   },
+  "66f9073e55af8d21": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:34.453386+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-81572",
+     "CVE-2026-81573",
+     "CVE-2026-81574",
+     "CVE-2026-81575",
+     "CVE-2026-81576"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Siemens WIBU CodeMeter Runtime",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17"
+  },
   "6751ced816978c61": {
    "ai_failed": true,
    "collected": "2026-12-11T18:05:27.858397+00:00",
@@ -10530,6 +10858,33 @@
    "source": "NCSC (UK)",
    "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
    "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet"
+  },
+  "6889123e11b67c72": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:34.606464+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-132613"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Schneider Electric PowerLogic Engineering Suite",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05"
   },
   "68d3a67cdbd4ceee": {
    "ai_failed": true,
@@ -13044,6 +13399,30 @@
    "title": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
    "url": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html"
   },
+  "7a0e6cce6bf176a6": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:27.816904+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T17:26:33+00:00",
+   "source": "SecurityWeek",
+   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+   "url": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/"
+  },
   "7a2c7fe020c7b7e6": {
    "ai_failed": true,
    "collected": "2026-12-11T08:05:27.129011+00:00",
@@ -13400,6 +13779,56 @@
    "source": "SecurityWeek",
    "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
    "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
+  },
+  "7b41a388b8598894": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:32.375824+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "retail",
+     "transportation"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T13:24:51+00:00",
+   "source": "SecurityWeek",
+   "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+   "url": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/"
+  },
+  "7c0546592b7ab868": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:35.244047+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-111497"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Schneider Electric Google Brotli Decoder",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
   },
   "7c671f72088225d3": {
    "ai_failed": true,
@@ -15236,6 +15665,28 @@
    "title": "Who Runs the Ransomware Group Qilin?",
    "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/"
   },
+  "8dcf993564585f6b": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:36.176935+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Siemens SIMATIC S7 PLCs Web Server",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14"
+  },
   "8df47c6e1f14b2ae": {
    "ai_failed": true,
    "collected": "2026-12-12T08:05:29.413423+00:00",
@@ -16502,6 +16953,28 @@
    "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
    "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/"
   },
+  "9381a719dcc65228": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:28.855255+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T16:22:43+00:00",
+   "source": "The Hacker News",
+   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+  },
   "9413ce11cce457bd": {
    "collected": "2026-11-30T20:16:53.830732+00:00",
    "extraction": {
@@ -16924,6 +17397,33 @@
    "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
    "url": "https://therecord.media/cryptography-google-chrome-security"
   },
+  "964f2f499f7ec701": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:36.962745+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-128787"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Mitsubishi Electric GX Works3",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02"
+  },
   "9675ffafb6dabb79": {
    "ai_failed": true,
    "collected": "2026-12-11T08:05:27.373862+00:00",
@@ -17084,6 +17584,33 @@
    "source": "The Hacker News",
    "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
    "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
+  },
+  "9805d51c4e0e1bd1": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:35.596381+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-137897"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Siemens debsbom",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18"
   },
   "986159cb20746ad4": {
    "ai_failed": true,
@@ -17518,6 +18045,37 @@
    "source": "SecurityWeek",
    "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
    "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/"
+  },
+  "993bf72a48714466": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:34.135718+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-103861",
+     "CVE-2026-103862",
+     "CVE-2026-33859",
+     "CVE-2026-33860",
+     "CVE-2026-33861"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Siemens Polarion",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
   },
   "99bc87f8212c6dd2": {
    "collected": "2026-11-30T20:17:02.847143+00:00",
@@ -18172,6 +18730,45 @@
    "title": "WAGO OS Linux",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
   },
+  "9dae1759e84f6d45": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:34.289914+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Earth Lusca"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-2648",
+     "CVE-2026-4455",
+     "CVE-2026-6305",
+     "CVE-2026-6306",
+     "CVE-2026-6361"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Siemens COMOS",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07"
+  },
   "9def35a31bcaf6d1": {
    "ai_failed": true,
    "collected": "2026-12-12T08:05:29.706890+00:00",
@@ -18196,6 +18793,34 @@
    "source": "The Record",
    "title": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
    "url": "https://therecord.media/nasem-report-rejects-idea-cyber-force"
+  },
+  "9e9c476c9df1d083": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:35.887447+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-101194",
+     "CVE-2026-101199"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Siemens Building X Access for Android/iOS",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06"
   },
   "9ece3c5e23a8c037": {
    "collected": "2026-12-08T13:05:33.491790+00:00",
@@ -21851,6 +22476,33 @@
    "title": "MI6 Warns On AI Warfare: What It Means For Cyber Defense",
    "url": "https://www.sekoia.com/blog/when-intelligence-becomes-the-threat-cyber-defense-must-evolve"
   },
+  "baa8b775c7662d6d": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:35.087982+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-127148"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04"
+  },
   "bad1ff8f8e4f5561": {
    "collected": "2026-12-05T08:05:30.898444+00:00",
    "extraction": {
@@ -22958,6 +23610,34 @@
    "source": "SecurityWeek",
    "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
    "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
+  },
+  "c36d7b0e99efeb5c": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:35.755450+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-121004",
+     "CVE-2026-121005"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Siemens Tecnomatix Plant Simulation",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16"
   },
   "c3ab90fb3a92f57c": {
    "ai_failed": true,
@@ -25426,6 +26106,32 @@
    "title": "Siemens RUGGEDCOM APE1808",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-05"
   },
+  "d1fe99877d8e0d23": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:33.126181+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Kali365",
+     "AsyncRAT",
+     "Remcos"
+    ],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:40:00+00:00",
+   "source": "The Hacker News",
+   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+   "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html"
+  },
   "d2b5260133126a98": {
    "collected": "2026-12-03T17:00:04.103639+00:00",
    "extraction": {
@@ -27062,6 +27768,32 @@
    "source": "The Hacker News",
    "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
    "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
+  },
+  "de2294dbf853222f": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:31.335604+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "GlassWorm"
+    ],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-15T15:00:08+00:00",
+   "source": "Unit 42",
+   "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+   "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/"
   },
   "de81157016f8e474": {
    "collected": "2026-11-30T20:17:30.166537+00:00",
@@ -29240,6 +29972,67 @@
    "title": "ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know",
    "url": "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/"
   },
+  "ef181c3e039465a6": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:36.808361+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-140285",
+     "CVE-2026-140286",
+     "CVE-2026-140287",
+     "CVE-2026-140288",
+     "CVE-2026-140296",
+     "CVE-2026-140305",
+     "CVE-2026-140308",
+     "CVE-2026-140309",
+     "CVE-2026-140310",
+     "CVE-2026-140311"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "CISA Malcolm",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01"
+  },
+  "ef54b160f7331089": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:36.664166+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-121879"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "energy",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Siemens SICAM FCM Configurator",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12"
+  },
   "ef865790853a259a": {
    "collected": "2026-12-08T13:05:55.993033+00:00",
    "extraction": {
@@ -30663,6 +31456,34 @@
    "title": "South Africa port operator declares Force Majeure after cyberattack",
    "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack"
   },
+  "fcfc1b4ea8da8411": {
+   "ai_failed": true,
+   "collected": "2026-12-15T18:05:35.439259+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-101197",
+     "CVE-2026-101198"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-15T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Siemens SCALANCE LPE9403 and LPE9423",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10"
+  },
   "fd0ccfc8354876b0": {
    "collected": "2026-11-30T20:17:29.599929+00:00",
    "extraction": {
@@ -31240,14 +32061,6 @@
   "plain_overview": "Attackers are moving faster, using AI tools and flaws in everyday products like email, websites and identity systems. Quick checks of what we run can show where we may be exposed."
  },
  "runs": [
-  {
-   "at": "2026-12-01T06:41:14.970329+00:00",
-   "seconds": 6.6,
-   "stats": {
-    "left_for_next_run": 0
-   },
-   "usage": null
-  },
   {
    "at": "2026-12-01T06:46:03.044573+00:00",
    "seconds": 7.0,
@@ -31892,6 +32705,20 @@
    "stats": {
     "ai_failed": 9,
     "heuristic": 9
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-15T18:05:22.488928+00:00",
+   "seconds": 631.0,
+   "stats": {
+    "ai_failed": 31,
+    "heuristic": 31
    },
    "usage": {
     "cache_read_input_tokens": 0,
