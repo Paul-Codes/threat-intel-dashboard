@@ -223,6 +223,30 @@
    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
    "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
   },
+  "00eb7cdb90fb56fc": {
+   "ai_failed": true,
+   "collected": "2026-12-16T18:05:30.562951+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-16T12:00:00+00:00",
+   "source": "NCSC (UK)",
+   "title": "Supporting the UK through the migration to post-quantum cryptography",
+   "url": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
+  },
   "022f09b65baf030b": {
    "ai_failed": true,
    "collected": "2026-12-16T13:05:33.735760+00:00",
@@ -627,6 +651,30 @@
    "source": "SecurityWeek",
    "title": "Webinar Today: Testing and Verifying AI Agents",
    "url": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/"
+  },
+  "077d449a00e8b2bd": {
+   "ai_failed": true,
+   "collected": "2026-12-16T18:05:29.207933+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T14:45:00+00:00",
+   "source": "The Record",
+   "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
+   "url": "https://therecord.media/czech-republic-cyberattack-babis"
   },
   "09d73153465db3ff": {
    "collected": "2026-12-02T08:48:35.902198+00:00",
@@ -6070,6 +6118,39 @@
    "title": "2026: The Year of AI Slop",
    "url": "https://www.proofpoint.com/us/blog/threat-insight/2026-year-ai-slop"
   },
+  "358afb00df00b022": {
+   "ai_failed": true,
+   "collected": "2026-12-16T18:05:29.855521+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "INC Ransom"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T13:30:00+00:00",
+   "source": "The Record",
+   "title": "Scottish health board warned twice before hackers stole two decades of patient data",
+   "url": "https://therecord.media/nhs-cyberattack-scotland-ransomware"
+  },
   "3630b576233fce33": {
    "collected": "2026-12-04T07:17:21.199733+00:00",
    "extraction": {
@@ -8455,6 +8536,33 @@
    "source": "Microsoft Security",
    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+  },
+  "49379f800c979e13": {
+   "ai_failed": true,
+   "collected": "2026-12-16T18:05:30.112779+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-127507",
+     "CVE-2026-98432"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T13:05:45+00:00",
+   "source": "SecurityWeek",
+   "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+   "url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/"
   },
   "4939b7216228d009": {
    "ai_failed": true,
@@ -11648,6 +11756,28 @@
    "source": "SecurityWeek",
    "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
    "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/"
+  },
+  "6d181fbae6884077": {
+   "ai_failed": true,
+   "collected": "2026-12-16T18:05:28.458215+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T16:56:17+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html"
   },
   "6da5018ecf07d4c0": {
    "collected": "2026-12-01T06:24:18.308042+00:00",
@@ -18659,6 +18789,30 @@
    "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/"
   },
+  "9aeecdebea99c6ef": {
+   "ai_failed": true,
+   "collected": "2026-12-16T18:05:28.161076+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T17:00:55+00:00",
+   "source": "The Hacker News",
+   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+  },
   "9afa20649552b320": {
    "ai_failed": true,
    "collected": "2026-12-16T13:05:42.397911+00:00",
@@ -24128,6 +24282,31 @@
    "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
    "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
   },
+  "c267cac1c7987e90": {
+   "ai_failed": true,
+   "collected": "2026-12-16T18:05:29.706868+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2025-64446",
+     "CVE-2026-142383"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T14:22:28+00:00",
+   "source": "SecurityWeek",
+   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+   "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+  },
   "c36d7b0e99efeb5c": {
    "ai_failed": true,
    "collected": "2026-12-15T18:05:35.755450+00:00",
@@ -26318,6 +26497,28 @@
    "title": "Siemens RUGGEDCOM APE1808",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-07"
   },
+  "d0b6930b6246aa5a": {
+   "ai_failed": true,
+   "collected": "2026-12-16T18:05:30.405915+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T12:54:08+00:00",
+   "source": "The Hacker News",
+   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+   "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
+  },
   "d0c7e186c7e0b5aa": {
    "collected": "2026-11-30T20:17:29.052991+00:00",
    "extraction": {
@@ -27725,6 +27926,31 @@
    "title": "Booba Project: A New Extortion Group Targeting Healthcare",
    "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/"
   },
+  "d98356197d2bf37d": {
+   "ai_failed": true,
+   "collected": "2026-12-16T18:05:27.227827+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T17:24:00+00:00",
+   "source": "The Record",
+   "title": "City of Omaha and surrounding county government offices closed after cyberattack",
+   "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack"
+  },
   "da14fd7895190653": {
    "ai_failed": true,
    "collected": "2026-12-12T08:05:28.813672+00:00",
@@ -29130,6 +29356,33 @@
    "source": "CISA Advisories",
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+  },
+  "e6870311d610386d": {
+   "ai_failed": true,
+   "collected": "2026-12-16T18:05:29.049585+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-105133",
+     "CVE-2026-105134"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T15:16:11+00:00",
+   "source": "The Hacker News",
+   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html"
   },
   "e6916d1668e271f7": {
    "ai_failed": true,
@@ -32705,21 +32958,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-01T06:59:09.939404+00:00",
-   "seconds": 822.6,
-   "stats": {
-    "ai": 86,
-    "heuristic": 34,
-    "left_for_next_run": 112
-   },
-   "usage": {
-    "cache_read_input_tokens": 187255,
-    "calls": 86,
-    "input_tokens": 167088,
-    "output_tokens": 43640
-   }
-  },
-  {
    "at": "2026-12-01T07:20:03.172647+00:00",
    "seconds": 418.3,
    "stats": {
@@ -33374,6 +33612,20 @@
    "stats": {
     "ai_failed": 18,
     "heuristic": 18
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-16T18:05:22.142287+00:00",
+   "seconds": 440.3,
+   "stats": {
+    "ai_failed": 10,
+    "heuristic": 10
    },
    "usage": {
     "cache_read_input_tokens": 0,
