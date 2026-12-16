@@ -223,6 +223,31 @@
    "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
    "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
   },
+  "022f09b65baf030b": {
+   "ai_failed": true,
+   "collected": "2026-12-16T13:05:33.735760+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T11:31:30+00:00",
+   "source": "SecurityWeek",
+   "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+   "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
+  },
   "045ebd27a6121dcd": {
    "collected": "2026-11-30T20:17:41.763405+00:00",
    "extraction": {
@@ -938,6 +963,28 @@
    "source": "SecurityWeek",
    "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
    "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/"
+  },
+  "0c4016648d8053a9": {
+   "ai_failed": true,
+   "collected": "2026-12-16T13:05:33.472028+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T11:46:04+00:00",
+   "source": "The Hacker News",
+   "title": "Rebuild the planet",
+   "url": "https://thehackernews.com/2026/12/rebuild-planet.html"
   },
   "0c4445d4ccaf59f7": {
    "collected": "2026-11-30T20:17:18.194713+00:00",
@@ -3308,6 +3355,36 @@
    "title": "Bring a tent, I've got the coffee: Lessons from it-sa",
    "url": "https://blog.talosintelligence.com/bring-a-tent-ive-got-the-coffee-lessons-from-it-sa/"
   },
+  "24a5919027842596": {
+   "ai_failed": true,
+   "collected": "2026-12-16T13:05:33.151341+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance",
+     "government",
+     "manufacturing",
+     "technology"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T12:30:20+00:00",
+   "source": "SecurityWeek",
+   "title": "Trend Micro Hacked via NemesIIS Vulnerability",
+   "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
+  },
   "2551ca6d0cd617ec": {
    "collected": "2026-12-03T08:29:09.471143+00:00",
    "extraction": {
@@ -3342,6 +3419,31 @@
    "source": "The Record",
    "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
    "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
+  },
+  "25eedb6c57e1f916": {
+   "ai_failed": true,
+   "collected": "2026-12-16T13:05:34.574441+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "energy",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-16T11:00:00+00:00",
+   "source": "Cisco Talos",
+   "title": "Bridging PR and cyber research with Blake Thompson Heuer",
+   "url": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/"
   },
   "2662cf713828e239": {
    "collected": "2026-11-30T20:17:33.186119+00:00",
@@ -5720,6 +5822,31 @@
    "title": "Siemens Industrial Edge Management Pro/Virtual",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07"
   },
+  "33b1db43646da4ac": {
+   "ai_failed": true,
+   "collected": "2026-12-16T13:05:34.848566+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2025-42884",
+     "CVE-2026-120017"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T10:24:02+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+  },
   "33d65726f50ee8a4": {
    "collected": "2026-11-30T20:17:24.054931+00:00",
    "extraction": {
@@ -6108,6 +6235,30 @@
    "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
   },
+  "3749dfefdf536ce4": {
+   "ai_failed": true,
+   "collected": "2026-12-16T13:05:42.937209+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T00:00:00+00:00",
+   "source": "The Record",
+   "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability",
+   "url": "https://therecord.media/trend-micro-nemesiis-breach"
+  },
   "374d4439d3e6d69c": {
    "ai_failed": true,
    "collected": "2026-12-11T18:05:24.026764+00:00",
@@ -6332,6 +6483,28 @@
    "source": "The Hacker News",
    "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
    "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+  },
+  "39cbf1f1454c3e31": {
+   "ai_failed": true,
+   "collected": "2026-12-16T13:05:41.794941+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-16T08:00:30+00:00",
+   "source": "Securelist",
+   "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
+   "url": "https://securelist.com/python-pickle-exploitation/122317/"
   },
   "3a51881186ac34b4": {
    "collected": "2026-12-02T08:48:39.640621+00:00",
@@ -9757,6 +9930,32 @@
    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
    "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/"
   },
+  "55f7efff60576107": {
+   "ai_failed": true,
+   "collected": "2026-12-16T13:05:34.437843+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T11:08:31+00:00",
+   "source": "SecurityWeek",
+   "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+   "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/"
+  },
   "56266a2bf3d5ce1d": {
    "ai_failed": true,
    "collected": "2026-12-08T18:05:34.555858+00:00",
@@ -10219,6 +10418,32 @@
    "source": "SecurityWeek",
    "title": "Aurascape Raises $55 Million in Series B Funding",
    "url": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/"
+  },
+  "5f79b1219512982b": {
+   "ai_failed": true,
+   "collected": "2026-12-16T13:05:41.385516+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142119"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T09:30:43+00:00",
+   "source": "SecurityWeek",
+   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+   "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/"
   },
   "5ff0b7e6e14b44a1": {
    "collected": "2026-12-03T08:29:27.610872+00:00",
@@ -17745,6 +17970,40 @@
    "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
    "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
   },
+  "97978bde8babfce9": {
+   "ai_failed": true,
+   "collected": "2026-12-16T13:05:32.650107+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Windshift"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government",
+     "transportation"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-16T16:00:00+00:00",
+   "source": "Proofpoint Threat Insight",
+   "title": "Killing Me Softly: TA393 Hackers-for-Hire Cultivate Gulf Targets for Credential Phishing",
+   "url": "https://www.proofpoint.com/us/blog/threat-insight/killing-me-softly-ta393-hackers-hire-cultivate-gulf-targets-credential-phishing"
+  },
   "9805d51c4e0e1bd1": {
    "ai_failed": true,
    "collected": "2026-12-15T18:05:35.596381+00:00",
@@ -18165,6 +18424,30 @@
    "title": "Fake GTA VI PC client spreads malware through a ClickFix attack",
    "url": "https://www.bitdefender.com/en-us/blog/labs/fake-gta-vi-pc-client-malware-clickfix"
   },
+  "99032686521e8b12": {
+   "ai_failed": true,
+   "collected": "2026-12-16T13:05:32.887003+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "technology"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T13:00:23+00:00",
+   "source": "SecurityWeek",
+   "title": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+   "url": "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/"
+  },
   "9926459b9adc0e53": {
    "collected": "2026-12-06T08:05:21.506816+00:00",
    "extraction": {
@@ -18375,6 +18658,31 @@
    "source": "Microsoft Security",
    "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/"
+  },
+  "9afa20649552b320": {
+   "ai_failed": true,
+   "collected": "2026-12-16T13:05:42.397911+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T07:00:00+00:00",
+   "source": "The Record",
+   "title": "Hackers target Israeli company with military ties in destructive cyberattack",
+   "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran"
   },
   "9b96157153da3bcc": {
    "collected": "2026-12-03T16:59:34.699956+00:00",
@@ -19514,6 +19822,31 @@
    "source": "The Hacker News",
    "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
    "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+  },
+  "a21e36a1b908e297": {
+   "ai_failed": true,
+   "collected": "2026-12-16T13:05:32.126778+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-16T20:30:00+00:00",
+   "source": "Sekoia",
+   "title": "France adopts NIS2: who controls your security operations?",
+   "url": "https://www.sekoia.com/blog/nis2-is-now-law-in-france-the-real-question-is-who-controls-your-security-operations"
   },
   "a248d9f05fd70f8f": {
    "ai_failed": true,
@@ -23023,6 +23356,30 @@
    "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
    "url": "https://therecord.media/munich-re-cyber-insurance-offline"
   },
+  "bcce8936e7bfc936": {
+   "ai_failed": true,
+   "collected": "2026-12-16T13:05:34.015944+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-151084"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T11:24:34+00:00",
+   "source": "The Hacker News",
+   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+   "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
+  },
   "bd2589ec1f3a06dd": {
    "ai_failed": true,
    "collected": "2026-12-14T18:05:31.126491+00:00",
@@ -24386,6 +24743,33 @@
    "source": "NCSC (UK)",
    "title": "Artificial intelligence and cyber intrusion",
    "url": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion"
+  },
+  "c8ae27052736d6ae": {
+   "ai_failed": true,
+   "collected": "2026-12-16T13:05:42.118487+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Wiper"
+    ],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T07:14:09+00:00",
+   "source": "The Hacker News",
+   "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+   "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
   },
   "c91957f1152d9adb": {
    "collected": "2026-12-02T08:49:26.152432+00:00",
@@ -28095,6 +28479,30 @@
    "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
    "url": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/"
   },
+  "dfdd22e584bcb5c4": {
+   "ai_failed": true,
+   "collected": "2026-12-16T13:05:34.221952+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-120017"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T11:18:31+00:00",
+   "source": "SecurityWeek",
+   "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+   "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
+  },
   "e05dc292a20c9694": {
    "ai_failed": true,
    "collected": "2026-12-11T08:05:28.694504+00:00",
@@ -30599,6 +31007,33 @@
    "title": "COLD RELIC: A Case Study in Impersonation and Compromise",
    "url": "https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/"
   },
+  "f48f74f09b9e82d1": {
+   "ai_failed": true,
+   "collected": "2026-12-16T13:05:41.663148+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-123890",
+     "CVE-2026-123903"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T08:18:44+00:00",
+   "source": "SecurityWeek",
+   "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
+   "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
+  },
   "f49e9f798bfe645f": {
    "collected": "2026-11-30T20:17:33.181733+00:00",
    "extraction": {
@@ -30812,6 +31247,30 @@
    "source": "SecurityWeek",
    "title": "Cyberattacks Hit Several Munich Re Group Companies",
    "url": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/"
+  },
+  "f52831b73035f5d5": {
+   "ai_failed": true,
+   "collected": "2026-12-16T13:05:42.691902+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T00:00:00+00:00",
+   "source": "The Record",
+   "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
+   "url": "https://therecord.media/nemesiis-autohunt"
   },
   "f5bcae1797f8c6cd": {
    "ai_failed": true,
@@ -32246,14 +32705,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-01T06:46:19.663606+00:00",
-   "seconds": 7.0,
-   "stats": {
-    "left_for_next_run": 0
-   },
-   "usage": null
-  },
-  {
    "at": "2026-12-01T06:59:09.939404+00:00",
    "seconds": 822.6,
    "stats": {
@@ -32909,6 +33360,20 @@
    "stats": {
     "ai_failed": 7,
     "heuristic": 7
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-16T13:05:25.103006+00:00",
+   "seconds": 483.0,
+   "stats": {
+    "ai_failed": 18,
+    "heuristic": 18
    },
    "usage": {
     "cache_read_input_tokens": 0,
