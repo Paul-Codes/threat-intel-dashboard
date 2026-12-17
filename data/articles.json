@@ -247,6 +247,34 @@
    "title": "Supporting the UK through the migration to post-quantum cryptography",
    "url": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
   },
+  "0187562893802501": {
+   "ai_failed": true,
+   "collected": "2026-12-17T13:05:27.535649+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-105519",
+     "CVE-2026-142748",
+     "CVE-2026-145705"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T11:53:15+00:00",
+   "source": "SecurityWeek",
+   "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+   "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
+  },
   "022f09b65baf030b": {
    "ai_failed": true,
    "collected": "2026-12-16T13:05:33.735760+00:00",
@@ -4632,6 +4660,32 @@
    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
   },
+  "2d7781fd88e64a9f": {
+   "ai_failed": true,
+   "collected": "2026-12-17T13:05:28.886680+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-131524"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-17T11:31:02+00:00",
+   "source": "CERT-EU",
+   "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-028/"
+  },
   "2da8441cf1ff46d0": {
    "ai_failed": true,
    "collected": "2026-12-09T08:05:29.419770+00:00",
@@ -6350,6 +6404,30 @@
    "title": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
    "url": "https://therecord.media/cyberattack-college-board-ai"
   },
+  "36f091734c97c5b4": {
+   "ai_failed": true,
+   "collected": "2026-12-17T13:05:30.605262+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T00:00:00+00:00",
+   "source": "The Record",
+   "title": "Switzerland warns of surge in cyberattacks on its critical infrastructure",
+   "url": "https://therecord.media/swiss-ncsc-warns-of-ai-driving-attacks-on-critical-infrastructure"
+  },
   "3748abd0ec64ba6e": {
    "ai_failed": true,
    "collected": "2026-12-10T08:05:30.679771+00:00",
@@ -6620,6 +6698,36 @@
    "source": "The Hacker News",
    "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
    "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+  },
+  "399e2435fe2b3336": {
+   "ai_failed": true,
+   "collected": "2026-12-17T13:05:29.349805+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-131524",
+     "CVE-2026-131525",
+     "CVE-2026-131526",
+     "CVE-2026-131527",
+     "CVE-2026-131529"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T10:37:49+00:00",
+   "source": "SecurityWeek",
+   "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+   "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
   },
   "39cbf1f1454c3e31": {
    "ai_failed": true,
@@ -7863,6 +7971,32 @@
    "source": "The Hacker News",
    "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
    "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html"
+  },
+  "4181c01c2849daff": {
+   "ai_failed": true,
+   "collected": "2026-12-17T13:05:26.929700+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T12:34:51+00:00",
+   "source": "SecurityWeek",
+   "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+   "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
   },
   "419ae3acbec37035": {
    "collected": "2026-12-01T15:13:05.411212+00:00",
@@ -11187,36 +11321,6 @@
    "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/"
   },
-  "662466985d9efc92": {
-   "collected": "2026-11-30T20:17:41.990449+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": false,
-    "sectors": [],
-    "severity": "low",
-    "summary": "Opinion/advisory piece from ESET on how security vendors should guide small and mid-sized businesses through onboarding and incident response for services like MDR. It describes no specific threat campaign, actor, malware or vulnerability.",
-    "techniques": [],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-02T09:55:00+00:00",
-   "source": "ESET WeLiveSecurity",
-   "title": "When confusion reigns, trusted vendors must guide their SMB customers",
-   "url": "https://www.welivesecurity.com/en/business-security/when-confusion-reigns-trusted-vendors-guide-smb-customers/"
-  },
   "66f9073e55af8d21": {
    "ai_failed": true,
    "collected": "2026-12-15T18:05:34.453386+00:00",
@@ -13783,6 +13887,30 @@
    "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
    "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
   },
+  "7829509fb294d566": {
+   "ai_failed": true,
+   "collected": "2026-12-17T13:05:30.122542+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-151754"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T08:36:28+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+  },
   "78498214505c5f31": {
    "collected": "2026-11-30T20:17:36.440843+00:00",
    "extraction": {
@@ -13970,6 +14098,31 @@
    "source": "The Record",
    "title": "Greece takes tax portal offline amid investigation into cyberattack",
    "url": "https://therecord.media/greece-tax-portal-myaade-disruption"
+  },
+  "7852360d63cf3c33": {
+   "ai_failed": true,
+   "collected": "2026-12-17T13:05:29.888980+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-115560",
+     "CVE-2026-129289"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T08:47:35+00:00",
+   "source": "The Hacker News",
+   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
   },
   "788cf6f110d4a1bf": {
    "collected": "2026-12-01T07:20:11.025535+00:00",
@@ -15226,6 +15379,30 @@
    "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
    "url": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html"
   },
+  "84af5212a824d861": {
+   "ai_failed": true,
+   "collected": "2026-12-17T13:05:28.223899+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-127227"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-17T11:31:50+00:00",
+   "source": "CERT-EU",
+   "title": "2026-029: Critical Vulnerability in Keycloak",
+   "url": "https://cert.europa.eu/publications/security-advisories/2026-029/"
+  },
   "84dc40921549302a": {
    "ai_failed": true,
    "collected": "2026-12-16T08:05:31.436393+00:00",
@@ -16330,6 +16507,39 @@
    "source": "Krebs on Security",
    "title": "Who Runs the Ransomware Group Qilin?",
    "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/"
+  },
+  "8d05e35d6bc5176e": {
+   "ai_failed": true,
+   "collected": "2026-12-17T13:05:29.119926+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "ShinyHunters"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T10:54:33+00:00",
+   "source": "SecurityWeek",
+   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+   "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
   },
   "8d286c5d2a39445b": {
    "ai_failed": true,
@@ -19532,6 +19742,33 @@
    "source": "CISA Advisories",
    "title": "WAGO OS Linux",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
+  },
+  "9d9cf3cfc7c30464": {
+   "ai_failed": true,
+   "collected": "2026-12-17T13:05:29.585807+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-43284",
+     "CVE-2026-43499"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T10:00:00+00:00",
+   "source": "The Record",
+   "title": "Scammers deploy new Android and iOS malware to target victims’ crypto savings",
+   "url": "https://therecord.media/scam-malware-android-ios-ghostbroker-darkswordbroker"
   },
   "9dae1759e84f6d45": {
    "ai_failed": true,
@@ -32411,6 +32648,46 @@
    "title": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
    "url": "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/"
   },
+  "f999c1ba40bf221c": {
+   "ai_failed": true,
+   "collected": "2026-12-17T13:05:30.378867+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Windshift"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "BITTER"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T08:30:11+00:00",
+   "source": "The Hacker News",
+   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
+  },
   "fa5dc94dd95bfe65": {
    "ai_failed": true,
    "collected": "2026-12-15T13:05:23.348419+00:00",
@@ -33265,22 +33542,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-01T09:30:39.581232+00:00",
-   "seconds": 781.7,
-   "stats": {
-    "ai": 29,
-    "heuristic": 5,
-    "left_for_next_run": 80,
-    "too_short": 5
-   },
-   "usage": {
-    "cache_read_input_tokens": 101752,
-    "calls": 30,
-    "input_tokens": 64135,
-    "output_tokens": 17882
-   }
-  },
-  {
    "at": "2026-12-01T14:20:04.771381+00:00",
    "seconds": 176.1,
    "stats": {
@@ -33931,6 +34192,20 @@
    "stats": {
     "ai_failed": 12,
     "heuristic": 12
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-17T13:05:21.399981+00:00",
+   "seconds": 408.9,
+   "stats": {
+    "ai_failed": 11,
+    "heuristic": 11
    },
    "usage": {
     "cache_read_input_tokens": 0,

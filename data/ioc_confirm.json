@@ -1198,18 +1198,6 @@
 },
 "otx_checked": "2026-12-16T08:13:54.787847+00:00"
 },
-"domain:tibetpost.net": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-16T08:13:56.900841+00:00",
-"otx": {
-"pulses": 19,
-"url": "https://otx.alienvault.com/indicator/domain/tibetpost.net"
-},
-"otx_checked": "2026-12-16T08:13:59.164635+00:00"
-},
 "domain:buggergame.onl": {
 "vendor": null,
 "threatfox": {
