@@ -1688,6 +1688,33 @@
    "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
    "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
   },
+  "13cb8a387c28fb83": {
+   "ai_failed": true,
+   "collected": "2026-12-17T08:05:31.790950+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T08:01:26+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+  },
   "13e6b789b77c0b8f": {
    "ai_failed": true,
    "collected": "2026-12-10T18:05:34.509559+00:00",
@@ -5992,6 +6019,35 @@
    "title": "Hackers Exploit Critical ScreenConnect Flaw to Hijack MSP Technician PCs Without Warning",
    "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-screenconnect.html"
   },
+  "341b9d0a6d95b099": {
+   "ai_failed": true,
+   "collected": "2026-12-17T08:05:34.719230+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education",
+     "energy",
+     "finance",
+     "government",
+     "retail"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T20:43:00+00:00",
+   "source": "The Record",
+   "title": "Australia grapples with dozens of cyberattacks as PM blames AI",
+   "url": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai"
+  },
   "346608930479876d": {
    "collected": "2026-12-08T13:05:25.916940+00:00",
    "extraction": {
@@ -6754,6 +6810,31 @@
    "source": "SecurityWeek",
    "title": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
    "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/"
+  },
+  "3ac01d71b079942d": {
+   "ai_failed": true,
+   "collected": "2026-12-17T08:05:33.585030+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "retail"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-16T23:00:45+00:00",
+   "source": "Unit 42",
+   "title": "The Future of OAuth Threats",
+   "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/"
   },
   "3b1ebac31945534a": {
    "collected": "2026-11-30T20:17:35.719317+00:00",
@@ -7658,6 +7739,31 @@
    "source": "CISA Advisories",
    "title": "Siemens RUGGEDCOM APE1808",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-04"
+  },
+  "404e8f36cebfb045": {
+   "ai_failed": true,
+   "collected": "2026-12-17T08:05:33.964180+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "telecommunications"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T21:00:00+00:00",
+   "source": "The Record",
+   "title": "Warner plans AI focus as Senate Intel Committee chair",
+   "url": "https://therecord.media/warner-senate-intelligence-ai"
   },
   "406fce11dab48750": {
    "ai_failed": true,
@@ -10129,6 +10235,28 @@
    "title": "100,000 Potentially Impacted by Colorado Data Breach",
    "url": "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/"
   },
+  "5699739de2726f27": {
+   "ai_failed": true,
+   "collected": "2026-12-17T08:05:36.429970+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+  },
   "56a924eb7a65c88e": {
    "ai_failed": true,
    "collected": "2026-12-13T08:05:25.251216+00:00",
@@ -11432,6 +11560,31 @@
    "source": "Cisco Talos",
    "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
    "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/"
+  },
+  "69f115acb15eaa53": {
+   "ai_failed": true,
+   "collected": "2026-12-17T08:05:35.145233+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2024-0646",
+     "CVE-2026-145930"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T19:26:51+00:00",
+   "source": "The Hacker News",
+   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
   },
   "6a8ceb0f7d1b2b64": {
    "collected": "2026-11-30T20:17:11.985134+00:00",
@@ -15271,6 +15424,34 @@
    "source": "Securelist",
    "title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
    "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+  },
+  "85e7263061ac3e81": {
+   "ai_failed": true,
+   "collected": "2026-12-17T08:05:36.224403+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-131524",
+     "CVE-2026-131525",
+     "CVE-2026-131526",
+     "CVE-2026-131527",
+     "CVE-2026-131529"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T18:49:03+00:00",
+   "source": "The Hacker News",
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
   },
   "8704d1021947f4b3": {
    "collected": "2026-12-01T14:20:20.048881+00:00",
@@ -21501,6 +21682,30 @@
    "title": "Schneider Electric Oracle Java SE and OpenJDK",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04"
   },
+  "ab60c85c03ff18a4": {
+   "ai_failed": true,
+   "collected": "2026-12-17T08:05:34.343197+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T20:52:00+00:00",
+   "source": "The Record",
+   "title": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+   "url": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS"
+  },
   "abac472325bad1fb": {
    "ai_failed": true,
    "collected": "2026-12-09T13:05:30.057261+00:00",
@@ -23533,6 +23738,33 @@
    "source": "The Hacker News",
    "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
    "url": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
+  },
+  "bd106659f970e724": {
+   "ai_failed": true,
+   "collected": "2026-12-17T08:05:33.352352+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-131524",
+     "CVE-2026-142383"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T05:16:22+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
   },
   "bd2589ec1f3a06dd": {
    "ai_failed": true,
@@ -27613,6 +27845,30 @@
    "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
    "url": "https://therecord.media/artificial-intelligence-doj-regulation"
   },
+  "d6014188e611e5ae": {
+   "ai_failed": true,
+   "collected": "2026-12-17T08:05:35.705969+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-16T18:54:00+00:00",
+   "source": "The Record",
+   "title": "States sue AI giants to halt development of new models",
+   "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models"
+  },
   "d696ab801f36e449": {
    "ai_failed": true,
    "collected": "2026-12-14T18:05:28.795796+00:00",
@@ -27682,6 +27938,32 @@
    "source": "The Record",
    "title": "Cyberattack on British government was AI-enabled, Prime Minister says",
    "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM"
+  },
+  "d8320cc8fccaf298": {
+   "ai_failed": true,
+   "collected": "2026-12-17T08:05:32.644007+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-154269",
+     "CVE-2026-154271",
+     "CVE-2026-154272"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T07:14:15+00:00",
+   "source": "The Hacker News",
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
   },
   "d872f2acc57e1353": {
    "collected": "2026-12-03T08:28:52.301202+00:00",
@@ -29248,6 +29530,31 @@
    "source": "Cisco Talos",
    "title": "The challenge of defending against bulletproof dead drops on public blockchains",
    "url": "https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/"
+  },
+  "e46542bc369e9b53": {
+   "ai_failed": true,
+   "collected": "2026-12-17T08:05:32.974257+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T05:31:30+00:00",
+   "source": "SecurityWeek",
+   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/"
   },
   "e4915617cbe5d4fa": {
    "ai_failed": true,
@@ -32958,22 +33265,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-01T07:20:03.172647+00:00",
-   "seconds": 418.3,
-   "stats": {
-    "ai": 5,
-    "heuristic": 34,
-    "left_for_next_run": 111,
-    "too_short": 34
-   },
-   "usage": {
-    "cache_read_input_tokens": 8812,
-    "calls": 5,
-    "input_tokens": 8938,
-    "output_tokens": 2589
-   }
-  },
-  {
    "at": "2026-12-01T09:30:39.581232+00:00",
    "seconds": 781.7,
    "stats": {
@@ -33626,6 +33917,20 @@
    "stats": {
     "ai_failed": 10,
     "heuristic": 10
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-17T08:05:25.335095+00:00",
+   "seconds": 442.8,
+   "stats": {
+    "ai_failed": 12,
+    "heuristic": 12
    },
    "usage": {
     "cache_read_input_tokens": 0,
