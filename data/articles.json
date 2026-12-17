@@ -300,136 +300,6 @@
    "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
    "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
   },
-  "045ebd27a6121dcd": {
-   "collected": "2026-11-30T20:17:41.763405+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "attribution": "confirmed",
-      "evidence": "intentionally developed, deployed, and operated for financial gain by Videostrong Technology Co.",
-      "motivation": "financial",
-      "name": "Videostrong Technology Co."
-     }
-    ],
-    "affected": [
-     {
-      "product": "Android TV set-top boxes",
-      "vendor": "Videostrong",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [],
-    "iocs": [
-     {
-      "role": "c2",
-      "type": "domain",
-      "value": "mcstb.anyevonline.com"
-     },
-     {
-      "role": "c2",
-      "type": "url",
-      "value": "http://mcstb.anyevonline.com:8000"
-     },
-     {
-      "role": "c2",
-      "type": "domain",
-      "value": "mqtt.szbboys[.]com"
-     },
-     {
-      "role": "exfiltration",
-      "type": "url",
-      "value": "http://ott.szbboys[.]com:8000/cpe/file/upload"
-     }
-    ],
-    "malware": [
-     "XCPE",
-     "x.cpe",
-     "com.oemservice",
-     "com.abc.nexus",
-     "Linkfog",
-     "AppSalt",
-     "NetNut",
-     "CBOXTV",
-     "HiddenView",
-     "Moyu",
-     "Spirit",
-     "BadBox"
-    ],
-    "platforms": [
-     "Android"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "no",
-     "user_interaction": "no"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "consumer electronics"
-    ],
-    "severity": "high",
-    "summary": "Google and partners dismantled the XCPE (x.cpe) Android backdoor botnet, which enrolled over 1.3 million set-top boxes and was assessed to be deliberately built and operated for profit by OEM/ODM Videostrong Technology. The backdoor was preloaded in firmware and sold access to affiliates whose modules performed ad fraud, residential proxying and further malware loading; Google took legal action against C2 domains and banned Videostrong from certified Android devices.",
-    "techniques": [
-     {
-      "attack_id": "T1195.002",
-      "behaviour": "Backdoor preloaded in device firmware by the manufacturer"
-     },
-     {
-      "attack_id": "T1398",
-      "behaviour": "Reinstalls from /oem/ partition on reboot to persist"
-     },
-     {
-      "attack_id": "T1437",
-      "behaviour": "HTTP POST bootstrap and MQTT for C2 communications"
-     },
-     {
-      "attack_id": "T1406",
-      "behaviour": "Obfuscation and anti-analysis to evade sandbox detection"
-     },
-     {
-      "attack_id": "T1629.003",
-      "behaviour": "Disables Google Play Protect app verification"
-     },
-     {
-      "attack_id": "T1513",
-      "behaviour": "Screen capture of infected devices"
-     },
-     {
-      "attack_id": "T1059.004",
-      "behaviour": "Arbitrary shell command and script execution"
-     },
-     {
-      "attack_id": "T1646",
-      "behaviour": "Exfiltration of account, device and package data"
-     },
-     {
-      "attack_id": "T1090",
-      "behaviour": "Devices enrolled as residential proxy exit nodes"
-     },
-     {
-      "attack_id": "T1643",
-      "behaviour": "Ad-fraud modules generating fraudulent traffic"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Owners of infected Android set-top boxes",
-      "sector": "consumer"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-02T14:00:00+00:00",
-   "source": "Google Threat Intelligence",
-   "title": "Shutting the Door on the XCPE Botnet",
-   "url": "https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet/"
-  },
   "04a7cf3ac94ce53e": {
    "ai_failed": true,
    "collected": "2026-12-15T18:05:34.919603+00:00",
@@ -744,6 +614,32 @@
    "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
    "url": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/"
   },
+  "09daa46bdf04485b": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:37.321832+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T12:40:00+00:00",
+   "source": "The Hacker News",
+   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+   "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
+  },
   "0a281e08dc87a208": {
    "collected": "2026-11-30T20:17:41.044405+00:00",
    "extraction": {
@@ -979,6 +875,33 @@
    "source": "SecurityWeek",
    "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
    "url": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/"
+  },
+  "0b45e1f95ce7d1d2": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:38.711484+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-123793"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "LPD-MAX LPD-503",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
   },
   "0b6d9bcd8811c95a": {
    "collected": "2026-11-30T20:17:38.799494+00:00",
@@ -1314,6 +1237,33 @@
    "source": "Cisco Talos",
    "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era",
    "url": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/"
+  },
+  "0f2ed5b9666dd614": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:38.478600+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-144285"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Netis Systems MW5360",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06"
   },
   "0f7f2092f5aba774": {
    "collected": "2026-12-08T08:05:32.184393+00:00",
@@ -2814,6 +2764,34 @@
    "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
    "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html"
   },
+  "1dee270ca712a07d": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:38.006746+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-134905",
+     "CVE-2026-146410"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Tenda Technology Co. HG15",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
+  },
   "1df0688043f64ecf": {
    "collected": "2026-12-01T09:30:42.876746+00:00",
    "extraction": {
@@ -3048,6 +3026,52 @@
    "source": "The Hacker News",
    "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
    "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+  },
+  "1fb003b9e78fd3a0": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:33.552403+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T17:45:00+00:00",
+   "source": "The Record",
+   "title": "Canada’s Alberta province says citizen data stolen during cyberattack",
+   "url": "https://therecord.media/canada-alberta-cyberattack-data"
+  },
+  "20121af2d2fe63d0": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:35.825169+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T14:28:00+00:00",
+   "source": "The Record",
+   "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
+   "url": "https://therecord.media/belarus-silver-fox-china-malware"
   },
   "20a6c5ae21f5ffdb": {
    "collected": "2026-12-07T13:05:37.617696+00:00",
@@ -3949,6 +3973,38 @@
    "title": "How we use ML tools to detect lateral movement",
    "url": "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/"
   },
+  "2953cf3dbc3396bf": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:38.240223+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-149932",
+     "CVE-2026-149933",
+     "CVE-2026-149934",
+     "CVE-2026-149935",
+     "CVE-2026-149936",
+     "CVE-2026-149937"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Tycon Systems TPDIN-SC48-20",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09"
+  },
   "29a693f72c663e01": {
    "collected": "2026-12-01T14:20:19.702473+00:00",
    "extraction": {
@@ -4815,133 +4871,6 @@
    "source": "The Hacker News",
    "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
    "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html"
-  },
-  "2e54985e07586244": {
-   "collected": "2026-11-30T20:17:41.726820+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "attribution": "confirmed",
-      "evidence": "UNC6993 compromised a cloud instance through a misconfigured Service Account key and used this access to grant further access to an LLM API.",
-      "motivation": "financial",
-      "name": "UNC6993"
-     }
-    ],
-    "affected": [
-     {
-      "product": "LiteLLM",
-      "vendor": "BerriAI",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [
-     "CVE-2026-40217"
-    ],
-    "iocs": [
-     {
-      "role": "c2",
-      "type": "domain",
-      "value": "jet-night.com"
-     },
-     {
-      "role": "c2",
-      "type": "domain",
-      "value": "newapi[.]pro"
-     }
-    ],
-    "malware": [
-     "Manus agent framework backdoor",
-     "LiteLLM",
-     "new-api",
-     "gcli2api",
-     "ai-relay",
-     "SearXNG"
-    ],
-    "platforms": [
-     "AWS",
-     "Azure",
-     "Google Cloud",
-     "SaaS",
-     "web application"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "unknown"
-    },
-    "regions": [
-     "North America",
-     "South America",
-     "Asia-Pacific"
-    ],
-    "relevant": true,
-    "sectors": [
-     "financial services",
-     "retail",
-     "technology",
-     "transportation"
-    ],
-    "severity": "high",
-    "summary": "Mandiant and GTIG report multiple 2026 'LLMJacking' intrusions where financially motivated actors used stolen cloud identity tokens and LLM API keys to hijack enterprise LLM access, causing fraudulent charges of over $100,000 per day and up to $1 million cumulatively. Stolen access is monetized through 'LLM Mixers' (proxy/resale gateways), and one follow-on cluster exploited a LiteLLM gateway flaw (CVE-2026-40217) to gain admin credentials.",
-    "techniques": [
-     {
-      "attack_id": "T1078.004",
-      "behaviour": "Used stolen cloud identity tokens, IAM credentials and service account keys for initial access"
-     },
-     {
-      "attack_id": "T1552.001",
-      "behaviour": "Harvested exposed LLM API keys from public GitHub repositories and searched cloned code for hardcoded secrets"
-     },
-     {
-      "attack_id": "T1528",
-      "behaviour": "Session hijacking page captured raw JSON access tokens to bypass password and MFA"
-     },
-     {
-      "attack_id": "T1136.003",
-      "behaviour": "Created unauthorized IAM and service accounts for persistence"
-     },
-     {
-      "attack_id": "T1098.004",
-      "behaviour": "Injected SSH public keys into compute instances and instance metadata"
-     },
-     {
-      "attack_id": "T1496",
-      "behaviour": "Hijacked LLM and GPU compute resources, generating fraudulent cloud charges"
-     },
-     {
-      "attack_id": "T1190",
-      "behaviour": "Exploited LiteLLM /key/regenerate user ID rebind vulnerability to gain PROXY_ADMIN"
-     },
-     {
-      "attack_id": "T1580",
-      "behaviour": "Enumerated cloud services, regions and identity policies"
-     },
-     {
-      "attack_id": "T1090",
-      "behaviour": "Deployed reverse proxies and relay gateways to resell and obscure LLM access"
-     },
-     {
-      "attack_id": "T1566",
-      "behaviour": "Fake application portal page tricking users into pasting access tokens"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Enterprises using cloud and LLM services (financial services, retail, technology, transportation)",
-      "sector": "financial services, retail, technology, transportation"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-02T14:00:00+00:00",
-   "source": "Google Threat Intelligence",
-   "title": "The Rise of LLMJacking: How Threat Actors Monetize Compromised Cloud and Model Resources",
-   "url": "https://cloud.google.com/blog/topics/threat-intelligence/llmjacking-monetizing-compromised-cloud-models/"
   },
   "2e7254246ecf87f8": {
    "collected": "2026-12-01T09:30:48.507958+00:00",
@@ -8538,6 +8467,33 @@
    "title": "2026-025: Critical Vulnerability in F5 BIG-IP Access Policy Manager",
    "url": "https://cert.europa.eu/publications/security-advisories/2026-025/"
   },
+  "47e946e8474111da": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:35.441058+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "DarkComet"
+    ],
+    "relevant": true,
+    "sectors": [
+     "energy",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-17T14:28:47+00:00",
+   "source": "Securelist",
+   "title": "Threat landscape for industrial automation systems. Q3 2026",
+   "url": "https://securelist.com/industrial-threat-report-q3-2026/122383/"
+  },
   "486c0d881ec9a13f": {
    "collected": "2026-12-01T15:13:29.542001+00:00",
    "extraction": {
@@ -10515,6 +10471,33 @@
    "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
    "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
   },
+  "58e0f1a22027ed87": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:37.867816+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-147536"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Crebri Technologies ERP",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+  },
   "5940eded0761777c": {
    "ai_failed": true,
    "collected": "2026-12-09T13:05:32.766392+00:00",
@@ -10539,6 +10522,33 @@
    "source": "CERT-EU",
    "title": "2026-024: Critical Vulnerabilities in Microsoft IIS, .NET Framework and HTTP.sys",
    "url": "https://cert.europa.eu/publications/security-advisories/2026-024/"
+  },
+  "5947cea23992d20f": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:37.465875+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-146833"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Inductive Automation Ignition",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
   },
   "5a7ed17eceba38be": {
    "collected": "2026-11-30T20:17:15.846956+00:00",
@@ -14646,6 +14656,34 @@
    "title": "Siemens Desigo CC, Siveillance Control",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05"
   },
+  "7df030751b5ec488": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:36.770371+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-51936"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education",
+     "government"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T13:51:19+00:00",
+   "source": "The Hacker News",
+   "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+   "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+  },
   "7e2d51d3e332304e": {
    "ai_failed": true,
    "collected": "2026-12-10T18:05:29.071242+00:00",
@@ -15322,6 +15360,28 @@
    "source": "Securelist",
    "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
    "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/"
+  },
+  "83d6fe601a0834a0": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:36.485083+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T14:15:00+00:00",
+   "source": "The Record",
+   "title": "Italian luxury fashion houses investigating suspected ransomware attacks",
+   "url": "https://therecord.media/italy-fashion-ransomware-cyberattacks"
   },
   "84420e3b9d5b88c6": {
    "ai_failed": true,
@@ -16087,6 +16147,28 @@
    "source": "The Hacker News",
    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
    "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html"
+  },
+  "8b06de24739f252f": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:34.949474+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T14:41:17+00:00",
+   "source": "SecurityWeek",
+   "title": "Redis Development Systems Hacked, Customer Data Exposed",
+   "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
   },
   "8ba2d9ec8f472eba": {
    "collected": "2026-11-30T20:16:44.735164+00:00",
@@ -21480,6 +21562,38 @@
    "title": "Exchange for breakfast: Turla’s Cereal tricks are not for kids",
    "url": "https://www.welivesecurity.com/en/eset-research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
   },
+  "a82e564db209e945": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:34.453906+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2008-2051",
+     "CVE-2024-8928",
+     "CVE-2026-128988",
+     "CVE-2026-150185",
+     "CVE-2026-150630",
+     "CVE-2026-150691",
+     "CVE-2026-150739",
+     "CVE-2026-151070",
+     "CVE-2026-151113"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T14:55:00+00:00",
+   "source": "The Hacker News",
+   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+   "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+  },
   "a8d91b3007eaadab": {
    "collected": "2026-12-07T08:05:37.780257+00:00",
    "extraction": {
@@ -22563,6 +22677,35 @@
    "title": "HashiCorp Restricts Software Releases Following Cyberattack",
    "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
   },
+  "b361d2655869deac": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:38.363593+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-125131",
+     "CVE-2026-44031"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "healthcare",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "OFFIS DCMTK",
+   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
+  },
   "b368c84bce94ed6c": {
    "collected": "2026-11-30T20:17:11.252942+00:00",
    "extraction": {
@@ -22594,6 +22737,33 @@
    "source": "CISA Advisories",
    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+  },
+  "b386514133bf9aeb": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:35.323851+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "government",
+     "manufacturing",
+     "technology"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T14:30:00+00:00",
+   "source": "The Record",
+   "title": "Google agrees to $1 billion fine for requiring AI search for children",
+   "url": "https://therecord.media/google-ai-overview-ftc"
   },
   "b396e33bbbeb2c4c": {
    "collected": "2026-12-03T08:30:20.059307+00:00",
@@ -23722,6 +23892,33 @@
    "source": "Unit 42",
    "title": "How Agentic AI Is Changing the Healthcare Cyberthreat Landscape",
    "url": "https://unit42.paloaltonetworks.com/agentic-ai-healthcare-landscape/"
+  },
+  "bb877131d17d087f": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:38.124239+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-147761"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
   },
   "bc8757e404d2053e": {
    "collected": "2026-12-03T16:59:27.215961+00:00",
@@ -25894,6 +26091,35 @@
    "title": "Critical binary-parser Flaw Enables JavaScript Injection via Malicious Parser Definitions",
    "url": "https://thehackernews.com/2026/11/critical-binary-parser-flaw-enables.html"
   },
+  "cbc26c00e41a1c54": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:38.593889+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-1234",
+     "CVE-2026-12345"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "healthcare",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Oxford Instruments Imaris Viewer",
+   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
+  },
   "ccbeed83a0ad6138": {
    "collected": "2026-12-04T13:05:32.130193+00:00",
    "extraction": {
@@ -28051,6 +28277,28 @@
    "source": "CISA Advisories",
    "title": "Hitachi Energy RTU500 series CMU",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
+  },
+  "d5942b39bff049f3": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:34.739170+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T14:49:19+00:00",
+   "source": "The Hacker News",
+   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
   },
   "d5b6592f6215bbb0": {
    "collected": "2026-12-04T18:05:33.712965+00:00",
@@ -30356,6 +30604,47 @@
    "title": "GTA VI isn’t out yet – and the scams are already in full swing",
    "url": "https://www.welivesecurity.com/en/cybersecurity/gta-vi-isnt-out-yet-scams-full-swing/"
   },
+  "ea5b4978a794cbec": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:37.725606+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-134590",
+     "CVE-2026-134906",
+     "CVE-2026-134911",
+     "CVE-2026-140328",
+     "CVE-2026-140438",
+     "CVE-2026-140439",
+     "CVE-2026-141678",
+     "CVE-2026-144494",
+     "CVE-2026-144495",
+     "CVE-2026-146742",
+     "CVE-2026-146745",
+     "CVE-2026-146852",
+     "CVE-2026-147462",
+     "CVE-2026-147468",
+     "CVE-2026-147469",
+     "CVE-2026-149190"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "telecommunications"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "DPS Telecom NetGuardian832-G5",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
+  },
   "eb16e172a2619ad1": {
    "collected": "2026-12-01T14:20:17.501700+00:00",
    "extraction": {
@@ -30422,6 +30711,30 @@
    "source": "CERT-EU",
    "title": "2026-026: Critical Code Injection Vulnerability in Cisco Secure Email Gateway",
    "url": "https://cert.europa.eu/publications/security-advisories/2026-026/"
+  },
+  "eb8595599a0a3341": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:34.172360+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T14:59:00+00:00",
+   "source": "The Record",
+   "title": "House votes to extend powerful surveillance law, but faces obstacles in Senate",
+   "url": "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate"
   },
   "eb9de4818ae16063": {
    "collected": "2026-11-30T20:17:35.747667+00:00",
@@ -30895,6 +31208,30 @@
    "source": "Microsoft Security",
    "title": "What’s new in Microsoft Security: December 2026",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/"
+  },
+  "ec7ab52d85d4e791": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:38.959526+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T11:30:39+00:00",
+   "source": "The Hacker News",
+   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+   "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
   },
   "ec95402e44e0fdfc": {
    "collected": "2026-12-07T13:05:33.194485+00:00",
@@ -31622,6 +31959,28 @@
    "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
    "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
   },
+  "f0b359787748b7df": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:37.071163+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T12:57:41+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
+  },
   "f0e9c2128744a038": {
    "ai_failed": true,
    "collected": "2026-12-11T13:05:36.643687+00:00",
@@ -32068,6 +32427,58 @@
    "source": "The Record",
    "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
    "url": "https://therecord.media/nemesiis-autohunt"
+  },
+  "f55ad5cd998fa802": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:37.597933+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-147700"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "Lantronix Inc. EDS5000",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
+  },
+  "f585c5791cb60ecd": {
+   "ai_failed": true,
+   "collected": "2026-12-17T18:05:36.121084+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T14:24:20+00:00",
+   "source": "The Hacker News",
+   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+   "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
   },
   "f5bcae1797f8c6cd": {
    "ai_failed": true,
@@ -33542,20 +33953,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-01T14:20:04.771381+00:00",
-   "seconds": 176.1,
-   "stats": {
-    "heuristic": 17,
-    "left_for_next_run": 95
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 1,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-01T15:11:19.542217+00:00",
    "seconds": 995.3,
    "stats": {
@@ -34206,6 +34603,20 @@
    "stats": {
     "ai_failed": 11,
     "heuristic": 11
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-17T18:05:28.641009+00:00",
+   "seconds": 730.4,
+   "stats": {
+    "ai_failed": 25,
+    "heuristic": 25
    },
    "usage": {
     "cache_read_input_tokens": 0,
