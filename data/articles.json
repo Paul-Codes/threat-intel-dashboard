@@ -2045,6 +2045,37 @@
    "title": "Danfoss AK-SM 8xxA Series",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03"
   },
+  "154613ed8adf2af8": {
+   "ai_failed": true,
+   "collected": "2026-12-18T18:05:51.621442+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Responder"
+    ],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance",
+     "government",
+     "healthcare",
+     "manufacturing",
+     "transportation"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-18T15:04:00+00:00",
+   "source": "Sekoia",
+   "title": "G7 SME Cybersecurity: Fewer Questionnaires, More Defense",
+   "url": "https://www.sekoia.com/blog/stop-sending-smes-questionnaires-help-them-defend-themselves"
+  },
   "15555283e1b44143": {
    "ai_failed": true,
    "collected": "2026-12-15T18:05:36.030652+00:00",
@@ -7767,6 +7798,34 @@
    "title": "libumqtt",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03"
   },
+  "3f7cfb7c7d371236": {
+   "ai_failed": true,
+   "collected": "2026-12-18T18:05:50.327770+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "SocGholish"
+    ],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "government",
+     "telecommunications"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T17:45:31+00:00",
+   "source": "The Hacker News",
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+  },
   "3fc70062a296fc32": {
    "collected": "2026-11-30T20:17:38.771533+00:00",
    "extraction": {
@@ -8543,6 +8602,28 @@
    "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
    "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
   },
+  "479426669976b6dd": {
+   "ai_failed": true,
+   "collected": "2026-12-18T18:05:51.086506+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-18T17:00:00+00:00",
+   "source": "Microsoft Security",
+   "title": "MDASH helps teams strengthen cryptography in source code",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/"
+  },
   "47cfcce55aebdc67": {
    "ai_failed": true,
    "collected": "2026-12-10T18:05:31.601160+00:00",
@@ -9153,6 +9234,31 @@
    "source": "The Record",
    "title": "Russia-linked cyber spies target defense and energy organizations in Kazakhstan and Uzbekistan",
    "url": "https://therecord.media/cyber-espionage-targets-defense-and-energy-kazakhstan-uzbekistan"
+  },
+  "4c319c4a75e37a72": {
+   "ai_failed": true,
+   "collected": "2026-12-18T18:05:52.143140+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "transportation"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T14:31:09+00:00",
+   "source": "SecurityWeek",
+   "title": "Fake Job Interview Led to 1Password Data Breach",
+   "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
   },
   "4de0291cd7ca7ce3": {
    "collected": "2026-11-30T20:16:47.063817+00:00",
@@ -12794,6 +12900,30 @@
    "title": "ARTEX and Agentic Attacks: What Defenders Must Change",
    "url": "https://www.sekoia.com/blog/artex-and-the-rise-of-autonomous-attacks-what-i-saw-and-what-we-should-do"
   },
+  "715f3b40e6acdd1c": {
+   "ai_failed": true,
+   "collected": "2026-12-18T18:05:50.988013+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-18T17:00:00+00:00",
+   "source": "Microsoft Security",
+   "title": "Accelerating the transition to stronger cryptography",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"
+  },
   "7194980f82683f60": {
    "collected": "2026-11-30T20:17:12.520799+00:00",
    "extraction": {
@@ -13865,6 +13995,44 @@
    "source": "The Hacker News",
    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
    "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+  },
+  "76687b0fff96a887": {
+   "ai_failed": true,
+   "collected": "2026-12-18T18:05:50.902800+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-146857",
+     "CVE-2026-146859",
+     "CVE-2026-146868",
+     "CVE-2026-146879",
+     "CVE-2026-146888",
+     "CVE-2026-155104",
+     "CVE-2026-155111",
+     "CVE-2026-155112",
+     "CVE-2026-155114",
+     "CVE-2026-155115",
+     "CVE-2026-155116",
+     "CVE-2026-155117",
+     "CVE-2026-155119",
+     "CVE-2026-155120",
+     "CVE-2026-155121"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T17:44:35+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
   },
   "770d9dc18d4eb772": {
    "collected": "2026-12-07T18:05:57.405237+00:00",
@@ -16411,6 +16579,36 @@
    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
    "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html"
   },
+  "890f0950b3438343": {
+   "ai_failed": true,
+   "collected": "2026-12-18T18:05:51.964250+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-123007",
+     "CVE-2026-126533",
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance",
+     "telecommunications"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T14:36:17+00:00",
+   "source": "SecurityWeek",
+   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+   "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/"
+  },
   "8a086d7abc3495e4": {
    "ai_failed": true,
    "collected": "2026-12-18T13:05:30.713852+00:00",
@@ -17860,6 +18058,34 @@
    "source": "CISA Advisories",
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+  },
+  "92642746f4c04ccb": {
+   "ai_failed": true,
+   "collected": "2026-12-18T18:05:51.261960+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2017-10271",
+     "CVE-2020-2555"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T15:22:00+00:00",
+   "source": "The Record",
+   "title": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
   },
   "92db407f26f0f4fe": {
    "collected": "2026-11-30T20:17:10.828271+00:00",
@@ -25607,6 +25833,41 @@
    "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
    "url": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/"
   },
+  "c5f88e5ab233bb87": {
+   "ai_failed": true,
+   "collected": "2026-12-18T18:05:51.785995+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "ShinyHunters"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "healthcare",
+     "manufacturing",
+     "technology"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-18T15:00:21+00:00",
+   "source": "Unit 42",
+   "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+   "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/"
+  },
   "c6273e63d3e47815": {
    "collected": "2026-12-01T15:13:36.631194+00:00",
    "extraction": {
@@ -26528,6 +26789,34 @@
    "source": "The Record",
    "title": "Flock announces major staff reduction amid ongoing backlash",
    "url": "https://therecord.media/flock-safety-cameras-layoffs"
+  },
+  "cd999295a3b50938": {
+   "ai_failed": true,
+   "collected": "2026-12-18T18:05:51.455387+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "energy",
+     "government",
+     "retail",
+     "transportation"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T15:21:00+00:00",
+   "source": "The Record",
+   "title": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+   "url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
   },
   "ce0c4fb6008b8270": {
    "collected": "2026-12-03T17:00:08.235451+00:00",
@@ -32315,6 +32604,30 @@
    "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
    "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
   },
+  "f0c924e34cbdbc7f": {
+   "ai_failed": true,
+   "collected": "2026-12-18T18:05:52.324709+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T14:20:00+00:00",
+   "source": "The Record",
+   "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+   "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front"
+  },
   "f0e9c2128744a038": {
    "ai_failed": true,
    "collected": "2026-12-11T13:05:36.643687+00:00",
@@ -34285,17 +34598,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-01T15:55:59.161348+00:00",
-   "seconds": 7.4,
-   "stats": {},
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-01T16:15:16.097852+00:00",
    "seconds": 416.5,
    "stats": {
@@ -34951,6 +35253,20 @@
    "stats": {
     "ai_failed": 15,
     "heuristic": 15
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-18T18:05:43.842895+00:00",
+   "seconds": 446.5,
+   "stats": {
+    "ai_failed": 11,
+    "heuristic": 11
    },
    "usage": {
     "cache_read_input_tokens": 0,
