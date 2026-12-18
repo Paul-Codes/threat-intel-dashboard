@@ -1159,45 +1159,6 @@
 },
 "otx_checked": "2026-12-16T08:13:46.292408+00:00"
 },
-"ip:41.216.188.11": {
-"vendor": null,
-"threatfox": {
-"id": "1886220",
-"confidence": 75,
-"malware": "Overlord RAT",
-"threat": "botnet_cc",
-"first_seen": "2026-08-24 13:22:51 UTC",
-"url": "https://threatfox.abuse.ch/ioc/1886220/"
-},
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-16T08:13:48.091033+00:00",
-"otx": {
-"pulses": 15,
-"url": "https://otx.alienvault.com/indicator/ipv4/41.216.188.11"
-},
-"otx_checked": "2026-12-16T08:13:49.448494+00:00"
-},
-"domain:gofile.io": {
-"vendor": {
-"url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/f3d2ef8803c6dbc31f37b4b02dd2fdb961809d10/2026-11-05-Site-impersonating-rodecaster-distributes-Santa-Stealer.txt"
-},
-"threatfox": null,
-"urlhaus": {
-"url": "https://urlhaus.abuse.ch/host/gofile.io/",
-"threat": null,
-"status": null,
-"url_count": "20",
-"first_seen": "2022-04-08 06:16:04 UTC"
-},
-"bazaar": null,
-"abuse_checked": "2026-12-16T08:13:51.407726+00:00",
-"otx": {
-"pulses": 26,
-"url": "https://otx.alienvault.com/indicator/domain/gofile.io"
-},
-"otx_checked": "2026-12-16T08:13:54.787847+00:00"
-},
 "domain:buggergame.onl": {
 "vendor": null,
 "threatfox": {
@@ -1689,7 +1650,7 @@
 "pulses": 2,
 "url": "https://otx.alienvault.com/indicator/ipv4/156.234.7.141"
 },
-"otx_checked": "2026-12-11T08:09:13.796405+00:00"
+"otx_checked": "2026-12-18T13:12:11.563575+00:00"
 },
 "ip:85.202.161.25": {
 "vendor": null,
@@ -1733,7 +1694,7 @@
 "pulses": 6,
 "url": "https://otx.alienvault.com/indicator/ipv4/194.150.166.244"
 },
-"otx_checked": "2026-12-11T08:09:17.115197+00:00"
+"otx_checked": "2026-12-18T13:12:12.065639+00:00"
 },
 "ip:18.143.168.96": {
 "vendor": null,

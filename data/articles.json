@@ -1569,6 +1569,30 @@
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog"
   },
+  "12db1dfe5357769f": {
+   "ai_failed": true,
+   "collected": "2026-12-18T13:05:30.471648+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T11:37:38+00:00",
+   "source": "The Hacker News",
+   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+   "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
+  },
   "134cf6f58fbcfa18": {
    "ai_failed": true,
    "collected": "2026-12-09T08:05:26.720687+00:00",
@@ -2362,6 +2386,28 @@
    "source": "The Hacker News",
    "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
    "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
+  },
+  "1817df35820351f1": {
+   "ai_failed": true,
+   "collected": "2026-12-18T13:05:31.854083+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-18T08:00:20+00:00",
+   "source": "Securelist",
+   "title": "A new Rekoobe variant seen in the wild",
+   "url": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/"
   },
   "1857708e01dda10e": {
    "collected": "2026-11-30T20:17:38.412746+00:00",
@@ -7001,6 +7047,28 @@
    "title": "The Future of OAuth Threats",
    "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/"
   },
+  "3ae866dfddc080fb": {
+   "ai_failed": true,
+   "collected": "2026-12-18T13:05:30.037377+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T12:02:23+00:00",
+   "source": "The Hacker News",
+   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+  },
   "3b1ebac31945534a": {
    "collected": "2026-11-30T20:17:35.719317+00:00",
    "extraction": {
@@ -10046,6 +10114,32 @@
    "source": "The Hacker News",
    "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
    "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html"
+  },
+  "52eb28b41ea437e9": {
+   "ai_failed": true,
+   "collected": "2026-12-18T13:05:30.225798+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-133146",
+     "CVE-2026-80325",
+     "CVE-2026-80326"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T11:41:57+00:00",
+   "source": "SecurityWeek",
+   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+   "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
   },
   "53777930c58a18b7": {
    "ai_failed": true,
@@ -13342,6 +13436,66 @@
    "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
    "url": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html"
   },
+  "73d77e45cf9bd7fb": {
+   "ai_failed": true,
+   "collected": "2026-12-18T13:05:31.749836+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "APT29"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2022-0342",
+     "CVE-2022-26771",
+     "CVE-2022-32793",
+     "CVE-2023-45648",
+     "CVE-2023-4762",
+     "CVE-2024-25608",
+     "CVE-2024-3157",
+     "CVE-2024-37152",
+     "CVE-2024-38474",
+     "CVE-2024-4671",
+     "CVE-2024-5436",
+     "CVE-2025-29927",
+     "CVE-2025-4123",
+     "CVE-2025-4388",
+     "CVE-2025-4576",
+     "CVE-2025-46337",
+     "CVE-2025-54249",
+     "CVE-2026-133146",
+     "CVE-2026-151754",
+     "CVE-2026-154269",
+     "CVE-2026-41225",
+     "CVE-2026-58072",
+     "CVE-2026-58073",
+     "CVE-2026-80325",
+     "CVE-2026-80326",
+     "CVE-2026-86934"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T08:56:08+00:00",
+   "source": "The Hacker News",
+   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+  },
   "73e090e83b0cf31f": {
    "ai_failed": true,
    "collected": "2026-12-09T18:05:31.536887+00:00",
@@ -16257,6 +16411,28 @@
    "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
    "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html"
   },
+  "8a086d7abc3495e4": {
+   "ai_failed": true,
+   "collected": "2026-12-18T13:05:30.713852+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T11:25:19+00:00",
+   "source": "The Hacker News",
+   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+   "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
+  },
   "8b06de24739f252f": {
    "ai_failed": true,
    "collected": "2026-12-17T18:05:34.949474+00:00",
@@ -16784,6 +16960,30 @@
    "title": "Siemens SIMATIC S7 PLCs Web Server",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14"
   },
+  "8dd5a2defac949e1": {
+   "ai_failed": true,
+   "collected": "2026-12-18T13:05:31.498610+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-152654"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T09:06:31+00:00",
+   "source": "SecurityWeek",
+   "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+   "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
+  },
   "8df47c6e1f14b2ae": {
    "ai_failed": true,
    "collected": "2026-12-12T08:05:29.413423+00:00",
@@ -17014,6 +17214,30 @@
    "source": "The Hacker News",
    "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
    "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
+  },
+  "8f64ba1416ff1ce7": {
+   "ai_failed": true,
+   "collected": "2026-12-18T13:05:32.349906+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T00:00:00+00:00",
+   "source": "The Record",
+   "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+   "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion"
   },
   "901aa98df3c5d5a8": {
    "ai_failed": true,
@@ -17793,161 +18017,6 @@
    "title": "Cryptographic agility: part of your PQC migration",
    "url": "https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration"
   },
-  "9327bd5edc120368": {
-   "collected": "2026-11-30T20:17:41.494846+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [
-       "UAC-0226"
-      ],
-      "attributed_country": "Russia",
-      "attribution": "confirmed",
-      "evidence": "Russia-aligned threat actor that we named Gorbag",
-      "motivation": "espionage",
-      "name": "Gorbag"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "Russia",
-      "attribution": "mentioned",
-      "evidence": "first noticed the vulnerability being exploited as a zero day by RomCom, another Russia-aligned group",
-      "motivation": "espionage",
-      "name": "RomCom"
-     }
-    ],
-    "affected": [
-     {
-      "product": "WinRAR",
-      "vendor": "RARLAB",
-      "versions": ""
-     },
-     {
-      "product": "Excel",
-      "vendor": "Microsoft",
-      "versions": ""
-     }
-    ],
-    "countries": [
-     "Ukraine"
-    ],
-    "cves": [
-     "CVE-2025-8088"
-    ],
-    "iocs": [],
-    "malware": [
-     "BeautyStealer",
-     "Prime ReverseShell",
-     "GIFTEDCROOK",
-     "PS2EXE",
-     "PSSW100AVB"
-    ],
-    "platforms": [
-     "Windows"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "no",
-     "user_interaction": "yes"
-    },
-    "regions": [
-     "Eastern Europe"
-    ],
-    "relevant": true,
-    "sectors": [
-     "government",
-     "law enforcement",
-     "justice",
-     "defense",
-     "transportation",
-     "logistics"
-    ],
-    "severity": "medium",
-    "summary": "ESET tracks Gorbag, a Russia-aligned actor active since at least February 2025 that targets only Ukrainian law enforcement/justice bodies, frontline local administrations and the defense sector. It uses spearphishing (macro-enabled XLSM, then WinRAR CVE-2025-8088 archives) to deliver the BeautyStealer infostealer and Prime ReverseShell for one-pass credential and document harvesting, possibly acting as an initial access broker.",
-    "techniques": [
-     {
-      "attack_id": "T1566.001",
-      "behaviour": "Spearphishing emails with malicious attachments"
-     },
-     {
-      "attack_id": "T1204.002",
-      "behaviour": "Victim enables macros or opens weaponized archive"
-     },
-     {
-      "attack_id": "T1059.001",
-      "behaviour": "PowerShell reverse shell and loader"
-     },
-     {
-      "attack_id": "T1059.005",
-      "behaviour": "VBA macro decodes and executes payload"
-     },
-     {
-      "attack_id": "T1547.009",
-      "behaviour": "LNK file in Startup folder for persistence"
-     },
-     {
-      "attack_id": "T1555.003",
-      "behaviour": "Stealing browser credentials"
-     },
-     {
-      "attack_id": "T1005",
-      "behaviour": "Collecting documents and files with specific extensions"
-     },
-     {
-      "attack_id": "T1560",
-      "behaviour": "Compressing stolen data into archive"
-     },
-     {
-      "attack_id": "T1567",
-      "behaviour": "Exfiltration via Telegram sendDocument API"
-     },
-     {
-      "attack_id": "T1070.004",
-      "behaviour": "Malware self-deletes after exfiltration"
-     },
-     {
-      "attack_id": "T1027",
-      "behaviour": "XOR and RC4 string encryption"
-     },
-     {
-      "attack_id": "T1203",
-      "behaviour": "Exploiting WinRAR path traversal CVE-2025-8088"
-     },
-     {
-      "attack_id": "T1586.002",
-      "behaviour": "Sending phishing from compromised government email account"
-     }
-    ],
-    "victims": [
-     {
-      "country": "Ukraine",
-      "organisation": "Ukrainian law enforcement and justice entities",
-      "sector": "government"
-     },
-     {
-      "country": "Ukraine",
-      "organisation": "Ukrainian local administrations (city councils near the front line)",
-      "sector": "government"
-     },
-     {
-      "country": "Ukraine",
-      "organisation": "Ukrainian defense sector entities",
-      "sector": "defense"
-     },
-     {
-      "country": "Ukraine",
-      "organisation": "Transportation hub for foreign military aid",
-      "sector": "transportation"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-03T09:50:00+00:00",
-   "source": "ESET WeLiveSecurity",
-   "title": "Gorbag: Orcs at the border harvesting intelligence from Ukraine",
-   "url": "https://www.welivesecurity.com/en/eset-research/gorbag-orcs-border-harvesting-intelligence-ukraine/"
-  },
   "9330b5f9d1ccbb1d": {
    "ai_failed": true,
    "collected": "2026-12-10T18:05:35.666573+00:00",
@@ -18380,6 +18449,30 @@
    "source": "The Record",
    "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
    "url": "https://therecord.media/agco-agriculture-company-ptx-hacked"
+  },
+  "9616900b4a35fef0": {
+   "ai_failed": true,
+   "collected": "2026-12-18T13:05:29.784361+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "technology"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T12:20:42+00:00",
+   "source": "SecurityWeek",
+   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+   "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/"
   },
   "9620fa574c60c8bb": {
    "collected": "2026-12-02T08:49:34.938552+00:00",
@@ -22335,6 +22428,32 @@
    "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server",
    "url": "https://cert.europa.eu/publications/security-advisories/2026-023/"
   },
+  "ad4e33f9e9d76f03": {
+   "ai_failed": true,
+   "collected": "2026-12-18T13:05:31.314834+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-111560",
+     "CVE-2026-116606",
+     "CVE-2026-151754"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T09:12:30+00:00",
+   "source": "SecurityWeek",
+   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+   "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
+  },
   "ad756720ee5ccddd": {
    "ai_failed": true,
    "collected": "2026-12-09T13:05:31.031727+00:00",
@@ -24881,6 +25000,32 @@
    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
    "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
   },
+  "bfad511bbafd7716": {
+   "ai_failed": true,
+   "collected": "2026-12-18T13:05:32.604162+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "energy",
+     "government",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T00:00:00+00:00",
+   "source": "The Record",
+   "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
+   "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced"
+  },
   "bfc8b50758ad7c26": {
    "collected": "2026-12-04T07:17:26.540668+00:00",
    "extraction": {
@@ -25546,6 +25691,31 @@
    "title": "NCSC advises urgent action on migration to post-quantum cryptography",
    "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography"
   },
+  "c738d75e21f66357": {
+   "ai_failed": true,
+   "collected": "2026-12-18T13:05:31.145208+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-132165",
+     "CVE-2026-154269"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T11:04:15+00:00",
+   "source": "SecurityWeek",
+   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+   "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
+  },
   "c80e2b296c3f2226": {
    "collected": "2026-12-08T13:06:06.995351+00:00",
    "extraction": {
@@ -25596,68 +25766,6 @@
    "source": "Sekoia",
    "title": "On-Premises vs. Cloud: Choosing the Right SOC Deployment",
    "url": "https://www.sekoia.com/blog/on-premises-vs-cloud-how-to-choose-a-deployment-model-for-your-soc"
-  },
-  "c8ac0b309f86dbbb": {
-   "collected": "2026-12-01T15:18:24.684923+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": "China",
-      "attribution": "mentioned",
-      "evidence": "State-sponsored actors, such as China and Russia, highly likely remain the greatest threat, through their developing AI capabilities.",
-      "motivation": "espionage",
-      "name": "China"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "Russia",
-      "attribution": "mentioned",
-      "evidence": "Russian cyber actors have leveraged open-source AI models, adapting and retraining them to suit their intelligence requirement needs",
-      "motivation": "espionage",
-      "name": "Russia"
-     }
-    ],
-    "affected": [],
-    "countries": [
-     "United Kingdom"
-    ],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "other"
-    ],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "critical national infrastructure",
-     "government",
-     "industry",
-     "civil society"
-    ],
-    "severity": "medium",
-    "summary": "An NCSC assessment projects the AI-enabled cyber threat to the UK to 2028 through baseline, pessimistic and optimistic scenarios. It judges that Russia, China and other states will routinely use AI-cyber capability, that AI-powered malware will highly likely be used in a ransomware attack on UK CNI, and that legacy CNI technology will be a key target.",
-    "techniques": [],
-    "victims": [
-     {
-      "country": "United Kingdom",
-      "organisation": "UK critical national infrastructure",
-      "sector": "critical national infrastructure"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-03T12:00:00+00:00",
-   "source": "NCSC (UK)",
-   "title": "Artificial intelligence and cyber intrusion",
-   "url": "https://www.ncsc.gov.uk/report/artificial-intelligence-and-cyber-intrusion"
   },
   "c8ae27052736d6ae": {
    "ai_failed": true,
@@ -28813,6 +28921,33 @@
    "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
   },
+  "da5dc26b98a40bde": {
+   "ai_failed": true,
+   "collected": "2026-12-18T13:05:32.109111+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "healthcare",
+     "retail",
+     "transportation"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T00:00:00+00:00",
+   "source": "The Record",
+   "title": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+   "url": "https://therecord.media/british-brands-report-wave-of-christmas-breaches"
+  },
   "daf1d7ce4eb859c6": {
    "ai_failed": true,
    "collected": "2026-12-09T13:05:33.284302+00:00",
@@ -29860,6 +29995,35 @@
    "source": "CISA Advisories",
    "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02"
+  },
+  "e1dc9bae8138cb85": {
+   "ai_failed": true,
+   "collected": "2026-12-18T13:05:30.983549+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-150536",
+     "CVE-2026-150542",
+     "CVE-2026-150543",
+     "CVE-2026-150548",
+     "CVE-2026-150577",
+     "CVE-2026-150582"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T11:13:35+00:00",
+   "source": "The Hacker News",
+   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+   "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
   },
   "e1edf236ba7235e9": {
    "ai_failed": true,
@@ -32105,6 +32269,30 @@
    "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
    "url": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html"
   },
+  "f055506286166982": {
+   "ai_failed": true,
+   "collected": "2026-12-18T13:05:29.368303+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T12:53:57+00:00",
+   "source": "SecurityWeek",
+   "title": "Microsoft Security Scan Triggered Major Azure Outage",
+   "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/"
+  },
   "f0b359787748b7df": {
    "ai_failed": true,
    "collected": "2026-12-17T18:05:37.071163+00:00",
@@ -33947,48 +34135,6 @@
    "source": "Securelist",
    "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
    "url": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/"
-  },
-  "ffbe770cafe2be84": {
-   "collected": "2026-12-01T15:18:27.889251+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [],
-    "countries": [
-     "United Kingdom"
-    ],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [
-     "Europe"
-    ],
-    "relevant": true,
-    "sectors": [
-     "critical national infrastructure"
-    ],
-    "severity": "medium",
-    "summary": "The UK NCSC's State of the Cyber Nation report warns that hostile actors' adoption of AI is highly likely to increase the scale and efficiency of ransomware, social engineering and vulnerability exploitation, with an AI-powered ransomware attack on UK critical national infrastructure expected by 2028. The NCSC urges organisations to invest in resilience, reduce unnecessary internet exposure and adopt Cyber Essentials as a baseline.",
-    "techniques": [],
-    "victims": [
-     {
-      "country": "United Kingdom",
-      "organisation": "UK critical national infrastructure",
-      "sector": "critical infrastructure"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-03T12:00:00+00:00",
-   "source": "NCSC (UK)",
-   "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years",
-   "url": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years"
   }
  },
  "briefing": {
@@ -34138,17 +34284,6 @@
   "plain_overview": "Attackers are moving faster, using AI tools and flaws in everyday products like email, websites and identity systems. Quick checks of what we run can show where we may be exposed."
  },
  "runs": [
-  {
-   "at": "2026-12-01T15:38:52.024484+00:00",
-   "seconds": 31.0,
-   "stats": {},
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
   {
    "at": "2026-12-01T15:55:59.161348+00:00",
    "seconds": 7.4,
@@ -34802,6 +34937,20 @@
    "stats": {
     "ai_failed": 12,
     "heuristic": 12
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-18T13:05:25.451590+00:00",
+   "seconds": 410.1,
+   "stats": {
+    "ai_failed": 15,
+    "heuristic": 15
    },
    "usage": {
     "cache_read_input_tokens": 0,
