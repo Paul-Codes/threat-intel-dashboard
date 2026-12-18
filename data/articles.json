@@ -412,6 +412,31 @@
    "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
    "url": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
   },
+  "06bbc34dee48f38c": {
+   "ai_failed": true,
+   "collected": "2026-12-18T08:05:35.217694+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T19:33:00+00:00",
+   "source": "The Record",
+   "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+   "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat"
+  },
   "06ddd1a6880766e0": {
    "collected": "2026-11-30T20:17:20.443921+00:00",
    "extraction": {
@@ -1096,6 +1121,30 @@
    "source": "The Hacker News",
    "title": "Okta Links ShinyHunters-Associated Vishing Group to New INCEPTION Data Leak Site",
    "url": "https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html"
+  },
+  "0c6ccb3ec7624d7b": {
+   "ai_failed": true,
+   "collected": "2026-12-18T08:05:34.604061+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-89788"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-17T21:07:16+00:00",
+   "source": "Microsoft Security",
+   "title": "How Project Hyenas found a missing reference in ksmbd",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
   },
   "0c7617c3ded4f936": {
    "collected": "2026-11-30T20:17:32.708741+00:00",
@@ -2620,6 +2669,30 @@
    "title": "MedCom Solutions Data Breach Affects 500,000 People",
    "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/"
   },
+  "1cd8a463c6b19422": {
+   "ai_failed": true,
+   "collected": "2026-12-18T08:05:32.494346+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T06:04:58+00:00",
+   "source": "The Hacker News",
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+  },
   "1cd8bdcd92662058": {
    "ai_failed": true,
    "collected": "2026-12-10T18:05:33.235837+00:00",
@@ -2992,6 +3065,34 @@
    "source": "SecurityWeek",
    "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
    "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
+  },
+  "1f016bd4d8b27df1": {
+   "ai_failed": true,
+   "collected": "2026-12-18T08:05:36.130670+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-128988",
+     "CVE-2026-150630",
+     "CVE-2026-150691",
+     "CVE-2026-151070",
+     "CVE-2026-151113"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T18:35:51+00:00",
+   "source": "SecurityWeek",
+   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+   "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/"
   },
   "1f785d3760824dba": {
    "ai_failed": true,
@@ -3571,6 +3672,33 @@
    "source": "Cisco Talos",
    "title": "Bridging PR and cyber research with Blake Thompson Heuer",
    "url": "https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/"
+  },
+  "2621a255233d0a9a": {
+   "ai_failed": true,
+   "collected": "2026-12-18T08:05:33.264098+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-152070",
+     "CVE-2026-152079",
+     "CVE-2026-87886",
+     "CVE-2026-87887"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T06:00:54+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
   },
   "2662cf713828e239": {
    "collected": "2026-11-30T20:17:33.186119+00:00",
@@ -6926,102 +7054,6 @@
    "title": "Is it safe to upload my passport or ID online?",
    "url": "https://www.welivesecurity.com/en/privacy/is-it-safe-upload-passport-id-online/"
   },
-  "3b6a51103bfae25b": {
-   "collected": "2026-11-30T20:17:41.538493+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": "China",
-      "attribution": "confirmed",
-      "evidence": "Videostrong monetized the backdoor by selling access to criminal affiliates and loading those affiliates' malware modules onto infected devices",
-      "motivation": "financial",
-      "name": "Videostrong Technology Co."
-     }
-    ],
-    "affected": [
-     {
-      "product": "Android TV set-top boxes",
-      "vendor": "Videostrong Technology Co.",
-      "versions": ""
-     },
-     {
-      "product": "MECOOL TV box",
-      "vendor": "Skyworth Technology",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [],
-    "iocs": [
-     {
-      "role": "payload_delivery",
-      "type": "domain",
-      "value": "com.abc[.]nexus"
-     }
-    ],
-    "malware": [
-     "XCPE",
-     "Kimwolf",
-     "Popa"
-    ],
-    "platforms": [
-     "Android",
-     "other"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "unknown",
-     "user_interaction": "no"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "consumer electronics",
-     "healthcare",
-     "hospitality and entertainment",
-     "digital signage"
-    ],
-    "severity": "high",
-    "summary": "Google and industry partners dismantled the XCPE botnet, made up of more than 1.3 million Android TV boxes and other IoT devices that shipped pre-infected by Chinese manufacturer Videostrong Technology Co. The malware enrolled devices in residential proxy networks and ad fraud and was sold to criminal affiliates; the takedown may cut access to over 10 million further compromised devices.",
-    "techniques": [
-     {
-      "attack_id": "T1195.002",
-      "behaviour": "Malware preloaded on devices by manufacturer, a supply chain compromise"
-     },
-     {
-      "attack_id": "T1090",
-      "behaviour": "Infected devices rented out as residential proxies"
-     },
-     {
-      "attack_id": "T1105",
-      "behaviour": "Loading affiliates' malware modules onto infected devices via a malware loader"
-     },
-     {
-      "attack_id": "T1496",
-      "behaviour": "Devices' resources and connections used for advertising fraud and proxy resale"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Owners of Android TV set-top boxes (including MECOOL boxes by Skyworth Technology)",
-      "sector": "consumer"
-     },
-     {
-      "country": "",
-      "organisation": "Users of Android-based telehealth devices, karaoke machines and digital signage",
-      "sector": "healthcare and other"
-     }
-    ]
-   },
-   "kind": "news",
-   "method": "ai",
-   "published": "2026-11-03T02:24:31+00:00",
-   "source": "Krebs on Security",
-   "title": "Tech Firms Dismantle Botnet That Turned 1.3M TV Boxes Into Proxies",
-   "url": "https://krebsonsecurity.com/2026/11/tech-firms-dismantle-botnet-that-turned-1-3m-tv-boxes-into-proxies/"
-  },
   "3b9e5235c2570c45": {
    "ai_failed": true,
    "collected": "2026-12-15T13:05:22.750269+00:00",
@@ -10234,6 +10266,37 @@
    "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
    "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/"
   },
+  "559a1aa04ff3deee": {
+   "ai_failed": true,
+   "collected": "2026-12-18T08:05:34.442995+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-149556",
+     "CVE-2026-149557",
+     "CVE-2026-149558",
+     "CVE-2026-149559",
+     "CVE-2026-149565",
+     "CVE-2026-149568"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "telecommunications"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T05:18:19+00:00",
+   "source": "The Hacker News",
+   "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+  },
   "55f7efff60576107": {
    "ai_failed": true,
    "collected": "2026-12-16T13:05:34.437843+00:00",
@@ -11031,6 +11094,28 @@
    "source": "The Hacker News",
    "title": "Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap",
    "url": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html"
+  },
+  "608a7b5f5d6998f3": {
+   "ai_failed": true,
+   "collected": "2026-12-18T08:05:36.290876+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
   },
   "6094a408a0c15d60": {
    "ai_failed": true,
@@ -14494,6 +14579,30 @@
    "source": "SecurityWeek",
    "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
    "url": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/"
+  },
+  "7ad7d1ad5b679869": {
+   "ai_failed": true,
+   "collected": "2026-12-18T08:05:33.994246+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-152654"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T05:21:26+00:00",
+   "source": "The Hacker News",
+   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
   },
   "7af80f27f51e5828": {
    "collected": "2026-12-04T13:05:48.481567+00:00",
@@ -22081,6 +22190,30 @@
    "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
    "url": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/"
   },
+  "abc6c2fe5d52cfc4": {
+   "ai_failed": true,
+   "collected": "2026-12-18T08:05:34.916581+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-143945"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T19:48:21+00:00",
+   "source": "The Hacker News",
+   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+  },
   "abe2cb94c351aff7": {
    "collected": "2026-11-30T21:21:49.651395+00:00",
    "extraction": {
@@ -24812,69 +24945,6 @@
    "source": "The Hacker News",
    "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
    "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
-  },
-  "c033741926089d1a": {
-   "collected": "2026-11-30T20:17:41.706638+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [],
-    "severity": "low",
-    "summary": "Unit 42's weekly highlights describe general trends in cyberespionage (LotL binaries, zero-days, spear phishing, covert credential harvesting) and cybercrime (multi-extortion, infostealer-sourced access, BEC). They also note threat actors increasingly using generative AI and LLMs for lures, scripting, obfuscation and deepfake-based impersonation.",
-    "techniques": [
-     {
-      "attack_id": "T1566",
-      "behaviour": "Targeted spear phishing for initial intrusion"
-     },
-     {
-      "attack_id": "T1190",
-      "behaviour": "Exploitation of zero-day vulnerabilities and unpatched perimeter assets"
-     },
-     {
-      "attack_id": "T1555",
-      "behaviour": "Covert credential harvesting"
-     },
-     {
-      "attack_id": "T1074",
-      "behaviour": "Low-and-slow data staging"
-     },
-     {
-      "attack_id": "T1486",
-      "behaviour": "Ransomware deployment as part of multi-extortion"
-     },
-     {
-      "attack_id": "T1657",
-      "behaviour": "Extortion and fraudulent wire transfers/BEC payment diversion"
-     },
-     {
-      "attack_id": "T1078",
-      "behaviour": "Use of exposed credentials and infostealer logs for access"
-     },
-     {
-      "attack_id": "T1027",
-      "behaviour": "LLM-assisted code obfuscation"
-     }
-    ],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-02T23:00:45+00:00",
-   "source": "Unit 42",
-   "title": "Unit 42 Threat Intelligence Highlights - Nov. 2, 2026",
-   "url": "https://unit42.paloaltonetworks.com/u42-threat-intelligence-highlights-oct-2026/"
   },
   "c0a83b342145fabb": {
    "collected": "2026-12-03T08:29:53.549823+00:00",
@@ -29187,6 +29257,56 @@
    "title": "Siemens .NET Client Library for SIMATIC S7 Webserver API",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-02"
   },
+  "dc804eb1f524e344": {
+   "ai_failed": true,
+   "collected": "2026-12-18T08:05:35.777999+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Play"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Inception"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-138268",
+     "CVE-2026-142748",
+     "CVE-2026-145705"
+    ],
+    "iocs": [],
+    "malware": [
+     "Playcrypt"
+    ],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance",
+     "government",
+     "healthcare",
+     "manufacturing",
+     "retail"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-17T18:55:47+00:00",
+   "source": "The Hacker News",
+   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+  },
   "dcf404bafbf05c03": {
    "collected": "2026-12-03T08:30:24.334173+00:00",
    "extraction": {
@@ -29815,6 +29935,32 @@
    "source": "SecurityWeek",
    "title": "HPE Patches Critical Flaws in Central On-Premises Platform",
    "url": "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/"
+  },
+  "e20f692d93d667d9": {
+   "ai_failed": true,
+   "collected": "2026-12-18T08:05:33.551850+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-129922",
+     "CVE-2026-133518",
+     "CVE-2026-138442"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-18T05:21:43+00:00",
+   "source": "The Hacker News",
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
   },
   "e21152bc5a031d80": {
    "ai_failed": true,
@@ -32874,6 +33020,46 @@
    "title": "Black October and This Moment in Cybersecurity",
    "url": "https://unit42.paloaltonetworks.com/black-october/"
   },
+  "f743e2a9e982c985": {
+   "ai_failed": true,
+   "collected": "2026-12-18T08:05:35.376020+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Akira"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2023-20867",
+     "CVE-2026-105519",
+     "CVE-2026-142748",
+     "CVE-2026-145705"
+    ],
+    "iocs": [],
+    "malware": [
+     "Responder",
+     "Akira"
+    ],
+    "relevant": true,
+    "sectors": [
+     "education"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-17T19:00:00+00:00",
+   "source": "Cisco Talos",
+   "title": "Pour one out for our incident response friends",
+   "url": "https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/"
+  },
   "f77d132eb64100a3": {
    "ai_failed": true,
    "collected": "2026-12-11T13:05:35.678958+00:00",
@@ -33953,21 +34139,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-01T15:11:19.542217+00:00",
-   "seconds": 995.3,
-   "stats": {
-    "ai": 111,
-    "heuristic": 6,
-    "too_short": 6
-   },
-   "usage": {
-    "cache_read_input_tokens": 453970,
-    "calls": 112,
-    "input_tokens": 304135,
-    "output_tokens": 84502
-   }
-  },
-  {
    "at": "2026-12-01T15:38:52.024484+00:00",
    "seconds": 31.0,
    "stats": {},
@@ -34617,6 +34788,20 @@
    "stats": {
     "ai_failed": 25,
     "heuristic": 25
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-18T08:05:28.178198+00:00",
+   "seconds": 541.6,
+   "stats": {
+    "ai_failed": 12,
+    "heuristic": 12
    },
    "usage": {
     "cache_read_input_tokens": 0,

@@ -1637,24 +1637,24 @@
 "threatfox": null,
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-10T18:20:30.557314+00:00",
+"abuse_checked": "2026-12-18T08:14:21.907218+00:00",
 "otx": {
-"pulses": 14,
+"pulses": 20,
 "url": "https://otx.alienvault.com/indicator/ipv4/185.87.121.140"
 },
-"otx_checked": "2026-12-10T18:20:33.073285+00:00"
+"otx_checked": "2026-12-18T08:14:25.631290+00:00"
 },
 "hash:d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1": {
 "vendor": null,
 "threatfox": null,
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-11T08:09:10.017179+00:00",
+"abuse_checked": "2026-12-18T08:14:03.437502+00:00",
 "otx": {
 "pulses": 4,
 "url": "https://otx.alienvault.com/indicator/file/d0538b83b2356dd4a81141847c0e2caebe4dc8f170be8dd5088efdca948e82b1"
 },
-"otx_checked": "2026-12-11T08:09:10.174033+00:00"
+"otx_checked": "2026-12-18T08:14:03.709652+00:00"
 },
 "ip:202.61.160.251": {
 "vendor": {
@@ -1670,12 +1670,12 @@
 },
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-11T08:09:12.018122+00:00",
+"abuse_checked": "2026-12-18T08:14:06.368128+00:00",
 "otx": {
 "pulses": 2,
 "url": "https://otx.alienvault.com/indicator/ipv4/202.61.160.251"
 },
-"otx_checked": "2026-12-11T08:09:12.121156+00:00"
+"otx_checked": "2026-12-18T08:14:06.501849+00:00"
 },
 "ip:156.234.7.141": {
 "vendor": {
@@ -1684,7 +1684,7 @@
 "threatfox": null,
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-11T08:09:13.682253+00:00",
+"abuse_checked": "2026-12-18T08:14:08.638966+00:00",
 "otx": {
 "pulses": 2,
 "url": "https://otx.alienvault.com/indicator/ipv4/156.234.7.141"
@@ -1694,12 +1694,12 @@
 "ip:85.202.161.25": {
 "vendor": null,
 "threatfox": {
-"id": "2051598",
-"confidence": 90,
+"id": "1956712",
+"confidence": 75,
 "malware": "AdaptixC2",
-"threat": "payload_delivery",
-"first_seen": "2026-11-25 16:10:26 UTC",
-"url": "https://threatfox.abuse.ch/ioc/2051598/"
+"threat": "botnet_cc",
+"first_seen": "2026-10-07 19:45:26 UTC",
+"url": "https://threatfox.abuse.ch/ioc/1956712/"
 },
 "urlhaus": {
 "url": "https://urlhaus.abuse.ch/host/85.202.161.25/",
@@ -1709,12 +1709,12 @@
 "first_seen": "2026-11-15 06:58:04 UTC"
 },
 "bazaar": null,
-"abuse_checked": "2026-12-11T08:09:15.298104+00:00",
+"abuse_checked": "2026-12-18T08:14:12.309714+00:00",
 "otx": {
 "pulses": 6,
 "url": "https://otx.alienvault.com/indicator/ipv4/85.202.161.25"
 },
-"otx_checked": "2026-12-11T08:09:15.402614+00:00"
+"otx_checked": "2026-12-18T08:14:12.454210+00:00"
 },
 "ip:194.150.166.244": {
 "vendor": null,
@@ -1728,7 +1728,7 @@
 },
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-11T08:09:17.005112+00:00",
+"abuse_checked": "2026-12-18T08:14:14.347790+00:00",
 "otx": {
 "pulses": 6,
 "url": "https://otx.alienvault.com/indicator/ipv4/194.150.166.244"
@@ -1740,24 +1740,24 @@
 "threatfox": null,
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-11T08:09:18.647263+00:00",
+"abuse_checked": "2026-12-18T08:14:17.638134+00:00",
 "otx": {
 "pulses": 2,
 "url": "https://otx.alienvault.com/indicator/ipv4/18.143.168.96"
 },
-"otx_checked": "2026-12-11T08:09:18.745797+00:00"
+"otx_checked": "2026-12-18T08:14:17.755833+00:00"
 },
 "domain:npoint.io": {
 "vendor": null,
 "threatfox": null,
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-11T08:09:20.427915+00:00",
+"abuse_checked": "2026-12-18T08:14:19.761560+00:00",
 "otx": {
 "pulses": 2,
 "url": "https://otx.alienvault.com/indicator/domain/npoint.io"
 },
-"otx_checked": "2026-12-11T08:09:20.522072+00:00"
+"otx_checked": "2026-12-18T08:14:19.886712+00:00"
 },
 "ip:5.39.253.206": {
 "vendor": null,
