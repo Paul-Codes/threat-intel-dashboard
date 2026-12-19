@@ -22265,168 +22265,6 @@
    "title": "Trained to betray: How post-training supply chain attacks hijack coding agents",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/"
   },
-  "a9c6a0863b5f39e8": {
-   "collected": "2026-11-30T20:17:41.256265+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": "China",
-      "attribution": "confirmed",
-      "evidence": "SlippyNunchucks is a China-aligned threat actor that has been active since at least September 15th, 2023.",
-      "motivation": "espionage",
-      "name": "SlippyNunchucks"
-     },
-     {
-      "aliases": [
-       "Twill Typhoon"
-      ],
-      "attributed_country": null,
-      "attribution": "mentioned",
-      "evidence": "Contrary to public reporting that attributes DarkVigil to Mustang Panda (also known as Twill Typhoon)",
-      "motivation": "unknown",
-      "name": "Mustang Panda"
-     }
-    ],
-    "affected": [
-     {
-      "product": "Sogou Input Method",
-      "vendor": "Tencent",
-      "versions": "before 16.10"
-     }
-    ],
-    "countries": [
-     "Hong Kong",
-     "Thailand",
-     "Japan",
-     "Vietnam",
-     "Oman",
-     "Sri Lanka"
-    ],
-    "cves": [
-     "CVE-2026-120422",
-     "CVE-2026-51990"
-    ],
-    "iocs": [
-     {
-      "role": "compromised_or_legitimate",
-      "type": "domain",
-      "value": "config.pinyin.sogou[.]com"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "domain",
-      "value": "sogou-cdn[.]com"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "ip",
-      "value": "47.239.250[.]102"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "ip",
-      "value": "47.237.122[.]175"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "79188C8DE2378B437D39E867475C5B4714A0D7C9"
-     }
-    ],
-    "malware": [
-     "DarkVigil",
-     "FDMTP",
-     "Vigil"
-    ],
-    "platforms": [
-     "Windows"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "no",
-     "user_interaction": "no"
-    },
-    "regions": [
-     "Asia",
-     "East Asia",
-     "South Asia"
-    ],
-    "relevant": true,
-    "sectors": [
-     "gambling",
-     "general individuals",
-     "Chinese-speaking users"
-    ],
-    "severity": "high",
-    "summary": "ESET reports that China-aligned actor SlippyNunchucks hijacked DNS for config.pinyin.sogou[.]com to serve a malicious configuration through Sogou Input Method's insecure HTTP brand promotion request, causing SGTool.exe to download and run the DarkVigil (FDMTP) implant. Victims in Hong Kong, Thailand, Japan, Vietnam, Oman and Sri Lanka were affected; Tencent fixed the issue in version 16.10 by moving the requests to HTTPS (CVE-2026-120422).",
-    "techniques": [
-     {
-      "attack_id": "T1584.002",
-      "behaviour": "Hijacked DNS resolution of a legitimate Sogou host to attacker staging servers"
-     },
-     {
-      "attack_id": "T1195.002",
-      "behaviour": "Abused legitimate software (QuickFox supply chain compromise)"
-     },
-     {
-      "attack_id": "T1574.001",
-      "behaviour": "Malicious libcef.dll placed alongside signed binary for DLL loading"
-     },
-     {
-      "attack_id": "T1071.001",
-      "behaviour": "Used unencrypted HTTP requests to retrieve malicious configuration"
-     },
-     {
-      "attack_id": "T1105",
-      "behaviour": "Downloaded payloads from staging servers via the malicious config"
-     }
-    ],
-    "victims": [
-     {
-      "country": "Hong Kong",
-      "organisation": "Chinese-speaking organizations and individuals using Sogou Input Method",
-      "sector": "general"
-     },
-     {
-      "country": "Thailand",
-      "organisation": "Chinese-speaking organizations and individuals using Sogou Input Method",
-      "sector": "general"
-     },
-     {
-      "country": "Japan",
-      "organisation": "Chinese-speaking organizations and individuals using Sogou Input Method",
-      "sector": "general"
-     },
-     {
-      "country": "Vietnam",
-      "organisation": "Chinese-speaking organizations and individuals using Sogou Input Method",
-      "sector": "general"
-     },
-     {
-      "country": "Oman",
-      "organisation": "Chinese-speaking organizations and individuals using Sogou Input Method",
-      "sector": "general"
-     },
-     {
-      "country": "Sri Lanka",
-      "organisation": "Chinese-speaking organizations and individuals using Sogou Input Method",
-      "sector": "general"
-     },
-     {
-      "country": "Sri Lanka",
-      "organisation": "Multinational online betting organization",
-      "sector": "gambling"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-04T09:55:00+00:00",
-   "source": "ESET WeLiveSecurity",
-   "title": "SlippyNunchucks hijacks Sogou Input Method’s brand promotion mechanism to distribute malware",
-   "url": "https://www.welivesecurity.com/en/eset-research/slippynunchucks-hijacks-sogou-input-methods-brand-promotion-mechanism-to-distribute-malware/"
-  },
   "a9d6daf829dcd9a0": {
    "collected": "2026-12-01T09:30:55.225717+00:00",
    "extraction": {
@@ -25349,6 +25187,32 @@
    "title": "Russian hacker jailed for attacks on U.S. and European energy facilities",
    "url": "https://therecord.media/russian-hacker-artem-revenskii-sentenced"
   },
+  "bfbb9f36e58091c0": {
+   "ai_failed": true,
+   "collected": "2026-12-19T13:05:35.914044+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-152070",
+     "CVE-2026-152079",
+     "CVE-2026-87887"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-19T12:58:06+00:00",
+   "source": "SecurityWeek",
+   "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+   "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+  },
   "bfc8b50758ad7c26": {
    "collected": "2026-12-04T07:17:26.540668+00:00",
    "extraction": {
@@ -25761,6 +25625,32 @@
    "source": "SecurityWeek",
    "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
    "url": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/"
+  },
+  "c4a250f127c45188": {
+   "ai_failed": true,
+   "collected": "2026-12-19T13:05:36.455535+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "energy",
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-19T12:24:27+00:00",
+   "source": "SecurityWeek",
+   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+   "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/"
   },
   "c51ad7ce4d32c740": {
    "collected": "2026-11-30T20:17:03.095729+00:00",
@@ -34725,19 +34615,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-02T08:48:32.801671+00:00",
-   "seconds": 584.0,
-   "stats": {
-    "ai": 18
-   },
-   "usage": {
-    "cache_read_input_tokens": 70159,
-    "calls": 19,
-    "input_tokens": 38657,
-    "output_tokens": 9579
-   }
-  },
-  {
    "at": "2026-12-03T08:28:17.641562+00:00",
    "seconds": 645.3,
    "stats": {
@@ -35394,6 +35271,20 @@
    "stats": {
     "ai_failed": 5,
     "heuristic": 5
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-19T13:05:29.187953+00:00",
+   "seconds": 286.1,
+   "stats": {
+    "ai_failed": 2,
+    "heuristic": 2
    },
    "usage": {
     "cache_read_input_tokens": 0,
