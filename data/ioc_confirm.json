@@ -1732,12 +1732,12 @@
 },
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-12T08:06:47.976659+00:00",
+"abuse_checked": "2026-12-19T08:13:22.307355+00:00",
 "otx": {
-"pulses": 15,
+"pulses": 16,
 "url": "https://otx.alienvault.com/indicator/ipv4/5.39.253.206"
 },
-"otx_checked": "2026-12-12T08:06:50.484291+00:00"
+"otx_checked": "2026-12-19T08:13:24.678297+00:00"
 },
 "domain:wtechnote.org": {
 "vendor": null,
