@@ -26910,63 +26910,6 @@
    "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
   },
-  "cf4db5761b035375": {
-   "collected": "2026-12-01T15:17:51.336949+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Android",
-      "vendor": "Google",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [
-     "CVE-2016-6724",
-     "CVE-2013-4787",
-     "CVE-2017-13156"
-    ],
-    "iocs": [],
-    "malware": [
-     "Anatsa",
-     "Cerberus",
-     "BianLian"
-    ],
-    "platforms": [
-     "Android"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "no",
-     "user_interaction": "yes"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "finance"
-    ],
-    "severity": "medium",
-    "summary": "Bitdefender Labs disclosed GhostMap, an Android flaw where a malformed APK ZIP entry (unusual compression method and oversized declared uncompressed length) makes libandroidfw map memory beyond the file, causing SIGBUS crashes and a persistent boot loop that needs a factory reset. It was found via a banking dropper whose packer broke installation; Google declined to fix it twice, and no in-the-wild abuse of the crash-loop escalation has been observed.",
-    "techniques": [
-     {
-      "attack_id": "T1406",
-      "behaviour": "Packer rewrites APK structure and corrupts ZIP headers to hinder analysis tools"
-     },
-     {
-      "attack_id": "T1642",
-      "behaviour": "Malformed APK triggers system service crash loop, disabling the device (denial of service)"
-     }
-    ],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-05T09:00:18+00:00",
-   "source": "Bitdefender Labs",
-   "title": "GhostMap: The Android flaw that crashes your phone before you open the app",
-   "url": "https://www.bitdefender.com/en-us/blog/labs/ghostmap-android"
-  },
   "cf58cd9a4a424f82": {
    "collected": "2026-11-30T20:17:09.440309+00:00",
    "extraction": {
@@ -28594,6 +28537,39 @@
    "source": "The Record",
    "title": "Cyberattack on British government was AI-enabled, Prime Minister says",
    "url": "https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM"
+  },
+  "d79cdbe81e4a2a56": {
+   "ai_failed": true,
+   "collected": "2026-12-20T13:06:32.581948+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-146857",
+     "CVE-2026-146859",
+     "CVE-2026-146868",
+     "CVE-2026-146879",
+     "CVE-2026-146888",
+     "CVE-2026-155111",
+     "CVE-2026-155112",
+     "CVE-2026-155117",
+     "CVE-2026-155120",
+     "CVE-2026-155121"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-20T11:00:00+00:00",
+   "source": "SecurityWeek",
+   "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
   },
   "d8320cc8fccaf298": {
    "ai_failed": true,
@@ -34332,19 +34308,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-04T07:17:00.768067+00:00",
-   "seconds": 166.6,
-   "stats": {
-    "ai": 14
-   },
-   "usage": {
-    "cache_read_input_tokens": 53651,
-    "calls": 15,
-    "input_tokens": 27602,
-    "output_tokens": 9239
-   }
-  },
-  {
    "at": "2026-12-04T08:05:19.681444+00:00",
    "seconds": 63.4,
    "stats": {
@@ -34999,6 +34962,20 @@
    "at": "2026-12-20T08:05:25.932018+00:00",
    "seconds": 565.1,
    "stats": {},
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-20T13:06:29.052969+00:00",
+   "seconds": 44.6,
+   "stats": {
+    "ai_failed": 1,
+    "heuristic": 1
+   },
    "usage": {
     "cache_read_input_tokens": 0,
     "calls": 0,
