@@ -8784,83 +8784,6 @@
    "title": "Avant Data Breach Impacts Close to 11 Million People",
    "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/"
   },
-  "49bf8b366c47018c": {
-   "collected": "2026-11-30T20:17:40.810197+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": "Russia",
-      "attribution": "mentioned",
-      "evidence": "six of the eight internet addresses used by Russia's state security services to compromise databases for election systems in Arizona and Illinois in 2016",
-      "motivation": "espionage",
-      "name": "Russian state security services"
-     }
-    ],
-    "affected": [
-     {
-      "product": "Infatica residential proxy",
-      "vendor": "Infatica",
-      "versions": ""
-     },
-     {
-      "product": "Windows 11",
-      "vendor": "Microsoft",
-      "versions": ""
-     }
-    ],
-    "countries": [
-     "United States"
-    ],
-    "cves": [],
-    "iocs": [],
-    "malware": [
-     "Infatica"
-    ],
-    "platforms": [
-     "Windows",
-     "Android",
-     "iOS"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "no",
-     "user_interaction": "yes"
-    },
-    "regions": [
-     "North America"
-    ],
-    "relevant": true,
-    "sectors": [
-     "government"
-    ],
-    "severity": "medium",
-    "summary": "Layer3 Intel and Synthient found residential proxy nodes, including the Infatica proxy on Windows 11 installs, beaconing from the White House Executive Office of the President network (AS2650) between Oct 5 and Nov 3, with 28 proxy services able to exit through it. The article notes the risks of residential proxies on government and corporate networks, and that Infatica's founder's hosting firm was tied to 2016 election system attacks.",
-    "techniques": [
-     {
-      "attack_id": "T1090.002",
-      "behaviour": "Residential proxy nodes on White House devices relay third-party traffic through the network"
-     },
-     {
-      "attack_id": "T1195",
-      "behaviour": "Proxy SDKs embedded in free mobile and desktop apps installed on employee devices"
-     }
-    ],
-    "victims": [
-     {
-      "country": "United States",
-      "organisation": "White House Executive Office of the President",
-      "sector": "government"
-     }
-    ]
-   },
-   "kind": "news",
-   "method": "ai",
-   "published": "2026-11-05T04:36:17+00:00",
-   "source": "Krebs on Security",
-   "title": "Want to Rent an Internet Address at the White House?",
-   "url": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/"
-  },
   "4a02f970000f6943": {
    "ai_failed": true,
    "collected": "2026-12-11T18:05:25.779871+00:00",
@@ -34409,19 +34332,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-03T16:59:23.894258+00:00",
-   "seconds": 615.4,
-   "stats": {
-    "ai": 19
-   },
-   "usage": {
-    "cache_read_input_tokens": 74286,
-    "calls": 20,
-    "input_tokens": 28494,
-    "output_tokens": 9080
-   }
-  },
-  {
    "at": "2026-12-04T07:17:00.768067+00:00",
    "seconds": 166.6,
    "stats": {
@@ -35077,6 +34987,17 @@
   {
    "at": "2026-12-19T18:05:28.687160+00:00",
    "seconds": 45.5,
+   "stats": {},
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-20T08:05:25.932018+00:00",
+   "seconds": 565.1,
    "stats": {},
    "usage": {
     "cache_read_input_tokens": 0,
