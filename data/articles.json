@@ -19505,6 +19505,30 @@
    "title": "Hackers target Israeli company with military ties in destructive cyberattack",
    "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran"
   },
+  "9b26e0db57448aee": {
+   "ai_failed": true,
+   "collected": "2026-12-20T18:05:40.233759+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-20T16:22:00+00:00",
+   "source": "The Record",
+   "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
+   "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns"
+  },
   "9b96157153da3bcc": {
    "collected": "2026-12-03T16:59:34.699956+00:00",
    "extraction": {
@@ -30142,6 +30166,30 @@
    "title": "Consumer gift card balances are vanishing amid a wave of cyberattacks",
    "url": "https://therecord.media/runa-britain-gift-card-cyberattacks"
   },
+  "e31a255f46a91cf2": {
+   "ai_failed": true,
+   "collected": "2026-12-20T18:05:39.366586+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-20T16:43:00+00:00",
+   "source": "The Record",
+   "title": "Senate approves FISA renewal, sending it to Trump",
+   "url": "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump"
+  },
   "e34630868a0a7648": {
    "ai_failed": true,
    "collected": "2026-12-16T08:05:32.069421+00:00",
@@ -34308,19 +34356,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-04T08:05:19.681444+00:00",
-   "seconds": 63.4,
-   "stats": {
-    "ai": 2
-   },
-   "usage": {
-    "cache_read_input_tokens": 4127,
-    "calls": 3,
-    "input_tokens": 2969,
-    "output_tokens": 1033
-   }
-  },
-  {
    "at": "2026-12-04T13:05:20.497362+00:00",
    "seconds": 231.6,
    "stats": {
@@ -34975,6 +35010,20 @@
    "stats": {
     "ai_failed": 1,
     "heuristic": 1
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-20T18:05:32.681470+00:00",
+   "seconds": 20.2,
+   "stats": {
+    "ai_failed": 2,
+    "heuristic": 2
    },
    "usage": {
     "cache_read_input_tokens": 0,

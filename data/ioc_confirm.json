@@ -1278,67 +1278,6 @@
 },
 "otx_checked": "2026-12-16T08:13:31.235309+00:00"
 },
-"url:https://gta6cloud.nexus/downloads/GTA6Cloud.zip": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-16T08:13:33.450820+00:00",
-"otx": {
-"pulses": 1,
-"url": "https://otx.alienvault.com/indicator/url/https%3A%2F%2Fgta6cloud.nexus%2Fdownloads%2FGTA6Cloud.zip"
-},
-"otx_checked": "2026-12-16T08:13:33.575326+00:00"
-},
-"domain:velmontriq.net": {
-"vendor": null,
-"threatfox": {
-"id": "2030638",
-"confidence": 100,
-"malware": "Unknown Stealer",
-"threat": "payload_delivery",
-"first_seen": "2026-11-16 06:52:51 UTC",
-"url": "https://threatfox.abuse.ch/ioc/2030638/"
-},
-"urlhaus": {
-"url": "https://urlhaus.abuse.ch/host/velmontriq.net/",
-"threat": null,
-"status": null,
-"url_count": "4",
-"first_seen": "2026-11-16 06:55:05 UTC"
-},
-"bazaar": null,
-"abuse_checked": "2026-12-16T08:13:35.262688+00:00",
-"otx": {
-"pulses": 19,
-"url": "https://otx.alienvault.com/indicator/domain/velmontriq.net"
-},
-"otx_checked": "2026-12-16T08:13:36.551996+00:00"
-},
-"domain:nimbuskeep.com": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-16T08:13:38.352223+00:00",
-"otx": {
-"pulses": 6,
-"url": "https://otx.alienvault.com/indicator/domain/nimbuskeep.com"
-},
-"otx_checked": "2026-12-16T08:13:38.542271+00:00"
-},
-"ip:192.30.240.26": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-16T08:13:40.110930+00:00",
-"otx": {
-"pulses": 9,
-"url": "https://otx.alienvault.com/indicator/ipv4/192.30.240.26"
-},
-"otx_checked": "2026-12-16T08:13:40.277287+00:00"
-},
 "ip:2.26.80.51": {
 "vendor": null,
 "threatfox": null,
