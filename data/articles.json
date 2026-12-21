@@ -275,6 +275,38 @@
    "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
    "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
   },
+  "01a75f1db932b3ab": {
+   "collected": "2026-12-21T18:05:49.420478+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Turla"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-11-10T09:57:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "Exchange for breakfast: Turla’s Cereal tricks are not for kids",
+   "url": "https://www.eset.com/blog/en/research/exchange-for-breakfast-turlas-cereal-tricks-are-not-for-kids/"
+  },
   "022f09b65baf030b": {
    "ai_failed": true,
    "collected": "2026-12-16T13:05:33.735760+00:00",
@@ -365,6 +397,28 @@
    "source": "CISA Advisories",
    "title": "Critical Java Vulnerability Requires Immediate Patching",
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching"
+  },
+  "0521ad76d947cd04": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:41.597469+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-18T10:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "Vibe coding: When AI code works but isn’t secure",
+   "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/vibe-coding-security/"
   },
   "053de5e9cbbec0b3": {
    "collected": "2026-12-08T13:05:47.791802+00:00",
@@ -1051,6 +1105,33 @@
    "title": "AutomationDirect C-More EA9 Programming Software",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01"
   },
+  "0e6d926acad57edd": {
+   "collected": "2026-12-21T18:05:49.249873+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Vidar",
+     "DCRAT",
+     "Chaos"
+    ],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-11-13T10:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "GTA VI isn’t out yet – and the scammers are already out in full force",
+   "url": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/gta-vi-isnt-out-yet-scams-full-swing/"
+  },
   "0e7ca4845c031180": {
    "collected": "2026-12-01T14:20:19.883787+00:00",
    "extraction": {
@@ -1215,6 +1296,28 @@
    "source": "The Hacker News",
    "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
    "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html"
+  },
+  "1209ed69fe28ce79": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:46.555945+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-11-25T10:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "Do you need a SIEM? How to evaluate it for your organization",
+   "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/do-you-need-a-siem/"
   },
   "122413bd849f4f44": {
    "collected": "2026-11-30T20:17:31.461005+00:00",
@@ -2211,6 +2314,31 @@
    "source": "The Hacker News",
    "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
    "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
+  },
+  "1766dcde1cbe272b": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:42.623079+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-16T06:55:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "RandReaper: UEFI wiper targets an Israeli company",
+   "url": "https://www.eset.com/blog/en/research/randreaper-uefi-wiper-targets-israeli-company/"
   },
   "1817df35820351f1": {
    "ai_failed": true,
@@ -3474,6 +3602,42 @@
    "title": "Feds: AI firms disclosed ‘recent discoveries’ on cryptography; NSA wants quicker switch to quantum resistance",
    "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
   },
+  "259df4aa0e7287fc": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:42.348028+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Daggerfly"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-105519",
+     "CVE-2026-142748",
+     "CVE-2026-145705"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-16T18:51:30+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "IIS servers under siege: Inside a week of mass NemesIIS exploitation",
+   "url": "https://www.eset.com/blog/en/research/iis-servers-siege-week-nemesiis-exploitation/"
+  },
   "25eedb6c57e1f916": {
    "ai_failed": true,
    "collected": "2026-12-16T13:05:34.574441+00:00",
@@ -4377,6 +4541,135 @@
    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
    "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
   },
+  "2bfa370fefb6ac67": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:38.200139+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-123882",
+     "CVE-2026-123883",
+     "CVE-2026-123886",
+     "CVE-2026-123897",
+     "CVE-2026-125350",
+     "CVE-2026-126533",
+     "CVE-2026-127227",
+     "CVE-2026-127506",
+     "CVE-2026-127507",
+     "CVE-2026-127508",
+     "CVE-2026-128953",
+     "CVE-2026-128955",
+     "CVE-2026-129922",
+     "CVE-2026-131524",
+     "CVE-2026-132152",
+     "CVE-2026-132179",
+     "CVE-2026-132183",
+     "CVE-2026-132184",
+     "CVE-2026-132186",
+     "CVE-2026-132187",
+     "CVE-2026-132188",
+     "CVE-2026-132189",
+     "CVE-2026-132190",
+     "CVE-2026-132191",
+     "CVE-2026-132192",
+     "CVE-2026-133518",
+     "CVE-2026-138442",
+     "CVE-2026-143945",
+     "CVE-2026-145795",
+     "CVE-2026-145930",
+     "CVE-2026-146857",
+     "CVE-2026-146859",
+     "CVE-2026-146868",
+     "CVE-2026-146879",
+     "CVE-2026-146888",
+     "CVE-2026-149556",
+     "CVE-2026-149557",
+     "CVE-2026-149558",
+     "CVE-2026-149559",
+     "CVE-2026-149565",
+     "CVE-2026-149568",
+     "CVE-2026-150126",
+     "CVE-2026-150290",
+     "CVE-2026-150291",
+     "CVE-2026-150536",
+     "CVE-2026-150543",
+     "CVE-2026-150577",
+     "CVE-2026-151084",
+     "CVE-2026-151754",
+     "CVE-2026-152070",
+     "CVE-2026-152072",
+     "CVE-2026-152073",
+     "CVE-2026-152074",
+     "CVE-2026-152075",
+     "CVE-2026-152076",
+     "CVE-2026-152077",
+     "CVE-2026-152078",
+     "CVE-2026-152079",
+     "CVE-2026-152080",
+     "CVE-2026-152654",
+     "CVE-2026-153100",
+     "CVE-2026-153102",
+     "CVE-2026-153115",
+     "CVE-2026-153117",
+     "CVE-2026-153119",
+     "CVE-2026-153124",
+     "CVE-2026-153134",
+     "CVE-2026-153172",
+     "CVE-2026-153207",
+     "CVE-2026-153226",
+     "CVE-2026-153227",
+     "CVE-2026-153241",
+     "CVE-2026-153260",
+     "CVE-2026-153268",
+     "CVE-2026-153270",
+     "CVE-2026-153280",
+     "CVE-2026-153281",
+     "CVE-2026-153284",
+     "CVE-2026-153285",
+     "CVE-2026-153299",
+     "CVE-2026-153315",
+     "CVE-2026-153324",
+     "CVE-2026-154269",
+     "CVE-2026-154272",
+     "CVE-2026-154961",
+     "CVE-2026-155111",
+     "CVE-2026-155112",
+     "CVE-2026-155117",
+     "CVE-2026-155120",
+     "CVE-2026-155121",
+     "CVE-2026-155513",
+     "CVE-2026-155756",
+     "CVE-2026-59455",
+     "CVE-2026-59469",
+     "CVE-2026-59484",
+     "CVE-2026-59486",
+     "CVE-2026-59490",
+     "CVE-2026-59491",
+     "CVE-2026-59493",
+     "CVE-2026-59497",
+     "CVE-2026-65320",
+     "CVE-2026-79062"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance",
+     "transportation"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T15:10:41+00:00",
+   "source": "The Hacker News",
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+  },
   "2bfe74fb19d503b2": {
    "collected": "2026-12-04T13:05:42.820513+00:00",
    "extraction": {
@@ -4959,6 +5252,30 @@
    "title": "Azerbaijani civil society figures targeted with novel Windows malware made for spying",
    "url": "https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities"
   },
+  "2eef57c874f85381": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:42.883462+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-14T10:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "How to protect company data when interacting with AI",
+   "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/how-to-protect-company-data-when-using-ai/"
+  },
   "2f015bd83c610e4b": {
    "collected": "2026-12-01T06:24:17.157744+00:00",
    "extraction": {
@@ -5255,6 +5572,34 @@
    "title": "High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/"
   },
+  "30b0043abb032814": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:40.246905+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-150534",
+     "CVE-2026-150536",
+     "CVE-2026-150543",
+     "CVE-2026-150577",
+     "CVE-2026-150582"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T13:10:55+00:00",
+   "source": "SecurityWeek",
+   "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+   "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/"
+  },
   "31259a415776392d": {
    "ai_failed": true,
    "collected": "2026-12-09T08:05:27.314414+00:00",
@@ -5287,6 +5632,31 @@
    "source": "The Hacker News",
    "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
    "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
+  },
+  "31891f7c9042bebc": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:45.444074+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "technology"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-02T10:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "Your supplier was breached. Now what?",
+   "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/supplier-data-breach-response/"
   },
   "319b78cde3f8d11c": {
    "collected": "2026-11-30T20:17:33.587399+00:00",
@@ -6926,6 +7296,33 @@
    "title": "Is it safe to upload my passport or ID online?",
    "url": "https://www.welivesecurity.com/en/privacy/is-it-safe-upload-passport-id-online/"
   },
+  "3b48333c6fea5a89": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:42.110830+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education",
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-17T08:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "What to do if your email is hacked",
+   "url": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/what-to-do-email-hacked/"
+  },
   "3b9e5235c2570c45": {
    "ai_failed": true,
    "collected": "2026-12-15T13:05:22.750269+00:00",
@@ -7548,6 +7945,31 @@
    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
    "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
   },
+  "3ebe09507b22f139": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:49.020153+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-11-16T09:55:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "Is it safe to upload my passport or ID online?",
+   "url": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-it-safe-upload-passport-id-online/"
+  },
   "3f6682cf94420c03": {
    "collected": "2026-11-30T20:17:29.679074+00:00",
    "extraction": {
@@ -8015,6 +8437,32 @@
    "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
    "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
   },
+  "42648819e3933ddc": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:43.754660+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "healthcare",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-11T10:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "What is data security? Definition, principles and best practices",
+   "url": "https://www.eset.com/blog/en/business-topics/identity-and-data-protection/what-is-data-security/"
+  },
   "42c9ac6e168d1465": {
    "ai_failed": true,
    "collected": "2026-12-14T13:05:31.743800+00:00",
@@ -8300,6 +8748,28 @@
    "title": "CISA responding to ‘numerous’ AI attacks on federal, state agencies",
    "url": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs"
   },
+  "448dec40e6428622": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:41.128850+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T12:21:36+00:00",
+   "source": "The Hacker News",
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
+  },
   "44d4ce5377d12013": {
    "ai_failed": true,
    "collected": "2026-12-14T18:05:30.911263+00:00",
@@ -8350,6 +8820,31 @@
    "source": "The Hacker News",
    "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
    "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
+  },
+  "4607a28f0db9feb5": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:39.935580+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "transportation"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T13:15:00+00:00",
+   "source": "The Record",
+   "title": "Rail operator Eurostar discloses data breach involving third-party software provider",
+   "url": "https://therecord.media/eurostar-cyberattack-europe-trains"
   },
   "4682b140e99c03d8": {
    "ai_failed": true,
@@ -8982,6 +9477,31 @@
    "source": "SecurityWeek",
    "title": "British Tax Agency Data Breach Impacts 8.5 Million",
    "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/"
+  },
+  "4d359b98d8c938e5": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:46.845222+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-11-25T10:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "What is SIEM and how does it work?",
+   "url": "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/what-is-siem/"
   },
   "4de0291cd7ca7ce3": {
    "collected": "2026-11-30T20:16:47.063817+00:00",
@@ -9944,6 +10464,31 @@
    "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
    "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html"
   },
+  "52d266e1514df70d": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:38.657712+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "telecommunications"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T15:00:00+00:00",
+   "source": "The Record",
+   "title": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+   "url": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted"
+  },
   "52eb28b41ea437e9": {
    "ai_failed": true,
    "collected": "2026-12-18T13:05:30.225798+00:00",
@@ -10483,6 +11028,57 @@
    "source": "CISA Advisories",
    "title": "Crebri Technologies ERP",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+  },
+  "5913593d48b3ca47": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:43.993693+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "APT37"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "APT32"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Andariel"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance",
+     "government",
+     "manufacturing",
+     "retail",
+     "telecommunications"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-10T13:37:53+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "A glimpse into the crystal ball: Cybersecurity predictions for 2027",
+   "url": "https://www.eset.com/blog/en/research/predictions-2027/"
   },
   "5940eded0761777c": {
    "ai_failed": true,
@@ -11063,6 +11659,31 @@
    "source": "CISA Advisories",
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+  },
+  "608dbf15bb0b1e82": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:48.248929+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-11-18T10:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "Who was that trying to phone me just now? How one-ring phone scams work",
+   "url": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/who-was-trying-phone-how-one-ring-phone-scams-work/"
   },
   "6094a408a0c15d60": {
    "ai_failed": true,
@@ -11649,6 +12270,31 @@
    "source": "The Hacker News",
    "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
    "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
+  },
+  "69501207e463d742": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:46.283691+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "technology"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-11-27T10:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "What is cloud security? Definition, risks, and best practices",
+   "url": "https://www.eset.com/blog/en/business-topics/cloud-and-application-security/what-is-cloud-security/"
   },
   "69d7bd5c165b96de": {
    "ai_failed": true,
@@ -12464,6 +13110,31 @@
    "source": "SecurityWeek",
    "title": "Deloitte Notifies US Employees of Payroll Data Breach",
    "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/"
+  },
+  "6f697361e13c658a": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:38.841141+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-21T14:47:50+00:00",
+   "source": "Proofpoint Threat Insight",
+   "title": "Security Brief: Emerging Threats ARTEX Signatures Available for the Community",
+   "url": "https://www.proofpoint.com/us/blog/threat-insight/security-brief-emerging-threats-artex-signatures-available-community"
   },
   "6fba50ef58cbfb94": {
    "collected": "2026-12-01T15:13:18.448839+00:00",
@@ -14353,6 +15024,28 @@
    "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
    "url": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/"
   },
+  "7912235125f7ba06": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:48.048235+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-11-18T14:27:59+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "ESET builds on the Windows endpoint security platform to advance endpoint resilience",
+   "url": "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/eset-windows-endpoint-security-platform-resilience/"
+  },
   "791422e9c3235070": {
    "collected": "2026-11-30T20:17:25.276125+00:00",
    "extraction": {
@@ -14851,6 +15544,31 @@
    "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
    "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html"
   },
+  "7d25045ea56773db": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:48.509337+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-11-16T13:35:13+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "AI-equipped red teams vs cybersecurity platforms at NATO Crossed Swords 2026",
+   "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/nato-crossed-swords-2026/"
+  },
   "7da7fdd2dbb6e455": {
    "ai_failed": true,
    "collected": "2026-12-08T18:05:34.943202+00:00",
@@ -15298,6 +16016,30 @@
    "title": "Defending against ARTEX with Microsoft Perception",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/"
   },
+  "8216b51dccffa2e2": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:43.197624+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-142748"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-11T11:50:21+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "NemesIIS exploitation: A view from ESET MDR",
+   "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/nemesiis-vulnerability-microsoft-net-framework/"
+  },
   "82a2c6db012cbbd8": {
    "collected": "2026-12-04T13:05:38.605128+00:00",
    "extraction": {
@@ -15582,6 +16324,30 @@
    "source": "Securelist",
    "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
    "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/"
+  },
+  "838a6f001091cd3b": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:48.785956+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-11-16T10:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "How AI is changing cyber attribution, and what SOCs should do next",
+   "url": "https://www.eset.com/blog/en/business-topics/threat-intelligence/ai-cyber-attribution-soc-defense/"
   },
   "83d6fe601a0834a0": {
    "ai_failed": true,
@@ -15936,6 +16702,42 @@
    "source": "The Hacker News",
    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
    "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+  },
+  "868cfd663524ab7c": {
+   "collected": "2026-12-21T18:05:49.543608+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Wiper",
+     "WhisperGate",
+     "HermeticWiper",
+     "CaddyWiper",
+     "DynoWiper",
+     "Industroyer"
+    ],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "energy",
+     "finance",
+     "government",
+     "healthcare",
+     "manufacturing",
+     "transportation"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-11-09T10:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "What is wiper malware and why is it so dangerous?",
+   "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
   },
   "8704d1021947f4b3": {
    "collected": "2026-12-01T14:20:20.048881+00:00",
@@ -16979,6 +17781,31 @@
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
   },
+  "8daa1e09a84edc67": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:41.358167+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-18T10:30:30+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "The patching dilemma: Which vulnerabilities should your business fix first?",
+   "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/patching-dilemma-which-vulnerabilities-should-business-fix-first/"
+  },
   "8dcf993564585f6b": {
    "ai_failed": true,
    "collected": "2026-12-15T18:05:36.176935+00:00",
@@ -17876,6 +18703,38 @@
    "title": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
    "url": "https://cert.europa.eu/publications/security-advisories/2026-021/"
   },
+  "9258b8cd722fecce": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:44.566994+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Contagious Interview"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-10T08:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "Can Macs get viruses? How to tell and what to do",
+   "url": "https://www.eset.com/blog/en/home-topics/device-protection/can-macs-get-viruses/"
+  },
   "925f615d574112f7": {
    "collected": "2026-11-30T20:17:27.948408+00:00",
    "extraction": {
@@ -18318,6 +19177,58 @@
    "source": "The Hacker News",
    "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
    "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+  },
+  "949fb1f690c853ac": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:46.039203+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-11-30T15:19:52+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "This month in security with Tony Anscombe – November 2026 edition",
+   "url": "https://www.eset.com/blog/en/videos/month-security-tony-anscombe-november-2026/"
+  },
+  "952246f1686a45d3": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:43.475785+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education",
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-11T10:05:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "SMBs want expert cybersecurity support without giving up control",
+   "url": "https://www.eset.com/blog/en/business-topics/mdr-and-services/smbs-want-expert-cybersecurity-support-without-giving-up-control/"
   },
   "9540e50fd1106204": {
    "collected": "2026-11-30T20:16:46.702540+00:00",
@@ -19298,6 +20209,41 @@
    "title": "Fake GTA VI PC client spreads malware through a ClickFix attack",
    "url": "https://www.bitdefender.com/en-us/blog/labs/fake-gta-vi-pc-client-malware-clickfix"
   },
+  "98e33abc479add55": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:47.114451+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "MuddyWater"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "RansomHub"
+    ],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "technology"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-11-23T10:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "Five myths about MSP cyber resilience (and the truth behind them)",
+   "url": "https://www.eset.com/blog/en/business-topics/mdr-and-services/five-msp-cyber-resilience-myths/"
+  },
   "99032686521e8b12": {
    "ai_failed": true,
    "collected": "2026-12-16T13:05:32.887003+00:00",
@@ -19908,6 +20854,35 @@
    "title": "Sunhillo Sureline",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05"
   },
+  "9c1d65794f56e224": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:39.184934+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance",
+     "government",
+     "healthcare",
+     "manufacturing",
+     "telecommunications"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T14:00:00+00:00",
+   "source": "SecurityWeek",
+   "title": "2026: The Year Cybersecurity Changed Speed",
+   "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/"
+  },
   "9c30a7e47502a9e3": {
    "ai_failed": true,
    "collected": "2026-12-10T13:05:30.711251+00:00",
@@ -20370,6 +21345,31 @@
    "source": "The Hacker News",
    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
    "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+  },
+  "a01ae8fc109fed39": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:47.777044+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "manufacturing",
+     "retail"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-11-19T08:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "My IoT devices are no longer supported – is my smart home safe?",
+   "url": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/iot-devices-no-longer-supported-smart-home-safe/"
   },
   "a02c7138c441d42c": {
    "ai_failed": true,
@@ -21582,6 +22582,41 @@
    "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
    "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
   },
+  "a581d58fbc0d72d5": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:45.753681+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Play"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Playcrypt"
+    ],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-01T09:58:09+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "Silent takeover: New Android malware secretly streams screens",
+   "url": "https://www.eset.com/blog/en/research/silent-takeover-new-android-malware-secretly-streams-screens/"
+  },
   "a64ad851e6546bba": {
    "collected": "2026-12-08T13:05:38.135098+00:00",
    "extraction": {
@@ -22006,6 +23041,28 @@
    "source": "The Hacker News",
    "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
    "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+  },
+  "a9305b21338ca334": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:36.912775+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T16:59:49+00:00",
+   "source": "SecurityWeek",
+   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+   "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/"
   },
   "a998381d83f78eed": {
    "ai_failed": true,
@@ -22708,6 +23765,31 @@
    "source": "The Record",
    "title": "Russia’s VK sneaks back onto App Store disguised as an app for dog owners",
    "url": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app"
+  },
+  "aeb5948deedaf5ba": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:39.535115+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T13:45:35+00:00",
+   "source": "SecurityWeek",
+   "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+   "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/"
   },
   "af273c212a774027": {
    "collected": "2026-12-04T07:17:17.771282+00:00",
@@ -24021,6 +25103,32 @@
    "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04"
   },
+  "babe62edc931c77b": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:44.866544+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance",
+     "technology"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-07T10:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "In the crosshairs: How to secure cloud workloads",
+   "url": "https://www.eset.com/blog/en/business-topics/cloud-and-application-security/securing-cloud-workloads/"
+  },
   "bad1ff8f8e4f5561": {
    "collected": "2026-12-05T08:05:30.898444+00:00",
    "extraction": {
@@ -25196,6 +26304,31 @@
    "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
    "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
   },
+  "c18ce9005b9afb59": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:47.502897+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-11-19T08:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "Is eBay safe? Common eBay scams to look out for",
+   "url": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-ebay-safe/"
+  },
   "c267cac1c7987e90": {
    "ai_failed": true,
    "collected": "2026-12-16T18:05:29.706868+00:00",
@@ -25404,6 +26537,30 @@
    "source": "Cisco Talos",
    "title": "Microsoft Patch Tuesday for November 2026 — Snort rules and prominent vulnerabilities",
    "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-november-2026/"
+  },
+  "c3e8ed12efb00364": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:44.255832+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-10T10:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "Shadow AI: When employees become the IT department",
+   "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/shadow-ai-risks-for-small-businesses/"
   },
   "c3fe628fed1f679f": {
    "collected": "2026-12-08T13:06:09.228748+00:00",
@@ -27570,6 +28727,30 @@
    "source": "Cisco Talos",
    "title": "The internet needs a nap (and you do, too)",
    "url": "https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/"
+  },
+  "d0d3a919f56f747a": {
+   "collected": "2026-12-21T18:05:49.618575+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-11-09T09:13:47+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "Can iPhones get viruses? What’s real, what’s malware, what’s a scam, and what actually protects you?",
+   "url": "https://www.eset.com/blog/en/home-topics/device-protection/iphones-viruses/"
   },
   "d0e888ada6d9aed9": {
    "collected": "2026-11-30T20:17:12.457153+00:00",
@@ -29934,6 +31115,31 @@
    "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
    "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/"
   },
+  "e167eacd4ac68863": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:45.171846+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-03T10:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "European cyber sovereignty takes a practical step forward via a digital procurement mechanism",
+   "url": "https://www.eset.com/blog/en/business-topics/compliance-and-regulations/digital-sovereignty-dutch-eset-agreement/"
+  },
   "e1d559ef09a52fd4": {
    "collected": "2026-12-04T07:17:54.437316+00:00",
    "extraction": {
@@ -30245,6 +31451,36 @@
    "source": "SecurityWeek",
    "title": "The Hidden Cost of Bias in Cybersecurity",
    "url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/"
+  },
+  "e28c0645ad000947": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:40.705168+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Earth Lusca"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T12:29:54+00:00",
+   "source": "The Hacker News",
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
   },
   "e2ed7054b505b42b": {
    "ai_failed": true,
@@ -33276,6 +34512,27 @@
    "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
    "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/"
   },
+  "f6a10ce56b04a72d": {
+   "collected": "2026-12-21T18:05:49.355760+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-11-10T10:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "Old iPhone, new tricks: How to pass it on safely",
+   "url": "https://www.eset.com/blog/en/home-topics/device-protection/old-iphone/"
+  },
   "f6bf0aa00d33e392": {
    "ai_failed": true,
    "collected": "2026-12-10T18:05:34.025746+00:00",
@@ -33676,6 +34933,31 @@
    "source": "SecurityWeek",
    "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
    "url": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/"
+  },
+  "facaf60185dfa7f1": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:37.693171+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T16:15:00+00:00",
+   "source": "The Record",
+   "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
+   "url": "https://therecord.media/quest-cyberattack-data-sec"
   },
   "fb7a1aeafc6003be": {
    "ai_failed": true,
@@ -34123,6 +35405,46 @@
    "title": "Sekoia in the 2026 Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
    "url": "https://www.sekoia.com/blog/the-foundation-that-we-feel-is-behind-sekoias-inclusion-in-the-first-2026-gartner-magic-quadrant-for-integrated-security-operations-center-systems"
   },
+  "fe3df64b6b2b4fbe": {
+   "ai_failed": true,
+   "collected": "2026-12-21T18:05:41.882249+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Play"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-43284",
+     "CVE-2026-43499"
+    ],
+    "iocs": [],
+    "malware": [
+     "Playcrypt"
+    ],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance",
+     "government",
+     "retail"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-17T09:45:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "Trading in trouble: GhostBroker roots Android devices while DarkSwordBroker targets iOS",
+   "url": "https://www.eset.com/blog/en/research/trading-trouble-ghostbroker-roots-android-devices-darkswordbroker-targets-ios/"
+  },
   "fe5e955290a45ae5": {
    "collected": "2026-11-30T20:16:41.859083+00:00",
    "extraction": {
@@ -34492,17 +35814,6 @@
   "plain_overview": "Attackers are moving faster, using AI tools and flaws in everyday products like email, websites and identity systems. Quick checks of what we run can show where we may be exposed."
  },
  "runs": [
-  {
-   "at": "2026-12-04T18:11:23.072121+00:00",
-   "seconds": 31.6,
-   "stats": {},
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
   {
    "at": "2026-12-05T08:05:17.098267+00:00",
    "seconds": 83.0,
@@ -35163,6 +36474,21 @@
    "stats": {
     "ai_failed": 8,
     "heuristic": 8
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-21T18:05:30.328317+00:00",
+   "seconds": 537.7,
+   "stats": {
+    "ai_failed": 40,
+    "heuristic": 45,
+    "left_for_next_run": 5
    },
    "usage": {
     "cache_read_input_tokens": 0,
