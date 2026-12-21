@@ -2234,6 +2234,32 @@
    "title": "A new Rekoobe variant seen in the wild",
    "url": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/"
   },
+  "1834648a13ab4590": {
+   "ai_failed": true,
+   "collected": "2026-12-21T13:05:36.742517+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T08:37:18+00:00",
+   "source": "SecurityWeek",
+   "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+   "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
+  },
   "1857708e01dda10e": {
    "collected": "2026-11-30T20:17:38.412746+00:00",
    "extraction": {
@@ -3044,6 +3070,28 @@
    "source": "The Record",
    "title": "Suspected Chinese hackers use Telegram to target organization in Belarus",
    "url": "https://therecord.media/belarus-silver-fox-china-malware"
+  },
+  "207bd46ddb30e954": {
+   "ai_failed": true,
+   "collected": "2026-12-21T13:05:35.740274+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T11:17:50+00:00",
+   "source": "SecurityWeek",
+   "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+   "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/"
   },
   "20a6c5ae21f5ffdb": {
    "collected": "2026-12-07T13:05:37.617696+00:00",
@@ -8908,6 +8956,33 @@
    "title": "Fake Job Interview Led to 1Password Data Breach",
    "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
   },
+  "4ce86ff394664e6b": {
+   "ai_failed": true,
+   "collected": "2026-12-21T13:05:35.981366+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2017-10271",
+     "CVE-2020-2555"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T10:40:10+00:00",
+   "source": "SecurityWeek",
+   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+   "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/"
+  },
   "4de0291cd7ca7ce3": {
    "collected": "2026-11-30T20:16:47.063817+00:00",
    "extraction": {
@@ -10641,6 +10716,30 @@
    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
    "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
   },
+  "5d21b2cf1a703a16": {
+   "ai_failed": true,
+   "collected": "2026-12-21T13:05:35.450108+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "technology"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T11:30:00+00:00",
+   "source": "The Hacker News",
+   "title": "Your Post-Quantum Migration Needs Five Deadlines",
+   "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html"
+  },
   "5e146d23aaed2edd": {
    "ai_failed": true,
    "collected": "2026-12-10T13:05:30.353019+00:00",
@@ -11499,6 +11598,28 @@
    "source": "CISA Advisories",
    "title": "Siemens Mendix OIDC Provider",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08"
+  },
+  "6943de7bd0b9cf12": {
+   "ai_failed": true,
+   "collected": "2026-12-21T13:05:37.114874+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T08:26:35+00:00",
+   "source": "SecurityWeek",
+   "title": "Konami Data Breach May Affect 2.2 Million Records",
+   "url": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/"
   },
   "694b664bacc6069a": {
    "ai_failed": true,
@@ -12547,6 +12668,28 @@
    "source": "Sekoia",
    "title": "ARTEX and Agentic Attacks: What Defenders Must Change",
    "url": "https://www.sekoia.com/blog/artex-and-the-rise-of-autonomous-attacks-what-i-saw-and-what-we-should-do"
+  },
+  "71339bba26df42af": {
+   "ai_failed": true,
+   "collected": "2026-12-21T13:05:36.125871+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-21T10:00:34+00:00",
+   "source": "Securelist",
+   "title": "A structured approach to SIEM operations: from onboarding log sources to detecting incidents",
+   "url": "https://securelist.com/structured-approach-to-siem-operations/122372/"
   },
   "715f3b40e6acdd1c": {
    "ai_failed": true,
@@ -16062,6 +16205,33 @@
    "title": "Siemens Industrial Software Products",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04"
   },
+  "87a8c49ee22c5219": {
+   "ai_failed": true,
+   "collected": "2026-12-21T13:05:36.473781+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education",
+     "finance",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T09:50:31+00:00",
+   "source": "SecurityWeek",
+   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
+  },
   "885d13a5f08b81e4": {
    "collected": "2026-12-01T14:20:20.910252+00:00",
    "extraction": {
@@ -19223,6 +19393,34 @@
    "source": "CISA Advisories",
    "title": "Siemens Polarion",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
+  },
+  "993e626fc65ec7d7": {
+   "ai_failed": true,
+   "collected": "2026-12-21T13:05:34.727523+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2025-43520",
+     "CVE-2026-43284",
+     "CVE-2026-43499"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T11:30:25+00:00",
+   "source": "The Hacker News",
+   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+   "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html"
   },
   "99bc87f8212c6dd2": {
    "collected": "2026-11-30T20:17:02.847143+00:00",
@@ -34295,19 +34493,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-04T18:05:30.628011+00:00",
-   "seconds": 95.9,
-   "stats": {
-    "ai": 8
-   },
-   "usage": {
-    "cache_read_input_tokens": 28889,
-    "calls": 9,
-    "input_tokens": 15928,
-    "output_tokens": 4542
-   }
-  },
-  {
    "at": "2026-12-04T18:11:23.072121+00:00",
    "seconds": 31.6,
    "stats": {},
@@ -34964,6 +35149,20 @@
    "stats": {
     "ai_failed": 1,
     "heuristic": 1
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-21T13:05:29.311443+00:00",
+   "seconds": 35.8,
+   "stats": {
+    "ai_failed": 8,
+    "heuristic": 8
    },
    "usage": {
     "cache_read_input_tokens": 0,
