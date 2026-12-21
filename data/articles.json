@@ -3361,99 +3361,6 @@
    "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
    "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
   },
-  "235c91400cfbaf46": {
-   "collected": "2026-11-30T20:17:40.693932+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Chrome",
-      "vendor": "Google",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [],
-    "iocs": [
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "73a25ff8893260418c2271b863c567e40e842adbab3c57023cb72de590ea377d"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "a31f222fc283227f5e7988d1ad9c0aecd66d58bb7b4d8518ae23e110308dbf91"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "f4b1f888f29faa7fbec180f42bdc78596e8a8b908c0a6e6c419933703c81df85"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "7fc50b69b56bfdfa9fc0a3e088ff13904587d6336a51e9edcc7919cba83d4e3f"
-     }
-    ],
-    "malware": [
-     "VOLTA",
-     "XCPE",
-     "NIK C2",
-     "KMSAuto++"
-    ],
-    "platforms": [
-     "Windows"
-    ],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "finance",
-     "retail"
-    ],
-    "severity": "medium",
-    "summary": "Cisco Talos newsletter featuring VOLTA, a self-deleting Windows infostealer that sends stolen data to an LLM to rank victims' assets by monetization value, plus news roundup items (XCPE Android botnet, supermarket freezer attacks, Binance theft, NIK C2). Includes file hashes for samples observed by Talos.",
-    "techniques": [
-     {
-      "attack_id": "T1555.003",
-      "behaviour": "Harvesting credentials from browsers, bypassing Chrome App-Bound Encryption"
-     },
-     {
-      "attack_id": "T1539",
-      "behaviour": "Stealing session tokens/sessions"
-     },
-     {
-      "attack_id": "T1005",
-      "behaviour": "Harvesting cryptocurrency wallets and local data"
-     },
-     {
-      "attack_id": "T1070.004",
-      "behaviour": "Self-deleting malware"
-     },
-     {
-      "attack_id": "T1114",
-      "behaviour": "Searching victim emails for purchase receipts using stolen session access"
-     }
-    ],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-05T19:00:00+00:00",
-   "source": "Cisco Talos",
-   "title": "Bring a tent, I've got the coffee: Lessons from it-sa",
-   "url": "https://blog.talosintelligence.com/bring-a-tent-ive-got-the-coffee-lessons-from-it-sa/"
-  },
   "24a5919027842596": {
    "ai_failed": true,
    "collected": "2026-12-16T13:05:33.151341+00:00",
@@ -32417,6 +32324,38 @@
    "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
    "url": "https://therecord.media/iran-cyberattacks-france-eu"
   },
+  "f22b26f961876ba7": {
+   "ai_failed": true,
+   "collected": "2026-12-21T08:05:57.152867+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Contagious Interview"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T07:27:23+00:00",
+   "source": "The Hacker News",
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
+  },
   "f2cd3341b495386e": {
    "collected": "2026-11-30T20:17:32.775676+00:00",
    "extraction": {
@@ -34356,19 +34295,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-04T13:05:20.497362+00:00",
-   "seconds": 231.6,
-   "stats": {
-    "ai": 9
-   },
-   "usage": {
-    "cache_read_input_tokens": 33016,
-    "calls": 10,
-    "input_tokens": 14368,
-    "output_tokens": 4425
-   }
-  },
-  {
    "at": "2026-12-04T18:05:30.628011+00:00",
    "seconds": 95.9,
    "stats": {
@@ -35024,6 +34950,20 @@
    "stats": {
     "ai_failed": 2,
     "heuristic": 2
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-21T08:05:49.721733+00:00",
+   "seconds": 50.2,
+   "stats": {
+    "ai_failed": 1,
+    "heuristic": 1
    },
    "usage": {
     "cache_read_input_tokens": 0,

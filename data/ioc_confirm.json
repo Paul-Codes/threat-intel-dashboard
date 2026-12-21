@@ -1063,30 +1063,6 @@
 },
 "otx_checked": "2026-12-15T18:15:32.057566+00:00"
 },
-"domain:oskeysetup.com": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-15T18:15:33.654948+00:00",
-"otx": {
-"pulses": 26,
-"url": "https://otx.alienvault.com/indicator/domain/oskeysetup.com"
-},
-"otx_checked": "2026-12-15T18:15:36.377623+00:00"
-},
-"domain:oskeyregister.com": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-15T18:15:38.593601+00:00",
-"otx": {
-"pulses": 17,
-"url": "https://otx.alienvault.com/indicator/domain/oskeyregister.com"
-},
-"otx_checked": "2026-12-15T18:15:40.392500+00:00"
-},
 "domain:buggergame.onl": {
 "vendor": null,
 "threatfox": {
