@@ -333,6 +333,28 @@
    "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
    "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
   },
+  "03beff685cdedee7": {
+   "ai_failed": true,
+   "collected": "2026-12-22T13:05:32.563076+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T09:44:41+00:00",
+   "source": "SecurityWeek",
+   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+   "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
+  },
   "04a7cf3ac94ce53e": {
    "ai_failed": true,
    "collected": "2026-12-15T18:05:34.919603+00:00",
@@ -2863,6 +2885,28 @@
    "source": "The Hacker News",
    "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
    "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html"
+  },
+  "1d74cd32766aafa2": {
+   "ai_failed": true,
+   "collected": "2026-12-22T13:05:31.806041+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T12:00:00+00:00",
+   "source": "The Hacker News",
+   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
   },
   "1dee270ca712a07d": {
    "ai_failed": true,
@@ -8838,6 +8882,31 @@
    "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
    "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html"
   },
+  "45768f51e97c09c9": {
+   "ai_failed": true,
+   "collected": "2026-12-22T13:05:32.326005+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T10:50:26+00:00",
+   "source": "SecurityWeek",
+   "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+   "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/"
+  },
   "457c08cf27ea6f55": {
    "collected": "2026-11-30T20:17:06.858618+00:00",
    "extraction": {
@@ -12295,6 +12364,30 @@
    "title": "Schneider Electric PowerLogic Engineering Suite",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05"
   },
+  "6897a54dd161ef7d": {
+   "ai_failed": true,
+   "collected": "2026-12-22T13:05:33.094539+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-53921"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T08:51:20+00:00",
+   "source": "The Hacker News",
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+  },
   "68d3a67cdbd4ceee": {
    "ai_failed": true,
    "collected": "2026-12-08T18:05:34.386501+00:00",
@@ -12825,6 +12918,48 @@
    "source": "SecurityWeek",
    "title": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
    "url": "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/"
+  },
+  "6cbf07ebfed7063f": {
+   "ai_failed": true,
+   "collected": "2026-12-22T13:05:32.041790+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "ShinyHunters"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Akira"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Akira",
+     "Chaos"
+    ],
+    "relevant": true,
+    "sectors": [
+     "telecommunications"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T11:52:33+00:00",
+   "source": "SecurityWeek",
+   "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+   "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/"
   },
   "6d181fbae6884077": {
    "ai_failed": true,
@@ -16451,6 +16586,31 @@
    "title": "How AI is changing cyber attribution, and what SOCs should do next",
    "url": "https://www.eset.com/blog/en/business-topics/threat-intelligence/ai-cyber-attribution-soc-defense/"
   },
+  "83ae15a09ba91b51": {
+   "ai_failed": true,
+   "collected": "2026-12-22T13:05:31.222582+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T12:18:55+00:00",
+   "source": "SecurityWeek",
+   "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+   "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/"
+  },
   "83d6fe601a0834a0": {
    "ai_failed": true,
    "collected": "2026-12-17T18:05:36.485083+00:00",
@@ -17136,6 +17296,32 @@
    "source": "SecurityWeek",
    "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
    "url": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
+  },
+  "8823f98bd34d121b": {
+   "ai_failed": true,
+   "collected": "2026-12-22T13:05:31.489006+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-145459"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T12:01:04+00:00",
+   "source": "The Hacker News",
+   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
   },
   "885d13a5f08b81e4": {
    "collected": "2026-12-01T14:20:20.910252+00:00",
@@ -17930,6 +18116,53 @@
    "source": "CISA Advisories",
    "title": "Siemens SIMATIC S7 PLCs Web Server",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14"
+  },
+  "8dd1c81d199f430b": {
+   "ai_failed": true,
+   "collected": "2026-12-22T13:05:32.831429+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Threat Group-3390"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "APT28"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Andariel"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-22T09:00:00+00:00",
+   "source": "Sekoia",
+   "title": "Humans in the Loop, Agents on the Wire: AI in Cyber Operations",
+   "url": "https://www.sekoia.com/blog/humans-in-the-loop-agents-on-the-wire-state-of-ai-in-cyber-operations"
   },
   "8dd5a2defac949e1": {
    "ai_failed": true,
@@ -26395,6 +26628,30 @@
    "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
    "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
   },
+  "bf67ea5aabbb30ae": {
+   "ai_failed": true,
+   "collected": "2026-12-22T13:05:33.259180+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-22T08:00:17+00:00",
+   "source": "Securelist",
+   "title": "How I taught a fly to detect vishing emails",
+   "url": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/"
+  },
   "bfad511bbafd7716": {
    "ai_failed": true,
    "collected": "2026-12-18T13:05:32.604162+00:00",
@@ -26583,6 +26840,31 @@
    "source": "SecurityWeek",
    "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
    "url": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/"
+  },
+  "c13c539a86230e3a": {
+   "ai_failed": true,
+   "collected": "2026-12-22T13:05:31.005357+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T12:19:00+00:00",
+   "source": "The Record",
+   "title": "AI agents used in hacking campaign targeting US, European defense industries",
+   "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies"
   },
   "c18ce9005b9afb59": {
    "ai_failed": true,
@@ -28482,6 +28764,33 @@
    "source": "Unit 42",
    "title": "The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense",
    "url": "https://unit42.paloaltonetworks.com/ai-threat-horizon/"
+  },
+  "cfa918e76a2e362c": {
+   "ai_failed": true,
+   "collected": "2026-12-22T13:05:33.497768+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2017-10271"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T00:00:00+00:00",
+   "source": "The Record",
+   "title": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
+   "url": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism"
   },
   "d00d18dd54232fee": {
    "collected": "2026-12-01T15:12:53.212054+00:00",
@@ -35233,6 +35542,28 @@
    "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
    "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
   },
+  "fa2ba818e09e515b": {
+   "ai_failed": true,
+   "collected": "2026-12-22T13:05:30.454911+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T12:26:58+00:00",
+   "source": "SecurityWeek",
+   "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+   "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/"
+  },
   "fa5dc94dd95bfe65": {
    "ai_failed": true,
    "collected": "2026-12-15T13:05:23.348419+00:00",
@@ -36236,19 +36567,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-05T13:05:19.388430+00:00",
-   "seconds": 79.9,
-   "stats": {
-    "ai": 2
-   },
-   "usage": {
-    "cache_read_input_tokens": 4127,
-    "calls": 2,
-    "input_tokens": 3933,
-    "output_tokens": 807
-   }
-  },
-  {
    "at": "2026-12-05T18:05:23.046547+00:00",
    "seconds": 20.7,
    "stats": {},
@@ -36911,6 +37229,20 @@
    "stats": {
     "ai_failed": 21,
     "heuristic": 21
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-22T13:05:25.263873+00:00",
+   "seconds": 25.4,
+   "stats": {
+    "ai_failed": 12,
+    "heuristic": 12
    },
    "usage": {
     "cache_read_input_tokens": 0,
