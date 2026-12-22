@@ -6061,6 +6061,31 @@
    "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
    "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html"
   },
+  "31d8be9ba9563bff": {
+   "ai_failed": true,
+   "collected": "2026-12-22T18:05:39.936855+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T13:47:29+00:00",
+   "source": "SecurityWeek",
+   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+   "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/"
+  },
   "31e7110cd77f6797": {
    "ai_failed": true,
    "collected": "2026-12-14T18:05:29.886925+00:00",
@@ -6925,6 +6950,28 @@
    "source": "The Hacker News",
    "title": "Ex-OpenAI Employee Accused of Bugging Company Offices Granted $1 Million Bail",
    "url": "https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html"
+  },
+  "3909bd126ca44dbb": {
+   "ai_failed": true,
+   "collected": "2026-12-22T18:05:39.072327+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T14:30:00+00:00",
+   "source": "SecurityWeek",
+   "title": "Game Over: Continue?",
+   "url": "https://www.securityweek.com/game-over-continue/"
   },
   "3992292084d6774e": {
    "ai_failed": true,
@@ -8012,6 +8059,31 @@
    "source": "The Hacker News",
    "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
    "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+  },
+  "3e9c6ee4d1003fd5": {
+   "ai_failed": true,
+   "collected": "2026-12-22T18:05:36.835738+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T17:39:00+00:00",
+   "source": "The Record",
+   "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+   "url": "https://therecord.media/uk-labor-party-data-breach"
   },
   "3ebe09507b22f139": {
    "ai_failed": true,
@@ -11172,6 +11244,30 @@
    "source": "The Hacker News",
    "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
    "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
+  },
+  "57db85a035fa33df": {
+   "ai_failed": true,
+   "collected": "2026-12-22T18:05:39.563444+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T14:15:00+00:00",
+   "source": "The Record",
+   "title": "Suspected cyberattack disrupts major Russian pharmacy chains",
+   "url": "https://therecord.media/russia-pharmacies-cyberattack-outage"
   },
   "58e0f1a22027ed87": {
    "ai_failed": true,
@@ -14694,6 +14790,28 @@
    "source": "The Hacker News",
    "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
    "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+  },
+  "7633dadf49bd0560": {
+   "ai_failed": true,
+   "collected": "2026-12-22T18:05:38.711761+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T14:53:38+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
   },
   "76687b0fff96a887": {
    "ai_failed": true,
@@ -30333,6 +30451,30 @@
    "title": "States sue AI giants to halt development of new models",
    "url": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models"
   },
+  "d64fa61346b3619e": {
+   "ai_failed": true,
+   "collected": "2026-12-22T18:05:37.666302+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T16:33:51+00:00",
+   "source": "SecurityWeek",
+   "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+   "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/"
+  },
   "d696ab801f36e449": {
    "ai_failed": true,
    "collected": "2026-12-14T18:05:28.795796+00:00",
@@ -30729,6 +30871,32 @@
    "source": "The Record",
    "title": "City of Omaha and surrounding county government offices closed after cyberattack",
    "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack"
+  },
+  "d9ba1ab2b77002c0": {
+   "ai_failed": true,
+   "collected": "2026-12-22T18:05:40.288983+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance",
+     "retail"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T13:33:46+00:00",
+   "source": "SecurityWeek",
+   "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+   "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/"
   },
   "da14fd7895190653": {
    "ai_failed": true,
@@ -31561,6 +31729,31 @@
    "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
    "url": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/"
   },
+  "dfc21351ab94020f": {
+   "ai_failed": true,
+   "collected": "2026-12-22T18:05:37.987961+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T16:20:00+00:00",
+   "source": "The Record",
+   "title": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+   "url": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development"
+  },
   "dfc95b7439e7db3d": {
    "ai_failed": true,
    "collected": "2026-12-22T08:05:57.986220+00:00",
@@ -32339,6 +32532,31 @@
    "source": "The Record",
    "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
    "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack"
+  },
+  "e492fc310c7cfb06": {
+   "ai_failed": true,
+   "collected": "2026-12-22T18:05:38.314337+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T15:30:00+00:00",
+   "source": "The Record",
+   "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
+   "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
   },
   "e5bffe57f495b981": {
    "collected": "2026-12-05T08:05:33.963801+00:00",
@@ -36567,17 +36785,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-05T18:05:23.046547+00:00",
-   "seconds": 20.7,
-   "stats": {},
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-06T08:05:18.605427+00:00",
    "seconds": 49.6,
    "stats": {
@@ -37243,6 +37450,20 @@
    "stats": {
     "ai_failed": 12,
     "heuristic": 12
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-22T18:05:30.047174+00:00",
+   "seconds": 324.7,
+   "stats": {
+    "ai_failed": 9,
+    "heuristic": 9
    },
    "usage": {
     "cache_read_input_tokens": 0,
