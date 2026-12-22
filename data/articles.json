@@ -276,6 +276,7 @@
    "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
   },
   "01a75f1db932b3ab": {
+   "ai_failed": true,
    "collected": "2026-12-21T18:05:49.420478+00:00",
    "extraction": {
     "actors": [
@@ -1106,6 +1107,7 @@
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01"
   },
   "0e6d926acad57edd": {
+   "ai_failed": true,
    "collected": "2026-12-21T18:05:49.249873+00:00",
    "extraction": {
     "actors": [],
@@ -5633,6 +5635,28 @@
    "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
    "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
   },
+  "31472bf1e9224a6e": {
+   "ai_failed": true,
+   "collected": "2026-12-22T08:05:59.330769+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T17:56:57+00:00",
+   "source": "The Hacker News",
+   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
+  },
   "31891f7c9042bebc": {
    "ai_failed": true,
    "collected": "2026-12-21T18:05:45.444074+00:00",
@@ -8411,6 +8435,28 @@
    "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
    "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html"
   },
+  "42169fa881ffab7e": {
+   "ai_failed": true,
+   "collected": "2026-12-22T08:05:56.628788+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T02:26:28+00:00",
+   "source": "The Hacker News",
+   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+   "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+  },
   "421b0cb417cb95d5": {
    "ai_failed": true,
    "collected": "2026-12-10T08:05:27.092258+00:00",
@@ -9451,6 +9497,32 @@
    "title": "Fake Job Interview Led to 1Password Data Breach",
    "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
   },
+  "4c7e808fe58bf65f": {
+   "ai_failed": true,
+   "collected": "2026-12-22T08:05:57.242489+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Cobalt Strike"
+    ],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-21T22:15:05+00:00",
+   "source": "Unit 42",
+   "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+   "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/"
+  },
   "4ce86ff394664e6b": {
    "ai_failed": true,
    "collected": "2026-12-21T13:05:35.981366+00:00",
@@ -9502,6 +9574,36 @@
    "source": "ESET WeLiveSecurity",
    "title": "What is SIEM and how does it work?",
    "url": "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/what-is-siem/"
+  },
+  "4dd8e20cb6ef8472": {
+   "ai_failed": true,
+   "collected": "2026-12-22T08:05:57.627134+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "ShinyHunters"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T21:20:00+00:00",
+   "source": "The Record",
+   "title": "US unseals indictment of two alleged members of ShinyHunters cybercrime group",
+   "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed"
   },
   "4de0291cd7ca7ce3": {
    "collected": "2026-11-30T20:16:47.063817+00:00",
@@ -16704,6 +16806,7 @@
    "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
   },
   "868cfd663524ab7c": {
+   "ai_failed": true,
    "collected": "2026-12-21T18:05:49.543608+00:00",
    "extraction": {
     "actors": [],
@@ -19289,6 +19392,28 @@
    "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
    "url": "https://therecord.media/russia-post-cyberattack-sentencing"
   },
+  "9559a4de8ecef263": {
+   "ai_failed": true,
+   "collected": "2026-12-22T08:05:58.986725+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T18:09:44+00:00",
+   "source": "The Hacker News",
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
+  },
   "958f70a8eb98c649": {
    "collected": "2026-12-04T07:17:43.204537+00:00",
    "extraction": {
@@ -19566,6 +19691,31 @@
    "source": "The Record",
    "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
    "url": "https://therecord.media/cryptography-google-chrome-security"
+  },
+  "9643fec95523c772": {
+   "ai_failed": true,
+   "collected": "2026-12-22T08:05:56.779510+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-22T02:00:00+00:00",
+   "source": "Microsoft Security",
+   "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/"
   },
   "964f2f499f7ec701": {
    "ai_failed": true,
@@ -20507,6 +20657,46 @@
    "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/"
   },
+  "9adcd3568737c0bc": {
+   "ai_failed": true,
+   "collected": "2026-12-22T08:05:58.320016+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "ShinyHunters"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "TeamPCP"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "telecommunications"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T18:33:29+00:00",
+   "source": "The Hacker News",
+   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
+  },
   "9aeecdebea99c6ef": {
    "ai_failed": true,
    "collected": "2026-12-16T18:05:28.161076+00:00",
@@ -21122,6 +21312,28 @@
    "source": "CISA Advisories",
    "title": "WAGO OS Linux",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
+  },
+  "9d9a98d6ddc6f423": {
+   "ai_failed": true,
+   "collected": "2026-12-22T08:06:00.107850+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-21T10:00:00+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "We analyzed 900,000 AI skills. 3,000 were malicious",
+   "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/malicious-ai-skills-agent-security-risks/"
   },
   "9d9cf3cfc7c30464": {
    "ai_failed": true,
@@ -23371,6 +23583,28 @@
    "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
    "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
   },
+  "abccb1d5f0ad87de": {
+   "ai_failed": true,
+   "collected": "2026-12-22T08:05:56.260710+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T02:28:11+00:00",
+   "source": "The Hacker News",
+   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+   "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
+  },
   "abe2cb94c351aff7": {
    "collected": "2026-11-30T21:21:49.651395+00:00",
    "extraction": {
@@ -25287,6 +25521,52 @@
    "title": "Tozed Kangwei ZLT X300 5G CPE Router",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
   },
+  "bc872b7ed5670ead": {
+   "ai_failed": true,
+   "collected": "2026-12-22T08:05:54.926821+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "ShinyHunters"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Scattered Spider"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "TeamPCP"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "telecommunications"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T07:33:08+00:00",
+   "source": "The Hacker News",
+   "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+   "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
+  },
   "bc8757e404d2053e": {
    "collected": "2026-12-03T16:59:27.215961+00:00",
    "extraction": {
@@ -26705,6 +26985,63 @@
    "title": "Hex Package Manager Warns of Potential Data Breach",
    "url": "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/"
   },
+  "c529b7d71ebbf889": {
+   "ai_failed": true,
+   "collected": "2026-12-22T08:05:56.957123+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "ShinyHunters"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Scattered Spider"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "LAPSUS$"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "TeamPCP"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Umbreon",
+     "Pandora"
+    ],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T23:05:56+00:00",
+   "source": "Krebs on Security",
+   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+  },
   "c5599644421883df": {
    "collected": "2026-11-30T20:17:31.736240+00:00",
    "extraction": {
@@ -27838,98 +28175,6 @@
    "title": "Patches Take Weeks, Here's What to Do Until Then",
    "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html"
   },
-  "ce2362fa272a2dc2": {
-   "collected": "2026-11-30T20:17:40.678187+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": "Russia",
-      "attribution": "suspected",
-      "evidence": "pro-Russian hacktivist groups NoName057(16) and Z-Pentest claimed responsibility for the attacks via Telegram posts",
-      "motivation": "hacktivism",
-      "name": "NoName057(16)"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "Russia",
-      "attribution": "suspected",
-      "evidence": "pro-Russian hacktivist groups NoName057(16) and Z-Pentest claimed responsibility for the attacks via Telegram posts",
-      "motivation": "hacktivism",
-      "name": "Z-Pentest"
-     }
-    ],
-    "affected": [
-     {
-      "product": "Refrigeration controllers",
-      "vendor": "Unspecified (manufacturers listed in CERT-FR advisory)",
-      "versions": ""
-     }
-    ],
-    "countries": [
-     "France"
-    ],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "ICS/OT"
-    ],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [
-     "Europe"
-    ],
-    "relevant": true,
-    "sectors": [
-     "retail",
-     "healthcare",
-     "food"
-    ],
-    "severity": "high",
-    "summary": "Since October 2026, unidentified actors accessed internet-exposed refrigeration controllers across Europe and set them to defrost mode, raising temperatures up to 50°C, spoiling food at hundreds of supermarkets (about 700 in France, then 100+ more sites in 10+ countries) and affecting medical facilities. Pro-Russian hacktivists NoName057(16) and Z-Pentest claimed responsibility on Telegram (unverified); initial access is unconfirmed, with speculation about vulnerable software or default credentials.",
-    "techniques": [
-     {
-      "attack_id": "T1078.001",
-      "behaviour": "Possible use of default manufacturer credentials on exposed controllers"
-     },
-     {
-      "attack_id": "T1190",
-      "behaviour": "Possible exploitation of vulnerable internet-exposed controller software"
-     },
-     {
-      "attack_id": "T1565",
-      "behaviour": "Altered refrigeration controller settings to defrost mode, raising temperatures"
-     }
-    ],
-    "victims": [
-     {
-      "country": "France",
-      "organisation": "Supermarkets in France",
-      "sector": "retail"
-     },
-     {
-      "country": "",
-      "organisation": "European retail locations in at least 10 additional countries",
-      "sector": "retail"
-     },
-     {
-      "country": "France",
-      "organisation": "French medical facilities",
-      "sector": "healthcare"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-06T21:15:09+00:00",
-   "source": "Unit 42",
-   "title": "Turning Up the Heat: Inside the Attacks on Europe’s Refrigeration Systems",
-   "url": "https://unit42.paloaltonetworks.com/europes-refrigeration-systems-attacks/"
-  },
   "ce6b0e4dd120da97": {
    "collected": "2026-12-01T07:20:15.535518+00:00",
    "extraction": {
@@ -28729,6 +28974,7 @@
    "url": "https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/"
   },
   "d0d3a919f56f747a": {
+   "ai_failed": true,
    "collected": "2026-12-21T18:05:49.618575+00:00",
    "extraction": {
     "actors": [],
@@ -31006,6 +31252,30 @@
    "title": "Telegram, WhatsApp Urge Users to Immediately Update Older iPhones",
    "url": "https://www.securityweek.com/telegram-whatsapp-urge-users-to-immediately-update-older-iphones/"
   },
+  "dfc95b7439e7db3d": {
+   "ai_failed": true,
+   "collected": "2026-12-22T08:05:57.986220+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-126124"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-21T18:53:31+00:00",
+   "source": "The Hacker News",
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+  },
   "dfdd22e584bcb5c4": {
    "ai_failed": true,
    "collected": "2026-12-16T13:05:34.221952+00:00",
@@ -31708,6 +31978,34 @@
    "source": "SecurityWeek",
    "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
    "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/"
+  },
+  "e490a367aec6bedb": {
+   "ai_failed": true,
+   "collected": "2026-12-22T08:05:55.612108+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-114015",
+     "CVE-2026-145443",
+     "CVE-2026-145459"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T07:06:58+00:00",
+   "source": "SecurityWeek",
+   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+   "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
   },
   "e4915617cbe5d4fa": {
    "ai_failed": true,
@@ -33366,6 +33664,32 @@
    "title": "ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know",
    "url": "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/"
   },
+  "eeeaede51df33f34": {
+   "ai_failed": true,
+   "collected": "2026-12-22T08:05:59.879540+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Skeleton Key"
+    ],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-21T15:07:49+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "AI, quantum computers and your encryption: What changed and what to do now",
+   "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/"
+  },
   "ef181c3e039465a6": {
    "ai_failed": true,
    "collected": "2026-12-15T18:05:36.808361+00:00",
@@ -34513,6 +34837,7 @@
    "url": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/"
   },
   "f6a10ce56b04a72d": {
+   "ai_failed": true,
    "collected": "2026-12-21T18:05:49.355760+00:00",
    "extraction": {
     "actors": [],
@@ -34958,6 +35283,102 @@
    "source": "The Record",
    "title": "Quest Diagnostics says data stolen in cyberattack affects more than 2.4 million people",
    "url": "https://therecord.media/quest-cyberattack-data-sec"
+  },
+  "faf1780da4d82ad2": {
+   "ai_failed": true,
+   "collected": "2026-12-22T08:05:55.950053+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2010-1802",
+     "CVE-2011-0228",
+     "CVE-2014-1266",
+     "CVE-2026-114015",
+     "CVE-2026-145443",
+     "CVE-2026-145459"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T02:39:40+00:00",
+   "source": "The Hacker News",
+   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+  },
+  "fafce131718cec91": {
+   "ai_failed": true,
+   "collected": "2026-12-22T08:05:59.486234+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "telecommunications"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": [
+     {
+      "attack_id": "T1595.001",
+      "behaviour": "Scanning IP Blocks"
+     },
+     {
+      "attack_id": "T1595.002",
+      "behaviour": "Vulnerability Scanning"
+     },
+     {
+      "attack_id": "T1595.003",
+      "behaviour": "Wordlist Scanning"
+     },
+     {
+      "attack_id": "T1596.005",
+      "behaviour": "Scan Databases"
+     },
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploit Public-Facing Application"
+     },
+     {
+      "attack_id": "T1566",
+      "behaviour": "Phishing"
+     },
+     {
+      "attack_id": "T1528",
+      "behaviour": "Steal Application Access Token"
+     },
+     {
+      "attack_id": "T1078",
+      "behaviour": "Valid Accounts"
+     },
+     {
+      "attack_id": "T1059",
+      "behaviour": "Command and Scripting Interpreter"
+     },
+     {
+      "attack_id": "T1505.003",
+      "behaviour": "Web Shell"
+     }
+    ]
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-21T16:48:41+00:00",
+   "source": "Microsoft Security",
+   "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/"
   },
   "fb7a1aeafc6003be": {
    "ai_failed": true,
@@ -35714,7 +36135,7 @@
     "severity": "critical",
     "story_id": "ad2550513709891e",
     "title": "Exchange zero-day exploited via crafted emails; no patch yet",
-    "urgency": "today"
+    "urgency": "week"
    },
    {
     "action": "Update Drupal to a fixed supported release and retire or isolate end-of-life versions.",
@@ -35814,19 +36235,6 @@
   "plain_overview": "Attackers are moving faster, using AI tools and flaws in everyday products like email, websites and identity systems. Quick checks of what we run can show where we may be exposed."
  },
  "runs": [
-  {
-   "at": "2026-12-05T08:05:17.098267+00:00",
-   "seconds": 83.0,
-   "stats": {
-    "ai": 4
-   },
-   "usage": {
-    "cache_read_input_tokens": 12381,
-    "calls": 5,
-    "input_tokens": 6055,
-    "output_tokens": 2318
-   }
-  },
   {
    "at": "2026-12-05T13:05:19.388430+00:00",
    "seconds": 79.9,
@@ -36489,6 +36897,20 @@
     "ai_failed": 40,
     "heuristic": 45,
     "left_for_next_run": 5
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-22T08:05:50.997242+00:00",
+   "seconds": 399.1,
+   "stats": {
+    "ai_failed": 21,
+    "heuristic": 21
    },
    "usage": {
     "cache_read_input_tokens": 0,
