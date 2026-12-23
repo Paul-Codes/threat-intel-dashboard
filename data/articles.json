@@ -9854,6 +9854,30 @@
    "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
    "url": "https://therecord.media/lg-energy-cyberattack-factories"
   },
+  "4e3d83064b283916": {
+   "ai_failed": true,
+   "collected": "2026-12-23T08:05:34.348383+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T17:31:20+00:00",
+   "source": "The Hacker News",
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+  },
   "4e594d410ebb9bad": {
    "collected": "2026-11-30T20:17:39.539134+00:00",
    "extraction": {
@@ -17055,6 +17079,32 @@
    "title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
    "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
   },
+  "85955e3491444df4": {
+   "ai_failed": true,
+   "collected": "2026-12-23T08:05:33.069590+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-143945"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-23T02:43:08+00:00",
+   "source": "Microsoft Security",
+   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/"
+  },
   "85e7263061ac3e81": {
    "ai_failed": true,
    "collected": "2026-12-17T08:05:36.224403+00:00",
@@ -18331,6 +18381,32 @@
    "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
    "url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers"
   },
+  "8e0376cbfef9a8d0": {
+   "ai_failed": true,
+   "collected": "2026-12-23T08:05:32.387486+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-107101",
+     "CVE-2026-107105",
+     "CVE-2026-13403"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-23T06:47:22+00:00",
+   "source": "SecurityWeek",
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+  },
   "8ec3d30069e3d515": {
    "collected": "2026-12-04T07:17:31.236876+00:00",
    "extraction": {
@@ -18536,6 +18612,30 @@
    "source": "The Hacker News",
    "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
    "url": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html"
+  },
+  "8f586e49341d874e": {
+   "ai_failed": true,
+   "collected": "2026-12-23T08:05:33.569678+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "retail"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T18:51:00+00:00",
+   "source": "The Record",
+   "title": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+   "url": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach"
   },
   "8f64ba1416ff1ce7": {
    "ai_failed": true,
@@ -19522,6 +19622,35 @@
    "source": "The Hacker News",
    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
    "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
+  },
+  "93c902b0e029381c": {
+   "ai_failed": true,
+   "collected": "2026-12-23T08:05:33.319634+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-11721",
+     "CVE-2026-44690",
+     "CVE-2026-52688"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-22T23:00:48+00:00",
+   "source": "Unit 42",
+   "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+   "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/"
   },
   "9413ce11cce457bd": {
    "collected": "2026-11-30T20:16:53.830732+00:00",
@@ -20977,6 +21106,30 @@
    "source": "The Hacker News",
    "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
    "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html"
+  },
+  "9a35b8d8d09e3bea": {
+   "ai_failed": true,
+   "collected": "2026-12-23T08:05:32.902374+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-23T03:35:12+00:00",
+   "source": "Microsoft Security",
+   "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
   },
   "9ab725d45d3e5052": {
    "collected": "2026-12-02T08:49:12.456582+00:00",
@@ -23627,6 +23780,28 @@
    "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
    "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/"
   },
+  "a93e102c773ad9a3": {
+   "ai_failed": true,
+   "collected": "2026-12-23T08:05:33.788017+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T18:14:00+00:00",
+   "source": "The Record",
+   "title": "FTC sues Roblox, alleging it failed to protect children from predators",
+   "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children"
+  },
   "a998381d83f78eed": {
    "ai_failed": true,
    "collected": "2026-12-12T13:05:25.320099+00:00",
@@ -24460,6 +24635,30 @@
    "source": "SecurityWeek",
    "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
    "url": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/"
+  },
+  "b0131a4859cc532a": {
+   "ai_failed": true,
+   "collected": "2026-12-23T08:05:34.087647+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T17:42:41+00:00",
+   "source": "The Hacker News",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
   },
   "b1fc74a6628a0ef6": {
    "collected": "2026-11-30T20:16:43.124828+00:00",
@@ -28882,6 +29081,28 @@
    "source": "Unit 42",
    "title": "The AI Threat Horizon: Why Speed, Edge AI and Baselines Are Our Best Defense",
    "url": "https://unit42.paloaltonetworks.com/ai-threat-horizon/"
+  },
+  "cf9436cdbd7c1766": {
+   "ai_failed": true,
+   "collected": "2026-12-23T08:05:34.497545+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-22T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
   },
   "cfa918e76a2e362c": {
    "ai_failed": true,
@@ -36785,19 +37006,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-06T08:05:18.605427+00:00",
-   "seconds": 49.6,
-   "stats": {
-    "ai": 3
-   },
-   "usage": {
-    "cache_read_input_tokens": 8254,
-    "calls": 4,
-    "input_tokens": 4424,
-    "output_tokens": 1610
-   }
-  },
-  {
    "at": "2026-12-06T13:05:22.817371+00:00",
    "seconds": 13.9,
    "stats": {},
@@ -37461,6 +37669,20 @@
   {
    "at": "2026-12-22T18:05:30.047174+00:00",
    "seconds": 324.7,
+   "stats": {
+    "ai_failed": 9,
+    "heuristic": 9
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-23T08:05:27.317875+00:00",
+   "seconds": 603.8,
    "stats": {
     "ai_failed": 9,
     "heuristic": 9
