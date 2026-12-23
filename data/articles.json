@@ -4017,6 +4017,30 @@
    "title": "Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls",
    "url": "https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html"
   },
+  "280c9be8135b12c9": {
+   "ai_failed": true,
+   "collected": "2026-12-23T18:05:32.849157+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-155101"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-23T16:09:00+00:00",
+   "source": "The Hacker News",
+   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+  },
   "2859342fb0cec9d5": {
    "collected": "2026-12-07T18:05:40.668576+00:00",
    "extraction": {
@@ -8079,6 +8103,32 @@
    "source": "The Hacker News",
    "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
    "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+  },
+  "3d71f1d33809b449": {
+   "ai_failed": true,
+   "collected": "2026-12-23T18:05:34.175135+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-23T13:49:52+00:00",
+   "source": "SecurityWeek",
+   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+   "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/"
   },
   "3da0b34c8060449f": {
    "collected": "2026-12-08T13:06:21.393576+00:00",
@@ -17292,6 +17342,30 @@
    "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
    "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
   },
+  "8601db45fcdacc66": {
+   "ai_failed": true,
+   "collected": "2026-12-23T18:05:33.953399+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-23T14:33:00+00:00",
+   "source": "The Record",
+   "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
+   "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
+  },
   "868cfd663524ab7c": {
    "ai_failed": true,
    "collected": "2026-12-21T18:05:49.543608+00:00",
@@ -17970,6 +18044,30 @@
    "source": "The Record",
    "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
    "url": "https://therecord.media/kazakhstan-bilimclass-second-breach"
+  },
+  "8c199f247f37ffec": {
+   "ai_failed": true,
+   "collected": "2026-12-23T18:05:32.093626+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-23T16:50:51+00:00",
+   "source": "The Hacker News",
+   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
   },
   "8c1a9f3f74bdfc5b": {
    "ai_failed": true,
@@ -19415,6 +19513,31 @@
    "source": "CERT-EU",
    "title": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
    "url": "https://cert.europa.eu/publications/security-advisories/2026-021/"
+  },
+  "924d711ef7d7810e": {
+   "ai_failed": true,
+   "collected": "2026-12-23T18:05:33.733810+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-23T15:20:00+00:00",
+   "source": "The Record",
+   "title": "Suspected scam compound boss extradited to US from Japan",
+   "url": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us"
   },
   "9258b8cd722fecce": {
    "ai_failed": true,
@@ -32153,6 +32276,34 @@
    "title": "ClickFix campaign targets crypto users with AI coding agent",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
   },
+  "def381b684154088": {
+   "ai_failed": true,
+   "collected": "2026-12-23T18:05:33.172554+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-107509",
+     "CVE-2026-111006",
+     "CVE-2026-130388",
+     "CVE-2026-130389",
+     "CVE-2026-142621"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-23T15:43:25+00:00",
+   "source": "The Hacker News",
+   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+   "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+  },
   "df77ac038df7c033": {
    "collected": "2026-12-03T08:30:04.344160+00:00",
    "extraction": {
@@ -33340,6 +33491,30 @@
    "source": "The Hacker News",
    "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
    "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
+  },
+  "e893e1ee6018eb1c": {
+   "ai_failed": true,
+   "collected": "2026-12-23T18:05:32.621887+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-23T16:30:00+00:00",
+   "source": "The Record",
+   "title": "Fidelity becomes latest UK investment platform to report data breach",
+   "url": "https://therecord.media/fidelity-uk-investment-platform-data-breach"
   },
   "e8a306d3c5fd790b": {
    "ai_failed": true,
@@ -35546,6 +35721,31 @@
    "title": "Microsoft confirms self-spreading worm is exploiting NemesIIS flaw",
    "url": "https://therecord.media/nemesiis-autohunt"
   },
+  "f53af1ab990dfbd1": {
+   "ai_failed": true,
+   "collected": "2026-12-23T18:05:33.488286+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2022-0434",
+     "CVE-2026-125812"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-23T15:29:06+00:00",
+   "source": "The Hacker News",
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+  },
   "f55ad5cd998fa802": {
    "ai_failed": true,
    "collected": "2026-12-17T18:05:37.597933+00:00",
@@ -37326,17 +37526,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-06T18:05:25.464466+00:00",
-   "seconds": 23.9,
-   "stats": {},
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-07T08:05:19.342633+00:00",
    "seconds": 70.6,
    "stats": {
@@ -38009,6 +38198,20 @@
    "stats": {
     "ai_failed": 13,
     "heuristic": 13
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-23T18:05:26.759893+00:00",
+   "seconds": 306.3,
+   "stats": {
+    "ai_failed": 8,
+    "heuristic": 8
    },
    "usage": {
     "cache_read_input_tokens": 0,
