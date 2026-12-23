@@ -165,6 +165,30 @@
    "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
    "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html"
   },
+  "00e330a8dc9f0b0e": {
+   "ai_failed": true,
+   "collected": "2026-12-23T13:05:38.747744+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-23T09:15:10+00:00",
+   "source": "SecurityWeek",
+   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
+  },
   "00eb51171ea8a03c": {
    "collected": "2026-12-04T07:17:10.211095+00:00",
    "extraction": {
@@ -675,6 +699,58 @@
    "source": "The Record",
    "title": "Czech PM blames years of security failures for Interior Ministry cyberattack",
    "url": "https://therecord.media/czech-republic-cyberattack-babis"
+  },
+  "08dce0da6b43158e": {
+   "ai_failed": true,
+   "collected": "2026-12-23T13:05:37.472147+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Quick Assist"
+    ],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "technology"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-23T11:43:04+00:00",
+   "source": "The Hacker News",
+   "title": "Why Helpdesk Verification Has to Work Both Ways",
+   "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html"
+  },
+  "09d44830e4662a34": {
+   "ai_failed": true,
+   "collected": "2026-12-23T13:05:36.041352+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-23T12:56:04+00:00",
+   "source": "The Hacker News",
+   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
   },
   "09d73153465db3ff": {
    "collected": "2026-12-02T08:48:35.902198+00:00",
@@ -6913,6 +6989,32 @@
    "title": "UK moves forward on ransomware ban, waters down reporting requirements",
    "url": "https://therecord.media/ransomware-united-kingdom-ban"
   },
+  "38749b4077a4542e": {
+   "ai_failed": true,
+   "collected": "2026-12-23T13:05:38.479640+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-129922",
+     "CVE-2026-133518",
+     "CVE-2026-138442"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-23T09:22:29+00:00",
+   "source": "SecurityWeek",
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+  },
   "3885183f32787fc7": {
    "collected": "2026-11-30T20:17:13.018481+00:00",
    "extraction": {
@@ -10664,6 +10766,36 @@
    "title": "The forced audit: how AuditTeam’s OpsAgent framework masks ransomware as consulting",
    "url": "https://securelist.com/auditteam-opsagent-forced-audit/122031/"
   },
+  "519f96845a143a8e": {
+   "ai_failed": true,
+   "collected": "2026-12-23T13:05:37.759669+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2025-2746",
+     "CVE-2025-2747",
+     "CVE-2025-2749"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "finance",
+     "technology"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-23T11:41:17+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+   "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+  },
   "51d812581aa517bc": {
    "collected": "2026-11-30T20:17:33.088177+00:00",
    "extraction": {
@@ -11213,6 +11345,33 @@
    "source": "The Record",
    "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations",
    "url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment"
+  },
+  "56c3806de4bc408e": {
+   "ai_failed": true,
+   "collected": "2026-12-23T13:05:36.729778+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-146388",
+     "CVE-2026-146391",
+     "CVE-2026-157425",
+     "CVE-2026-157519"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-23T12:16:48+00:00",
+   "source": "The Hacker News",
+   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+   "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
   },
   "5707298eb35a862e": {
    "ai_failed": true,
@@ -21250,6 +21409,31 @@
    "title": "Hackers target Israeli company with military ties in destructive cyberattack",
    "url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran"
   },
+  "9b0c765aee62dbf3": {
+   "ai_failed": true,
+   "collected": "2026-12-23T13:05:37.235115+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-23T11:49:58+00:00",
+   "source": "SecurityWeek",
+   "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+   "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
+  },
   "9b26e0db57448aee": {
    "ai_failed": true,
    "collected": "2026-12-20T18:05:40.233759+00:00",
@@ -23363,6 +23547,28 @@
    "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
    "url": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/"
   },
+  "a6a7ee3ff325e2cd": {
+   "ai_failed": true,
+   "collected": "2026-12-23T13:05:38.030279+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-23T10:00:46+00:00",
+   "source": "The Hacker News",
+   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+  },
   "a6d1c22ba81fb5cb": {
    "collected": "2026-12-08T08:05:26.145250+00:00",
    "extraction": {
@@ -23801,6 +24007,28 @@
    "source": "The Record",
    "title": "FTC sues Roblox, alleging it failed to protect children from predators",
    "url": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children"
+  },
+  "a995f76f36d4345b": {
+   "ai_failed": true,
+   "collected": "2026-12-23T13:05:38.191208+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-23T10:00:34+00:00",
+   "source": "Securelist",
+   "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+   "url": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/"
   },
   "a998381d83f78eed": {
    "ai_failed": true,
@@ -28397,6 +28625,30 @@
    "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
    "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
   },
+  "caea02140198692b": {
+   "ai_failed": true,
+   "collected": "2026-12-23T13:05:39.552066+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "technology"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-22T09:51:35+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "What is attack surface management (ASM)?",
+   "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/attack-surface-management/"
+  },
   "caefc24d92632785": {
    "collected": "2026-12-01T15:16:25.005877+00:00",
    "extraction": {
@@ -31093,6 +31345,28 @@
    "title": "City of Omaha and surrounding county government offices closed after cyberattack",
    "url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack"
   },
+  "d99de70972303389": {
+   "ai_failed": true,
+   "collected": "2026-12-23T13:05:39.317961+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-23T08:06:55+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+  },
   "d9ba1ab2b77002c0": {
    "ai_failed": true,
    "collected": "2026-12-22T18:05:40.288983+00:00",
@@ -32778,6 +33052,30 @@
    "source": "The Record",
    "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
    "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
+  },
+  "e5428efaa32ff5ab": {
+   "ai_failed": true,
+   "collected": "2026-12-23T13:05:39.059023+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-23T08:21:46+00:00",
+   "source": "The Hacker News",
+   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+   "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
   },
   "e5bffe57f495b981": {
    "collected": "2026-12-05T08:05:33.963801+00:00",
@@ -35876,6 +36174,28 @@
    "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
    "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
   },
+  "f8548b41fbc0b125": {
+   "ai_failed": true,
+   "collected": "2026-12-23T13:05:36.987260+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-23T12:09:21+00:00",
+   "source": "The Hacker News",
+   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+  },
   "f998a7d78b603624": {
    "collected": "2026-12-03T17:00:10.710963+00:00",
    "extraction": {
@@ -37006,17 +37326,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-06T13:05:22.817371+00:00",
-   "seconds": 13.9,
-   "stats": {},
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-06T18:05:25.464466+00:00",
    "seconds": 23.9,
    "stats": {},
@@ -37686,6 +37995,20 @@
    "stats": {
     "ai_failed": 9,
     "heuristic": 9
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-23T13:05:28.983051+00:00",
+   "seconds": 439.9,
+   "stats": {
+    "ai_failed": 13,
+    "heuristic": 13
    },
    "usage": {
     "cache_read_input_tokens": 0,

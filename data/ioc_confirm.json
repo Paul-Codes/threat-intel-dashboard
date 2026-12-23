@@ -124,7 +124,7 @@
 "pulses": 1,
 "url": "https://otx.alienvault.com/indicator/ipv4/51.79.199.209"
 },
-"otx_checked": "2026-12-16T08:13:15.059120+00:00"
+"otx_checked": "2026-12-23T13:12:31.099682+00:00"
 },
 "domain:nip.io": {
 "vendor": null,
@@ -136,7 +136,7 @@
 "pulses": 5,
 "url": "https://otx.alienvault.com/indicator/domain/nip.io"
 },
-"otx_checked": "2026-12-16T08:13:15.590486+00:00"
+"otx_checked": "2026-12-23T13:12:31.606550+00:00"
 },
 "domain:trycloudflare.com": {
 "vendor": null,
@@ -155,7 +155,7 @@
 "threatfox": null,
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-16T08:13:17.776866+00:00",
+"abuse_checked": "2026-12-23T13:12:33.511340+00:00",
 "otx": {
 "pulses": 13,
 "url": "https://otx.alienvault.com/indicator/ipv4/88.80.150.200"
@@ -220,7 +220,7 @@
 "pulses": 25,
 "url": "https://otx.alienvault.com/indicator/ipv4/185.82.73.168"
 },
-"otx_checked": "2026-12-16T08:13:19.971815+00:00"
+"otx_checked": "2026-12-23T13:12:35.942778+00:00"
 },
 "ip:185.82.73.170": {
 "vendor": null,
@@ -365,7 +365,7 @@
 "pulses": 5,
 "url": "https://otx.alienvault.com/indicator/domain/setup-assistant.com"
 },
-"otx_checked": "2026-12-16T08:13:20.494133+00:00"
+"otx_checked": "2026-12-23T13:12:36.450562+00:00"
 },
 "domain:roblx.codes-team.com": {
 "vendor": null,
@@ -1021,55 +1021,6 @@
 },
 "otx_checked": "2026-12-23T08:15:19.515460+00:00"
 },
-"domain:masterdarky.com": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-23T08:15:21.042760+00:00",
-"otx": {
-"pulses": 11,
-"url": "https://otx.alienvault.com/indicator/domain/masterdarky.com"
-},
-"otx_checked": "2026-12-23T08:15:23.262388+00:00"
-},
-"ip:91.224.92.167": {
-"vendor": null,
-"threatfox": {
-"id": "2084222",
-"confidence": 75,
-"malware": "Unknown malware",
-"threat": "botnet_cc",
-"first_seen": "2026-12-08 20:20:14 UTC",
-"url": "https://threatfox.abuse.ch/ioc/2084222/"
-},
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-23T08:15:25.418292+00:00",
-"otx": {
-"pulses": 4,
-"url": "https://otx.alienvault.com/indicator/ipv4/91.224.92.167"
-},
-"otx_checked": "2026-12-23T08:15:25.534430+00:00"
-},
-"ip:74.208.158.106": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": {
-"url": "https://urlhaus.abuse.ch/host/74.208.158.106/",
-"threat": null,
-"status": null,
-"url_count": "17",
-"first_seen": "2025-11-18 17:16:07 UTC"
-},
-"bazaar": null,
-"abuse_checked": "2026-12-23T08:15:27.134768+00:00",
-"otx": {
-"pulses": 2,
-"url": "https://otx.alienvault.com/indicator/ipv4/74.208.158.106"
-},
-"otx_checked": "2026-12-23T08:15:27.234879+00:00"
-},
 "domain:buggergame.onl": {
 "vendor": null,
 "threatfox": {
@@ -1176,45 +1127,45 @@
 "threatfox": null,
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-16T08:13:06.394376+00:00",
+"abuse_checked": "2026-12-23T13:12:24.187949+00:00",
 "otx": {
 "pulses": 4,
 "url": "https://otx.alienvault.com/indicator/file/88101c260b855ddfe5b2502d477d8fdc7f6da4f2d2840b97152505d0c4ea005c"
 },
-"otx_checked": "2026-12-16T08:13:06.673366+00:00"
+"otx_checked": "2026-12-23T13:12:24.359457+00:00"
 },
 "hash:14d3ae0736e28aed5e14316677f38fadbf35f69cdfa13dc44743d0cad59c481f": {
 "vendor": null,
 "threatfox": null,
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-16T08:13:08.612129+00:00",
+"abuse_checked": "2026-12-23T13:12:26.171376+00:00",
 "otx": {
 "pulses": 3,
 "url": "https://otx.alienvault.com/indicator/file/14d3ae0736e28aed5e14316677f38fadbf35f69cdfa13dc44743d0cad59c481f"
 },
-"otx_checked": "2026-12-16T08:13:08.741250+00:00"
+"otx_checked": "2026-12-23T13:12:26.280998+00:00"
 },
 "hash:a7da9863573f91c816a716417495fee418a9c3c701efd84a95191d98aa4072d5": {
 "vendor": null,
 "threatfox": null,
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-16T08:13:10.696528+00:00",
+"abuse_checked": "2026-12-23T13:12:28.126254+00:00",
 "otx": {
 "pulses": 3,
 "url": "https://otx.alienvault.com/indicator/file/a7da9863573f91c816a716417495fee418a9c3c701efd84a95191d98aa4072d5"
 },
-"otx_checked": "2026-12-16T08:13:10.827753+00:00"
+"otx_checked": "2026-12-23T13:12:28.251715+00:00"
 },
 "domain:care-caucasus.org.ge": {
 "vendor": null,
 "threatfox": null,
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-16T08:13:12.810970+00:00",
+"abuse_checked": "2026-12-23T13:12:30.025891+00:00",
 "otx": null,
-"otx_checked": "2026-12-16T08:13:12.962498+00:00"
+"otx_checked": "2026-12-23T13:12:30.123159+00:00"
 },
 "domain:m.needtowatchthelist.com": {
 "vendor": null,
@@ -1223,43 +1174,43 @@
 "bazaar": null,
 "abuse_checked": "2026-12-16T13:13:25.251635+00:00",
 "otx": null,
-"otx_checked": "2026-12-16T08:13:14.538305+00:00"
+"otx_checked": "2026-12-23T13:12:30.608141+00:00"
 },
 "domain:wallpapersengine.com": {
 "vendor": null,
 "threatfox": null,
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-16T08:13:22.615625+00:00",
+"abuse_checked": "2026-12-23T13:12:38.350302+00:00",
 "otx": {
 "pulses": 9,
 "url": "https://otx.alienvault.com/indicator/domain/wallpapersengine.com"
 },
-"otx_checked": "2026-12-16T08:13:24.071387+00:00"
+"otx_checked": "2026-12-23T13:12:39.610813+00:00"
 },
 "domain:best-pc-softs.top": {
 "vendor": null,
 "threatfox": null,
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-16T08:13:26.118595+00:00",
+"abuse_checked": "2026-12-23T13:12:41.383049+00:00",
 "otx": {
 "pulses": 10,
 "url": "https://otx.alienvault.com/indicator/domain/best-pc-softs.top"
 },
-"otx_checked": "2026-12-16T08:13:27.648644+00:00"
+"otx_checked": "2026-12-23T13:12:42.724708+00:00"
 },
 "domain:rarer.top": {
 "vendor": null,
 "threatfox": null,
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-16T08:13:29.715591+00:00",
+"abuse_checked": "2026-12-23T13:12:44.565871+00:00",
 "otx": {
 "pulses": 10,
 "url": "https://otx.alienvault.com/indicator/domain/rarer.top"
 },
-"otx_checked": "2026-12-16T08:13:31.235309+00:00"
+"otx_checked": "2026-12-23T13:12:45.852494+00:00"
 },
 "ip:2.26.80.51": {
 "vendor": null,
