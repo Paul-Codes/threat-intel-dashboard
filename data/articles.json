@@ -75,66 +75,6 @@
    "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
    "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/"
   },
-  "0082aba371822002": {
-   "collected": "2026-11-30T20:17:40.468394+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Entra Agent ID",
-      "vendor": "Microsoft",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "Microsoft 365",
-     "Azure"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "yes"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [],
-    "severity": "medium",
-    "summary": "Proofpoint presents 'BluePhishing', a research proof of concept in which attackers trick victims into consenting to a malicious third-party Microsoft Entra agent blueprint, then create agent identities in the victim tenant that inherit broad permissions. Proofpoint has not observed in-the-wild use, and the issue was reported to Microsoft before publication.",
-    "techniques": [
-     {
-      "attack_id": "T1566",
-      "behaviour": "Social engineering victims into following a consent link to a malicious agent blueprint"
-     },
-     {
-      "attack_id": "T1528",
-      "behaviour": "Obtaining app-only Graph and agent identity access tokens via blueprint client credentials"
-     },
-     {
-      "attack_id": "T1136.003",
-      "behaviour": "Creating tenant-local agent identities in the victim tenant using AgentIdentity.CreateAsManager"
-     },
-     {
-      "attack_id": "T1087.004",
-      "behaviour": "Enumerating users and tenant ID via GetCredentialType and OpenID configuration endpoints"
-     },
-     {
-      "attack_id": "T1098.003",
-      "behaviour": "Agent identities inherit broad permissions granted through consent"
-     }
-    ],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-09T17:39:42+00:00",
-   "source": "Proofpoint Threat Insight",
-   "title": "BluePhishing: Initial Access via Third-Party Agent Blueprint Consent",
-   "url": "https://www.proofpoint.com/us/blog/threat-insight/BluePhishing-Initial-Access-via-Third-Party-Agent-Blueprint-Consent"
-  },
   "00a61c71635bc938": {
    "collected": "2026-12-08T13:06:19.700804+00:00",
    "extraction": {
@@ -6861,6 +6801,32 @@
    "source": "Cisco Talos",
    "title": "The Good Chocolate",
    "url": "https://blog.talosintelligence.com/the-good-chocolate/"
+  },
+  "36b882b9de62b4d6": {
+   "ai_failed": true,
+   "collected": "2026-12-24T18:05:37.447337+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "retail",
+     "technology"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-24T14:09:37+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
   },
   "36ca70b15eec0f2f": {
    "collected": "2026-11-30T20:16:42.769573+00:00",
@@ -17295,6 +17261,36 @@
    "source": "Microsoft Security",
    "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/"
+  },
+  "85146fb91c0115b9": {
+   "ai_failed": true,
+   "collected": "2026-12-24T18:05:37.864372+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2024-23497",
+     "CVE-2026-127225",
+     "CVE-2026-127226"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government",
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-24T14:06:20+00:00",
+   "source": "The Hacker News",
+   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
   },
   "851806c24f2db9ae": {
    "collected": "2026-11-30T20:17:11.242090+00:00",
@@ -28355,6 +28351,31 @@
    "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
    "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/"
   },
+  "c56c5ab286a00876": {
+   "ai_failed": true,
+   "collected": "2026-12-24T18:05:36.064732+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-81578",
+     "CVE-2026-82078"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-24T16:02:30+00:00",
+   "source": "The Hacker News",
+   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+  },
   "c5bd04e3d0a0d901": {
    "ai_failed": true,
    "collected": "2026-12-15T08:05:19.635367+00:00",
@@ -34428,6 +34449,41 @@
    "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
   },
+  "ebb75d44fa760a2f": {
+   "ai_failed": true,
+   "collected": "2026-12-24T18:05:37.032638+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "Salt Typhoon"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government",
+     "telecommunications",
+     "transportation"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-24T15:00:00+00:00",
+   "source": "The Record",
+   "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+   "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
+  },
   "ec3643e6e571f139": {
    "collected": "2026-11-30T20:17:26.252393+00:00",
    "extraction": {
@@ -37901,19 +37957,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-07T18:05:32.566779+00:00",
-   "seconds": 79.9,
-   "stats": {
-    "ai": 10
-   },
-   "usage": {
-    "cache_read_input_tokens": 37143,
-    "calls": 11,
-    "input_tokens": 14814,
-    "output_tokens": 4270
-   }
-  },
-  {
    "at": "2026-12-08T08:05:21.114982+00:00",
    "seconds": 509.2,
    "stats": {
@@ -38589,6 +38632,20 @@
    "stats": {
     "ai_failed": 8,
     "heuristic": 8
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-24T18:05:30.734785+00:00",
+   "seconds": 415.3,
+   "stats": {
+    "ai_failed": 4,
+    "heuristic": 4
    },
    "usage": {
     "cache_read_input_tokens": 0,
