@@ -7005,6 +7005,30 @@
    "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
   },
+  "37ef9f0cb0a3cf78": {
+   "ai_failed": true,
+   "collected": "2026-12-24T13:05:58.276857+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2025-21204"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-24T08:00:08+00:00",
+   "source": "Securelist",
+   "title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+   "url": "https://securelist.com/operation-system-vulnerability-management/122477/"
+  },
   "380b317eaf5559ca": {
    "ai_failed": true,
    "collected": "2026-12-24T08:05:34.967114+00:00",
@@ -9248,6 +9272,30 @@
    "source": "The Hacker News",
    "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
    "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
+  },
+  "4586c4d4f4e2d9c7": {
+   "ai_failed": true,
+   "collected": "2026-12-24T13:05:57.200920+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-24T12:19:04+00:00",
+   "source": "SecurityWeek",
+   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+   "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
   },
   "4607a28f0db9feb5": {
    "ai_failed": true,
@@ -11924,6 +11972,28 @@
    "source": "The Hacker News",
    "title": "Your Post-Quantum Migration Needs Five Deadlines",
    "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html"
+  },
+  "5d6d007f96a13f71": {
+   "ai_failed": true,
+   "collected": "2026-12-24T13:05:57.522438+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-24T09:24:19+00:00",
+   "source": "The Hacker News",
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
   },
   "5e146d23aaed2edd": {
    "ai_failed": true,
@@ -17479,43 +17549,6 @@
    "title": "Hackers test bank accounts after cyberattack on French accounting software firm",
    "url": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm"
   },
-  "868cfd663524ab7c": {
-   "ai_failed": true,
-   "collected": "2026-12-21T18:05:49.543608+00:00",
-   "extraction": {
-    "actors": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [
-     "Wiper",
-     "WhisperGate",
-     "HermeticWiper",
-     "CaddyWiper",
-     "DynoWiper",
-     "Industroyer"
-    ],
-    "relevant": true,
-    "sectors": [
-     "defense",
-     "energy",
-     "finance",
-     "government",
-     "healthcare",
-     "manufacturing",
-     "transportation"
-    ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
-   },
-   "kind": "research",
-   "method": "heuristic",
-   "published": "2026-11-09T10:00:00+00:00",
-   "source": "ESET WeLiveSecurity",
-   "title": "What is wiper malware and why is it so dangerous?",
-   "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/what-is-wiper-malware/"
-  },
   "8704d1021947f4b3": {
    "collected": "2026-12-01T14:20:20.048881+00:00",
    "extraction": {
@@ -20747,6 +20780,30 @@
    "source": "Unit 42",
    "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited",
    "url": "https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/"
+  },
+  "96e5a290c4bb9bda": {
+   "ai_failed": true,
+   "collected": "2026-12-24T13:05:58.071987+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-24T08:59:53+00:00",
+   "source": "SecurityWeek",
+   "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+   "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/"
   },
   "97523fa24044ab8c": {
    "ai_failed": true,
@@ -25500,6 +25557,31 @@
    "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
    "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
   },
+  "b43b7dbabbc0b224": {
+   "ai_failed": true,
+   "collected": "2026-12-24T13:05:56.349644+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-156441",
+     "CVE-2026-156442"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-24T12:34:14+00:00",
+   "source": "SecurityWeek",
+   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+   "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
+  },
   "b4ac4b64127006b2": {
    "collected": "2026-11-30T21:18:32.670033+00:00",
    "extraction": {
@@ -30188,31 +30270,6 @@
    "title": "The internet needs a nap (and you do, too)",
    "url": "https://blog.talosintelligence.com/the-internet-needs-a-nap-and-you-do-too/"
   },
-  "d0d3a919f56f747a": {
-   "ai_failed": true,
-   "collected": "2026-12-21T18:05:49.618575+00:00",
-   "extraction": {
-    "actors": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "relevant": true,
-    "sectors": [
-     "defense",
-     "finance"
-    ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
-   },
-   "kind": "research",
-   "method": "heuristic",
-   "published": "2026-11-09T09:13:47+00:00",
-   "source": "ESET WeLiveSecurity",
-   "title": "Can iPhones get viruses? What’s real, what’s malware, what’s a scam, and what actually protects you?",
-   "url": "https://www.eset.com/blog/en/home-topics/device-protection/iphones-viruses/"
-  },
   "d0e888ada6d9aed9": {
    "collected": "2026-11-30T20:17:12.457153+00:00",
    "extraction": {
@@ -31289,6 +31346,32 @@
    "title": "Social Security Administration cuts links to state systems",
    "url": "https://therecord.media/social-security-cuts-links-to-state-systems-unemployment"
   },
+  "d701f336a61ad901": {
+   "ai_failed": true,
+   "collected": "2026-12-24T13:05:56.925555+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-125615",
+     "CVE-2026-139968",
+     "CVE-2026-144980"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-24T12:25:47+00:00",
+   "source": "SecurityWeek",
+   "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+   "url": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
+  },
   "d795f34684ade4cf": {
    "collected": "2026-12-01T14:20:20.896853+00:00",
    "extraction": {
@@ -31517,6 +31600,32 @@
    "source": "The Record",
    "title": "NYC pension fund says vendor incident exposed member data",
    "url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data"
+  },
+  "d888781c5acce011": {
+   "ai_failed": true,
+   "collected": "2026-12-24T13:05:57.829410+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-107101",
+     "CVE-2026-107105",
+     "CVE-2026-13403"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-24T09:24:16+00:00",
+   "source": "The Hacker News",
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
   },
   "d90d73473f8a4743": {
    "collected": "2026-12-04T08:05:26.658978+00:00",
@@ -36610,6 +36719,31 @@
    "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
    "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
   },
+  "f9723d4f526d4075": {
+   "ai_failed": true,
+   "collected": "2026-12-24T13:05:58.588675+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-24T00:00:00+00:00",
+   "source": "The Record",
+   "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+   "url": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits"
+  },
   "f998a7d78b603624": {
    "collected": "2026-12-03T17:00:10.710963+00:00",
    "extraction": {
@@ -37767,19 +37901,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-07T13:05:22.593803+00:00",
-   "seconds": 54.4,
-   "stats": {
-    "ai": 7
-   },
-   "usage": {
-    "cache_read_input_tokens": 24762,
-    "calls": 8,
-    "input_tokens": 9850,
-    "output_tokens": 4388
-   }
-  },
-  {
    "at": "2026-12-07T18:05:32.566779+00:00",
    "seconds": 79.9,
    "stats": {
@@ -38454,6 +38575,20 @@
    "stats": {
     "ai_failed": 9,
     "heuristic": 9
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-24T13:05:48.183013+00:00",
+   "seconds": 502.1,
+   "stats": {
+    "ai_failed": 8,
+    "heuristic": 8
    },
    "usage": {
     "cache_read_input_tokens": 0,
