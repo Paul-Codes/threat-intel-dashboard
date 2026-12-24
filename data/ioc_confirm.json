@@ -1009,20 +1009,10 @@
 },
 "otx_checked": "2026-12-23T08:15:16.842677+00:00"
 },
-"ip:31.22.91.156": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-23T08:15:19.404651+00:00",
-"otx": {
-"pulses": 12,
-"url": "https://otx.alienvault.com/indicator/ipv4/31.22.91.156"
-},
-"otx_checked": "2026-12-23T08:15:19.515460+00:00"
-},
 "domain:buggergame.onl": {
-"vendor": null,
+"vendor": {
+"url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/702b43c5d442ff7df4b673f738b6a03b546b79ff/2026-12-23-Campaign-switches-from-SalatStealer-to-Remus.txt"
+},
 "threatfox": {
 "id": "2065247",
 "confidence": 100,
@@ -1085,7 +1075,9 @@
 "otx_checked": "2026-12-23T08:12:41.377574+00:00"
 },
 "domain:voltolse.com": {
-"vendor": null,
+"vendor": {
+"url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/702b43c5d442ff7df4b673f738b6a03b546b79ff/2026-12-23-Campaign-switches-from-SalatStealer-to-Remus.txt"
+},
 "threatfox": {
 "id": "2034498",
 "confidence": 90,
@@ -1104,7 +1096,9 @@
 "abuse_checked": "2026-12-23T08:12:43.280467+00:00"
 },
 "domain:tefhvibe.com": {
-"vendor": null,
+"vendor": {
+"url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/702b43c5d442ff7df4b673f738b6a03b546b79ff/2026-12-23-Campaign-switches-from-SalatStealer-to-Remus.txt"
+},
 "threatfox": {
 "id": "2074805",
 "confidence": 100,
