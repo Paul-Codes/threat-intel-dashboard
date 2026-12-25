@@ -17977,6 +17977,30 @@
    "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
    "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/"
   },
+  "89c144aa7398d08f": {
+   "ai_failed": true,
+   "collected": "2026-12-25T18:05:34.802184+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-25T17:19:21+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+  },
   "8a086d7abc3495e4": {
    "ai_failed": true,
    "collected": "2026-12-18T13:05:30.713852+00:00",
@@ -32626,6 +32650,30 @@
    "title": "Intelligence Asymmetry: The Strategic Case For Autonomous Defensive Intelligence",
    "url": "https://www.sekoia.com/blog/the-intelligence-asymmetry-the-strategic-case-for-autonomous-defensive-intelligence"
   },
+  "e0673355fb327aed": {
+   "ai_failed": true,
+   "collected": "2026-12-25T18:05:35.385358+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2021-21311"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-25T15:53:47+00:00",
+   "source": "The Hacker News",
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+  },
   "e0da2740761a6f8e": {
    "ai_failed": true,
    "collected": "2026-12-10T18:05:32.010065+00:00",
@@ -37759,20 +37807,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-08T18:05:25.717381+00:00",
-   "seconds": 656.2,
-   "stats": {
-    "ai_failed": 19,
-    "heuristic": 19
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-09T08:05:21.358929+00:00",
    "seconds": 430.9,
    "stats": {
@@ -38450,6 +38484,20 @@
    "stats": {
     "ai_failed": 3,
     "heuristic": 3
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-25T18:05:30.815234+00:00",
+   "seconds": 416.7,
+   "stats": {
+    "ai_failed": 2,
+    "heuristic": 2
    },
    "usage": {
     "cache_read_input_tokens": 0,
