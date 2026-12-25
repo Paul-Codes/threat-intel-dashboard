@@ -6241,128 +6241,6 @@
    "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
    "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/"
   },
-  "32fe209d75e3ffad": {
-   "collected": "2026-11-30T20:17:40.420777+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [
-       "CyberAveng3rs",
-       "Soldiers of Solomon",
-       "Mr. Soul",
-       "Cyber Isnaad Front",
-       "Shahid Kaveh",
-       "IRGC-CEC"
-      ],
-      "attributed_country": "Iran",
-      "attribution": "confirmed",
-      "evidence": "French authorities attributed the operation to Iran's Islamic Revolutionary Guard Corps, specifically the unit \"Shahid Kaveh\"",
-      "motivation": "destructive",
-      "name": "CyberAv3ngers"
-     },
-     {
-      "aliases": [
-       "Z-Pentest"
-      ],
-      "attributed_country": null,
-      "attribution": "mentioned",
-      "evidence": "Sekoia assesses the claim by NoName057(16) and Z-Pentest as unsubstantiated",
-      "motivation": "hacktivism",
-      "name": "NoName057(16)"
-     }
-    ],
-    "affected": [
-     {
-      "product": "refrigeration controllers (800A web interface / System Manager)",
-      "vendor": "Danfoss",
-      "versions": "outdated firmware"
-     }
-    ],
-    "countries": [
-     "France",
-     "Belgium",
-     "Netherlands",
-     "Germany",
-     "Sweden"
-    ],
-    "cves": [
-     "CVE-2025-41450"
-    ],
-    "iocs": [
-     {
-      "role": "scanner_or_bruteforce",
-      "type": "ip",
-      "value": "178.83.226[.]215"
-     },
-     {
-      "role": "scanner_or_bruteforce",
-      "type": "ip",
-      "value": "37.16.75[.]128"
-     }
-    ],
-    "malware": [],
-    "platforms": [
-     "ICS/OT",
-     "network appliance"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [
-     "Europe"
-    ],
-    "relevant": true,
-    "sectors": [
-     "retail",
-     "healthcare",
-     "industrial control systems"
-    ],
-    "severity": "high",
-    "summary": "In October and November 2026, attackers modified temperature, defrost and alarm settings on internet-exposed, unpatched Danfoss refrigeration controllers, spoiling food at hundreds of French supermarkets and then across about a dozen European countries. French authorities attributed the operation to the IRGC's Shahid Kaveh unit (CyberAv3ngers), while Sekoia honeypots observed reconnaissance, password spraying and an unauthenticated account-rename exploit attempt.",
-    "techniques": [
-     {
-      "attack_id": "T1190",
-      "behaviour": "Exploiting internet-exposed unpatched Danfoss controllers"
-     },
-     {
-      "attack_id": "T1595",
-      "behaviour": "Reconnaissance of exposed controllers using read_units and read_date_time actions"
-     },
-     {
-      "attack_id": "T1110.003",
-      "behaviour": "Password spraying Supervisor and admin accounts with '12345'"
-     },
-     {
-      "attack_id": "T1831",
-      "behaviour": "Modifying temperature, defrost and alarm settings causing spoilage"
-     },
-     {
-      "attack_id": "T1098",
-      "behaviour": "Renaming admin account via unauthenticated request to reset password"
-     }
-    ],
-    "victims": [
-     {
-      "country": "France",
-      "organisation": "Intermarché and Coopérative U supermarkets",
-      "sector": "retail"
-     },
-     {
-      "country": "France",
-      "organisation": "French Blood Establishment",
-      "sector": "healthcare"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-10T07:06:00+00:00",
-   "source": "Sekoia",
-   "title": "Cold Chain Attack: Unpatched Danfoss Controllers Exploited",
-   "url": "https://www.sekoia.com/blog/the-cold-chain-on-fire-unpatched-danfoss-controllers-exploited"
-  },
   "33145c7fa3e2425c": {
    "ai_failed": true,
    "collected": "2026-12-08T18:05:35.347491+00:00",
@@ -6666,6 +6544,28 @@
    "source": "Proofpoint Threat Insight",
    "title": "2026: The Year of AI Slop",
    "url": "https://www.proofpoint.com/us/blog/threat-insight/2026-year-ai-slop"
+  },
+  "352d4106f9cba2b6": {
+   "ai_failed": true,
+   "collected": "2026-12-25T08:05:40.117261+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-25T06:09:38+00:00",
+   "source": "The Hacker News",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
   },
   "358afb00df00b022": {
    "ai_failed": true,
@@ -16257,6 +16157,30 @@
    "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
    "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html"
   },
+  "7c882282404a7b93": {
+   "ai_failed": true,
+   "collected": "2026-12-25T08:05:39.575648+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-114015"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-25T06:53:34+00:00",
+   "source": "The Hacker News",
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+  },
   "7d25045ea56773db": {
    "ai_failed": true,
    "collected": "2026-12-21T18:05:48.509337+00:00",
@@ -18431,56 +18355,6 @@
    "source": "SecurityWeek",
    "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
    "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
-  },
-  "8ccc41c61f1c0057": {
-   "collected": "2026-11-30T20:17:39.915042+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "evidence": "",
-      "motivation": "unknown",
-      "name": "INC Ransom"
-     },
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "evidence": "",
-      "motivation": "unknown",
-      "name": "The Gentlemen"
-     }
-    ],
-    "countries": [],
-    "cves": [
-     "CVE-2025-14733",
-     "CVE-2025-60710",
-     "CVE-2026-0257",
-     "CVE-2026-15409",
-     "CVE-2026-15410",
-     "CVE-2026-45659",
-     "CVE-2026-59310",
-     "CVE-2026-63077"
-    ],
-    "iocs": [],
-    "malware": [
-     "Qilin",
-     "Ryuk",
-     "Conti",
-     "WannaCry"
-    ],
-    "relevant": true,
-    "sectors": [],
-    "severity": "medium",
-    "summary": "",
-    "techniques": []
-   },
-   "kind": "research",
-   "method": "heuristic",
-   "published": "2026-11-10T08:00:37+00:00",
-   "source": "Securelist",
-   "title": "IT threat evolution in Q3 2026. Non-mobile statistics",
-   "url": "https://securelist.com/malware-report-q3-2026-pc-iot-statistics/121843/"
   },
   "8cdc4a0f74c83bb2": {
    "collected": "2026-11-30T20:17:39.190450+00:00",
@@ -35017,6 +34891,30 @@
    "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
    "url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/"
   },
+  "ed64ef5091a010d5": {
+   "ai_failed": true,
+   "collected": "2026-12-25T08:05:40.351737+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-159651"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-25T05:46:28+00:00",
+   "source": "The Hacker News",
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+  },
   "ee4180b5a24eff36": {
    "ai_failed": true,
    "collected": "2026-12-09T13:05:32.965001+00:00",
@@ -37957,19 +37855,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-08T08:05:21.114982+00:00",
-   "seconds": 509.2,
-   "stats": {
-    "ai": 5
-   },
-   "usage": {
-    "cache_read_input_tokens": 16508,
-    "calls": 6,
-    "input_tokens": 7014,
-    "output_tokens": 1908
-   }
-  },
-  {
    "at": "2026-12-08T13:05:22.006039+00:00",
    "seconds": 714.1,
    "stats": {
@@ -38646,6 +38531,20 @@
    "stats": {
     "ai_failed": 4,
     "heuristic": 4
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-25T08:05:35.072228+00:00",
+   "seconds": 468.0,
+   "stats": {
+    "ai_failed": 3,
+    "heuristic": 3
    },
    "usage": {
     "cache_read_input_tokens": 0,
