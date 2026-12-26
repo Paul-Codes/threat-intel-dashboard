@@ -28994,116 +28994,6 @@
    "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
    "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
   },
-  "ceba7551bef304a7": {
-   "collected": "2026-11-30T20:17:39.500683+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Chrome",
-      "vendor": "Google",
-      "versions": ""
-     },
-     {
-      "product": "Firefox",
-      "vendor": "Mozilla",
-      "versions": ""
-     },
-     {
-      "product": "OneDrive",
-      "vendor": "Microsoft",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [
-     "Falcon",
-     "XG",
-     "Xiàng Gē",
-     "Antino",
-     "PeckBirdy"
-    ],
-    "platforms": [
-     "web application",
-     "other"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "yes"
-    },
-    "regions": [
-     "Middle East",
-     "Southeast Asia"
-    ],
-    "relevant": true,
-    "sectors": [
-     "government",
-     "defense",
-     "law enforcement",
-     "foreign affairs"
-    ],
-    "severity": "high",
-    "summary": "Unit 42 describes Falcon (XG), a NodeJS browser-based C2 framework that injects malicious JavaScript into webmail portals and government web apps and sideloads a fake 'PDF Viewer' Chrome/Firefox extension to steal passwords, emails, cookies and communications. It compromised government entities in one Middle Eastern and four Southeast Asian countries between March and May 2026, and also delivered an OneDrive-C2 implant called Antino; Falcon is assessed with high confidence to be a variant of PeckBirdy.",
-    "techniques": [
-     {
-      "attack_id": "T1059.007",
-      "behaviour": "Malicious JavaScript implant executes arbitrary code via eval in the browser"
-     },
-     {
-      "attack_id": "T1176",
-      "behaviour": "Malicious 'PDF Viewer' browser extension sideloaded for full browser control"
-     },
-     {
-      "attack_id": "T1539",
-      "behaviour": "Theft of session cookies"
-     },
-     {
-      "attack_id": "T1555.003",
-      "behaviour": "Theft of passwords from browsers"
-     },
-     {
-      "attack_id": "T1102",
-      "behaviour": "Antino implant uses Microsoft OneDrive as C2 channel"
-     },
-     {
-      "attack_id": "T1071.001",
-      "behaviour": "TLS-encrypted WebSocket and Comet fallback C2 communication"
-     },
-     {
-      "attack_id": "T1573.002",
-      "behaviour": "AES session key negotiated via RSA for encrypted C2 traffic"
-     },
-     {
-      "attack_id": "T1027",
-      "behaviour": "Per-session XOR-obfuscated implant"
-     },
-     {
-      "attack_id": "T1185",
-      "behaviour": "Operating entirely inside browser context to steal data"
-     },
-     {
-      "attack_id": "T1036",
-      "behaviour": "Extension masquerades as PDF Viewer"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Government entities including ministries of foreign affairs, defense and interior, and law enforcement agencies",
-      "sector": "government"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-11T15:00:23+00:00",
-   "source": "Unit 42",
-   "title": "The XG Files: Falcon C2 Flying Under The (Browser) Radar",
-   "url": "https://unit42.paloaltonetworks.com/falcon-c2-browser-compromise/"
-  },
   "ced844d08b70bbd1": {
    "ai_failed": true,
    "collected": "2026-12-09T18:05:31.076221+00:00",
@@ -37507,20 +37397,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-09T18:05:25.184980+00:00",
-   "seconds": 920.3,
-   "stats": {
-    "ai_failed": 10,
-    "heuristic": 10
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-10T08:05:22.474374+00:00",
    "seconds": 435.3,
    "stats": {
@@ -38199,6 +38075,17 @@
     "ai_failed": 1,
     "heuristic": 1
    },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-26T18:05:23.415532+00:00",
+   "seconds": 286.4,
+   "stats": {},
    "usage": {
     "cache_read_input_tokens": 0,
     "calls": 0,
