@@ -600,51 +600,6 @@
 },
 "otx_checked": "2026-12-23T08:13:45.937206+00:00"
 },
-"ip:204.76.203.204": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-23T08:13:48.103120+00:00",
-"otx": {
-"pulses": 13,
-"url": "https://otx.alienvault.com/indicator/ipv4/204.76.203.204"
-},
-"otx_checked": "2026-12-23T08:13:48.286410+00:00"
-},
-"ip:204.76.203.216": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-23T08:13:49.941973+00:00",
-"otx": {
-"pulses": 1,
-"url": "https://otx.alienvault.com/indicator/ipv4/204.76.203.216"
-},
-"otx_checked": "2026-12-23T08:13:50.039743+00:00"
-},
-"domain:204.76-203-204.sslip.io": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-23T08:13:51.661990+00:00",
-"otx": null,
-"otx_checked": "2026-12-23T08:13:51.741427+00:00"
-},
-"ip:91.211.251.112": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-23T08:13:53.350271+00:00",
-"otx": {
-"pulses": 5,
-"url": "https://otx.alienvault.com/indicator/ipv4/91.211.251.112"
-},
-"otx_checked": "2026-12-23T08:13:53.455887+00:00"
-},
 "hash:9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507": {
 "vendor": null,
 "threatfox": null,
@@ -656,18 +611,6 @@
 "url": "https://otx.alienvault.com/indicator/file/9f1f11a708d393e0a4109ae189bc64f1f3e312653dcf317a2bd406f18ffcc507"
 },
 "otx_checked": "2026-12-22T18:09:45.680169+00:00"
-},
-"hash:2915b3f8b703eb744fc54c81f4a9c67f": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-23T08:13:55.393853+00:00",
-"otx": {
-"pulses": 50,
-"url": "https://otx.alienvault.com/indicator/file/2915b3f8b703eb744fc54c81f4a9c67f"
-},
-"otx_checked": "2026-12-23T08:14:02.071759+00:00"
 },
 "hash:f4b1f888f29faa7fbec180f42bdc78596e8a8b908c0a6e6c419933703c81df85": {
 "vendor": null,
@@ -681,18 +624,6 @@
 },
 "otx_checked": "2026-12-22T18:09:47.952192+00:00"
 },
-"hash:95a6a4b638cfdfbe3afc883d593a1f87": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-23T08:14:04.044319+00:00",
-"otx": {
-"pulses": 10,
-"url": "https://otx.alienvault.com/indicator/file/95a6a4b638cfdfbe3afc883d593a1f87"
-},
-"otx_checked": "2026-12-23T08:14:04.207636+00:00"
-},
 "hash:58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681": {
 "vendor": null,
 "threatfox": null,
@@ -704,84 +635,6 @@
 "url": "https://otx.alienvault.com/indicator/file/58d6fec4ba24c32d38c9a0c7c39df3cb0e91f500b323e841121d703c7b718681"
 },
 "otx_checked": "2026-12-22T18:09:50.060109+00:00"
-},
-"hash:f1fe671bcefd4630e5ed8b87c9283534": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-23T08:14:06.023042+00:00",
-"otx": {
-"pulses": 20,
-"url": "https://otx.alienvault.com/indicator/file/f1fe671bcefd4630e5ed8b87c9283534"
-},
-"otx_checked": "2026-12-23T08:14:06.196057+00:00"
-},
-"hash:fed979f93bcaf4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509ad2f": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-23T08:14:07.991473+00:00",
-"otx": {
-"pulses": 6,
-"url": "https://otx.alienvault.com/indicator/file/fed979f93bcaf4e73ebd25748093a92095d5109cbd01d55f97bdc50ce509ad2f"
-},
-"otx_checked": "2026-12-23T08:14:08.132883+00:00"
-},
-"hash:207d9d891ac756b2bfad88aba5682c65": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-23T08:14:09.923605+00:00",
-"otx": {
-"pulses": 6,
-"url": "https://otx.alienvault.com/indicator/file/207d9d891ac756b2bfad88aba5682c65"
-},
-"otx_checked": "2026-12-23T08:14:10.054639+00:00"
-},
-"hash:38d053135ddceaef0abb8296f3b0bf6114b25e10e6fa1bb8050aeecec4ba8f55": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-23T08:14:11.738161+00:00",
-"otx": {
-"pulses": 14,
-"url": "https://otx.alienvault.com/indicator/file/38d053135ddceaef0abb8296f3b0bf6114b25e10e6fa1bb8050aeecec4ba8f55"
-},
-"otx_checked": "2026-12-23T08:14:13.827913+00:00"
-},
-"hash:41444d7018601b599beac0c60ed1bf83": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-23T08:14:15.506969+00:00",
-"otx": {
-"pulses": 14,
-"url": "https://otx.alienvault.com/indicator/file/41444d7018601b599beac0c60ed1bf83"
-},
-"otx_checked": "2026-12-23T08:14:18.223150+00:00"
-},
-"domain:webhook.site": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": {
-"url": "https://urlhaus.abuse.ch/host/webhook.site/",
-"threat": null,
-"status": null,
-"url_count": "3",
-"first_seen": "2026-09-23 07:23:12 UTC"
-},
-"bazaar": null,
-"abuse_checked": "2026-12-23T08:14:20.090206+00:00",
-"otx": {
-"pulses": 50,
-"url": "https://otx.alienvault.com/indicator/domain/webhook.site"
-},
-"otx_checked": "2026-12-23T08:14:20.353514+00:00"
 },
 "domain:buggergame.onl": {
 "vendor": {
@@ -1301,12 +1154,12 @@
 },
 "urlhaus": null,
 "bazaar": null,
-"abuse_checked": "2026-12-19T08:13:22.307355+00:00",
+"abuse_checked": "2026-12-26T08:13:32.021358+00:00",
 "otx": {
 "pulses": 16,
 "url": "https://otx.alienvault.com/indicator/ipv4/5.39.253.206"
 },
-"otx_checked": "2026-12-19T08:13:24.678297+00:00"
+"otx_checked": "2026-12-26T08:13:34.387465+00:00"
 },
 "domain:wtechnote.org": {
 "vendor": null,

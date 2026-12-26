@@ -19021,6 +19021,30 @@
    "title": "Lawmakers Probe Data Security at ID Verification Firms",
    "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
   },
+  "90da9cebf1c7fbfa": {
+   "ai_failed": true,
+   "collected": "2026-12-26T08:05:38.559205+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "retail"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-26T06:46:11+00:00",
+   "source": "The Hacker News",
+   "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
+  },
   "913a412e7d9f6607": {
    "ai_failed": true,
    "collected": "2026-12-10T18:05:29.553659+00:00",
@@ -19813,82 +19837,6 @@
    "source": "CISA Advisories",
    "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"
-  },
-  "9364f9baac682a40": {
-   "collected": "2026-11-30T20:17:39.610599+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Outlook",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Microsoft 365 Apps for Enterprise",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Office",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Chrome",
-      "vendor": "Google",
-      "versions": "prior to 157.0.8103.50"
-     },
-     {
-      "product": "iOS/iPadOS, macOS, watchOS, visionOS",
-      "vendor": "Apple",
-      "versions": ""
-     },
-     {
-      "product": "Firefox",
-      "vendor": "Mozilla",
-      "versions": "prior to 160"
-     },
-     {
-      "product": "Various products",
-      "vendor": "Adobe",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [
-     "CVE-2026-124194",
-     "CVE-2026-125350"
-    ],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "Windows",
-     "macOS",
-     "iOS",
-     "Microsoft 365",
-     "Linux",
-     "other"
-    ],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [],
-    "severity": "high",
-    "summary": "Microsoft's November Patch Tuesday fixed 1,093 vulnerabilities, including 63 critical flaws and one actively exploited Outlook spoofing zero-day (CVE-2026-124194). Apple, Google (Chrome zero-day CVE-2026-125350), Mozilla and Adobe also released significant security updates.",
-    "techniques": [],
-    "victims": []
-   },
-   "kind": "news",
-   "method": "ai",
-   "published": "2026-11-10T21:55:03+00:00",
-   "source": "Krebs on Security",
-   "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-   "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/"
   },
   "9381a719dcc65228": {
    "ai_failed": true,
@@ -27570,6 +27518,32 @@
    "title": "AI agents used in hacking campaign targeting US, European defense industries",
    "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies"
   },
+  "c160a64b505c7ac1": {
+   "ai_failed": true,
+   "collected": "2026-12-26T08:05:39.160589+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government",
+     "retail"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-25T22:10:54+00:00",
+   "source": "The Hacker News",
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
+  },
   "c18ce9005b9afb59": {
    "ai_failed": true,
    "collected": "2026-12-21T18:05:47.502897+00:00",
@@ -27701,138 +27675,6 @@
    "source": "The Hacker News",
    "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
    "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
-  },
-  "c3c6570192bbc54d": {
-   "collected": "2026-11-30T20:17:39.577934+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Office Outlook",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Windows Network Address Translation (NAT)",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Active Directory Domain Services",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Exchange Server",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Windows Schannel",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Windows Message Queuing",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Office Word",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Office Excel",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Windows Hyper-V",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Windows Search Component",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Windows LDAP",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Entra Device Registration",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Azure Managed Grafana",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Azure OpenAI",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Defender",
-      "vendor": "Microsoft",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [
-     "CVE-2026-124194",
-     "CVE-2026-113862",
-     "CVE-2026-118146",
-     "CVE-2026-118148",
-     "CVE-2026-118207",
-     "CVE-2026-119952",
-     "CVE-2026-109459",
-     "CVE-2026-119967",
-     "CVE-2026-110043",
-     "CVE-2026-110068",
-     "CVE-2026-111309",
-     "CVE-2026-112967",
-     "CVE-2026-113752",
-     "CVE-2026-114160",
-     "CVE-2026-116928",
-     "CVE-2026-119958",
-     "CVE-2026-109469",
-     "CVE-2026-119990",
-     "CVE-2026-122194",
-     "CVE-2026-113825",
-     "CVE-2026-113859"
-    ],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "Windows",
-     "Azure",
-     "Microsoft 365"
-    ],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [],
-    "severity": "high",
-    "summary": "Microsoft's November 2026 Patch Tuesday fixes 1095 vulnerabilities, 64 of them critical (48 of those RCE), and one flaw, CVE-2026-124194 in Outlook, is reported as exploited in the wild. Talos lists the vulnerabilities Microsoft rates as more likely to be exploited, including flaws in Windows NAT, Active Directory, Exchange, Schannel and Entra Device Registration.",
-    "techniques": [],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-11T01:41:17+00:00",
-   "source": "Cisco Talos",
-   "title": "Microsoft Patch Tuesday for November 2026 — Snort rules and prominent vulnerabilities",
-   "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-november-2026/"
   },
   "c3e8ed12efb00364": {
    "ai_failed": true,
@@ -33040,6 +32882,45 @@
    "title": "The Hidden Cost of Bias in Cybersecurity",
    "url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/"
   },
+  "e24ba72ff7ed0afa": {
+   "ai_failed": true,
+   "collected": "2026-12-26T08:05:39.488431+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-0740",
+     "CVE-2026-106125",
+     "CVE-2026-13001",
+     "CVE-2026-15748",
+     "CVE-2026-18351",
+     "CVE-2026-32475",
+     "CVE-2026-5718",
+     "CVE-2026-75604",
+     "CVE-2026-81780",
+     "CVE-2026-87902"
+    ],
+    "iocs": [],
+    "malware": [
+     "sqlmap",
+     "Cobalt Strike"
+    ],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-25T18:28:52+00:00",
+   "source": "The Hacker News",
+   "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+  },
   "e28c0645ad000947": {
    "ai_failed": true,
    "collected": "2026-12-21T18:05:40.705168+00:00",
@@ -37807,20 +37688,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-09T08:05:21.358929+00:00",
-   "seconds": 430.9,
-   "stats": {
-    "ai_failed": 15,
-    "heuristic": 15
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-09T13:05:25.219754+00:00",
    "seconds": 440.4,
    "stats": {
@@ -38498,6 +38365,20 @@
    "stats": {
     "ai_failed": 2,
     "heuristic": 2
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-26T08:05:31.886820+00:00",
+   "seconds": 486.5,
+   "stats": {
+    "ai_failed": 3,
+    "heuristic": 3
    },
    "usage": {
     "cache_read_input_tokens": 0,
