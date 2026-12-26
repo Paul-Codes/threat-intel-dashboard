@@ -797,42 +797,6 @@
 "otx": null,
 "otx_checked": "2026-12-23T13:12:30.608141+00:00"
 },
-"domain:wallpapersengine.com": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-23T13:12:38.350302+00:00",
-"otx": {
-"pulses": 9,
-"url": "https://otx.alienvault.com/indicator/domain/wallpapersengine.com"
-},
-"otx_checked": "2026-12-23T13:12:39.610813+00:00"
-},
-"domain:best-pc-softs.top": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-23T13:12:41.383049+00:00",
-"otx": {
-"pulses": 10,
-"url": "https://otx.alienvault.com/indicator/domain/best-pc-softs.top"
-},
-"otx_checked": "2026-12-23T13:12:42.724708+00:00"
-},
-"domain:rarer.top": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-23T13:12:44.565871+00:00",
-"otx": {
-"pulses": 10,
-"url": "https://otx.alienvault.com/indicator/domain/rarer.top"
-},
-"otx_checked": "2026-12-23T13:12:45.852494+00:00"
-},
 "ip:2.26.80.51": {
 "vendor": null,
 "threatfox": null,
