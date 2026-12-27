@@ -315,25 +315,6 @@
 },
 "otx_checked": "2026-12-23T08:13:04.855608+00:00"
 },
-"ip:172.235.245.49": {
-"vendor": null,
-"threatfox": {
-"id": "2053961",
-"confidence": 100,
-"malware": "Unknown malware",
-"threat": "botnet_cc",
-"first_seen": "2026-11-26 15:08:22 UTC",
-"url": "https://threatfox.abuse.ch/ioc/2053961/"
-},
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-23T08:13:06.391100+00:00",
-"otx": {
-"pulses": 8,
-"url": "https://otx.alienvault.com/indicator/ipv4/172.235.245.49"
-},
-"otx_checked": "2026-12-23T08:13:06.510792+00:00"
-},
 "ip:8.210.69.51": {
 "vendor": null,
 "threatfox": {

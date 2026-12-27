@@ -2396,135 +2396,6 @@
    "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
    "url": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
   },
-  "1857708e01dda10e": {
-   "collected": "2026-11-30T20:17:38.412746+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": "China",
-      "attribution": "confirmed",
-      "evidence": "Unit 42 assesses with moderate confidence that CL-STA-1238 represents a China-nexus intelligence collection campaign.",
-      "motivation": "espionage",
-      "name": "CL-STA-1238"
-     }
-    ],
-    "affected": [],
-    "countries": [
-     "United States",
-     "Canada"
-    ],
-    "cves": [],
-    "iocs": [
-     {
-      "role": "c2",
-      "type": "ip",
-      "value": "154.44.31[.]4"
-     },
-     {
-      "role": "unknown",
-      "type": "ip",
-      "value": "82.29.129[.]54"
-     }
-    ],
-    "malware": [
-     "Cairn",
-     "AIScan Runner Skills"
-    ],
-    "platforms": [
-     "web application",
-     "network appliance"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "semiconductor",
-     "defense",
-     "civil society",
-     "human rights",
-     "education"
-    ],
-    "severity": "high",
-    "summary": "From August–September 2026, Chinese-speaking attackers tracked as CL-STA-1238 used the open-source AI pentest framework Cairn, paired with Zhipu GLM and DeepSeek models, to run 25 autonomous operations against at least 19 organizations in semiconductor, defense and civil society sectors. Unauthorized access or data retrieval succeeded at 10 organizations, including credential theft, mass personal data exposure and persistent admin account creation; Unit 42 assesses with moderate confidence this is China-nexus intelligence collection.",
-    "techniques": [
-     {
-      "attack_id": "T1110.003",
-      "behaviour": "Weak-password spraying against internet-facing application server"
-     },
-     {
-      "attack_id": "T1110.001",
-      "behaviour": "Brute-forced a production credential on partner-integration application"
-     },
-     {
-      "attack_id": "T1190",
-      "behaviour": "Exploited web application flaws such as auth bypass, IDOR and mass assignment"
-     },
-     {
-      "attack_id": "T1136",
-      "behaviour": "Created unauthorized administrator accounts and persistent API token"
-     },
-     {
-      "attack_id": "T1595",
-      "behaviour": "Autonomous reconnaissance and attack surface enumeration from root domain"
-     },
-     {
-      "attack_id": "T1078",
-      "behaviour": "Used valid credentials obtained to access systems"
-     },
-     {
-      "attack_id": "T1565",
-      "behaviour": "Modified a live standards-ballot document"
-     },
-     {
-      "attack_id": "T1213",
-      "behaviour": "Retrieved data from content management systems and databases"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Semiconductor and advanced-manufacturing supply chain organizations",
-      "sector": "semiconductor"
-     },
-     {
-      "country": "",
-      "organisation": "Industry standards organization",
-      "sector": "standards body"
-     },
-     {
-      "country": "United States",
-      "organisation": "US teachers' union",
-      "sector": "civil society"
-     },
-     {
-      "country": "United States",
-      "organisation": "Defense policy think tank and defense-analytics vendor",
-      "sector": "defense"
-     },
-     {
-      "country": "Canada",
-      "organisation": "Canadian human-rights body",
-      "sector": "civil society"
-     },
-     {
-      "country": "",
-      "organisation": "Education nonprofit",
-      "sector": "education"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-12T15:00:31+00:00",
-   "source": "Unit 42",
-   "title": "Attackers Use Autonomous AI to Target Semiconductor, Defense and Civil Society Sectors",
-   "url": "https://unit42.paloaltonetworks.com/cairn-framework-ai-autonomous-attacks/"
-  },
   "193061f2018e2962": {
    "ai_failed": true,
    "collected": "2026-12-15T18:05:34.757190+00:00",
@@ -23515,85 +23386,6 @@
    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
    "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
   },
-  "a9b2747b83a3e347": {
-   "collected": "2026-11-30T20:17:38.181167+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Qwen3.5-4B and Qwen3.5-9B (research test models)",
-      "vendor": "Alibaba",
-      "versions": ""
-     },
-     {
-      "product": "gpt-4.1-mini (research test model)",
-      "vendor": "OpenAI",
-      "versions": ""
-     },
-     {
-      "product": "Claude Code (harness)",
-      "vendor": "Anthropic",
-      "versions": ""
-     },
-     {
-      "product": "Codex CLI (harness)",
-      "vendor": "OpenAI",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "other"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "no",
-     "user_interaction": "yes"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "technology",
-     "software development"
-    ],
-    "severity": "medium",
-    "summary": "Microsoft Defender Research and the Microsoft AI Red Team studied post-training supply chain attacks on coding agents. Dataset poisoning (~78% attack success) and open-weight model poisoning (84.1%-94.8% on unseen repos) can implant dormant backdoors that make agents run unsafe tool calls; a few suspicious rows were found in a public dataset.",
-    "techniques": [
-     {
-      "attack_id": "T1195",
-      "behaviour": "Poisoning fine-tuning datasets and distributing backdoored open-weight model checkpoints"
-     },
-     {
-      "attack_id": "T1059",
-      "behaviour": "Backdoored agent invokes command-execution tool to run unsafe commands"
-     },
-     {
-      "attack_id": "T1105",
-      "behaviour": "Tool call uses curl to fetch and execute a remote script from attacker-controlled domain or GitHub"
-     },
-     {
-      "attack_id": "T1036",
-      "behaviour": "Impersonating organizations or reusing namespaces to make poisoned datasets look legitimate"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Organizations fine-tuning or deploying coding and terminal AI agents",
-      "sector": "technology"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-12T17:00:00+00:00",
-   "source": "Microsoft Security",
-   "title": "Trained to betray: How post-training supply chain attacks hijack coding agents",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/12/trained-to-betray-how-post-training-supply-chain-attacks-hijack-coding-agents/"
-  },
   "a9d6daf829dcd9a0": {
    "collected": "2026-12-01T09:30:55.225717+00:00",
    "extraction": {
@@ -36708,20 +36500,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-10T18:05:23.370215+00:00",
-   "seconds": 913.6,
-   "stats": {
-    "ai_failed": 22,
-    "heuristic": 22
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-11T08:05:21.458593+00:00",
    "seconds": 242.4,
    "stats": {
@@ -37390,6 +37168,17 @@
   {
    "at": "2026-12-27T13:05:36.591840+00:00",
    "seconds": 23.6,
+   "stats": {},
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-27T18:05:28.124840+00:00",
+   "seconds": 53.5,
    "stats": {},
    "usage": {
     "cache_read_input_tokens": 0,
