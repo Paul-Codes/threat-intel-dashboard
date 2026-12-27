@@ -7761,166 +7761,6 @@
    "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
    "url": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/"
   },
-  "3c5e2d75ed5c2a87": {
-   "collected": "2026-11-30T20:17:39.155445+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "PHP web applications",
-      "vendor": "",
-      "versions": ""
-     },
-     {
-      "product": "cPanel hosting",
-      "vendor": "cPanel",
-      "versions": ""
-     },
-     {
-      "product": "Apache",
-      "vendor": "Apache",
-      "versions": ""
-     },
-     {
-      "product": "Linux kernel",
-      "vendor": "Linux",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [
-     "CVE-2026-43284"
-    ],
-    "iocs": [
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "d94f75a70b5cabaf786ac57177ed841732e62bdcc9a29e06e5b41d9be567bcfa"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "f95c4d029e6784e3849b4d1e2e2ae1a661187236ef7c5d487c71158a290a03b5"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "55d141bb2f62c527c3fea3413b8429fed7d52633d0b123b5e611bfa42165229f"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "12450bafc7a4398040e1ad3a16dbf4dbc79b6a8f83ef306c4f0f73f59886f06c"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "domain",
-      "value": "gsocket.io"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "domain",
-      "value": "gsgg.b-cdn.net"
-     }
-    ],
-    "malware": [
-     "GSocket",
-     "gs-netcat"
-    ],
-    "platforms": [
-     "Linux",
-     "web application"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "education",
-     "research",
-     "technology",
-     "telecommunications",
-     "web hosting"
-    ],
-    "severity": "high",
-    "summary": "Microsoft observed multiple unrelated threat actors deploying the open source GSocket tool on compromised Linux web servers to keep stealthy encrypted C2 access via the Global Socket Relay Network, surviving patching of the original vulnerability. Defender telemetry showed GSocket-related detections up 356.2% from March to August 2026, concentrated on PHP/cPanel and Apache hosting, with education and technology sectors most affected.",
-    "techniques": [
-     {
-      "attack_id": "T1190",
-      "behaviour": "Exploited internet-facing web applications for initial access"
-     },
-     {
-      "attack_id": "T1105",
-      "behaviour": "Used curl to download and execute remote script and GSocket client"
-     },
-     {
-      "attack_id": "T1059.004",
-      "behaviour": "Shell commands and scripts launched from web server processes"
-     },
-     {
-      "attack_id": "T1053.003",
-      "behaviour": "Persisted through cron jobs"
-     },
-     {
-      "attack_id": "T1543.002",
-      "behaviour": "Persisted through systemd services"
-     },
-     {
-      "attack_id": "T1036.004",
-      "behaviour": "Disguised GSocket with kernel-thread-like process names"
-     },
-     {
-      "attack_id": "T1070.004",
-      "behaviour": "Removed staging files and deployment indicators"
-     },
-     {
-      "attack_id": "T1070.006",
-      "behaviour": "Timestamp modification"
-     },
-     {
-      "attack_id": "T1070.003",
-      "behaviour": "Attempted to clear command history"
-     },
-     {
-      "attack_id": "T1068",
-      "behaviour": "Attempted Dirty Frag kernel exploit to gain root"
-     },
-     {
-      "attack_id": "T1090",
-      "behaviour": "C2 relayed through Global Socket Relay Network"
-     },
-     {
-      "attack_id": "T1573",
-      "behaviour": "End-to-end encrypted C2 channel"
-     },
-     {
-      "attack_id": "T1082",
-      "behaviour": "Profiled the host"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Education and research organizations",
-      "sector": "education"
-     },
-     {
-      "country": "",
-      "organisation": "Technology and telecommunications organizations",
-      "sector": "technology"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-11T19:49:57+00:00",
-   "source": "Microsoft Security",
-   "title": "The global socket: how threat actors are weaponizing GSocket for stealthy C2",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/11/global-socket-how-threat-actors-weaponizing-gsocket-stealthy-c2/"
-  },
   "3ca338a17dbacf65": {
    "ai_failed": true,
    "collected": "2026-12-11T13:05:35.073909+00:00",
@@ -18171,98 +18011,6 @@
    "source": "SecurityWeek",
    "title": "Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted",
    "url": "https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/"
-  },
-  "8cdc4a0f74c83bb2": {
-   "collected": "2026-11-30T20:17:39.190450+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [
-       "Haise"
-      ],
-      "attributed_country": "Russia",
-      "attribution": "confirmed",
-      "evidence": "the Russia-based ransomware group Qilin is the currently the most industrious ransomware-as-a-service gang",
-      "motivation": "financial",
-      "name": "Qilin"
-     },
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "attribution": "mentioned",
-      "evidence": "they've worked with cybercrime groups like Scattered Spider and RansomHub",
-      "motivation": "financial",
-      "name": "Scattered Spider"
-     },
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "attribution": "mentioned",
-      "evidence": "they've worked with cybercrime groups like Scattered Spider and RansomHub",
-      "motivation": "financial",
-      "name": "RansomHub"
-     },
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "attribution": "mentioned",
-      "evidence": "the administrator of the second most active ransomware group — The Gentlemen",
-      "motivation": "financial",
-      "name": "The Gentlemen"
-     }
-    ],
-    "affected": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [
-     {
-      "role": "unknown",
-      "type": "email",
-      "value": "mail-30a@mail.ru"
-     },
-     {
-      "role": "unknown",
-      "type": "email",
-      "value": "aleksey1990yakov@mail.ru"
-     },
-     {
-      "role": "unknown",
-      "type": "email",
-      "value": "rjun123321@mail.ru"
-     }
-    ],
-    "malware": [
-     "Qilin"
-    ],
-    "platforms": [],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [],
-    "severity": "medium",
-    "summary": "KrebsOnSecurity reports that Qilin, currently the most active ransomware-as-a-service group with at least 365 claimed victims in three months, is administered by 'Haise', whom researchers link via forum, Telegram and breach data to a 36-year-old man in St. Petersburg, Russia. The attribution relies on Intel 471, Flashpoint, Spycloud, Constella and IntelHawk data tying Haise to older handles Rjun and Alexbigboss44.",
-    "techniques": [
-     {
-      "attack_id": "T1486",
-      "behaviour": "Encrypting victim systems with ransomware"
-     },
-     {
-      "attack_id": "T1657",
-      "behaviour": "Double extortion: stealing data and threatening to publish it"
-     }
-    ],
-    "victims": []
-   },
-   "kind": "news",
-   "method": "ai",
-   "published": "2026-11-11T18:06:01+00:00",
-   "source": "Krebs on Security",
-   "title": "Who Runs the Ransomware Group Qilin?",
-   "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/"
   },
   "8d05e35d6bc5176e": {
    "ai_failed": true,
@@ -34628,82 +34376,6 @@
    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
    "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
   },
-  "ee8b1c5bd7a18200": {
-   "collected": "2026-11-30T20:17:39.125915+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Public password reset pages, exposed APIs and cloud environments",
-      "vendor": "",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [
-     "ARTEX",
-     "CyberStrikeAI",
-     "Cairn"
-    ],
-    "platforms": [
-     "web application",
-     "SaaS",
-     "other"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [
-     "Worldwide"
-    ],
-    "relevant": true,
-    "sectors": [
-     "retail",
-     "consulting"
-    ],
-    "severity": "high",
-    "summary": "Unit 42 reports attackers using AI-powered red teaming frameworks such as ARTEX and CyberStrikeAI to autonomously target internet-facing identity workflows and APIs, reaching cloud environments in some cases within a day without exploiting software vulnerabilities. It found 1,323 internet-facing CyberStrikeAI hosts and 609 ARTEX hosts as of October 2026, and gives behavioral detection and hardening guidance.",
-    "techniques": [
-     {
-      "attack_id": "T1190",
-      "behaviour": "Abusing exposed APIs and public-facing applications to gain access"
-     },
-     {
-      "attack_id": "T1110",
-      "behaviour": "High-frequency brute-force style requests across edge protocols"
-     },
-     {
-      "attack_id": "T1078",
-      "behaviour": "Using stolen credentials and trust relationships to reach cloud environments"
-     },
-     {
-      "attack_id": "T1595",
-      "behaviour": "Early-phase probing and scanning of exposed workflows and assets"
-     },
-     {
-      "attack_id": "T1098",
-      "behaviour": "Password reset abuse to take over or unlink federated identities"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Customer cloud environments across multiple organizations",
-      "sector": "retail, consulting"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-11T23:00:53+00:00",
-   "source": "Unit 42",
-   "title": "ARTEX and AI-Powered Red Teaming Tools: What Defenders Need to Know",
-   "url": "https://unit42.paloaltonetworks.com/artex-and-ai-powered-red-teaming-tools/"
-  },
   "eeeaede51df33f34": {
    "ai_failed": true,
    "collected": "2026-12-22T08:05:59.879540+00:00",
@@ -37397,20 +37069,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-10T08:05:22.474374+00:00",
-   "seconds": 435.3,
-   "stats": {
-    "ai_failed": 12,
-    "heuristic": 12
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-10T13:05:24.042353+00:00",
    "seconds": 482.8,
    "stats": {
@@ -38085,6 +37743,17 @@
   {
    "at": "2026-12-26T18:05:23.415532+00:00",
    "seconds": 286.4,
+   "stats": {},
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-27T08:05:32.809135+00:00",
+   "seconds": 59.6,
    "stats": {},
    "usage": {
     "cache_read_input_tokens": 0,
