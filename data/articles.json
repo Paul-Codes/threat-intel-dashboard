@@ -811,34 +811,6 @@
    "title": "LPD-MAX LPD-503",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
   },
-  "0b6d9bcd8811c95a": {
-   "collected": "2026-11-30T20:17:38.799494+00:00",
-   "extraction": {
-    "actors": [],
-    "countries": [],
-    "cves": [
-     "CVE-2026-109618",
-     "CVE-2026-109619"
-    ],
-    "iocs": [],
-    "malware": [],
-    "relevant": true,
-    "sectors": [
-     "defense",
-     "energy",
-     "manufacturing"
-    ],
-    "severity": "medium",
-    "summary": "",
-    "techniques": []
-   },
-   "kind": "news",
-   "method": "heuristic",
-   "published": "2026-11-12T12:00:00+00:00",
-   "source": "CISA Advisories",
-   "title": "Siemens Building Automation and Energy Products",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-01"
-  },
   "0bfc6bbd43947e5f": {
    "ai_failed": true,
    "collected": "2026-12-12T13:05:25.593864+00:00",
@@ -8098,116 +8070,6 @@
    "source": "The Hacker News",
    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
    "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
-  },
-  "3fc70062a296fc32": {
-   "collected": "2026-11-30T20:17:38.771533+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Desigo CC family V8",
-      "vendor": "Siemens",
-      "versions": "all versions"
-     },
-     {
-      "product": "Desigo CC family V9",
-      "vendor": "Siemens",
-      "versions": "all versions"
-     },
-     {
-      "product": "Gridscale X DSA",
-      "vendor": "Siemens",
-      "versions": ">=5.3 and <5.4"
-     },
-     {
-      "product": "Gridscale X PSS®E",
-      "vendor": "Siemens",
-      "versions": "<36.8.0"
-     }
-    ],
-    "countries": [],
-    "cves": [
-     "CVE-2026-111497"
-    ],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "ICS/OT",
-     "other"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [
-     "Worldwide"
-    ],
-    "relevant": true,
-    "sectors": [
-     "energy",
-     "critical infrastructure",
-     "building automation"
-    ],
-    "severity": "high",
-    "summary": "Siemens ProductCERT advisory republished by CISA covers CVE-2026-111497 (\"Node2Shell\"), a critical out-of-bounds write in the Brotli decoder bundled with Node.js that could allow remote memory corruption and arbitrary code execution. Siemens Desigo CC V8/V9 and Gridscale X DSA and PSS®E are affected; Siemens has released updated versions and recommends updating.",
-    "techniques": [],
-    "victims": []
-   },
-   "kind": "news",
-   "method": "ai",
-   "published": "2026-11-12T12:00:00+00:00",
-   "source": "CISA Advisories",
-   "title": "Siemens Desigo, Gridscale",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-02"
-  },
-  "3fea90422b4e52d4": {
-   "collected": "2026-11-30T20:17:38.783044+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "RUGGEDCOM APE1808",
-      "vendor": "Siemens",
-      "versions": "all versions"
-     },
-     {
-      "product": "PAN-OS",
-      "vendor": "Palo Alto Networks",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [
-     "CVE-2026-111497"
-    ],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "ICS/OT",
-     "network appliance"
-    ],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "industrial control systems"
-    ],
-    "severity": "high",
-    "summary": "Siemens ProductCERT advisory SSA-898633, republished by CISA, says the RUGGEDCOM APE1808 is affected by a PAN-OS out-of-bounds write vulnerability (CVE-2026-111497, CVSS v3 9.8) tied to the Node2Shell issue. All versions are affected, and customers should apply the workarounds in Palo Alto Networks' upstream notifications.",
-    "techniques": [],
-    "victims": []
-   },
-   "kind": "news",
-   "method": "ai",
-   "published": "2026-11-12T12:00:00+00:00",
-   "source": "CISA Advisories",
-   "title": "Siemens RUGGEDCOM APE1808",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-04"
   },
   "404e8f36cebfb045": {
    "ai_failed": true,
@@ -26118,140 +25980,6 @@
    "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
    "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/"
   },
-  "bc9e6862ca59bec8": {
-   "collected": "2026-12-01T15:15:49.825290+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Goddess of Victory: NIKKE PC launcher",
-      "vendor": "Level Infinite / Shift Up",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [],
-    "iocs": [
-     {
-      "role": "payload_delivery",
-      "type": "domain",
-      "value": "analytics.insightjs[.]com"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "domain",
-      "value": "insightjs[.]com"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "url",
-      "value": "https://analytics.insightjs[.]com/comm/assets/insight.bundle"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "ip",
-      "value": "89.127.233.127"
-     },
-     {
-      "role": "unknown",
-      "type": "other",
-      "value": "K2F_LUA_BUILD = \"722b99d8d0e9\""
-     },
-     {
-      "role": "unknown",
-      "type": "other",
-      "value": "%TEMP%\\k2f-bcreds-<unix-time>-<random>.db"
-     }
-    ],
-    "malware": [
-     "k2f-agent"
-    ],
-    "platforms": [
-     "Windows"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "no",
-     "user_interaction": "yes"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "gaming",
-     "cryptocurrency",
-     "software development"
-    ],
-    "severity": "high",
-    "summary": "Attackers abused the NIKKE game launcher's server-pushed task channel to download and run a Lua-based info stealer (k2f-agent) disguised as a log file, harvesting browser credentials, crypto wallet data and developer secrets. The stealer ran inside the signed launcher process and exfiltrated data via the launcher's telemetry channel; Bitdefender blocked it and the Icelandic host took the delivery server down.",
-    "techniques": [
-     {
-      "attack_id": "T1105",
-      "behaviour": "Launcher downloader fetched payload from attacker domain via task channel"
-     },
-     {
-      "attack_id": "T1555.003",
-      "behaviour": "Harvested saved passwords from Chrome, Edge and Opera credential stores"
-     },
-     {
-      "attack_id": "T1539",
-      "behaviour": "Cookie theft capability (disabled in captured run)"
-     },
-     {
-      "attack_id": "T1552.004",
-      "behaviour": "Collection of SSH, GPG keys and private key files"
-     },
-     {
-      "attack_id": "T1552.001",
-      "behaviour": "Collected credentials from NuGet.Config, Git credentials, env variables"
-     },
-     {
-      "attack_id": "T1027",
-      "behaviour": "Obfuscated LuaJIT bytecode with encrypted string table"
-     },
-     {
-      "attack_id": "T1036",
-      "behaviour": "Payload disguised as a standard launcher log file"
-     },
-     {
-      "attack_id": "T1070.004",
-      "behaviour": "payload_cleanup deleted bundle and staged credential databases"
-     },
-     {
-      "attack_id": "T1041",
-      "behaviour": "Exfiltration via launcher's existing telemetry channel"
-     },
-     {
-      "attack_id": "T1055",
-      "behaviour": "Code ran in launcher process memory"
-     },
-     {
-      "attack_id": "T1059",
-      "behaviour": "Remote operator issued commands to Lua handler over JS bridge"
-     },
-     {
-      "attack_id": "T1083",
-      "behaviour": "Searched browser profile directories for credential files"
-     },
-     {
-      "attack_id": "T1005",
-      "behaviour": "Collected local data from the host"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Players of Goddess of Victory: NIKKE using the PC launcher",
-      "sector": "gaming"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-12T10:22:26+00:00",
-   "source": "Bitdefender Labs",
-   "title": "Attackers turn NIKKE’s game launcher into malware",
-   "url": "https://www.bitdefender.com/en-us/blog/labs/nikke-game-launcher-malware"
-  },
   "bcbbb637782027ae": {
    "ai_failed": true,
    "collected": "2026-12-08T18:05:33.635131+00:00",
@@ -29577,33 +29305,6 @@
    "title": "Researcher Earns $75,000 for Google.com Vulnerability",
    "url": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/"
   },
-  "d1b92d164acb5a89": {
-   "collected": "2026-11-30T20:17:38.791054+00:00",
-   "extraction": {
-    "actors": [],
-    "countries": [],
-    "cves": [
-     "CVE-2026-109618",
-     "CVE-2026-109619"
-    ],
-    "iocs": [],
-    "malware": [],
-    "relevant": true,
-    "sectors": [
-     "defense",
-     "manufacturing"
-    ],
-    "severity": "medium",
-    "summary": "",
-    "techniques": []
-   },
-   "kind": "news",
-   "method": "heuristic",
-   "published": "2026-11-12T12:00:00+00:00",
-   "source": "CISA Advisories",
-   "title": "Siemens RUGGEDCOM APE1808",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-316-05"
-  },
   "d1fe99877d8e0d23": {
    "ai_failed": true,
    "collected": "2026-12-15T18:05:33.126181+00:00",
@@ -31918,36 +31619,6 @@
    "source": "The Hacker News",
    "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
    "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
-  },
-  "e0667294f1c0536e": {
-   "collected": "2026-11-30T20:17:38.759126+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": false,
-    "sectors": [],
-    "severity": "low",
-    "summary": "Opinion and marketing piece from Sekoia arguing for autonomous defensive intelligence and promoting its Frost & Sullivan Frost Radar AI SOC recognition. It contains no specific threat activity, actors, malware, or vulnerabilities.",
-    "techniques": [],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-12T12:12:00+00:00",
-   "source": "Sekoia",
-   "title": "Intelligence Asymmetry: The Strategic Case For Autonomous Defensive Intelligence",
-   "url": "https://www.sekoia.com/blog/the-intelligence-asymmetry-the-strategic-case-for-autonomous-defensive-intelligence"
   },
   "e0673355fb327aed": {
    "ai_failed": true,
@@ -34503,38 +34174,6 @@
    "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
    "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html"
   },
-  "efdcd7b00458ccae": {
-   "collected": "2026-11-30T20:17:38.505039+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "other"
-    ],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [],
-    "severity": "low",
-    "summary": "Securelist introduces its methodology for cloud penetration testing, built around testing trust boundaries across a three-layer model (External, Overlay, Underlay) and defining key cloud terms. The article is vendor-agnostic guidance and describes no specific attack, actor or vulnerability.",
-    "techniques": [],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-12T13:00:53+00:00",
-   "source": "Securelist",
-   "title": "Transcending the trust boundaries: how a cloud pentest works",
-   "url": "https://securelist.com/how-a-cloud-pentest-works/121921/"
-  },
   "f01224df1f54e40b": {
    "collected": "2026-11-30T20:17:00.478793+00:00",
    "extraction": {
@@ -37069,20 +36708,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-10T13:05:24.042353+00:00",
-   "seconds": 482.8,
-   "stats": {
-    "ai_failed": 9,
-    "heuristic": 9
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-10T18:05:23.370215+00:00",
    "seconds": 913.6,
    "stats": {
@@ -37754,6 +37379,17 @@
   {
    "at": "2026-12-27T08:05:32.809135+00:00",
    "seconds": 59.6,
+   "stats": {},
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-27T13:05:36.591840+00:00",
+   "seconds": 23.6,
    "stats": {},
    "usage": {
     "cache_read_input_tokens": 0,
