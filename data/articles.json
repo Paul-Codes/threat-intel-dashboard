@@ -1950,6 +1950,32 @@
    "title": "Danfoss AK-SM 8xxA Series",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03"
   },
+  "1535b36aa7acfbbb": {
+   "ai_failed": true,
+   "collected": "2026-12-28T08:05:35.186067+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-160591"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T03:04:29+00:00",
+   "source": "The Hacker News",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html"
+  },
   "154613ed8adf2af8": {
    "ai_failed": true,
    "collected": "2026-12-18T18:05:51.621442+00:00",
@@ -3993,6 +4019,33 @@
    "source": "The Hacker News",
    "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
    "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html"
+  },
+  "28c1c0e3862a227a": {
+   "ai_failed": true,
+   "collected": "2026-12-28T08:05:34.502543+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-137445",
+     "CVE-2026-146890",
+     "CVE-2026-149118",
+     "CVE-2026-149146"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T04:16:20+00:00",
+   "source": "The Hacker News",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
   },
   "290638ca8dee859f": {
    "ai_failed": true,
@@ -9153,126 +9206,6 @@
    "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
    "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/"
   },
-  "4b0b066cf2183599": {
-   "collected": "2026-11-30T20:17:38.155551+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Outlook",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Chrome",
-      "vendor": "Google",
-      "versions": ""
-     },
-     {
-      "product": "Barracuda products",
-      "vendor": "Barracuda",
-      "versions": ""
-     },
-     {
-      "product": "N-central",
-      "vendor": "N-able",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [
-     "CVE-2026-124194",
-     "CVE-2026-125350"
-    ],
-    "iocs": [
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "f4b1f888f29faa7fbec180f42bdc78596e8a8b908c0a6e6c419933703c81df85"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "95a6a4b638cfdfbe3afc883d593a1f87"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "7fc50b69b56bfdfa9fc0a3e088ff13904587d6336a51e9edcc7919cba83d4e3f"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "cca616647db9370c88998ae25da6997f"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "ae59aedc4d89d7b22db5dc65cd0b2ff68b20b74863d44f53fd346de739081694"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "1fd9ccecac8794f39d826fdd8a62e6bc"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "f0f8ceed9d5db100de257e6c8a4c85b08a30fd9591de754169adcfe0cf627bcb"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "57ddcd4384fd595a12df5a6258e5af4d"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "985c3972712218c62d2418b41056dba5fe883ca5104d8ec12041f8611db344f9"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "485055033bcddfde56325c0d2feea4f2"
-     }
-    ],
-    "malware": [
-     "VOLTA",
-     "NIK C2"
-    ],
-    "platforms": [
-     "Windows",
-     "web application"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "unknown",
-     "user_interaction": "yes"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [],
-    "severity": "high",
-    "summary": "Talos newsletter covering a very large November 2026 Microsoft Patch Tuesday (1,095 vulnerabilities, including an actively exploited Outlook spoofing flaw CVE-2026-124194) and a Chrome zero-day (CVE-2026-125350) with an in-the-wild exploit. It also links to news on exploited Barracuda flaws, N-able zero-day disclosures, and new AI-enabled threats VOLTA infostealer and NIK C2, with sample file hashes.",
-    "techniques": [
-     {
-      "attack_id": "T1003",
-      "behaviour": "NIK C2 implant dumps credentials"
-     },
-     {
-      "attack_id": "T1056.001",
-      "behaviour": "NIK C2 implant streams victim keystrokes"
-     }
-    ],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-12T19:00:00+00:00",
-   "source": "Cisco Talos",
-   "title": "Never be afraid to ask questions",
-   "url": "https://blog.talosintelligence.com/never-be-afraid-to-ask-questions/"
-  },
   "4c244b9db28a04e5": {
    "ai_failed": true,
    "collected": "2026-12-10T13:05:31.377765+00:00",
@@ -11060,62 +10993,6 @@
    "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
    "url": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/"
   },
-  "5b7ba4bfaff87f4d": {
-   "collected": "2026-12-01T15:15:07.787175+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "NetScaler ADC",
-      "vendor": "Citrix",
-      "versions": "14.1 before 14.1-73.57; 13.1 before 13.1-64.39"
-     },
-     {
-      "product": "NetScaler Gateway",
-      "vendor": "Citrix",
-      "versions": "14.1 before 14.1-73.57; 13.1 before 13.1-64.39"
-     },
-     {
-      "product": "NetScaler ADC FIPS",
-      "vendor": "Citrix",
-      "versions": "before 14.1-73.58 FIPS"
-     },
-     {
-      "product": "NetScaler ADC FIPS and NDcPP",
-      "vendor": "Citrix",
-      "versions": "before 13.1-37.293"
-     }
-    ],
-    "countries": [],
-    "cves": [
-     "CVE-2026-120868",
-     "CVE-2026-107412"
-    ],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "network appliance"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [],
-    "severity": "high",
-    "summary": "Cloud Software Group published bulletins on 12 November 2026 fixing 28 memory flaws in Citrix NetScaler ADC and Gateway, including CVE-2026-120868 (CVSS 9.3, affects all deployments, no authentication needed) and CVE-2026-107412 (CVSS 9.5, unauthenticated, affects Gateway/AAA configurations). Citrix reports no exploitation and no confirmed public PoC; CERT-EU recommends upgrading, prioritising internet-facing Gateway and AAA appliances.",
-    "techniques": [],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-12T18:20:53+00:00",
-   "source": "CERT-EU",
-   "title": "2026-020: Critical Vulnerabilities in Citrix NetScaler ADC and NetScaler Gateway",
-   "url": "https://cert.europa.eu/publications/security-advisories/2026-020/"
-  },
   "5b9b6a026643be80": {
    "ai_failed": true,
    "collected": "2026-12-11T08:05:27.993099+00:00",
@@ -11631,6 +11508,32 @@
    "source": "The Hacker News",
    "title": "The State of Cybersecurity in the Age of AI",
    "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+  },
+  "61e4b3dd6f8e3389": {
+   "ai_failed": true,
+   "collected": "2026-12-28T08:05:32.522301+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "government",
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T07:50:08+00:00",
+   "source": "SecurityWeek",
+   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/"
   },
   "62a49de440a9f865": {
    "ai_failed": true,
@@ -18722,6 +18625,32 @@
    "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
    "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html"
   },
+  "92107bb764cffad2": {
+   "ai_failed": true,
+   "collected": "2026-12-28T08:05:33.854745+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "retail",
+     "telecommunications"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T05:41:08+00:00",
+   "source": "SecurityWeek",
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/"
+  },
   "921bc8301b099a2b": {
    "ai_failed": true,
    "collected": "2026-12-10T08:05:27.767316+00:00",
@@ -25171,6 +25100,28 @@
    "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
    "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
   },
+  "b8ecf05da1d9f2e9": {
+   "ai_failed": true,
+   "collected": "2026-12-28T08:05:34.203635+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T04:34:56+00:00",
+   "source": "The Hacker News",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+  },
   "b9394972bca77a48": {
    "ai_failed": true,
    "collected": "2026-12-26T13:05:41.196985+00:00",
@@ -31465,6 +31416,28 @@
    "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
    "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/"
   },
+  "e0e651f89c24770b": {
+   "ai_failed": true,
+   "collected": "2026-12-28T08:05:34.855303+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T03:49:24+00:00",
+   "source": "The Hacker News",
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+  },
   "e167eacd4ac68863": {
    "ai_failed": true,
    "collected": "2026-12-21T18:05:45.171846+00:00",
@@ -32511,6 +32484,28 @@
    "title": "GCHQ’s recruitment problem is getting worse, watchdog figures show",
    "url": "https://therecord.media/gchq-recruitment-problem-getting-worse"
   },
+  "e8b4068bee216088": {
+   "ai_failed": true,
+   "collected": "2026-12-28T08:05:33.180437+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T07:27:09+00:00",
+   "source": "SecurityWeek",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
+  },
   "e8de38078ddac041": {
    "collected": "2026-11-30T20:17:33.520965+00:00",
    "extraction": {
@@ -33132,6 +33127,32 @@
    "source": "The Record",
    "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
    "url": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking"
+  },
+  "ebbd21dbb85f03d7": {
+   "ai_failed": true,
+   "collected": "2026-12-28T08:05:33.606146+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2018-10059"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T05:46:55+00:00",
+   "source": "The Hacker News",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html"
   },
   "ec3643e6e571f139": {
    "collected": "2026-11-30T20:17:26.252393+00:00",
@@ -36500,20 +36521,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-11T08:05:21.458593+00:00",
-   "seconds": 242.4,
-   "stats": {
-    "ai_failed": 15,
-    "heuristic": 15
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-11T13:05:28.809594+00:00",
    "seconds": 130.8,
    "stats": {
@@ -37180,6 +37187,20 @@
    "at": "2026-12-27T18:05:28.124840+00:00",
    "seconds": 53.5,
    "stats": {},
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-28T08:05:28.350934+00:00",
+   "seconds": 65.8,
+   "stats": {
+    "ai_failed": 8,
+    "heuristic": 8
+   },
    "usage": {
     "cache_read_input_tokens": 0,
     "calls": 0,
