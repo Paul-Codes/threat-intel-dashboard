@@ -5247,6 +5247,32 @@
    "title": "Azerbaijani civil society figures targeted with novel Windows malware made for spying",
    "url": "https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities"
   },
+  "2ecf7ef8dcb90c6d": {
+   "ai_failed": true,
+   "collected": "2026-12-28T18:05:33.578529+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-28T15:00:14+00:00",
+   "source": "Unit 42",
+   "title": "Abuse With RMMs: The Needle in a Haystack",
+   "url": "https://unit42.paloaltonetworks.com/rmm-abuse-threat-hunting/"
+  },
   "2eef57c874f85381": {
    "ai_failed": true,
    "collected": "2026-12-21T18:05:42.883462+00:00",
@@ -14602,6 +14628,31 @@
    "title": "AI ‘encryption-breaking’ discovery is not a threat, cryptographers say",
    "url": "https://therecord.media/anthropic-quantum-cryptographic-attack-not-a-threat"
   },
+  "777d214dbed78fac": {
+   "ai_failed": true,
+   "collected": "2026-12-28T18:05:33.840821+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T14:45:00+00:00",
+   "source": "The Record",
+   "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+   "url": "https://therecord.media/france-cyberattack-ransomware-anubis"
+  },
   "7813c8af0ad22a07": {
    "collected": "2026-11-30T20:16:42.045567+00:00",
    "extraction": {
@@ -14964,6 +15015,30 @@
    "source": "The Hacker News",
    "title": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
    "url": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html"
+  },
+  "79314947bbb597b2": {
+   "ai_failed": true,
+   "collected": "2026-12-28T18:05:33.043258+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T16:04:50+00:00",
+   "source": "The Hacker News",
+   "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+   "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html"
   },
   "7a0e6cce6bf176a6": {
    "ai_failed": true,
@@ -15668,6 +15743,123 @@
    "source": "Unit 42",
    "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
    "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/"
+  },
+  "7eaa7eb58abd465f": {
+   "ai_failed": true,
+   "collected": "2026-12-28T18:05:32.057851+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-105192",
+     "CVE-2026-109099",
+     "CVE-2026-109100",
+     "CVE-2026-109101",
+     "CVE-2026-109102",
+     "CVE-2026-109103",
+     "CVE-2026-109104",
+     "CVE-2026-109411",
+     "CVE-2026-110538",
+     "CVE-2026-113929",
+     "CVE-2026-114015",
+     "CVE-2026-120306",
+     "CVE-2026-120307",
+     "CVE-2026-120308",
+     "CVE-2026-120338",
+     "CVE-2026-120665",
+     "CVE-2026-120667",
+     "CVE-2026-120972",
+     "CVE-2026-123780",
+     "CVE-2026-125632",
+     "CVE-2026-125636",
+     "CVE-2026-129784",
+     "CVE-2026-135112",
+     "CVE-2026-135113",
+     "CVE-2026-135115",
+     "CVE-2026-137115",
+     "CVE-2026-137661",
+     "CVE-2026-137918",
+     "CVE-2026-140028",
+     "CVE-2026-140112",
+     "CVE-2026-140113",
+     "CVE-2026-140114",
+     "CVE-2026-140115",
+     "CVE-2026-140116",
+     "CVE-2026-142144",
+     "CVE-2026-142147",
+     "CVE-2026-142149",
+     "CVE-2026-142621",
+     "CVE-2026-145459",
+     "CVE-2026-145683",
+     "CVE-2026-146670",
+     "CVE-2026-148670",
+     "CVE-2026-149118",
+     "CVE-2026-150246",
+     "CVE-2026-151236",
+     "CVE-2026-152680",
+     "CVE-2026-152683",
+     "CVE-2026-152690",
+     "CVE-2026-152705",
+     "CVE-2026-152748",
+     "CVE-2026-152830",
+     "CVE-2026-152835",
+     "CVE-2026-152836",
+     "CVE-2026-152837",
+     "CVE-2026-152838",
+     "CVE-2026-152839",
+     "CVE-2026-152840",
+     "CVE-2026-152842",
+     "CVE-2026-152843",
+     "CVE-2026-152844",
+     "CVE-2026-152845",
+     "CVE-2026-155101",
+     "CVE-2026-155242",
+     "CVE-2026-157312",
+     "CVE-2026-158251",
+     "CVE-2026-158620",
+     "CVE-2026-158621",
+     "CVE-2026-158622",
+     "CVE-2026-158623",
+     "CVE-2026-158624",
+     "CVE-2026-158625",
+     "CVE-2026-159031",
+     "CVE-2026-159120",
+     "CVE-2026-159121",
+     "CVE-2026-159713",
+     "CVE-2026-159714",
+     "CVE-2026-160591",
+     "CVE-2026-47474",
+     "CVE-2026-47607",
+     "CVE-2026-47608",
+     "CVE-2026-65146",
+     "CVE-2026-67463",
+     "CVE-2026-67467",
+     "CVE-2026-67470",
+     "CVE-2026-67532",
+     "CVE-2026-70229",
+     "CVE-2026-85111",
+     "CVE-2026-85259",
+     "CVE-2026-90898",
+     "CVE-2026-92877"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "finance",
+     "retail"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T17:00:39+00:00",
+   "source": "The Hacker News",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
   },
   "7ee9d368aae004f3": {
    "ai_failed": true,
@@ -20646,6 +20838,32 @@
    "title": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
    "url": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html"
   },
+  "9a1e48027e237cad": {
+   "ai_failed": true,
+   "collected": "2026-12-28T18:05:32.549549+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2025-55182",
+     "CVE-2026-42208",
+     "CVE-2026-42271"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T16:27:40+00:00",
+   "source": "The Hacker News",
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+  },
   "9a35b8d8d09e3bea": {
    "ai_failed": true,
    "collected": "2026-12-23T08:05:32.902374+00:00",
@@ -20837,6 +21055,30 @@
    "source": "The Record",
    "title": "Cyber czar nominee in jeopardy as lawmakers adjourn for the year",
    "url": "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns"
+  },
+  "9b7b9b9f1b1d426c": {
+   "ai_failed": true,
+   "collected": "2026-12-28T18:05:32.800897+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T16:09:24+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html"
   },
   "9b96157153da3bcc": {
    "collected": "2026-12-03T16:59:34.699956+00:00",
@@ -27742,6 +27984,30 @@
    "title": "Oxford Instruments Imaris Viewer",
    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
   },
+  "cc794371447fc8ba": {
+   "ai_failed": true,
+   "collected": "2026-12-28T18:05:31.400895+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T17:15:00+00:00",
+   "source": "The Record",
+   "title": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+   "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference"
+  },
   "ccbeed83a0ad6138": {
    "collected": "2026-12-04T13:05:32.130193+00:00",
    "extraction": {
@@ -30315,6 +30581,31 @@
    "source": "The Hacker News",
    "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
    "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+  },
+  "d9a283849d38af84": {
+   "ai_failed": true,
+   "collected": "2026-12-28T18:05:32.309884+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T16:45:00+00:00",
+   "source": "The Record",
+   "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+   "url": "https://therecord.media/coinbase-crypto-theft-cyberattack"
   },
   "d9ba1ab2b77002c0": {
    "ai_failed": true,
@@ -33759,6 +34050,31 @@
    "title": "Siemens SICAM FCM Configurator",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12"
   },
+  "ef7a1a5b4d10f7c2": {
+   "ai_failed": true,
+   "collected": "2026-12-28T18:05:33.302297+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T15:47:05+00:00",
+   "source": "The Hacker News",
+   "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+   "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
+  },
   "ef865790853a259a": {
    "collected": "2026-12-08T13:05:55.993033+00:00",
    "extraction": {
@@ -36333,20 +36649,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-11T18:05:20.408216+00:00",
-   "seconds": 32.3,
-   "stats": {
-    "ai_failed": 14,
-    "heuristic": 14
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-12T08:05:23.517024+00:00",
    "seconds": 90.5,
    "stats": {
@@ -37012,6 +37314,20 @@
    "stats": {
     "ai_failed": 5,
     "heuristic": 5
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-28T18:05:26.208810+00:00",
+   "seconds": 489.9,
+   "stats": {
+    "ai_failed": 9,
+    "heuristic": 9
    },
    "usage": {
     "cache_read_input_tokens": 0,
