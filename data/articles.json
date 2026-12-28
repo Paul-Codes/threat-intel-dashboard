@@ -1112,34 +1112,6 @@
    "title": "AutomationDirect C-More EA9 Programming Software",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01"
   },
-  "0e6d926acad57edd": {
-   "ai_failed": true,
-   "collected": "2026-12-21T18:05:49.249873+00:00",
-   "extraction": {
-    "actors": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [
-     "Vidar",
-     "DCRAT",
-     "Chaos"
-    ],
-    "relevant": true,
-    "sectors": [
-     "finance"
-    ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
-   },
-   "kind": "research",
-   "method": "heuristic",
-   "published": "2026-11-13T10:00:00+00:00",
-   "source": "ESET WeLiveSecurity",
-   "title": "GTA VI isn’t out yet – and the scammers are already out in full force",
-   "url": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/gta-vi-isnt-out-yet-scams-full-swing/"
-  },
   "0e7ca4845c031180": {
    "collected": "2026-12-01T14:20:19.883787+00:00",
    "extraction": {
@@ -2167,40 +2139,6 @@
    "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
    "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
   },
-  "1671c4ae2d79f276": {
-   "collected": "2026-11-30T20:17:37.334723+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [],
-    "countries": [
-     "United States"
-    ],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "government"
-    ],
-    "severity": "medium",
-    "summary": "CISA added two vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog based on evidence of active exploitation, but the article does not name the CVEs or affected products. It also describes BOD 26-04, which requires FCEB agencies to prioritize rapid remediation of high-risk KEV vulnerabilities on publicly exposed assets.",
-    "techniques": [],
-    "victims": []
-   },
-   "kind": "news",
-   "method": "ai",
-   "published": "2026-11-13T12:00:00+00:00",
-   "source": "CISA Advisories",
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/11/13/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-  },
   "16825669975ff53c": {
    "ai_failed": true,
    "collected": "2026-12-10T18:05:34.974675+00:00",
@@ -2598,6 +2536,32 @@
    "source": "SecurityWeek",
    "title": "MedCom Solutions Data Breach Affects 500,000 People",
    "url": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/"
+  },
+  "1b31355d54909ee2": {
+   "ai_failed": true,
+   "collected": "2026-12-28T13:05:30.938798+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government",
+     "retail",
+     "transportation"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T13:00:00+00:00",
+   "source": "The Record",
+   "title": "Christmas cyberattack on Krakow disrupts parking payments, municipal services",
+   "url": "https://therecord.media/krakow-poland-cyberattack-outages"
   },
   "1cd8a463c6b19422": {
    "ai_failed": true,
@@ -3017,6 +2981,32 @@
    "source": "SecurityWeek",
    "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
    "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
+  },
+  "1ebbb40dc6036e1b": {
+   "ai_failed": true,
+   "collected": "2026-12-28T13:05:31.686608+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Mini Shai-Hulud"
+    ],
+    "relevant": true,
+    "sectors": [
+     "telecommunications"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T12:15:22+00:00",
+   "source": "SecurityWeek",
+   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
   },
   "1f016bd4d8b27df1": {
    "ai_failed": true,
@@ -4771,6 +4761,33 @@
    "source": "The Record",
    "title": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
    "url": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident"
+  },
+  "2c67ea34376dc5a5": {
+   "ai_failed": true,
+   "collected": "2026-12-28T13:05:31.827795+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Mythic",
+     "Cobalt Strike"
+    ],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-28T11:00:16+00:00",
+   "source": "Securelist",
+   "title": "What happens after infection? A look at common C2 communication methods",
+   "url": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/"
   },
   "2cde4a64c5deb9d2": {
    "collected": "2026-11-30T20:17:04.511754+00:00",
@@ -25146,138 +25163,6 @@
    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
   },
-  "b955104ed90db8b9": {
-   "collected": "2026-11-30T20:17:37.558252+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "attribution": "confirmed",
-      "evidence": "The ransom notes identified the attacker as the BlackNevas group, first observed in November 2024.",
-      "motivation": "financial",
-      "name": "BlackNevas"
-     },
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "attribution": "mentioned",
-      "evidence": "the Twelve group chained CVE-2021-21972 and CVE-2021-22005 to plant a web shell directly on a vCenter appliance",
-      "motivation": "destructive",
-      "name": "Twelve"
-     },
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "attribution": "mentioned",
-      "evidence": "it is exploited by ransomware operators, including Akira and Black Basta",
-      "motivation": "financial",
-      "name": "Akira"
-     },
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "attribution": "mentioned",
-      "evidence": "it is exploited by ransomware operators, including Akira and Black Basta",
-      "motivation": "financial",
-      "name": "Black Basta"
-     }
-    ],
-    "affected": [
-     {
-      "product": "ESXi",
-      "vendor": "VMware",
-      "versions": ""
-     },
-     {
-      "product": "vCenter Server Appliance",
-      "vendor": "VMware",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [
-     "CVE-2021-21974",
-     "CVE-2021-22005",
-     "CVE-2021-21972",
-     "CVE-2021-21985",
-     "CVE-2023-34048",
-     "CVE-2024-37085",
-     "CVE-2024-38812",
-     "CVE-2024-38813",
-     "CVE-2025-22224",
-     "CVE-2025-22225",
-     "CVE-2025-22226"
-    ],
-    "iocs": [],
-    "malware": [
-     "Babuk",
-     "LockBit",
-     "MeshAgent",
-     "MeshCentral",
-     "Ligolo-ng",
-     "ESXiArgs"
-    ],
-    "platforms": [
-     "Linux",
-     "network appliance",
-     "Windows"
-    ],
-    "preconditions": {
-     "auth_required": "yes",
-     "internet_facing": "unknown",
-     "user_interaction": "no"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [],
-    "severity": "high",
-    "summary": "Kaspersky GERT investigated an incident where the BlackNevas group destroyed an organization's virtualization estate (four ESXi hosts, all VMs, two vCenter appliances and backups) over 10 days, using legitimate VMware management interfaces and valid credentials rather than hypervisor vulnerabilities. The article also covers common access paths to the hypervisor layer, persistence via MeshAgent and Ligolo-ng, and the Babuk-derived ESXi lockers that lowered the barrier for ransomware operators.",
-    "techniques": [
-     {
-      "attack_id": "T1078",
-      "behaviour": "Used credentials from non-virtualization systems to reach vCenter appliances"
-     },
-     {
-      "attack_id": "T1021.004",
-      "behaviour": "Compromised the vCenter appliance as root via SSH"
-     },
-     {
-      "attack_id": "T1543.002",
-      "behaviour": "Ligolo-ng reverse tunnel implemented as a systemd service for persistence"
-     },
-     {
-      "attack_id": "T1572",
-      "behaviour": "Ligolo-ng used as reverse tunnel"
-     },
-     {
-      "attack_id": "T1555",
-      "behaviour": "Extracted stored credentials from backup infrastructure"
-     },
-     {
-      "attack_id": "T1486",
-      "behaviour": "Encrypted ESXi VMs with ransomware"
-     },
-     {
-      "attack_id": "T1490",
-      "behaviour": "Destroyed backup infrastructure"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Unnamed organization with ESXi hosts, vCenter appliances and backup infrastructure",
-      "sector": ""
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-13T09:00:43+00:00",
-   "source": "Securelist",
-   "title": "Ransomware at the hypervisor layer: how attackers use ESXi and vCenter features for malicious purposes",
-   "url": "https://securelist.com/esxi-ransomware/121959/"
-  },
   "b9d4193a2377062f": {
    "collected": "2026-12-07T18:06:02.423867+00:00",
    "extraction": {
@@ -26585,6 +26470,32 @@
    "source": "The Record",
    "title": "AI agents used in hacking campaign targeting US, European defense industries",
    "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies"
+  },
+  "c15e472621d7673b": {
+   "ai_failed": true,
+   "collected": "2026-12-28T13:05:32.315429+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "government",
+     "telecommunications"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T09:04:53+00:00",
+   "source": "SecurityWeek",
+   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
   },
   "c160a64b505c7ac1": {
    "ai_failed": true,
@@ -30304,6 +30215,32 @@
    "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
    "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"
   },
+  "d95980e376c1c740": {
+   "ai_failed": true,
+   "collected": "2026-12-28T13:05:32.089906+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "energy",
+     "government",
+     "telecommunications"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T09:57:23+00:00",
+   "source": "SecurityWeek",
+   "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+   "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/"
+  },
   "d982b6e35cee3bdd": {
    "ai_failed": true,
    "collected": "2026-12-15T08:05:21.621281+00:00",
@@ -32631,131 +32568,6 @@
    "source": "Securelist",
    "title": "Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 2",
    "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
-  },
-  "e9579899f60ddf7f": {
-   "collected": "2026-11-30T20:17:37.519108+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "attribution": "mentioned",
-      "evidence": "an entity calling itself CyberLeek began releasing what it claimed was stolen GTA VI material",
-      "motivation": "financial",
-      "name": "CyberLeek"
-     }
-    ],
-    "affected": [
-     {
-      "product": "Grand Theft Auto VI",
-      "vendor": "Rockstar Games",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [],
-    "iocs": [
-     {
-      "role": "payload_delivery",
-      "type": "other",
-      "value": "gta6_installer.exe"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "other",
-      "value": "GTAVI.exe"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "other",
-      "value": "GTA.VI.8.0.9.Beta"
-     }
-    ],
-    "malware": [
-     "Vidar",
-     "njRAT",
-     "DCRat",
-     "Mercurial Grabber",
-     "Chaos ransomware",
-     "AsyncRAT"
-    ],
-    "platforms": [
-     "Windows",
-     "Android"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "no",
-     "user_interaction": "yes"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "gaming",
-     "consumers"
-    ],
-    "severity": "medium",
-    "summary": "ESET describes scams exploiting hype around the GTA VI launch, including fake leaked builds carrying Vidar, njRAT, DCRat, Mercurial Grabber and Chaos wiper, plus fake early-access stores and crypto-only payment schemes. Researchers from Malwarebytes, Huntress and Netcraft documented SEO poisoning, typosquatted CyberLeek domains, and fake Android betas, with more scams expected around launch and the holiday season.",
-    "techniques": [
-     {
-      "attack_id": "T1189",
-      "behaviour": "Fake Rockstar sites surfaced in search results for GTA VI demo"
-     },
-     {
-      "attack_id": "T1608.006",
-      "behaviour": "SEO poisoning to promote malicious GTA VI ISO images"
-     },
-     {
-      "attack_id": "T1204.002",
-      "behaviour": "Victims run fake GTA VI installer executables"
-     },
-     {
-      "attack_id": "T1555.003",
-      "behaviour": "Infostealers harvest saved browser passwords and autofill data"
-     },
-     {
-      "attack_id": "T1539",
-      "behaviour": "Theft of session cookies"
-     },
-     {
-      "attack_id": "T1486",
-      "behaviour": "Chaos encrypts files up to 200 MB"
-     },
-     {
-      "attack_id": "T1485",
-      "behaviour": "Chaos overwrites larger files with random data, acting as a wiper"
-     },
-     {
-      "attack_id": "T1056.001",
-      "behaviour": "Keystroke logging by DCRat and Vidar"
-     },
-     {
-      "attack_id": "T1113",
-      "behaviour": "DCRat takes screenshots"
-     },
-     {
-      "attack_id": "T1036",
-      "behaviour": "Malware masquerades as GTA VI installers and builds"
-     },
-     {
-      "attack_id": "T1027.001",
-      "behaviour": "ISO files padded with junk data to appear game-sized"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "GTA VI fans and prospective buyers",
-      "sector": "consumers"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-13T10:00:00+00:00",
-   "source": "ESET WeLiveSecurity",
-   "title": "GTA VI isn’t out yet – and the scams are already in full swing",
-   "url": "https://www.welivesecurity.com/en/cybersecurity/gta-vi-isnt-out-yet-scams-full-swing/"
   },
   "ea5b4978a794cbec": {
    "ai_failed": true,
@@ -36521,20 +36333,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-11T13:05:28.809594+00:00",
-   "seconds": 130.8,
-   "stats": {
-    "ai_failed": 11,
-    "heuristic": 11
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-11T18:05:20.408216+00:00",
    "seconds": 32.3,
    "stats": {
@@ -37200,6 +36998,20 @@
    "stats": {
     "ai_failed": 8,
     "heuristic": 8
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-28T13:05:27.035013+00:00",
+   "seconds": 24.6,
+   "stats": {
+    "ai_failed": 5,
+    "heuristic": 5
    },
    "usage": {
     "cache_read_input_tokens": 0,
