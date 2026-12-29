@@ -1224,6 +1224,33 @@
    "title": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
    "url": "https://therecord.media/australia-under-16-social-media-ban-meta"
   },
+  "10b019e7896d71d3": {
+   "ai_failed": true,
+   "collected": "2026-12-29T13:05:37.758067+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2025-66414",
+     "CVE-2026-77359",
+     "CVE-2026-81735",
+     "CVE-2026-95855"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T07:50:25+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+  },
   "1108d4cb65c7c097": {
    "ai_failed": true,
    "collected": "2026-12-11T13:05:33.637764+00:00",
@@ -1868,6 +1895,32 @@
    "source": "SecurityWeek",
    "title": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
    "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/"
+  },
+  "151ac202b4a42de4": {
+   "ai_failed": true,
+   "collected": "2026-12-29T13:05:36.723339+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-90436"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "manufacturing"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T10:50:00+00:00",
+   "source": "SecurityWeek",
+   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+   "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
   },
   "151c951ed8f922ff": {
    "ai_failed": true,
@@ -6657,6 +6710,36 @@
    "title": "The Good Chocolate",
    "url": "https://blog.talosintelligence.com/the-good-chocolate/"
   },
+  "365b839985a194e0": {
+   "ai_failed": true,
+   "collected": "2026-12-29T13:05:37.184959+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-150054",
+     "CVE-2026-160616",
+     "CVE-2026-160617",
+     "CVE-2026-160618",
+     "CVE-2026-160619",
+     "CVE-2026-160620",
+     "CVE-2026-160621"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T08:42:00+00:00",
+   "source": "SecurityWeek",
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
+  },
   "36b882b9de62b4d6": {
    "ai_failed": true,
    "collected": "2026-12-24T18:05:37.447337+00:00",
@@ -8298,6 +8381,32 @@
    "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
    "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
   },
+  "4370c708615bc4e1": {
+   "ai_failed": true,
+   "collected": "2026-12-29T13:05:36.025601+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "ARTEX"
+    ],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T12:15:11+00:00",
+   "source": "The Hacker News",
+   "title": "A Defensive Framework to Mitigate Agentic Attacks",
+   "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
+  },
   "441d9def7ea5ce0a": {
    "collected": "2026-12-04T07:17:13.559368+00:00",
    "extraction": {
@@ -9262,6 +9371,32 @@
    "source": "ESET WeLiveSecurity",
    "title": "What is SIEM and how does it work?",
    "url": "https://www.eset.com/blog/en/business-topics/endpoint-security-and-xdr/what-is-siem/"
+  },
+  "4d9908f3ea524b9c": {
+   "ai_failed": true,
+   "collected": "2026-12-29T13:05:37.504443+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "manufacturing",
+     "telecommunications"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T08:22:46+00:00",
+   "source": "SecurityWeek",
+   "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+   "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
   },
   "4dd8e20cb6ef8472": {
    "ai_failed": true,
@@ -10973,6 +11108,34 @@
    "source": "Cisco Talos",
    "title": "Planning for the holidays, and your next cybersecurity event",
    "url": "https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/"
+  },
+  "5c20871dabb9180a": {
+   "ai_failed": true,
+   "collected": "2026-12-29T13:05:36.508869+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-125615",
+     "CVE-2026-139968",
+     "CVE-2026-144980",
+     "CVE-2026-152654",
+     "CVE-2026-155261"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T12:03:05+00:00",
+   "source": "The Hacker News",
+   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+   "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
   },
   "5c89b66aa0e548d8": {
    "ai_failed": true,
@@ -14550,6 +14713,30 @@
    "source": "The Record",
    "title": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
    "url": "https://therecord.media/france-cyberattack-ransomware-anubis"
+  },
+  "77c034d7684202ea": {
+   "ai_failed": true,
+   "collected": "2026-12-29T13:05:34.896128+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T13:00:19+00:00",
+   "source": "SecurityWeek",
+   "title": "Red Hat Investigating Ansible Galaxy Hack",
+   "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
   },
   "7813c8af0ad22a07": {
    "collected": "2026-11-30T20:16:42.045567+00:00",
@@ -19075,6 +19262,30 @@
    "source": "CISA Advisories",
    "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"
+  },
+  "935949db598d0198": {
+   "ai_failed": true,
+   "collected": "2026-12-29T13:05:36.942838+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-160777"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T10:25:43+00:00",
+   "source": "SecurityWeek",
+   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
   },
   "9381a719dcc65228": {
    "ai_failed": true,
@@ -26092,6 +26303,31 @@
    "title": "Hackers Compromise 24 Check Point Management Servers in Suspected AI-Driven Attack Campaign",
    "url": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html"
   },
+  "bed8313f9c326126": {
+   "ai_failed": true,
+   "collected": "2026-12-29T13:05:35.541433+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-139281",
+     "CVE-2026-157642"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T12:46:39+00:00",
+   "source": "The Hacker News",
+   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+  },
   "bef9cf015c5cf062": {
    "collected": "2026-11-30T20:17:17.376284+00:00",
    "extraction": {
@@ -32787,6 +33023,28 @@
    "title": "DPS Telecom NetGuardian832-G5",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
   },
+  "eae6832c990f5606": {
+   "ai_failed": true,
+   "collected": "2026-12-29T13:05:35.788209+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T12:31:15+00:00",
+   "source": "The Hacker News",
+   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+  },
   "eb16e172a2619ad1": {
    "collected": "2026-12-01T14:20:17.501700+00:00",
    "extraction": {
@@ -36586,20 +36844,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-12T13:05:20.801459+00:00",
-   "seconds": 37.0,
-   "stats": {
-    "ai_failed": 4,
-    "heuristic": 4
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-12T18:05:16.971006+00:00",
    "seconds": 58.8,
    "stats": {
@@ -37262,6 +37506,20 @@
   {
    "at": "2026-12-29T08:05:24.629850+00:00",
    "seconds": 455.7,
+   "stats": {
+    "ai_failed": 10,
+    "heuristic": 10
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-29T13:05:27.880961+00:00",
+   "seconds": 451.8,
    "stats": {
     "ai_failed": 10,
     "heuristic": 10
