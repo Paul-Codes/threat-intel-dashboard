@@ -75,6 +75,32 @@
    "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
    "url": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/"
   },
+  "00202d9beb963248": {
+   "ai_failed": true,
+   "collected": "2026-12-29T18:05:39.509256+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education",
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T13:02:30+00:00",
+   "source": "SecurityWeek",
+   "title": "CISO Conversations: James Blake, CISO of CISOs",
+   "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/"
+  },
   "00a61c71635bc938": {
    "collected": "2026-12-08T13:06:19.700804+00:00",
    "extraction": {
@@ -3556,6 +3582,30 @@
    "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
    "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
   },
+  "248e80a20b909cee": {
+   "ai_failed": true,
+   "collected": "2026-12-29T18:05:37.982097+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T16:11:48+00:00",
+   "source": "The Hacker News",
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+  },
   "24a5919027842596": {
    "ai_failed": true,
    "collected": "2026-12-16T13:05:33.151341+00:00",
@@ -4891,6 +4941,30 @@
    "title": "What happens after infection? A look at common C2 communication methods",
    "url": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/"
   },
+  "2c91eb7e3b651407": {
+   "ai_failed": true,
+   "collected": "2026-12-29T18:05:39.272569+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T13:27:00+00:00",
+   "source": "The Record",
+   "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+   "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach"
+  },
   "2cde4a64c5deb9d2": {
    "collected": "2026-11-30T20:17:04.511754+00:00",
    "extraction": {
@@ -5990,6 +6064,30 @@
    "source": "The Hacker News",
    "title": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
    "url": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html"
+  },
+  "31c59dfa1513bfc9": {
+   "ai_failed": true,
+   "collected": "2026-12-29T18:05:38.812279+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T15:45:00+00:00",
+   "source": "The Record",
+   "title": "Testing environment for two AI models penetrated by attacker, Google says",
+   "url": "https://therecord.media/google-gemini-cyberattack-ai"
   },
   "31d74a7dcc44ed76": {
    "collected": "2026-12-01T14:20:18.274155+00:00",
@@ -8350,6 +8448,30 @@
    "source": "ESET WeLiveSecurity",
    "title": "What is data security? Definition, principles and best practices",
    "url": "https://www.eset.com/blog/en/business-topics/identity-and-data-protection/what-is-data-security/"
+  },
+  "42c3c152ce0ff8e0": {
+   "ai_failed": true,
+   "collected": "2026-12-29T18:05:38.561930+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-137688"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T16:07:53+00:00",
+   "source": "The Hacker News",
+   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+   "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html"
   },
   "42c9ac6e168d1465": {
    "ai_failed": true,
@@ -11613,6 +11735,34 @@
    "title": "The State of Cybersecurity in the Age of AI",
    "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
   },
+  "61da39fb5c3ff41e": {
+   "ai_failed": true,
+   "collected": "2026-12-29T18:05:39.042878+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-90436"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government",
+     "healthcare"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T13:30:00+00:00",
+   "source": "The Record",
+   "title": "Citrix says breach exposed customers’ device management credentials",
+   "url": "https://therecord.media/citrix-cyberattack-breach-cloud"
+  },
   "61e4b3dd6f8e3389": {
    "ai_failed": true,
    "collected": "2026-12-28T08:05:32.522301+00:00",
@@ -11880,6 +12030,39 @@
    "source": "Microsoft Security",
    "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/"
+  },
+  "64944d28a85cc91a": {
+   "ai_failed": true,
+   "collected": "2026-12-29T18:05:39.802689+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "APT28"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T13:00:00+00:00",
+   "source": "The Record",
+   "title": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
+   "url": "https://therecord.media/russia-ukraine-cyber-arrest-fsb"
   },
   "66f9073e55af8d21": {
    "ai_failed": true,
@@ -25020,6 +25203,31 @@
    "title": "State Department confirms cyberattack on diplomat payment system",
    "url": "https://therecord.media/state-department-confirms-cyberattack-on-diplomat-payment-system"
   },
+  "b5a4fe0dc48201f9": {
+   "ai_failed": true,
+   "collected": "2026-12-29T18:05:37.079475+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "telecommunications"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T17:58:28+00:00",
+   "source": "SecurityWeek",
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
+  },
   "b5e1ece521f345a8": {
    "collected": "2026-11-30T20:17:35.541064+00:00",
    "extraction": {
@@ -27561,6 +27769,31 @@
    "source": "The Hacker News",
    "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
    "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
+  },
+  "c8ea47fc7227aa20": {
+   "ai_failed": true,
+   "collected": "2026-12-29T18:05:38.281478+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T16:11:45+00:00",
+   "source": "The Hacker News",
+   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+   "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
   },
   "c91957f1152d9adb": {
    "collected": "2026-12-02T08:49:26.152432+00:00",
@@ -32982,6 +33215,30 @@
    "title": "Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 2",
    "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
   },
+  "e9adcc2ed961c49e": {
+   "ai_failed": true,
+   "collected": "2026-12-29T18:05:40.041081+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "energy"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-28T09:38:15+00:00",
+   "source": "ESET WeLiveSecurity",
+   "title": "AI needs security. Security needs AI.",
+   "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/ai-security/"
+  },
   "ea5b4978a794cbec": {
    "ai_failed": true,
    "collected": "2026-12-17T18:05:37.725606+00:00",
@@ -35346,6 +35603,30 @@
    "title": "German police dismantle Chaos ransomware network, four arrested in Ukraine",
    "url": "https://therecord.media/germany-ransomware-blacksuit-chaos"
   },
+  "f6d0bd6af9b215ac": {
+   "ai_failed": true,
+   "collected": "2026-12-29T18:05:37.686460+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T16:45:00+00:00",
+   "source": "The Record",
+   "title": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+   "url": "https://therecord.media/starlink-hack-vienna-students"
+  },
   "f6fca8acd2d6416a": {
    "collected": "2026-12-02T08:48:56.795124+00:00",
    "extraction": {
@@ -36844,20 +37125,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-12T18:05:16.971006+00:00",
-   "seconds": 58.8,
-   "stats": {
-    "ai_failed": 1,
-    "heuristic": 1
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-13T08:05:20.546653+00:00",
    "seconds": 19.8,
    "stats": {
@@ -37523,6 +37790,20 @@
    "stats": {
     "ai_failed": 10,
     "heuristic": 10
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-29T18:05:31.918611+00:00",
+   "seconds": 382.5,
+   "stats": {
+    "ai_failed": 11,
+    "heuristic": 11
    },
    "usage": {
     "cache_read_input_tokens": 0,
