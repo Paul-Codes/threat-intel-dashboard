@@ -264,6 +264,31 @@
    "title": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
    "url": "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/"
   },
+  "02f577df0603354d": {
+   "ai_failed": true,
+   "collected": "2026-12-29T08:05:30.368872+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-160955",
+     "CVE-2026-8496"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T03:01:25+00:00",
+   "source": "The Hacker News",
+   "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
+  },
   "03beff685cdedee7": {
    "ai_failed": true,
    "collected": "2026-12-22T13:05:32.563076+00:00",
@@ -2006,6 +2031,30 @@
    "source": "CISA Advisories",
    "title": "Advance Care IP Nurse Call System",
    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01"
+  },
+  "1565bc6018991a56": {
+   "ai_failed": true,
+   "collected": "2026-12-29T08:05:30.793859+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T18:59:00+00:00",
+   "source": "The Record",
+   "title": "Cyberattack disrupts access to hundreds of scientific journals",
+   "url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals"
   },
   "159ce0fc46d88fb5": {
    "collected": "2026-11-30T20:16:45.578887+00:00",
@@ -7502,179 +7551,6 @@
    "title": "Chinese national charged for providing internet services to Myanmar scam compounds",
    "url": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services"
   },
-  "3c3eab5ceb3d840c": {
-   "collected": "2026-11-30T20:17:36.482723+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": "China",
-      "attribution": "confirmed",
-      "evidence": "CrowdStrike attributed an espionage campaign (beginning Oct. 17, 2026) leveraging ARTEX to China-nexus actor VAPOR PANDA.",
-      "motivation": "espionage",
-      "name": "VAPOR PANDA"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "China",
-      "attribution": "confirmed",
-      "evidence": "Microsoft attributed ARTEX-driven activity to Storm-0940, who they assess is a \"China-state aligned actor\".",
-      "motivation": "espionage",
-      "name": "Storm-0940"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "Cambodia",
-      "attribution": "confirmed",
-      "evidence": "Microsoft also reported financially motivated Storm-3358 activity targeting financial organizations, primarily in Southeast Asia",
-      "motivation": "financial",
-      "name": "Storm-3358"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "China",
-      "attribution": "suspected",
-      "evidence": "it assessed with moderate confidence that the actor was Chinese-speaking and financially motivated.",
-      "motivation": "financial",
-      "name": "Unidentified Chinese-speaking threat group"
-     }
-    ],
-    "affected": [
-     {
-      "product": "Microsoft 365",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Azure Key Vault",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "AWS Cognito",
-      "vendor": "Amazon",
-      "versions": ""
-     },
-     {
-      "product": "ConnectWise application",
-      "vendor": "ConnectWise",
-      "versions": ""
-     }
-    ],
-    "countries": [
-     "South Korea"
-    ],
-    "cves": [],
-    "iocs": [],
-    "malware": [
-     "ARTEX",
-     "Hephaestus",
-     "PentAGI",
-     "HexStrike AI",
-     "VShell",
-     "GoPhish",
-     "AdaptixC2",
-     "BLOODALCHEMY",
-     "WISP",
-     "Volta Infostealer"
-    ],
-    "platforms": [
-     "Microsoft 365",
-     "Azure",
-     "AWS",
-     "web application"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [
-     "Southeast Asia",
-     "Asia-Pacific"
-    ],
-    "relevant": true,
-    "sectors": [
-     "financial services",
-     "cryptocurrency",
-     "government",
-     "telecommunications",
-     "defense",
-     "pharmaceuticals",
-     "semiconductors",
-     "technology",
-     "nuclear"
-    ],
-    "severity": "high",
-    "summary": "Cisco Talos reports growing in-the-wild misuse of AI-enabled penetration testing frameworks, focusing on ARTEX, an open-source agentic framework used by China-nexus and financially motivated actors to automate reconnaissance, credential theft and intrusion. Campaigns attributed to VAPOR PANDA, Storm-0940 and Storm-3358 hit government, telecom, finance and cloud tenants, with some confirmed compromises and data exfiltration.",
-    "techniques": [
-     {
-      "attack_id": "T1110.003",
-      "behaviour": "Password spraying against tenants and organizations"
-     },
-     {
-      "attack_id": "T1595",
-      "behaviour": "Active scanning of public-facing applications and services"
-     },
-     {
-      "attack_id": "T1190",
-      "behaviour": "Exploitation of public-facing applications and authorization flaws"
-     },
-     {
-      "attack_id": "T1552",
-      "behaviour": "Searching public GitHub repositories for exposed credentials and API keys"
-     },
-     {
-      "attack_id": "T1078",
-      "behaviour": "Use of stolen or exposed valid credentials"
-     },
-     {
-      "attack_id": "T1505.003",
-      "behaviour": "Deployment of web shells"
-     },
-     {
-      "attack_id": "T1528",
-      "behaviour": "Forged administrator token and token abuse"
-     },
-     {
-      "attack_id": "T1530",
-      "behaviour": "Data exfiltration from Azure Key Vault and cloud resources"
-     },
-     {
-      "attack_id": "T1580",
-      "behaviour": "Cloud resource enumeration in AWS"
-     }
-    ],
-    "victims": [
-     {
-      "country": "South Korea",
-      "organisation": "South Korean financial organizations",
-      "sector": "finance"
-     },
-     {
-      "country": "",
-      "organisation": "Government ministries, telecoms, defense, pharmaceutical, semiconductor, nuclear and financial organizations (200+ in 14 countries)",
-      "sector": "government"
-     },
-     {
-      "country": "",
-      "organisation": "Downstream Microsoft 365 tenants of ConnectWise customers (2,250+)",
-      "sector": "technology"
-     },
-     {
-      "country": "",
-      "organisation": "Financial organizations in Southeast Asia",
-      "sector": "finance"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-13T20:57:13+00:00",
-   "source": "Cisco Talos",
-   "title": "ARTEX and beyond: AI-enabled penetration testing platforms",
-   "url": "https://blog.talosintelligence.com/artex-and-beyond/"
-  },
   "3c502d57a017c198": {
    "ai_failed": true,
    "collected": "2026-12-14T13:05:27.621928+00:00",
@@ -10337,6 +10213,28 @@
    "source": "CISA Advisories",
    "title": "Dynon SkyView HDX EFIS",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03"
+  },
+  "538006770148f75b": {
+   "ai_failed": true,
+   "collected": "2026-12-29T08:05:30.930488+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
   },
   "5391739d3b081f29": {
    "ai_failed": true,
@@ -14739,134 +14637,6 @@
    "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
   },
-  "78498214505c5f31": {
-   "collected": "2026-11-30T20:17:36.440843+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "ScreenConnect",
-      "vendor": "ConnectWise",
-      "versions": ""
-     },
-     {
-      "product": "ScreenConnect RMM+ extension",
-      "vendor": "ConnectWise",
-      "versions": "1.0.31 and 1.0.32"
-     }
-    ],
-    "countries": [],
-    "cves": [
-     "CVE-2026-84869"
-    ],
-    "iocs": [
-     {
-      "role": "payload_delivery",
-      "type": "domain",
-      "value": "ns[.]mo7sen[.]dev"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "domain",
-      "value": "sc[.]payproofkit[.]com"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "domain",
-      "value": "cdn007-digitaldownloads[.]com"
-     }
-    ],
-    "malware": [
-     "SCKit",
-     "RelayTrap",
-     "ToolboxRelayUploader.exe"
-    ],
-    "platforms": [
-     "Windows",
-     "SaaS"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "managed service providers",
-     "IT services"
-    ],
-    "severity": "high",
-    "summary": "Microsoft Threat Intelligence confirmed ConnectWise's report of a campaign abusing cloud-hosted ScreenConnect instances at MSPs to install rogue ScreenConnect clients and deploy the SCKit worm. SCKit uses RelayTrap to attack technician workstations, steals ScreenConnect session cookies and uses the console to spread payloads to other managed devices.",
-    "techniques": [
-     {
-      "attack_id": "T1219",
-      "behaviour": "Abused ScreenConnect to install unauthorized remote-access clients"
-     },
-     {
-      "attack_id": "T1059.003",
-      "behaviour": "cmd.exe and batch launcher run via ScreenConnect remote commands"
-     },
-     {
-      "attack_id": "T1059.001",
-      "behaviour": "PowerShell decoder and loader scripts"
-     },
-     {
-      "attack_id": "T1105",
-      "behaviour": "curl.exe downloads MSI and toolkit components from attacker servers"
-     },
-     {
-      "attack_id": "T1053.005",
-      "behaviour": "Scheduled task starts the watcher for persistence"
-     },
-     {
-      "attack_id": "T1547.001",
-      "behaviour": "RelayTrapLiteAlert Run key value for persistence"
-     },
-     {
-      "attack_id": "T1562.001",
-      "behaviour": "Registry writes add Microsoft Defender exclusions"
-     },
-     {
-      "attack_id": "T1539",
-      "behaviour": "Steals .ASPXAUTH session cookies from browsers"
-     },
-     {
-      "attack_id": "T1555.003",
-      "behaviour": "Decrypts browser cookies using DPAPI and Chromium master key"
-     },
-     {
-      "attack_id": "T1003",
-      "behaviour": "Scans browser process memory for cookie strings"
-     },
-     {
-      "attack_id": "T1021",
-      "behaviour": "Hijacked authenticated ScreenConnect sessions used to distribute payloads via Shared Toolbox"
-     },
-     {
-      "attack_id": "T1027",
-      "behaviour": "AES-256-CBC encrypted and GZip compressed payloads with machine-specific keys"
-     },
-     {
-      "attack_id": "T1588.001",
-      "behaviour": "Hidden execution via wscript VBScript wrapper"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "ConnectWise ScreenConnect cloud-hosted instances of MSPs and their customers",
-      "sector": "managed service providers"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-13T21:31:44+00:00",
-   "source": "Microsoft Security",
-   "title": "SCKit abuses ScreenConnect to deploy remote access and target technician sessions",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/13/sckit-abuses-screenconnect-deploy-remote-access-target-technician-sessions/"
-  },
   "784b61805197065e": {
    "collected": "2026-12-07T18:05:52.119041+00:00",
    "extraction": {
@@ -18343,6 +18113,30 @@
    "title": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
    "url": "https://therecord.media/crypto-thefts-hit-record-ten-billion"
   },
+  "8fc898b2f53af73a": {
+   "ai_failed": true,
+   "collected": "2026-12-29T08:05:30.583897+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-28T19:15:00+00:00",
+   "source": "The Record",
+   "title": "University of Arizona delays classes after cyberattack",
+   "url": "https://therecord.media/arizona-cyberattack-university-ai"
+  },
   "901aa98df3c5d5a8": {
    "ai_failed": true,
    "collected": "2026-12-11T08:05:27.841443+00:00",
@@ -19466,6 +19260,30 @@
    "source": "ESET WeLiveSecurity",
    "title": "This month in security with Tony Anscombe – November 2026 edition",
    "url": "https://www.eset.com/blog/en/videos/month-security-tony-anscombe-november-2026/"
+  },
+  "94b0dd7a8d64aabe": {
+   "ai_failed": true,
+   "collected": "2026-12-29T08:05:29.436227+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-90436"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T03:48:40+00:00",
+   "source": "The Hacker News",
+   "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
   },
   "952246f1686a45d3": {
    "ai_failed": true,
@@ -25225,6 +25043,28 @@
    "title": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
    "url": "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/"
   },
+  "b6e5344697363d7b": {
+   "ai_failed": true,
+   "collected": "2026-12-29T08:05:30.143131+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T03:17:05+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+  },
   "b831fe007cf6ea92": {
    "collected": "2026-11-30T20:16:49.525640+00:00",
    "extraction": {
@@ -27613,6 +27453,30 @@
    "source": "Unit 42",
    "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
    "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/"
+  },
+  "c9f91b395dcc71a1": {
+   "ai_failed": true,
+   "collected": "2026-12-29T08:05:29.158961+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T04:07:44+00:00",
+   "source": "The Hacker News",
+   "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
   },
   "ca0d1bdeb307b963": {
    "collected": "2026-11-30T20:17:23.242661+00:00",
@@ -32664,6 +32528,28 @@
    "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
    "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
   },
+  "e81137fbc70d5432": {
+   "ai_failed": true,
+   "collected": "2026-12-29T08:05:28.565146+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T04:18:04+00:00",
+   "source": "The Hacker News",
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+  },
   "e893e1ee6018eb1c": {
    "ai_failed": true,
    "collected": "2026-12-23T18:05:32.621887+00:00",
@@ -36018,6 +35904,30 @@
    "title": "South Africa port operator declares Force Majeure after cyberattack",
    "url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack"
   },
+  "fc5254121ab16ff2": {
+   "ai_failed": true,
+   "collected": "2026-12-29T08:05:29.892631+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T03:18:00+00:00",
+   "source": "The Hacker News",
+   "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+   "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html"
+  },
   "fcfc1b4ea8da8411": {
    "ai_failed": true,
    "collected": "2026-12-15T18:05:35.439259+00:00",
@@ -36409,6 +36319,33 @@
    "title": "NSO Group had ‘full access’ to data collected through spyware, Polish PM says",
    "url": "https://therecord.media/spyware-pegasus-poland-israel"
   },
+  "fe77d07c53a15e49": {
+   "ai_failed": true,
+   "collected": "2026-12-29T08:05:29.660308+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-160619",
+     "CVE-2026-160620",
+     "CVE-2026-81578",
+     "CVE-2026-82078"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T03:36:54+00:00",
+   "source": "The Hacker News",
+   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+  },
   "ff47f520d740a750": {
    "ai_failed": true,
    "collected": "2026-12-24T08:05:35.629667+00:00",
@@ -36648,20 +36585,6 @@
   "plain_overview": "Attackers are moving faster, using AI tools and flaws in everyday products like email, websites and identity systems. Quick checks of what we run can show where we may be exposed."
  },
  "runs": [
-  {
-   "at": "2026-12-12T08:05:23.517024+00:00",
-   "seconds": 90.5,
-   "stats": {
-    "ai_failed": 7,
-    "heuristic": 7
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
   {
    "at": "2026-12-12T13:05:20.801459+00:00",
    "seconds": 37.0,
@@ -37328,6 +37251,20 @@
    "stats": {
     "ai_failed": 9,
     "heuristic": 9
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-29T08:05:24.629850+00:00",
+   "seconds": 455.7,
+   "stats": {
+    "ai_failed": 10,
+    "heuristic": 10
    },
    "usage": {
     "cache_read_input_tokens": 0,
