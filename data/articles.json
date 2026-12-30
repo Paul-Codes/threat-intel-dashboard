@@ -2591,6 +2591,30 @@
    "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11"
   },
+  "1974534ce2f27fb1": {
+   "ai_failed": true,
+   "collected": "2026-12-30T13:05:39.366082+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-81735"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-30T08:22:42+00:00",
+   "source": "SecurityWeek",
+   "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/"
+  },
   "1a7aa26c3e9193a4": {
    "collected": "2026-11-30T20:16:51.739734+00:00",
    "extraction": {
@@ -3273,6 +3297,30 @@
    "source": "The Hacker News",
    "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
    "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+  },
+  "1f9dbd873b931ea4": {
+   "ai_failed": true,
+   "collected": "2026-12-30T13:05:38.438293+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-30T11:42:48+00:00",
+   "source": "The Hacker News",
+   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
   },
   "1fb003b9e78fd3a0": {
    "ai_failed": true,
@@ -8982,6 +9030,31 @@
    "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
    "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
   },
+  "459b36c1aa6ebbbd": {
+   "ai_failed": true,
+   "collected": "2026-12-30T13:05:39.165946+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-30T09:03:21+00:00",
+   "source": "SecurityWeek",
+   "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+   "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
+  },
   "4607a28f0db9feb5": {
    "ai_failed": true,
    "collected": "2026-12-21T18:05:39.935580+00:00",
@@ -9258,6 +9331,31 @@
    "source": "Bitdefender Labs",
    "title": "How AI Agents Become New Targets in GitHub Malware Campaign",
    "url": "https://www.bitdefender.com/en-us/blog/labs/how-ai-agents-become-new-targets-in-github-malware-campaign"
+  },
+  "4881809690097577": {
+   "ai_failed": true,
+   "collected": "2026-12-30T13:05:39.593703+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "technology"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-30T07:57:59+00:00",
+   "source": "The Hacker News",
+   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
   },
   "4895aa5a5bc0ae74": {
    "collected": "2026-11-30T20:17:01.489424+00:00",
@@ -14411,6 +14509,33 @@
    "source": "CISA Advisories",
    "title": "Elecbrakes EB2, VM1, ELBC2000",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02"
+  },
+  "74686739578c15d9": {
+   "ai_failed": true,
+   "collected": "2026-12-30T13:05:39.791792+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance",
+     "government",
+     "telecommunications"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-30T00:00:00+00:00",
+   "source": "The Record",
+   "title": "AI agents breached dozens of systems in Uzbekistan hacking campaign",
+   "url": "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan"
   },
   "747fb8ed275d27fa": {
    "ai_failed": true,
@@ -31712,6 +31837,31 @@
    "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
    "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
   },
+  "dcb2e3b1a51e7d89": {
+   "ai_failed": true,
+   "collected": "2026-12-30T13:05:38.960941+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "healthcare"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-30T09:06:43+00:00",
+   "source": "SecurityWeek",
+   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+  },
   "dcf404bafbf05c03": {
    "collected": "2026-12-03T08:30:24.334173+00:00",
    "extraction": {
@@ -37325,17 +37475,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-13T13:05:19.067301+00:00",
-   "seconds": 12.5,
-   "stats": {},
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-13T18:05:21.273553+00:00",
    "seconds": 22.5,
    "stats": {},
@@ -38004,6 +38143,20 @@
    "stats": {
     "ai_failed": 7,
     "heuristic": 7
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-30T13:05:33.763296+00:00",
+   "seconds": 290.9,
+   "stats": {
+    "ai_failed": 6,
+    "heuristic": 6
    },
    "usage": {
     "cache_read_input_tokens": 0,
