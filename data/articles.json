@@ -237,6 +237,30 @@
    "title": "Supporting the UK through the migration to post-quantum cryptography",
    "url": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography"
   },
+  "00f96adf4335455d": {
+   "ai_failed": true,
+   "collected": "2026-12-30T08:05:45.192862+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-149407"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-30T02:38:42+00:00",
+   "source": "The Hacker News",
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+  },
   "0187562893802501": {
    "ai_failed": true,
    "collected": "2026-12-17T13:05:27.535649+00:00",
@@ -835,6 +859,30 @@
    "title": "2026 CISO Salary Report: Company Size Matters More Than AI",
    "url": "https://www.securityweek.com/2026-ciso-salary-report-company-size-matters-more-than-ai/"
   },
+  "0a99f45f0242cd2b": {
+   "ai_failed": true,
+   "collected": "2026-12-30T08:05:45.534601+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T21:19:00+00:00",
+   "source": "The Record",
+   "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+   "url": "https://therecord.media/wyoming-state-government-cyberattacks"
+  },
   "0b45e1f95ce7d1d2": {
    "ai_failed": true,
    "collected": "2026-12-17T18:05:38.711484+00:00",
@@ -1126,6 +1174,34 @@
    "source": "SecurityWeek",
    "title": "Five European Airlines Disclose Customer Data Breaches",
    "url": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/"
+  },
+  "0def7276f8308b72": {
+   "ai_failed": true,
+   "collected": "2026-12-30T08:05:44.952296+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2020-15175",
+     "CVE-2026-149358",
+     "CVE-2026-161211",
+     "CVE-2026-46422",
+     "CVE-2026-52728"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-30T05:18:45+00:00",
+   "source": "The Hacker News",
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
   },
   "0e0d7bdcc4e24a02": {
    "collected": "2026-11-30T20:17:19.388361+00:00",
@@ -8955,6 +9031,55 @@
    "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
    "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/"
   },
+  "46ddb5d571c310ca": {
+   "ai_failed": true,
+   "collected": "2026-12-30T08:05:45.323066+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "TeamPCP"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "ShinyHunters"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "evidence": "",
+      "motivation": "unknown",
+      "name": "The Gentlemen"
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [
+     "Qilin"
+    ],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T23:17:21+00:00",
+   "source": "Krebs on Security",
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+  },
   "479426669976b6dd": {
    "ai_failed": true,
    "collected": "2026-12-18T18:05:51.086506+00:00",
@@ -14308,6 +14433,28 @@
    "source": "The Record",
    "title": "California lawmakers push aggressive new AI safety legislation",
    "url": "https://therecord.media/california-lawmakers-push-ai-safety-legislation"
+  },
+  "748fd4c2486bd800": {
+   "ai_failed": true,
+   "collected": "2026-12-30T08:05:45.731325+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T19:45:00+00:00",
+   "source": "The Record",
+   "title": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+   "url": "https://therecord.media/playstation-privacy-policy-ai"
   },
   "7533c27b713da020": {
    "collected": "2026-12-01T16:15:20.353795+00:00",
@@ -20388,6 +20535,32 @@
    "source": "CISA Advisories",
    "title": "Siemens debsbom",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18"
+  },
+  "984e0f749f6ff3ea": {
+   "ai_failed": true,
+   "collected": "2026-12-30T08:05:44.315655+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-30T07:23:20+00:00",
+   "source": "SecurityWeek",
+   "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
   },
   "986159cb20746ad4": {
    "ai_failed": true,
@@ -30789,6 +30962,33 @@
    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
    "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
   },
+  "d93225689c761ac0": {
+   "ai_failed": true,
+   "collected": "2026-12-30T08:05:45.867232+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2020-15175",
+     "CVE-2026-149358",
+     "CVE-2026-161211",
+     "CVE-2026-52728"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-29T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+  },
   "d9556e38583ac45e": {
    "ai_failed": true,
    "collected": "2026-12-10T08:05:28.381547+00:00",
@@ -37125,20 +37325,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-13T08:05:20.546653+00:00",
-   "seconds": 19.8,
-   "stats": {
-    "ai_failed": 1,
-    "heuristic": 1
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-13T13:05:19.067301+00:00",
    "seconds": 12.5,
    "stats": {},
@@ -37804,6 +37990,20 @@
    "stats": {
     "ai_failed": 11,
     "heuristic": 11
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-30T08:05:37.885963+00:00",
+   "seconds": 161.5,
+   "stats": {
+    "ai_failed": 7,
+    "heuristic": 7
    },
    "usage": {
     "cache_read_input_tokens": 0,
