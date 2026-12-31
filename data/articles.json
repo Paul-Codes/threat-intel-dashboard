@@ -2766,6 +2766,37 @@
    "title": "Webworm Suspected of Modifying SoftEther VPN to Evade Detection and Hide Remote Access",
    "url": "https://thehackernews.com/2026/11/webworm-suspected-of-modifying.html"
   },
+  "1ac00fd234086660": {
+   "ai_failed": true,
+   "collected": "2026-12-31T13:05:35.631765+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-107101",
+     "CVE-2026-107105",
+     "CVE-2026-13403",
+     "CVE-2026-149566",
+     "CVE-2026-160616",
+     "CVE-2026-160618",
+     "CVE-2026-160619",
+     "CVE-2026-94182"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-31T08:48:35+00:00",
+   "source": "The Hacker News",
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+  },
   "1ac1c1c88ca960d7": {
    "ai_failed": true,
    "collected": "2026-12-14T13:05:28.258395+00:00",
@@ -7740,59 +7771,6 @@
    "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
    "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
   },
-  "3b1ebac31945534a": {
-   "collected": "2026-11-30T20:17:35.719317+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [],
-    "countries": [
-     "United Kingdom"
-    ],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "web application"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "yes"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "government",
-     "travel"
-    ],
-    "severity": "low",
-    "summary": "Consumer-awareness article on the risks of uploading passports and IDs online, citing a May 2026 exposure of at least 100,000 passports and selfies via the UK Visa Portal and a leak affecting nearly one million cannabis users. It advises verifying domains, limiting shared data, and responding to breaches, and warns of fake visa sites and risks around age-verification providers.",
-    "techniques": [
-     {
-      "attack_id": "T1566",
-      "behaviour": "Phishing links and copycat visa/travel permit sites harvesting personal and financial details"
-     }
-    ],
-    "victims": [
-     {
-      "country": "United Kingdom",
-      "organisation": "UK Visa Portal users",
-      "sector": "government"
-     },
-     {
-      "country": "",
-      "organisation": "Cannabis users whose data was leaked",
-      "sector": "cannabis"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-16T09:55:00+00:00",
-   "source": "ESET WeLiveSecurity",
-   "title": "Is it safe to upload my passport or ID online?",
-   "url": "https://www.welivesecurity.com/en/privacy/is-it-safe-upload-passport-id-online/"
-  },
   "3b48333c6fea5a89": {
    "ai_failed": true,
    "collected": "2026-12-21T18:05:42.110830+00:00",
@@ -8194,31 +8172,6 @@
    "title": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
    "url": "https://therecord.media/uk-labor-party-data-breach"
   },
-  "3ebe09507b22f139": {
-   "ai_failed": true,
-   "collected": "2026-12-21T18:05:49.020153+00:00",
-   "extraction": {
-    "actors": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "relevant": true,
-    "sectors": [
-     "finance",
-     "government"
-    ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
-   },
-   "kind": "research",
-   "method": "heuristic",
-   "published": "2026-11-16T09:55:00+00:00",
-   "source": "ESET WeLiveSecurity",
-   "title": "Is it safe to upload my passport or ID online?",
-   "url": "https://www.eset.com/blog/en/home-topics/privacy-and-identity-protection/is-it-safe-upload-passport-id-online/"
-  },
   "3f6682cf94420c03": {
    "collected": "2026-11-30T20:17:29.679074+00:00",
    "extraction": {
@@ -8419,6 +8372,33 @@
    "source": "SecurityWeek",
    "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
    "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
+  },
+  "419584889c105b17": {
+   "ai_failed": true,
+   "collected": "2026-12-31T13:05:34.081497+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education",
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-31T11:00:00+00:00",
+   "source": "The Record",
+   "title": "European banks shut off online services as cyberattacks surge",
+   "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
   },
   "419ae3acbec37035": {
    "collected": "2026-12-01T15:13:05.411212+00:00",
@@ -16977,30 +16957,6 @@
    "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
    "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/"
   },
-  "838a6f001091cd3b": {
-   "ai_failed": true,
-   "collected": "2026-12-21T18:05:48.785956+00:00",
-   "extraction": {
-    "actors": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "relevant": true,
-    "sectors": [
-     "defense"
-    ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
-   },
-   "kind": "research",
-   "method": "heuristic",
-   "published": "2026-11-16T10:00:00+00:00",
-   "source": "ESET WeLiveSecurity",
-   "title": "How AI is changing cyber attribution, and what SOCs should do next",
-   "url": "https://www.eset.com/blog/en/business-topics/threat-intelligence/ai-cyber-attribution-soc-defense/"
-  },
   "83ae15a09ba91b51": {
    "ai_failed": true,
    "collected": "2026-12-22T13:05:31.222582+00:00",
@@ -22408,6 +22364,36 @@
    "title": "Siemens COMOS",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07"
   },
+  "9de55f857dcec9a4": {
+   "ai_failed": true,
+   "collected": "2026-12-31T13:05:34.358012+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-159651"
+    ],
+    "iocs": [],
+    "malware": [
+     "Chaos"
+    ],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "education",
+     "healthcare"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-31T10:47:21+00:00",
+   "source": "SecurityWeek",
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/"
+  },
   "9def35a31bcaf6d1": {
    "ai_failed": true,
    "collected": "2026-12-12T08:05:29.706890+00:00",
@@ -25111,6 +25097,30 @@
    "source": "The Hacker News",
    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
    "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+  },
+  "b0f0f1532c1e61d3": {
+   "ai_failed": true,
+   "collected": "2026-12-31T13:05:35.950404+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-31T08:34:19+00:00",
+   "source": "The Hacker News",
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
   },
   "b1fc74a6628a0ef6": {
    "collected": "2026-11-30T20:16:43.124828+00:00",
@@ -28439,6 +28449,28 @@
    "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
    "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
   },
+  "c925fe82a2abeb49": {
+   "ai_failed": true,
+   "collected": "2026-12-31T13:05:33.329115+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-31T11:54:01+00:00",
+   "source": "The Hacker News",
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+  },
   "c947e45330307adf": {
    "collected": "2026-12-02T08:48:45.858201+00:00",
    "extraction": {
@@ -30566,6 +30598,34 @@
    "title": "Siemens Industrial Edge",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06"
   },
+  "d3b684888db88531": {
+   "ai_failed": true,
+   "collected": "2026-12-31T13:05:34.630999+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2026-123890",
+     "CVE-2026-123903",
+     "CVE-2026-149566"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "telecommunications"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-31T10:30:44+00:00",
+   "source": "SecurityWeek",
+   "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
+  },
   "d3d95ed5dab4dd97": {
    "collected": "2026-12-07T13:05:29.937958+00:00",
    "extraction": {
@@ -31016,6 +31076,32 @@
    "source": "The Record",
    "title": "DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment",
    "url": "https://therecord.media/artificial-intelligence-doj-regulation"
+  },
+  "d5d62ae2917e83a3": {
+   "ai_failed": true,
+   "collected": "2026-12-31T13:05:36.201045+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "education",
+     "finance",
+     "government"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-31T08:33:19+00:00",
+   "source": "SecurityWeek",
+   "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+   "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/"
   },
   "d5dcffe004b1997e": {
    "ai_failed": true,
@@ -32775,6 +32861,28 @@
    "title": "European cyber sovereignty takes a practical step forward via a digital procurement mechanism",
    "url": "https://www.eset.com/blog/en/business-topics/compliance-and-regulations/digital-sovereignty-dutch-eset-agreement/"
   },
+  "e18599940cbb95dc": {
+   "ai_failed": true,
+   "collected": "2026-12-31T13:05:35.293314+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-31T08:51:31+00:00",
+   "source": "The Hacker News",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+  },
   "e1d559ef09a52fd4": {
    "collected": "2026-12-04T07:17:54.437316+00:00",
    "extraction": {
@@ -33459,6 +33567,31 @@
    "source": "The Record",
    "title": "USPS says it contained cyberattack after finding suspicious activity on servers",
    "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
+  },
+  "e539d5c89f970747": {
+   "ai_failed": true,
+   "collected": "2026-12-31T13:05:34.971547+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "telecommunications"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-31T10:11:07+00:00",
+   "source": "SecurityWeek",
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/"
   },
   "e5428efaa32ff5ab": {
    "ai_failed": true,
@@ -37724,7 +37857,7 @@
     ],
     "detail": "Attackers began exploiting CVE-2026-125812 in WP Rocket 3.15 through 3.24.1 six days after the 3.24.2 patch. Patchstack saw tens of thousands of blocked attempts on one day from several independent operators.",
     "facts": {
-     "attacks": true,
+     "attacks": false,
      "cisa": false,
      "code": true,
      "ransomware": false
@@ -37735,7 +37868,7 @@
     "severity": "critical",
     "story_id": "8704d1021947f4b3",
     "title": "WP Rocket flaw exploited within six days of patch",
-    "urgency": "today"
+    "urgency": "week"
    }
   ],
   "overview": "CISA says AI-driven offensive frameworks such as Artex and Cairn are being used against government and critical infrastructure, speeding up intrusions. Several actively exploited flaws hit widely used internet-facing products: Exchange (no patch yet), Drupal, Azure API Management, PingIDM, Mitel MiCollab and WP Rocket. Common threads are fast exploitation after disclosure, credential and session theft, and attacks that skip malware in favour of native tools.",
@@ -37743,20 +37876,6 @@
   "plain_overview": "Attackers are moving faster, using AI tools and flaws in everyday products like email, websites and identity systems. Quick checks of what we run can show where we may be exposed."
  },
  "runs": [
-  {
-   "at": "2026-12-14T13:05:23.091025+00:00",
-   "seconds": 56.5,
-   "stats": {
-    "ai_failed": 14,
-    "heuristic": 14
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
   {
    "at": "2026-12-14T18:05:22.187475+00:00",
    "seconds": 335.3,
@@ -38432,6 +38551,20 @@
    "stats": {
     "ai_failed": 11,
     "heuristic": 11
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-31T13:05:26.570406+00:00",
+   "seconds": 363.1,
+   "stats": {
+    "ai_failed": 9,
+    "heuristic": 9
    },
    "usage": {
     "cache_read_input_tokens": 0,
