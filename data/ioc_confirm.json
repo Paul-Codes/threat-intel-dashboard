@@ -96,18 +96,6 @@
 },
 "otx_checked": "2026-12-30T18:12:48.410917+00:00"
 },
-"domain:ad-track.live": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-24T13:14:07.357509+00:00",
-"otx": {
-"pulses": 6,
-"url": "https://otx.alienvault.com/indicator/domain/ad-track.live"
-},
-"otx_checked": "2026-12-30T18:12:49.109515+00:00"
-},
 "domain:top.argshipgis.com": {
 "vendor": null,
 "threatfox": {

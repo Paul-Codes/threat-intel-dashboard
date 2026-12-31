@@ -11588,6 +11588,34 @@
    "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
    "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
   },
+  "5cb83b5e52860afb": {
+   "ai_failed": true,
+   "collected": "2026-12-31T18:05:30.634512+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [
+     "CVE-2013-5948",
+     "CVE-2020-8515",
+     "CVE-2021-41653"
+    ],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense"
+    ],
+    "severity": "medium",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "research",
+   "method": "heuristic",
+   "published": "2026-12-31T15:00:31+00:00",
+   "source": "Unit 42",
+   "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+   "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/"
+  },
   "5d21b2cf1a703a16": {
    "ai_failed": true,
    "collected": "2026-12-21T13:05:35.450108+00:00",
@@ -16035,31 +16063,6 @@
    "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
    "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
   },
-  "7d25045ea56773db": {
-   "ai_failed": true,
-   "collected": "2026-12-21T18:05:48.509337+00:00",
-   "extraction": {
-    "actors": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "relevant": true,
-    "sectors": [
-     "defense",
-     "manufacturing"
-    ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
-   },
-   "kind": "research",
-   "method": "heuristic",
-   "published": "2026-11-16T13:35:13+00:00",
-   "source": "ESET WeLiveSecurity",
-   "title": "AI-equipped red teams vs cybersecurity platforms at NATO Crossed Swords 2026",
-   "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/nato-crossed-swords-2026/"
-  },
   "7da7fdd2dbb6e455": {
    "ai_failed": true,
    "collected": "2026-12-08T18:05:34.943202+00:00",
@@ -20479,6 +20482,28 @@
    "source": "The Record",
    "title": "Chrome to ditch widely used cryptography as rumors of ‘break’ circulate",
    "url": "https://therecord.media/cryptography-google-chrome-security"
+  },
+  "96396d344e9c6004": {
+   "ai_failed": true,
+   "collected": "2026-12-31T18:05:30.086773+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-31T15:17:26+00:00",
+   "source": "The Hacker News",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html"
   },
   "9643fec95523c772": {
    "ai_failed": true,
@@ -25778,121 +25803,6 @@
    "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
    "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
   },
-  "b5e1ece521f345a8": {
-   "collected": "2026-11-30T20:17:35.541064+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": "China",
-      "attribution": "suspected",
-      "evidence": "a PRC-nexus group was developing its own automated attack framework for likely use in cyber espionage operations",
-      "motivation": "espionage",
-      "name": "PRC-nexus espionage group (unnamed)"
-     }
-    ],
-    "affected": [
-     {
-      "product": "WordPress web applications (e.g., Spectra plugin)",
-      "vendor": "",
-      "versions": ""
-     }
-    ],
-    "countries": [
-     "United States",
-     "France"
-    ],
-    "cves": [],
-    "iocs": [],
-    "malware": [
-     "ARTEX",
-     "CAIRN",
-     "CyberStrikeAI",
-     "PentAGI",
-     "HexStrike AI",
-     "exploit_agent",
-     "ZeroHollow",
-     "Agent Zero",
-     "LLM Mixers"
-    ],
-    "platforms": [
-     "web application",
-     "Linux"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [
-     "Asia-Pacific",
-     "Europe",
-     "North America"
-    ],
-    "relevant": true,
-    "sectors": [
-     "aerospace",
-     "media and entertainment",
-     "education"
-    ],
-    "severity": "high",
-    "summary": "GTIG reports threat actors are now using open source multi-agent pentesting frameworks (CAIRN, PentAGI, CyberStrikeAI, HexStrike AI, ARTEX) and LLM pipelines to automate intrusions and n-day exploitation, including the first observed fully automated vulnerability discovery and exploitation framework (exploit_agent) with no human in the loop. Other trends include LLMJacking monetization, LLM use in information operations, and espionage supply chain abuse of coding assistant configurations.",
-    "techniques": [
-     {
-      "attack_id": "T1595.002",
-      "behaviour": "Systematic reconnaissance and vulnerability scanning using PentAGI-based platform"
-     },
-     {
-      "attack_id": "T1190",
-      "behaviour": "Automated exploitation of n-day vulnerabilities in internet-facing servers"
-     },
-     {
-      "attack_id": "T1505.003",
-      "behaviour": "Installing webshells and removing other attackers' webshells"
-     },
-     {
-      "attack_id": "T1110",
-      "behaviour": "Brute-forcing as post-compromise activity"
-     },
-     {
-      "attack_id": "T1588.005",
-      "behaviour": "Use of LLMs for exploit development"
-     },
-     {
-      "attack_id": "T1496",
-      "behaviour": "LLMJacking: stealing LLM credentials and cloud resources for resale"
-     }
-    ],
-    "victims": [
-     {
-      "country": "United States",
-      "organisation": "Aerospace sector targets",
-      "sector": "aerospace"
-     },
-     {
-      "country": "France",
-      "organisation": "French media and entertainment websites",
-      "sector": "media and entertainment"
-     },
-     {
-      "country": "France",
-      "organisation": "French education sector websites",
-      "sector": "education"
-     },
-     {
-      "country": "",
-      "organisation": "Wide range of organizations in Asia",
-      "sector": "various"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-16T14:00:00+00:00",
-   "source": "Google Threat Intelligence",
-   "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
-   "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold/"
-  },
   "b602cb807d4eb619": {
    "ai_failed": true,
    "collected": "2026-12-10T18:05:28.157220+00:00",
@@ -27703,6 +27613,33 @@
    "source": "SecurityWeek",
    "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
    "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/"
+  },
+  "c2f91f5b1a53cf92": {
+   "ai_failed": true,
+   "collected": "2026-12-31T18:05:31.072035+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "defense",
+     "finance",
+     "government",
+     "manufacturing"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-31T14:15:00+00:00",
+   "source": "The Record",
+   "title": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+   "url": "https://therecord.media/france-cyberattacks-website-offline"
   },
   "c36d7b0e99efeb5c": {
    "ai_failed": true,
@@ -30153,6 +30090,28 @@
    "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
    "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
   },
+  "d16b2ade6a70e3ac": {
+   "ai_failed": true,
+   "collected": "2026-12-31T18:05:31.312890+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-31T13:15:00+00:00",
+   "source": "The Record",
+   "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+   "url": "https://therecord.media/spain-football-rfef-cyberattack"
+  },
   "d17ec65392a223ed": {
    "collected": "2026-12-08T13:05:59.179578+00:00",
    "extraction": {
@@ -31126,6 +31085,31 @@
    "source": "The Hacker News",
    "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
    "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+  },
+  "d5f6fd2bba180c2a": {
+   "ai_failed": true,
+   "collected": "2026-12-31T18:05:30.856665+00:00",
+   "extraction": {
+    "actors": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "relevant": true,
+    "sectors": [
+     "retail",
+     "transportation"
+    ],
+    "severity": "low",
+    "summary": "",
+    "techniques": []
+   },
+   "kind": "news",
+   "method": "heuristic",
+   "published": "2026-12-31T14:37:00+00:00",
+   "source": "The Record",
+   "title": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+   "url": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom"
   },
   "d6014188e611e5ae": {
    "ai_failed": true,
@@ -37877,20 +37861,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-14T18:05:22.187475+00:00",
-   "seconds": 335.3,
-   "stats": {
-    "ai_failed": 15,
-    "heuristic": 15
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-15T08:05:17.006183+00:00",
    "seconds": 32.4,
    "stats": {
@@ -38565,6 +38535,20 @@
    "stats": {
     "ai_failed": 9,
     "heuristic": 9
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+   }
+  },
+  {
+   "at": "2026-12-31T18:05:23.317852+00:00",
+   "seconds": 420.4,
+   "stats": {
+    "ai_failed": 5,
+    "heuristic": 5
    },
    "usage": {
     "cache_read_input_tokens": 0,
