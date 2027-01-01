@@ -427,6 +427,40 @@
    "title": "Critical Java Vulnerability Requires Immediate Patching",
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching"
   },
+  "051f01863b5e8939": {
+   "collected": "2027-01-01T08:05:50.707722+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [
+     "United States"
+    ],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "medium",
+    "summary": "CISA added one vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog based on evidence of active exploitation, though the notice does not name the CVE or product. The notice also references BOD 26-04, which requires FCEB agencies to prioritize rapid remediation of KEV vulnerabilities on publicly exposed assets that grant total control.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2026-12-31T12:00:00+00:00",
+   "source": "CISA Advisories",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
+  },
   "0521ad76d947cd04": {
    "ai_failed": true,
    "collected": "2026-12-21T18:05:41.597469+00:00",
@@ -5390,6 +5424,67 @@
    "title": "2026-028: Critical Vulnerability in Cisco ASA and FTD",
    "url": "https://cert.europa.eu/publications/security-advisories/2026-028/"
   },
+  "2d88ff376e3e4e68": {
+   "collected": "2027-01-01T08:05:34.518016+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Zapier platform (Looker analytics, Zap configurations)",
+      "vendor": "Zapier",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "SaaS"
+    ],
+    "preconditions": {
+     "auth_required": "yes",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "technology",
+     "SaaS"
+    ],
+    "severity": "high",
+    "summary": "An unauthorized third party used a compromised Zapier team member's account to access Looker and query customer records and Zap configuration data between March 30 and July 27, 2026, potentially exposing API keys and tokens entered directly into Zap steps. Zapier revoked access, enforced SSO and MFA, and released a credential cleanup tool; related breaches at Datadog, Zoho, and ScyllaDB/Crypto.com were also noted.",
+    "techniques": [
+     {
+      "attack_id": "T1078",
+      "behaviour": "Used a Zapier team member's account to access Looker and abuse its existing permissions"
+     },
+     {
+      "attack_id": "T1213",
+      "behaviour": "Queried customer records and Zap configuration data in the analytics tool"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Zapier",
+      "sector": "technology"
+     },
+     {
+      "country": "",
+      "organisation": "Zapier customers",
+      "sector": "technology"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2027-01-01T06:54:38+00:00",
+   "source": "The Hacker News",
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+  },
   "2da8441cf1ff46d0": {
    "ai_failed": true,
    "collected": "2026-12-09T08:05:29.419770+00:00",
@@ -5832,149 +5927,6 @@
    "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
    "url": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/"
   },
-  "3099ffeb8eda387c": {
-   "collected": "2026-11-30T20:17:33.645864+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Microsoft 365",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Exchange Online",
-      "vendor": "Microsoft",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [],
-    "iocs": [
-     {
-      "role": "phishing",
-      "type": "domain",
-      "value": "moments-notice[.]com"
-     },
-     {
-      "role": "phishing",
-      "type": "domain",
-      "value": "planetmaison[.]com"
-     },
-     {
-      "role": "phishing",
-      "type": "domain",
-      "value": "em4493[.]moments-notice[.]com"
-     },
-     {
-      "role": "phishing",
-      "type": "domain",
-      "value": "newbooker[.]com"
-     },
-     {
-      "role": "phishing",
-      "type": "domain",
-      "value": "em[.]newbooker[.]com"
-     },
-     {
-      "role": "phishing",
-      "type": "domain",
-      "value": "url[.]newbooker[.]com"
-     },
-     {
-      "role": "phishing",
-      "type": "domain",
-      "value": "url7489[.]newbooker[.]com"
-     },
-     {
-      "role": "compromised_or_legitimate",
-      "type": "domain",
-      "value": "u113727626[.]ct[.]sendgrid[.]net"
-     },
-     {
-      "role": "compromised_or_legitimate",
-      "type": "domain",
-      "value": "u118254266[.]ct[.]sendgrid[.]net"
-     },
-     {
-      "role": "compromised_or_legitimate",
-      "type": "domain",
-      "value": "u118250677[.]ct[.]sendgrid[.]net"
-     },
-     {
-      "role": "phishing",
-      "type": "domain",
-      "value": "reallifeaccounting[.]com"
-     },
-     {
-      "role": "phishing",
-      "type": "domain",
-      "value": "outagefixed[.]sbs"
-     },
-     {
-      "role": "phishing",
-      "type": "domain",
-      "value": "outagerestored[.]sbs"
-     },
-     {
-      "role": "phishing",
-      "type": "url",
-      "value": "hxxps://reallifeaccounting[.]com/themelist0[.]html"
-     },
-     {
-      "role": "phishing",
-      "type": "url",
-      "value": "hxxps://outagerestored[.]sbs/topics_pxyk/themelist0[.]html"
-     },
-     {
-      "role": "unknown",
-      "type": "ip",
-      "value": "162[.]120[.]17[.]69:8080"
-     }
-    ],
-    "malware": [],
-    "platforms": [
-     "Microsoft 365"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "unknown",
-     "user_interaction": "yes"
-    },
-    "regions": [
-     "Worldwide"
-    ],
-    "relevant": true,
-    "sectors": [
-     "multiple sectors"
-    ],
-    "severity": "medium",
-    "summary": "On November 13, 2026, Microsoft observed a high-volume phishing campaign using fake Microsoft 365 outage/service-health notices claiming held emails would be deleted within 24 hours, directing users to off-brand destinations such as reallifeaccounting[.]com. Microsoft assesses it as likely credential phishing but found no evidence of credential capture or malware delivery, and has not attributed it to a named actor.",
-    "techniques": [
-     {
-      "attack_id": "T1566.002",
-      "behaviour": "Phishing emails with malicious links disguised as Microsoft 365 service-health notifications"
-     },
-     {
-      "attack_id": "T1036",
-      "behaviour": "Impersonating Microsoft 365 service-health notices with randomized subjects and display names"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Organizations across multiple sectors worldwide",
-      "sector": "multiple"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-17T00:08:41+00:00",
-   "source": "Microsoft Security",
-   "title": "High volume phishing campaign uses Microsoft 365 outage lures to target multiple industry sectors",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/16/high-volume-phishing-campaign-uses-microsoft-365-outage-lures-target-multiple-industry-sectors-2/"
-  },
   "30b0043abb032814": {
    "ai_failed": true,
    "collected": "2026-12-21T18:05:40.246905+00:00",
@@ -6082,171 +6034,6 @@
    "source": "ESET WeLiveSecurity",
    "title": "Your supplier was breached. Now what?",
    "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/supplier-data-breach-response/"
-  },
-  "319b78cde3f8d11c": {
-   "collected": "2026-11-30T20:17:33.587399+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "MeshCentral Agent",
-      "vendor": "MeshCentral",
-      "versions": ""
-     },
-     {
-      "product": "SharePoint",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "GitHub",
-      "vendor": "GitHub",
-      "versions": ""
-     },
-     {
-      "product": "Ably",
-      "vendor": "Ably",
-      "versions": ""
-     }
-    ],
-    "countries": [
-     "Taiwan"
-    ],
-    "cves": [],
-    "iocs": [
-     {
-      "role": "c2",
-      "type": "url",
-      "value": "wss://27.102.66[.]162:443/agent.ashx"
-     },
-     {
-      "role": "c2",
-      "type": "ip",
-      "value": "27.102.66[.]162"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "74b025084026d8d9a64661bf995d835b"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "14ec33ea808e697870d00c5e434c2952"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "552f0a9cc5fc3755721fa49be05e8035"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "e9d4081fac4a5111e6856f333d490439"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "3896d44bc6d517291c60ee3f70543a31"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "b930fb3ab14fe45b378d5acfa6e0a763"
-     },
-     {
-      "role": "payload_delivery",
-      "type": "hash",
-      "value": "6a54f8008ee659b6923abf5dba2b2cc1"
-     },
-     {
-      "role": "c2",
-      "type": "url",
-      "value": "/repos/LatonyCharnleyaW/Havo"
-     },
-     {
-      "role": "c2",
-      "type": "url",
-      "value": "/repos/LatonyCharnleyaW/Trix"
-     }
-    ],
-    "malware": [
-     "GitDoor",
-     "GraphDoor",
-     "MeshAgent",
-     "Erfrp"
-    ],
-    "platforms": [
-     "Windows",
-     "SaaS"
-    ],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [
-     "Asia",
-     "Africa"
-    ],
-    "relevant": true,
-    "sectors": [
-     "government"
-    ],
-    "severity": "high",
-    "summary": "Kaspersky describes Operation ShadowCloud, an active campaign that abuses MeshAgent/MeshCentral to deploy the GitDoor and GraphDoor backdoors, which use GitHub, SharePoint and Ably for C2. Victims are mainly government organizations in Asia and Africa, with DLL sideloading loaders, in-memory shellcode and plug-ins; Part 2 reportedly points to Chinese-speaking groups.",
-    "techniques": [
-     {
-      "attack_id": "T1574.002",
-      "behaviour": "DLL sideloading via legitimate binaries (Sandboxie start.exe, python, javaw, zoomit)"
-     },
-     {
-      "attack_id": "T1102",
-      "behaviour": "C2 over legitimate web services (GitHub, SharePoint, Ably)"
-     },
-     {
-      "attack_id": "T1219",
-      "behaviour": "Abuse of MeshCentral remote access agent"
-     },
-     {
-      "attack_id": "T1055",
-      "behaviour": "In-memory shellcode injection and reflective loading of backdoor"
-     },
-     {
-      "attack_id": "T1027",
-      "behaviour": "Encrypted payloads (RC4/XOR/Base64), control flow flattening, API hashing"
-     },
-     {
-      "attack_id": "T1105",
-      "behaviour": "Agent drops loader, legitimate binary and encrypted payload"
-     },
-     {
-      "attack_id": "T1543.003",
-      "behaviour": "Legitimate binary started as a Windows service"
-     },
-     {
-      "attack_id": "T1082",
-      "behaviour": "Collects victim system information"
-     },
-     {
-      "attack_id": "T1090",
-      "behaviour": "Modified Erfrp proxy and Ably channel proxy plug-ins"
-     }
-    ],
-    "victims": [
-     {
-      "country": "Taiwan",
-      "organisation": "Government organizations in Asia and Africa (unnamed)",
-      "sector": "government"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-17T08:00:37+00:00",
-   "source": "Securelist",
-   "title": "Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 1",
-   "url": "https://securelist.com/operation-shadowcloud-gitdoor/122004/"
   },
   "31afdc96e80bb016": {
    "collected": "2026-11-30T20:17:24.917722+00:00",
@@ -17876,6 +17663,144 @@
    "title": "Exploits and vulnerabilities in Q3 2026",
    "url": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/"
   },
+  "888326b900ea602f": {
+   "collected": "2027-01-01T08:05:41.902167+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "confirmed",
+      "evidence": "The attack was attributed to the ShinyHunters extortion group.",
+      "motivation": "financial",
+      "name": "ShinyHunters"
+     },
+     {
+      "aliases": [],
+      "attributed_country": null,
+      "attribution": "confirmed",
+      "evidence": "An actor using the handle \"dlresv\" has published a database dump of Voided, an English-language cracking forum.",
+      "motivation": "unknown",
+      "name": "dlresv"
+     }
+    ],
+    "affected": [
+     {
+      "product": "post-quantum migration library",
+      "vendor": "RISC Zero",
+      "versions": ""
+     },
+     {
+      "product": "BoringSSL certificate validation",
+      "vendor": "Apple",
+      "versions": "devices lacking December 21 updates"
+     },
+     {
+      "product": "OpenSSH",
+      "vendor": "OpenSSH",
+      "versions": "before 10.7"
+     },
+     {
+      "product": "third-party plugins",
+      "vendor": "MyBB",
+      "versions": ""
+     }
+    ],
+    "countries": [
+     "United States",
+     "Myanmar"
+    ],
+    "cves": [
+     "CVE-2026-114015"
+    ],
+    "iocs": [],
+    "malware": [
+     "PHANTOMPULSE",
+     "SnowSoul",
+     "QingLong",
+     "United Legion",
+     "Prince-Ransomware"
+    ],
+    "platforms": [
+     "Windows",
+     "Android",
+     "iOS",
+     "macOS",
+     "web application",
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "yes",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "cryptocurrency",
+     "government",
+     "law enforcement"
+    ],
+    "severity": "high",
+    "summary": "Weekly roundup covering a $36M Bittensor theft via a RISC Zero post-quantum migration flaw, a Microsoft-impersonating browser extension campaign targeting financial accounts, record OpenSSH 10.7 fixes, and an FBI breach attributed to ShinyHunters exposing 100,000 people's records. It also covers the PHANTOMPULSE backdoor update, a Voided forum dump, related ransomware families (SnowSoul, QingLong, United Legion), and a new instruction rotsquatting supply chain risk for AI agents.",
+    "techniques": [
+     {
+      "attack_id": "T1176",
+      "behaviour": "Malicious browser extension harvests data and enables remote control"
+     },
+     {
+      "attack_id": "T1036",
+      "behaviour": "Impersonating Microsoft software with forged metadata and component names"
+     },
+     {
+      "attack_id": "T1059.001",
+      "behaviour": "Persistent PowerShell runspace in PHANTOMPULSE backdoor"
+     },
+     {
+      "attack_id": "T1486",
+      "behaviour": "Ransomware encrypting files"
+     },
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploited flaw in RISC Zero library to take over Bittensor accounts"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Bittensor (Opentensor Foundation)",
+      "sector": "cryptocurrency"
+     },
+     {
+      "country": "United States",
+      "organisation": "Federal Bureau of Investigation",
+      "sector": "government"
+     },
+     {
+      "country": "",
+      "organisation": "Voided forum",
+      "sector": "cybercrime forum"
+     },
+     {
+      "country": "",
+      "organisation": "DarkForums",
+      "sector": "cybercrime forum"
+     },
+     {
+      "country": "",
+      "organisation": "Individuals in financial and cryptocurrency sectors targeted by PHANTOMPULSE",
+      "sector": "finance"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2027-01-01T02:03:26+00:00",
+   "source": "The Hacker News",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
+  },
   "888ac6df2541e040": {
    "collected": "2026-12-02T08:49:09.149834+00:00",
    "extraction": {
@@ -18058,6 +17983,74 @@
    "source": "SecurityWeek",
    "title": "Redis Development Systems Hacked, Customer Data Exposed",
    "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
+  },
+  "8b38d9f6c3104150": {
+   "collected": "2027-01-01T08:05:37.847731+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "HaloPSA",
+      "vendor": "Halo Service Solutions",
+      "versions": "Unpatched self-hosted instances; fixed in 2.250.115 (stable) and 2.264.9 (beta)"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-160777"
+    ],
+    "iocs": [],
+    "malware": [
+     "ARTEX"
+    ],
+    "platforms": [
+     "web application",
+     "SaaS"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "government"
+    ],
+    "severity": "high",
+    "summary": "CISA added the HaloPSA authentication bypass/SQL execution flaw CVE-2026-160777 (Halo2Shell) to its KEV catalog after Halo confirmed exploitation of unpatched self-hosted instances, with a federal patch deadline of January 3, 2027. Halo also reports widespread automated scanning using agentic offensive frameworks like ARTEX, and Lupovis observed a separate earlier targeting of a Halo tenant via ticket creation.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploiting unauthenticated /api/Tickets endpoint in HaloPSA to run attacker-controlled SQL"
+     },
+     {
+      "attack_id": "T1595",
+      "behaviour": "Widespread automated scanning of the platform using agentic offensive frameworks like ARTEX"
+     },
+     {
+      "attack_id": "T1098",
+      "behaviour": "Creating Administrator API application and resetting administrator passwords"
+     },
+     {
+      "attack_id": "T1485",
+      "behaviour": "Deleting tickets"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Self-hosted HaloPSA customers with unpatched instances",
+      "sector": "IT services / professional services automation"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2027-01-01T05:47:13+00:00",
+   "source": "The Hacker News",
+   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
   },
   "8ba2d9ec8f472eba": {
    "collected": "2026-11-30T20:16:44.735164+00:00",
@@ -28984,128 +28977,6 @@
    "title": "International Bank of Commerce says hackers stole customer data before extortion threat",
    "url": "https://therecord.media/texas-bank-cyberattack-ransomware"
   },
-  "ccf02002c5acae85": {
-   "collected": "2026-11-30T20:17:34.096312+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [
-       "REF7707",
-       "Earth Alux",
-       "Ink Dragon"
-      ],
-      "attributed_country": null,
-      "attribution": "confirmed",
-      "evidence": "Unit 42 has uncovered a multi-stage cyberespionage campaign that has been targeting Southeast Asian government entities since at least July 2025.",
-      "motivation": "espionage",
-      "name": "TGR-STA-0049"
-     }
-    ],
-    "affected": [
-     {
-      "product": "Exchange Server",
-      "vendor": "Microsoft",
-      "versions": ""
-     }
-    ],
-    "countries": [
-     "Myanmar"
-    ],
-    "cves": [],
-    "iocs": [],
-    "malware": [
-     "PerfectPioneer RAT",
-     "KUKURAT",
-     "Squidoor",
-     "FINALDRAFT",
-     "ASPXSpy",
-     "Godzilla",
-     "Bysunue.aspx",
-     "Suo5"
-    ],
-    "platforms": [
-     "Windows",
-     "Linux"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "yes"
-    },
-    "regions": [
-     "Southeast Asia"
-    ],
-    "relevant": true,
-    "sectors": [
-     "government"
-    ],
-    "severity": "high",
-    "summary": "Unit 42 reports a cyberespionage campaign (TGR-STA-0049) targeting Southeast Asian government entities since at least July 2025, using two new custom Go-based RATs, PerfectPioneer and KUKURAT, which communicate with C2 over HTTP/3 (QUIC). Initial access is mainly through exploitation of unpatched Exchange and web servers to deploy web shells, with phishing using decoy PDFs and lookalike government domains as a secondary vector.",
-    "techniques": [
-     {
-      "attack_id": "T1190",
-      "behaviour": "Exploiting vulnerable, unpatched Microsoft Exchange and web servers"
-     },
-     {
-      "attack_id": "T1505.003",
-      "behaviour": "Deploying web shells such as ASPXSpy, Godzilla and Suo5"
-     },
-     {
-      "attack_id": "T1566",
-      "behaviour": "Phishing with decoy PDFs and lookalike domains"
-     },
-     {
-      "attack_id": "T1574.002",
-      "behaviour": "DLL side-loading with a modified legitimate executable"
-     },
-     {
-      "attack_id": "T1573",
-      "behaviour": "Encrypted HTTP/3 (QUIC) C2 communications"
-     },
-     {
-      "attack_id": "T1095",
-      "behaviour": "C2 over UDP-based QUIC with HTTP/2 fallback"
-     },
-     {
-      "attack_id": "T1056.001",
-      "behaviour": "Keylogging"
-     },
-     {
-      "attack_id": "T1090",
-      "behaviour": "SOCKS5 proxy"
-     },
-     {
-      "attack_id": "T1113",
-      "behaviour": "Screenshot capture"
-     },
-     {
-      "attack_id": "T1055",
-      "behaviour": "Code injection using VirtualAllocEx, WriteProcessMemory and CreateRemoteThread"
-     },
-     {
-      "attack_id": "T1036",
-      "behaviour": "Executables disguised as PDF files and decoy installers"
-     },
-     {
-      "attack_id": "T1027",
-      "behaviour": "XOR-encrypted shellcode embedded in a tampered executable"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Southeast Asian government entities",
-      "sector": "government"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-16T23:00:55+00:00",
-   "source": "Unit 42",
-   "title": "QUIC and Covert: Novel HTTP/3-Powered RATs Target Southeast Asian Governments",
-   "url": "https://unit42.paloaltonetworks.com/custom-rats-target-southeast-asia-governments/"
-  },
   "cd9801a52dabaa4b": {
    "collected": "2026-12-03T08:28:58.773184+00:00",
    "extraction": {
@@ -31466,6 +31337,36 @@
    "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
    "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
   },
+  "d8e15388f7396912": {
+   "collected": "2027-01-01T08:05:48.350993+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "unknown",
+     "user_interaction": "unknown"
+    },
+    "regions": [],
+    "relevant": false,
+    "sectors": [],
+    "severity": "low",
+    "summary": "Microsoft product announcement for MAI Cyber 2 Flash, a cybersecurity AI model available in MDASH for vulnerability discovery and planned for Microsoft Perception pen testing. It includes benchmark and cost comparisons and only passing references to AI-enabled attack economics, with no specific threat activity described in detail.",
+    "techniques": [],
+    "victims": []
+   },
+   "kind": "research",
+   "method": "ai",
+   "published": "2026-12-31T20:00:00+00:00",
+   "source": "Microsoft Security",
+   "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/"
+  },
   "d90d73473f8a4743": {
    "collected": "2026-12-04T08:05:26.658978+00:00",
    "extraction": {
@@ -32820,6 +32721,80 @@
    "title": "What is a data breach? Costs, causes and how to respond",
    "url": "https://www.eset.com/blog/en/business-topics/identity-and-data-protection/data-breach/"
   },
+  "e11e4fb4ad53867b": {
+   "collected": "2027-01-01T08:05:25.397492+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Admin Console",
+      "vendor": "Foxit",
+      "versions": ""
+     },
+     {
+      "product": "Entra ID",
+      "vendor": "Microsoft",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [
+     {
+      "role": "scanner_or_bruteforce",
+      "type": "ip",
+      "value": "149.88.98[.]71"
+     }
+    ],
+    "malware": [],
+    "platforms": [
+     "SaaS",
+     "Azure",
+     "Microsoft 365"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [],
+    "severity": "high",
+    "summary": "Foxit disclosed a coordinated attack that exploited a cross-tenant authorization vulnerability in Foxit Admin Console to access customer integration settings and credentials. Stolen client secrets were used to sign in to Foxit SSO apps in Microsoft Entra tenants, and customers must revoke secrets manually because the hotfix does not revoke existing credentials.",
+    "techniques": [
+     {
+      "attack_id": "T1078.004",
+      "behaviour": "Signed in to Foxit Entra apps in customer tenants using stolen client secrets"
+     },
+     {
+      "attack_id": "T1528",
+      "behaviour": "Requested Microsoft Graph, Azure Resource Manager, Key Vault and Exchange Online tokens using stolen secrets"
+     },
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploited cross-tenant authorization vulnerability in Foxit Admin Console"
+     },
+     {
+      "attack_id": "T1552",
+      "behaviour": "Accessed customer integration settings and credentials"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Foxit Admin Console customers using Microsoft Entra SSO/directory sync",
+      "sector": "unspecified"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2027-01-01T07:02:29+00:00",
+   "source": "The Hacker News",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+  },
   "e167eacd4ac68863": {
    "ai_failed": true,
    "collected": "2026-12-21T18:05:45.171846+00:00",
@@ -33956,132 +33931,6 @@
    "source": "SecurityWeek",
    "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
    "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/"
-  },
-  "e8de38078ddac041": {
-   "collected": "2026-11-30T20:17:33.520965+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "SharePoint",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Microsoft Graph API",
-      "vendor": "Microsoft",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [],
-    "iocs": [
-     {
-      "role": "c2",
-      "type": "domain",
-      "value": "buildersemp.sharepoint[.]com"
-     },
-     {
-      "role": "unknown",
-      "type": "other",
-      "value": "C:\\ProgramData\\Intel_Log\\<random-GUID>"
-     },
-     {
-      "role": "unknown",
-      "type": "other",
-      "value": "%APPDATA%\\Microsoft\\SystemCertificates\\Cache\\logs.dat"
-     }
-    ],
-    "malware": [
-     "GraphDoor",
-     "GitDoor",
-     "Erfrp",
-     "Ably proxy plug-in"
-    ],
-    "platforms": [
-     "Windows",
-     "Microsoft 365"
-    ],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [
-     "Asia",
-     "Africa"
-    ],
-    "relevant": true,
-    "sectors": [
-     "government"
-    ],
-    "severity": "high",
-    "summary": "Part 2 of Kaspersky's Operation ShadowCloud analysis details the GraphDoor backdoor, which uses Microsoft Graph API and SharePoint as C2 to upload victim data, fetch plug-ins (screenshot, process listing, keylogger) and receive commands. The campaign targets government networks in Asia and Africa and is tied to Chinese-speaking threat groups through attribution clues.",
-    "techniques": [
-     {
-      "attack_id": "T1102",
-      "behaviour": "Uses Microsoft Graph API and SharePoint as C2 channel"
-     },
-     {
-      "attack_id": "T1056.001",
-      "behaviour": "Keylogger plug-in with low-level keyboard hooks"
-     },
-     {
-      "attack_id": "T1113",
-      "behaviour": "Screenshot capturing plug-in"
-     },
-     {
-      "attack_id": "T1057",
-      "behaviour": "Process listing plug-in and collection of running processes"
-     },
-     {
-      "attack_id": "T1082",
-      "behaviour": "Collects OS version, host name, adapters and IPs"
-     },
-     {
-      "attack_id": "T1027",
-      "behaviour": "DJB2 API hashing and AES-encrypted configuration and strings"
-     },
-     {
-      "attack_id": "T1573",
-      "behaviour": "AES-encrypted, Base64-encoded C2 data over TLS"
-     },
-     {
-      "attack_id": "T1036",
-      "behaviour": "Uploads victim data as fake main.*.js.map source map file"
-     },
-     {
-      "attack_id": "T1106",
-      "behaviour": "Calls APIs indirectly via vectored exception handler"
-     },
-     {
-      "attack_id": "T1559",
-      "behaviour": "Named pipe used for plug-in status reporting"
-     },
-     {
-      "attack_id": "T1105",
-      "behaviour": "Downloads plug-ins and command files from SharePoint"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Government networks in Asia",
-      "sector": "government"
-     },
-     {
-      "country": "",
-      "organisation": "Government networks in Africa",
-      "sector": "government"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-17T08:00:43+00:00",
-   "source": "Securelist",
-   "title": "Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Africa. Part 2",
-   "url": "https://securelist.com/operation-shadowcloud-graphdoor/122005/"
   },
   "e9adcc2ed961c49e": {
    "ai_failed": true,
@@ -37714,166 +37563,130 @@
   }
  },
  "briefing": {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T08:13:50.286354+00:00",
-  "headline": "AI-driven attack tools, exploited Exchange, Drupal, Azure and PingIDM flaws demand urgent attention",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T08:12:47.062460+00:00",
+  "headline": "Unpatched Exchange zero-day leads a day of actively exploited flaws across mail, IT and backup tools",
   "items": [
    {
-    "action": "Shorten patch and detection response times for internet-facing systems and review CISA's advisory for indicators and hunting guidance.",
-    "ask_for": "A short report on how quickly we can spot and stop an intrusion, and what would speed that up.",
-    "ask_question": "Would we notice and respond within hours if attackers broke into our systems?",
-    "ask_who": "our security team",
-    "cves": [],
-    "detail": "CISA says it has responded to many incidents involving agentic offensive frameworks such as Artex and Cairn against federal, state/local and critical infrastructure targets. Microsoft, Amazon and Google report Chinese state-backed groups using them. These tools speed up and scale intrusions, shrinking defender response time.",
-    "facts": {
-     "attacks": false,
-     "cisa": false,
-     "code": false,
-     "ransomware": false
-    },
-    "plain_impact": "Attacks may move from first entry to data theft much faster, leaving us less time to react and putting services and data at risk.",
-    "plain_summary": "US authorities say attackers are using AI-driven tools to break into government and critical services. Some of these are linked to Chinese state-backed groups. They make attacks quicker and larger.",
-    "plain_title": "Attackers are using AI tools to break in faster",
-    "severity": "critical",
-    "story_id": "ee7a726909462928",
-    "title": "CISA reports numerous AI-driven attacks on government and infrastructure",
-    "urgency": "week"
-   },
-   {
-    "action": "Apply the CVE-2026-42897 mitigation on all Exchange servers now and watch for Microsoft's fix.",
-    "ask_for": "Confirmation that Microsoft's workaround is in place on every Exchange server we run.",
-    "ask_question": "Do we run our own Exchange email servers?",
+    "action": "Apply the CVE-2026-42897 mitigation on all Exchange servers now and hunt for suspicious emails opened in Outlook Web Access.",
+    "ask_for": "Confirmation that Microsoft's workaround is in place on every Exchange server, and a plan to update once a fix is released.",
+    "ask_question": "Do we run Microsoft Exchange Server for our email?",
     "ask_who": "the IT team",
     "cves": [
-     "CVE-2026-145693"
+     "CVE-2026-145693",
+     "CVE-2026-42897"
     ],
-    "detail": "Microsoft warned that CVE-2026-145693 in Exchange Server is being exploited. Crafted emails run JavaScript when opened in Outlook Web Access. No patch exists, but the mitigation used for CVE-2026-42897 also covers it.",
+    "detail": "Microsoft warned that CVE-2026-145693 (CVSS 9.3), a spoofing flaw in Exchange Server, is exploited in the wild. Crafted emails run JavaScript when opened in Outlook Web Access. No patch exists, but the mitigation for CVE-2026-42897 also covers it.",
     "facts": {
      "attacks": true,
      "cisa": true,
      "code": true,
      "ransomware": false
     },
-    "plain_impact": "Staff mailboxes could be taken over, exposing private emails and letting attackers impersonate our people.",
-    "plain_summary": "Microsoft Exchange, the email server software, has a flaw being used by attackers. A booby-trapped email can run attacker code when opened in the web mail. No full fix exists yet, but a workaround does.",
-    "plain_title": "Attackers are targeting Microsoft Exchange email servers",
+    "plain_impact": "Attackers could read or send email as our staff, steal data, or trick customers and colleagues.",
+    "plain_summary": "Microsoft Exchange, the business email server software, has a flaw attackers are using now. Opening a booby-trapped email in the web mail page can run attacker code. No full fix exists yet, but Microsoft has a workaround.",
+    "plain_title": "Attackers are taking over email through Microsoft Exchange",
     "severity": "critical",
-    "story_id": "ad2550513709891e",
+    "story_id": "bc8757e404d2053e",
     "title": "Exchange zero-day exploited via crafted emails; no patch yet",
     "urgency": "week"
    },
    {
-    "action": "Update Drupal to a fixed supported release and retire or isolate end-of-life versions.",
-    "ask_for": "Confirmation that every Drupal site is updated, and a list of any still running old versions.",
-    "ask_question": "Do any of our websites use Drupal?",
-    "ask_who": "the web team",
-    "cves": [
-     "CVE-2026-136716"
-    ],
-    "detail": "Drupal warned of a highly critical core flaw, CVE-2026-136716, exploited to take over sites in unusual or incomplete install states. CISA added it to KEV. Fixes exist for the supported 10.6, 11.3 and 11.4 branches, while older end-of-life branches get no fix.",
-    "facts": {
-     "attacks": false,
-     "cisa": false,
-     "code": false,
-     "ransomware": false
-    },
-    "plain_impact": "Attackers could take over our websites, deface them, steal data or use them to attack visitors.",
-    "plain_summary": "Drupal, the website software, has a serious flaw that attackers are using now. Updates exist for current versions, but older versions will not get a fix.",
-    "plain_title": "Attackers are taking over websites built with Drupal",
-    "severity": "critical",
-    "story_id": "457c08cf27ea6f55",
-    "title": "Drupal site takeover flaw under active exploitation",
-    "urgency": "week"
-   },
-   {
-    "action": "Patch both products and rotate all credentials and secrets on any exposed Azure APIM or PingIDM instance.",
-    "ask_for": "Confirmation that both are updated and that their passwords and keys have been changed.",
-    "ask_question": "Do we use Azure API Management or Ping Identity PingIDM?",
+    "action": "Update self-hosted HaloPSA instances, review logs for unexpected logins or ticket activity, and restrict internet exposure.",
+    "ask_for": "Confirmation that every HaloPSA system is updated and has been checked for signs of break-ins.",
+    "ask_question": "Do we or our suppliers run a self-hosted HaloPSA system?",
     "ask_who": "the IT team",
     "cves": [
-     "CVE-2026-139934",
-     "CVE-2026-80325",
-     "CVE-2026-80326"
+     "CVE-2026-160777"
     ],
-    "detail": "CISA added Azure API Management CVE-2026-139934 and Ping Identity PingIDM CVE-2026-80325 and CVE-2026-80326 to KEV. The Azure flaw was reportedly used against Norwegian energy firms. Microsoft says the fix does not invalidate credentials already exposed.",
+    "detail": "CISA added CVE-2026-160777 (Halo2Shell) to KEV after Halo confirmed exploitation of unpatched self-hosted HaloPSA. Halo reports widespread automated scanning with agentic frameworks like ARTEX. Separately, Lupovis saw an earlier attack on a Halo tenant via ticket creation.",
     "facts": {
      "attacks": true,
      "cisa": true,
      "code": true,
      "ransomware": false
     },
-    "plain_impact": "Stolen keys and passwords could let attackers into our systems and customer data even after updating.",
-    "plain_summary": "Flaws in Microsoft's Azure API Management and Ping Identity's PingIDM, an identity system, are being used by attackers. Fixes exist, but passwords and keys already exposed stay at risk.",
-    "plain_title": "Attackers are targeting Microsoft Azure and Ping Identity systems",
-    "severity": "critical",
-    "story_id": "ade8d39d12cc983f",
-    "title": "Azure API Management and PingIDM flaws exploited; rotate credentials",
+    "plain_impact": "Attackers could get into our support system, see customer and company data, and use it to reach other systems.",
+    "plain_summary": "HaloPSA, help desk and service management software, has a flaw attackers are using against self-hosted copies that have not been updated. A fix exists.",
+    "plain_title": "Attackers are breaking into HaloPSA help desk systems",
+    "severity": "high",
+    "story_id": "5f79b1219512982b",
+    "title": "HaloPSA authentication bypass exploited; CISA sets deadline",
     "urgency": "today"
    },
    {
-    "action": "Patch Mitel, Vates, Juniper and Danfoss products, hunt for web shells, and restrict Danfoss AK-SM exposure.",
-    "ask_for": "A list of any of these products we run and confirmation each is updated or shielded.",
-    "ask_question": "Do we use Mitel MiCollab, Juniper Session Smart, Xen Orchestra or Danfoss AK-SM?",
+    "action": "Audit Apereo CAS servers for compromise, and rotate TOTP seeds, keytabs and signing keys if exposure is possible.",
+    "ask_for": "Confirmation that our Apereo CAS servers have been checked for break-ins and that login secrets have been replaced if needed.",
+    "ask_question": "Do we use Apereo CAS for staff or customer sign-in?",
     "ask_who": "the IT team",
     "cves": [],
-    "detail": "CISA added 10 flaws to KEV including five Mitel MiCollab bugs, plus Vates Xen Orchestra, Juniper Session Smart and Danfoss AK-SM. Accenture saw a web shell, root access within 30 minutes and domain controller authentication within 32 minutes at one victim. CISA also warned of an unpatched critical Danfoss AK-SM flaw.",
+    "detail": "CrowdStrike reports an unattributed, AI-assisted attacker compromised Apereo CAS servers at three insurance and logistics firms between Oct 4-9, 2026, likely through an unauthenticated SpEL injection with no CVE. It took credentials, about 9,000 TOTP seeds, Kerberos keytabs and SAML/OAuth signing keys, consistent with initial access broker activity.",
     "facts": {
      "attacks": false,
      "cisa": false,
      "code": false,
      "ransomware": false
     },
-    "plain_impact": "Attackers could quickly reach our core systems and steal company data.",
-    "plain_summary": "Attackers are using flaws in Mitel MiCollab, a business phone and collaboration system, and other products. In one case they gained deep access in under an hour. One Danfoss flaw has no fix yet.",
-    "plain_title": "Attackers are breaking into phone and network products very quickly",
-    "severity": "critical",
-    "story_id": "1d57aa7ac03a11fd",
-    "title": "Mitel MiCollab and other products exploited in suspected AI-assisted theft",
+    "plain_impact": "Stolen login secrets could let attackers pose as our staff and bypass extra login checks, exposing data and systems.",
+    "plain_summary": "Attackers, helped by AI tools, broke into Apereo CAS, a single sign-on login system, at three firms. They took thousands of codes used for two-step login and other keys. No official fix is named.",
+    "plain_title": "Attackers stole login secrets from company sign-in servers",
+    "severity": "high",
+    "story_id": "47cfcce55aebdc67",
+    "title": "Apereo CAS servers breached; about 9,000 MFA secrets stolen",
     "urgency": "week"
    },
    {
-    "action": "Update WP Rocket to 3.24.2 or later and check WordPress sites for signs of compromise.",
-    "ask_for": "Confirmation that every WP Rocket plugin is updated to the fixed version.",
-    "ask_question": "Do any of our WordPress sites use the WP Rocket plugin?",
-    "ask_who": "the web team",
+    "action": "Update the Acronis Backup plugin on cPanel & WHM servers and review access logs for unusual requests.",
+    "ask_for": "Confirmation that the Acronis plugin is updated on every affected server.",
+    "ask_question": "Do any of our web servers use the Acronis Backup plugin with cPanel or WHM?",
+    "ask_who": "our hosting provider",
     "cves": [
-     "CVE-2026-125812"
+     "CVE-2026-87887"
     ],
-    "detail": "Attackers began exploiting CVE-2026-125812 in WP Rocket 3.15 through 3.24.1 six days after the 3.24.2 patch. Patchstack saw tens of thousands of blocked attempts on one day from several independent operators.",
+    "detail": "Acronis patched CVE-2026-87887, an improper authorization flaw in its Backup plugin for cPanel & WHM, exploited in limited targeted attacks to disclose sensitive information. CISA added it to KEV with a December 17 deadline. It is the second plugin zero-day in three months.",
     "facts": {
-     "attacks": false,
-     "cisa": false,
-     "code": true,
+     "attacks": true,
+     "cisa": true,
+     "code": false,
      "ransomware": false
     },
-    "plain_impact": "Attackers could take over our websites, disrupting service and putting customer data at risk.",
-    "plain_summary": "WP Rocket, a WordPress speed plugin, has a serious flaw that attackers are using widely. An update is available.",
-    "plain_title": "Attackers are hitting WordPress sites using WP Rocket",
-    "severity": "critical",
-    "story_id": "8704d1021947f4b3",
-    "title": "WP Rocket flaw exploited within six days of patch",
+    "plain_impact": "Attackers could see sensitive information held on our hosting servers, including data tied to customers or websites.",
+    "plain_summary": "Acronis makes backup software. Its add-on for cPanel and WHM, web hosting control tools, had a flaw used in targeted attacks. Acronis has released a fix.",
+    "plain_title": "Attackers are targeting a backup add-on for web hosting",
+    "severity": "high",
+    "story_id": "bfbb9f36e58091c0",
+    "title": "Acronis Backup plugin zero-day exploited for cPanel & WHM",
     "urgency": "week"
+   },
+   {
+    "action": "Find and retire any Apache Submarine deployments, and update Apache HTTP Server, Axis and Roller.",
+    "ask_for": "A list of our Apache systems, with any retired ones removed and the rest updated.",
+    "ask_question": "Do we use Apache Submarine, or other Apache web or application software?",
+    "ask_who": "the IT team",
+    "cves": [
+     "CVE-2026-129817"
+    ],
+    "detail": "Apache disclosed CVE-2026-129817 (CVSS 9.8), an authentication bypass in the retired Apache Submarine ML platform, with no patch planned because the project is archived. A critical mod_http2 flaw in Apache HTTP Server was fixed, and Apache Axis and Roller flaws are under active exploitation.",
+    "facts": {
+     "attacks": true,
+     "cisa": false,
+     "code": false,
+     "ransomware": false
+    },
+    "plain_impact": "Attackers could get into systems without a password, exposing data or disrupting services.",
+    "plain_summary": "Apache Submarine, a retired machine learning tool, has a serious flaw that will not be fixed. Other Apache products have flaws, some already being attacked, and fixes exist for some.",
+    "plain_title": "Some Apache software has serious flaws, and one will never be fixed",
+    "severity": "high",
+    "story_id": "921bc8301b099a2b",
+    "title": "Apache Submarine flaw will never be patched; other Apache bugs exploited",
+    "urgency": "today"
    }
   ],
-  "overview": "CISA says AI-driven offensive frameworks such as Artex and Cairn are being used against government and critical infrastructure, speeding up intrusions. Several actively exploited flaws hit widely used internet-facing products: Exchange (no patch yet), Drupal, Azure API Management, PingIDM, Mitel MiCollab and WP Rocket. Common threads are fast exploitation after disclosure, credential and session theft, and attacks that skip malware in favour of native tools.",
-  "plain_headline": "Attackers are using AI to break in faster, and many common products are under attack.",
-  "plain_overview": "Attackers are moving faster, using AI tools and flaws in everyday products like email, websites and identity systems. Quick checks of what we run can show where we may be exposed."
+  "overview": "Microsoft Exchange has a new exploited zero-day with no patch yet, while CISA added HaloPSA, Trellix HX Console, PaperCut, VMware vCenter and other flaws to its exploited list. Acronis, Apache and Apereo CAS stories show attackers targeting management, authentication and backup software. Recurring themes are unpatched or unpatchable systems, credential and MFA secret theft, and automated or AI-assisted attack tooling.",
+  "plain_headline": "Attackers are actively abusing widely used business software, and some products have no fix yet.",
+  "plain_overview": "Today's items share one theme: attackers are breaking into email, support, backup and login systems that many organisations rely on. Some have no fix yet, so we need to know quickly where we use them."
  },
  "runs": [
-  {
-   "at": "2026-12-15T08:05:17.006183+00:00",
-   "seconds": 32.4,
-   "stats": {
-    "ai_failed": 4,
-    "heuristic": 4
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
   {
    "at": "2026-12-15T13:05:18.624698+00:00",
    "seconds": 634.7,
@@ -38555,6 +38368,19 @@
     "calls": 0,
     "input_tokens": 0,
     "output_tokens": 0
+   }
+  },
+  {
+   "at": "2027-01-01T08:05:21.324675+00:00",
+   "seconds": 445.7,
+   "stats": {
+    "ai": 6
+   },
+   "usage": {
+    "cache_read_input_tokens": 20635,
+    "calls": 7,
+    "input_tokens": 11419,
+    "output_tokens": 3287
    }
   }
  ]

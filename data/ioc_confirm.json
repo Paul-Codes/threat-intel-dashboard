@@ -72,30 +72,6 @@
 },
 "otx_checked": "2026-12-29T18:11:06.352189+00:00"
 },
-"ip:2.26.80.51": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-30T18:12:46.041517+00:00",
-"otx": {
-"pulses": 13,
-"url": "https://otx.alienvault.com/indicator/ipv4/2.26.80.51"
-},
-"otx_checked": "2026-12-25T08:13:20.133995+00:00"
-},
-"domain:internet-money.xyz": {
-"vendor": null,
-"threatfox": null,
-"urlhaus": null,
-"bazaar": null,
-"abuse_checked": "2026-12-30T18:12:47.270799+00:00",
-"otx": {
-"pulses": 15,
-"url": "https://otx.alienvault.com/indicator/domain/internet-money.xyz"
-},
-"otx_checked": "2026-12-30T18:12:48.410917+00:00"
-},
 "domain:top.argshipgis.com": {
 "vendor": null,
 "threatfox": {
@@ -174,7 +150,7 @@
 },
 "domain:api.telegram.org": {
 "vendor": {
-"url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/96639fa61ffaf7b4d80c8da36813710bb9bbf355/2026-11-20-RRM-packages-disguised-as-PDF-reader-software.txt"
+"url": "https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/d4002327b37c6a180f242eea38d52caf3f794916/2027-01-01_Chis-A-Go-Based-C2-Framework.txt"
 },
 "threatfox": null,
 "urlhaus": {
@@ -486,5 +462,17 @@
 "abuse_checked": "2026-12-29T18:10:51.425802+00:00",
 "otx": null,
 "otx_checked": "2026-12-29T18:10:51.512359+00:00"
+},
+"ip:149.88.98.71": {
+"vendor": null,
+"threatfox": null,
+"urlhaus": null,
+"bazaar": null,
+"abuse_checked": "2027-01-01T08:12:22.576500+00:00",
+"otx": {
+"pulses": 2,
+"url": "https://otx.alienvault.com/indicator/ipv4/149.88.98.71"
+},
+"otx_checked": "2027-01-01T08:12:22.746545+00:00"
 }
 }

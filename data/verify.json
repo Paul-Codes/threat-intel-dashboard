@@ -1,5 +1,206 @@
 {
-"pending": null,
+"pending": {
+"batch_id": "msgbatch_01QYtfmyA4HBmCkefGRY2s2b",
+"submitted_at": "2027-01-01T08:12:26+00:00",
+"items": {
+"story-0": {
+"kind": "story",
+"sig": "76288c82e1b6e45b"
+},
+"story-1": {
+"kind": "story",
+"sig": "401b07a0b5196328"
+},
+"story-2": {
+"kind": "story",
+"sig": "57ea4ee445adfac3"
+},
+"story-3": {
+"kind": "story",
+"sig": "7cb85bc0c5960f4c"
+},
+"story-4": {
+"kind": "story",
+"sig": "c49d3b3a84774fe0"
+},
+"story-5": {
+"kind": "story",
+"sig": "92f7b7d0f14039e7"
+},
+"story-6": {
+"kind": "story",
+"sig": "b7bf0e0661a91c03"
+},
+"story-7": {
+"kind": "story",
+"sig": "dcf760d21486f04f"
+},
+"story-8": {
+"kind": "story",
+"sig": "acbf40dc66cfab3c"
+},
+"story-9": {
+"kind": "story",
+"sig": "64fb1484e6b65afc"
+},
+"story-10": {
+"kind": "story",
+"sig": "28e5355a35c43453"
+},
+"story-11": {
+"kind": "story",
+"sig": "3a9791424d61ff31"
+},
+"story-12": {
+"kind": "story",
+"sig": "15d47624ef199e58"
+},
+"story-13": {
+"kind": "story",
+"sig": "049243e73906b47c"
+},
+"story-14": {
+"kind": "story",
+"sig": "b8c249a5a65d3dfa"
+},
+"story-15": {
+"kind": "story",
+"sig": "4b44ad07ba099284"
+},
+"story-16": {
+"kind": "story",
+"sig": "048e177a3ea32c2d"
+},
+"story-17": {
+"kind": "story",
+"sig": "75de4d316e666bbf"
+},
+"story-18": {
+"kind": "story",
+"sig": "cc7c51fc81d90131"
+},
+"story-19": {
+"kind": "story",
+"sig": "f79690a74e9ad5f3"
+},
+"story-20": {
+"kind": "story",
+"sig": "15c645dcb0a15251"
+},
+"story-21": {
+"kind": "story",
+"sig": "65e811f9befb830d"
+},
+"story-22": {
+"kind": "story",
+"sig": "b5d6ed55ffecb5c0"
+},
+"story-23": {
+"kind": "story",
+"sig": "483c9ebca5842ffd"
+},
+"story-24": {
+"kind": "story",
+"sig": "c6a3c888fe701a75"
+},
+"story-25": {
+"kind": "story",
+"sig": "a9a3442de3404146"
+},
+"story-26": {
+"kind": "story",
+"sig": "c530a7e594d0a46c"
+},
+"story-27": {
+"kind": "story",
+"sig": "e92cc8024933e3e3"
+},
+"story-28": {
+"kind": "story",
+"sig": "3837552763aa625d"
+},
+"story-29": {
+"kind": "story",
+"sig": "37ad7bee4471ce75"
+},
+"story-30": {
+"kind": "story",
+"sig": "706792494bf3f3d2"
+},
+"story-31": {
+"kind": "story",
+"sig": "a574ad28f9e12937"
+},
+"story-32": {
+"kind": "story",
+"sig": "24ce3156ada23e72"
+},
+"attribution-33": {
+"kind": "attribution",
+"key": "7713251e8a62058a|CyberAv3ngers"
+},
+"spot-34": {
+"kind": "spot",
+"article": "5a0d4f04878480ca",
+"title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+"found": [
+"CVE-2026-143945"
+]
+},
+"spot-35": {
+"kind": "spot",
+"article": "bb6d18169a654a91",
+"title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+"found": [
+"CVE-2026-107101",
+"CVE-2026-107105",
+"CVE-2026-13403",
+"CVE-2026-149566",
+"CVE-2026-160616",
+"CVE-2026-160618",
+"CVE-2026-160619",
+"CVE-2026-94182"
+]
+},
+"spot-36": {
+"kind": "spot",
+"article": "46ddb5d571c310ca",
+"title": "Happy 17th Birthday to KrebsOnSecurity.com",
+"found": [
+"TeamPCP",
+"ShinyHunters",
+"The Gentlemen",
+"Qilin"
+]
+},
+"spot-37": {
+"kind": "spot",
+"article": "d93225689c761ac0",
+"title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+"found": [
+"CVE-2020-15175",
+"CVE-2026-149358",
+"CVE-2026-161211",
+"CVE-2026-52728"
+]
+},
+"spot-38": {
+"kind": "spot",
+"article": "538006770148f75b",
+"title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+"found": []
+},
+"spot-39": {
+"kind": "spot",
+"article": "2c67ea34376dc5a5",
+"title": "What happens after infection? A look at common C2 communication methods",
+"found": [
+"Mythic",
+"Cobalt Strike"
+]
+}
+}
+},
 "stories": {
 "8136241381b63eea": {
 "same_event": true,
@@ -742,7 +943,8 @@
 "2026-12-05": 10,
 "2026-12-06": 2,
 "2026-12-07": 10,
-"2026-12-08": 15
+"2026-12-08": 15,
+"2027-01-01": 40
 },
 "iocs": {
 "domain:oskeysetup.com": {

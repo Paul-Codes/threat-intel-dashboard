@@ -111,6 +111,10 @@
 "vendor": "Apple",
 "product": "App Store"
 },
+"Apple|BoringSSL certificate validation": {
+"vendor": "Apple",
+"product": "BoringSSL"
+},
 "Apple|iOS code-signing (.p12 certificates)": {
 "vendor": "Apple",
 "product": "iOS code signing"
@@ -322,6 +326,10 @@
 "Fortinet|FortiGate": {
 "vendor": "Fortinet",
 "product": "FortiGate"
+},
+"Foxit|Admin Console": {
+"vendor": "Foxit",
+"product": "Admin Console"
 },
 "GeoServer|GeoServer": {
 "vendor": "GeoServer",
@@ -683,6 +691,10 @@
 "vendor": "Multiple",
 "product": "Internet-exposed PLCs, HMIs and SCADA systems"
 },
+"MyBB|third-party plugins": {
+"vendor": "MyBB",
+"product": "MyBB"
+},
 "NIST standard|ML-DSA": {
 "vendor": "NIST",
 "product": "ML-DSA"
@@ -835,6 +847,10 @@
 "vendor": "Phoenix Contact",
 "product": "PLCnext"
 },
+"Ping Identity|PingIDM": {
+"vendor": "Ping Identity",
+"product": "PingIDM"
+},
 "Ping Identity|PingIDM (formerly ForgeRock Identity Management)": {
 "vendor": "Ping Identity",
 "product": "PingIDM"
@@ -850,6 +866,10 @@
 "Python Software Foundation|certifi/pip/uv": {
 "vendor": "Python Software Foundation",
 "product": "certifi/pip/uv"
+},
+"RISC Zero|post-quantum migration library": {
+"vendor": "RISC Zero",
+"product": "post-quantum migration library"
 },
 "Red Hat|Enterprise Linux 8 kernel": {
 "vendor": "Red Hat",
@@ -1302,6 +1322,10 @@
 "Zammad|Zammad helpdesk": {
 "vendor": "Zammad",
 "product": "Zammad"
+},
+"Zapier|Zapier platform (Looker analytics, Zap configurations)": {
+"vendor": "Zapier",
+"product": "Zapier"
 },
 "ZeroSSL|P-256 CA intermediates": {
 "vendor": "ZeroSSL",
