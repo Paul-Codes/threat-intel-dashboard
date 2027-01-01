@@ -83,6 +83,10 @@
 "vendor": "Anthropic",
 "product": "Claude"
 },
+"Anthropic|Claude (web, Desktop, mobile apps)": {
+"vendor": "Anthropic",
+"product": "Claude"
+},
 "Anthropic|Claude Code": {
 "vendor": "Anthropic",
 "product": "Claude Code"
@@ -90,6 +94,14 @@
 "Anthropic|Claude Code (harness)": {
 "vendor": "Anthropic",
 "product": "Claude Code"
+},
+"Anthropic|Claude Code on the web and Claude Desktop": {
+"vendor": "Anthropic",
+"product": "Claude Code"
+},
+"Anthropic|Claude Duet": {
+"vendor": "Anthropic",
+"product": "Claude Duet"
 },
 "Anysphere|Cursor": {
 "vendor": "Anysphere",
@@ -755,6 +767,10 @@
 "vendor": "OpenAI",
 "product": "ChatGPT"
 },
+"OpenAI|ChatGPT Mac app": {
+"vendor": "OpenAI",
+"product": "ChatGPT for macOS"
+},
 "OpenAI|Codex CLI (harness)": {
 "vendor": "OpenAI",
 "product": "Codex CLI"
@@ -858,6 +874,14 @@
 "Plerdy|SEO Tracker": {
 "vendor": "Plerdy",
 "product": "SEO Tracker"
+},
+"ProjectDiscovery|nuclei-action": {
+"vendor": "ProjectDiscovery",
+"product": "Nuclei Action"
+},
+"ProjectDiscovery|nuclei-templates": {
+"vendor": "ProjectDiscovery",
+"product": "Nuclei Templates"
 },
 "Python Software Foundation|PyPI": {
 "vendor": "Python Software Foundation",
@@ -1314,6 +1338,10 @@
 "Weaver|Weaver OA": {
 "vendor": "Weaver",
 "product": "E-cology"
+},
+"WhatsApp|WhatsApp for Mac": {
+"vendor": "Meta",
+"product": "WhatsApp Desktop for Mac"
 },
 "WordPress|WordPress": {
 "vendor": "WordPress",

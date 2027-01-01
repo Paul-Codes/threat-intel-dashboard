@@ -1,206 +1,5 @@
 {
-"pending": {
-"batch_id": "msgbatch_01QYtfmyA4HBmCkefGRY2s2b",
-"submitted_at": "2027-01-01T08:12:26+00:00",
-"items": {
-"story-0": {
-"kind": "story",
-"sig": "76288c82e1b6e45b"
-},
-"story-1": {
-"kind": "story",
-"sig": "401b07a0b5196328"
-},
-"story-2": {
-"kind": "story",
-"sig": "57ea4ee445adfac3"
-},
-"story-3": {
-"kind": "story",
-"sig": "7cb85bc0c5960f4c"
-},
-"story-4": {
-"kind": "story",
-"sig": "c49d3b3a84774fe0"
-},
-"story-5": {
-"kind": "story",
-"sig": "92f7b7d0f14039e7"
-},
-"story-6": {
-"kind": "story",
-"sig": "b7bf0e0661a91c03"
-},
-"story-7": {
-"kind": "story",
-"sig": "dcf760d21486f04f"
-},
-"story-8": {
-"kind": "story",
-"sig": "acbf40dc66cfab3c"
-},
-"story-9": {
-"kind": "story",
-"sig": "64fb1484e6b65afc"
-},
-"story-10": {
-"kind": "story",
-"sig": "28e5355a35c43453"
-},
-"story-11": {
-"kind": "story",
-"sig": "3a9791424d61ff31"
-},
-"story-12": {
-"kind": "story",
-"sig": "15d47624ef199e58"
-},
-"story-13": {
-"kind": "story",
-"sig": "049243e73906b47c"
-},
-"story-14": {
-"kind": "story",
-"sig": "b8c249a5a65d3dfa"
-},
-"story-15": {
-"kind": "story",
-"sig": "4b44ad07ba099284"
-},
-"story-16": {
-"kind": "story",
-"sig": "048e177a3ea32c2d"
-},
-"story-17": {
-"kind": "story",
-"sig": "75de4d316e666bbf"
-},
-"story-18": {
-"kind": "story",
-"sig": "cc7c51fc81d90131"
-},
-"story-19": {
-"kind": "story",
-"sig": "f79690a74e9ad5f3"
-},
-"story-20": {
-"kind": "story",
-"sig": "15c645dcb0a15251"
-},
-"story-21": {
-"kind": "story",
-"sig": "65e811f9befb830d"
-},
-"story-22": {
-"kind": "story",
-"sig": "b5d6ed55ffecb5c0"
-},
-"story-23": {
-"kind": "story",
-"sig": "483c9ebca5842ffd"
-},
-"story-24": {
-"kind": "story",
-"sig": "c6a3c888fe701a75"
-},
-"story-25": {
-"kind": "story",
-"sig": "a9a3442de3404146"
-},
-"story-26": {
-"kind": "story",
-"sig": "c530a7e594d0a46c"
-},
-"story-27": {
-"kind": "story",
-"sig": "e92cc8024933e3e3"
-},
-"story-28": {
-"kind": "story",
-"sig": "3837552763aa625d"
-},
-"story-29": {
-"kind": "story",
-"sig": "37ad7bee4471ce75"
-},
-"story-30": {
-"kind": "story",
-"sig": "706792494bf3f3d2"
-},
-"story-31": {
-"kind": "story",
-"sig": "a574ad28f9e12937"
-},
-"story-32": {
-"kind": "story",
-"sig": "24ce3156ada23e72"
-},
-"attribution-33": {
-"kind": "attribution",
-"key": "7713251e8a62058a|CyberAv3ngers"
-},
-"spot-34": {
-"kind": "spot",
-"article": "5a0d4f04878480ca",
-"title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
-"found": [
-"CVE-2026-143945"
-]
-},
-"spot-35": {
-"kind": "spot",
-"article": "bb6d18169a654a91",
-"title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
-"found": [
-"CVE-2026-107101",
-"CVE-2026-107105",
-"CVE-2026-13403",
-"CVE-2026-149566",
-"CVE-2026-160616",
-"CVE-2026-160618",
-"CVE-2026-160619",
-"CVE-2026-94182"
-]
-},
-"spot-36": {
-"kind": "spot",
-"article": "46ddb5d571c310ca",
-"title": "Happy 17th Birthday to KrebsOnSecurity.com",
-"found": [
-"TeamPCP",
-"ShinyHunters",
-"The Gentlemen",
-"Qilin"
-]
-},
-"spot-37": {
-"kind": "spot",
-"article": "d93225689c761ac0",
-"title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-"found": [
-"CVE-2020-15175",
-"CVE-2026-149358",
-"CVE-2026-161211",
-"CVE-2026-52728"
-]
-},
-"spot-38": {
-"kind": "spot",
-"article": "538006770148f75b",
-"title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-"found": []
-},
-"spot-39": {
-"kind": "spot",
-"article": "2c67ea34376dc5a5",
-"title": "What happens after infection? A look at common C2 communication methods",
-"found": [
-"Mythic",
-"Cobalt Strike"
-]
-}
-}
-},
+"pending": null,
 "stories": {
 "8136241381b63eea": {
 "same_event": true,
@@ -655,6 +454,264 @@
 ],
 "reason": "The set mixes several unrelated stories (GitDoor/ShadowCloud espionage, TeamCity CVE, ARTEX/AI agent tools, and separate breaches), with no single event covering most reports; the largest groups are only pairs (ShadowCloud, TeamCity), so I list everything outside the biggest pair as outliers.",
 "checked_at": "2026-12-08"
+},
+"b7bf0e0661a91c03": {
+"same_event": true,
+"outliers": [],
+"reason": "All five reports cover exploitation of Acronis Backup plugin flaws for cPanel/WHM, including CVE-2026-87887.",
+"checked_at": "2027-01-01"
+},
+"7cb85bc0c5960f4c": {
+"same_event": false,
+"outliers": [
+"e0da2740761a6f8e",
+"d045c31613bfc344",
+"eb249068d1e7de31",
+"421b0cb417cb95d5",
+"226662514f447c08"
+],
+"reason": "The reports cover separate products: the F5 BIG-IP APM reports (47cfcce55aebdc67, 5e146d23aaed2edd, d9556e38583ac45e) form the largest coherent group, while the Cisco Secure Email Gateway reports, a Linux kernel KEV item and an Apereo CAS intrusion are different events.",
+"checked_at": "2027-01-01"
+},
+"37ad7bee4471ce75": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports describe exploitation of the same maximum-severity (CVSS 10.0) SAP NetWeaver vulnerability.",
+"checked_at": "2027-01-01"
+},
+"c6a3c888fe701a75": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports describe exploitation of the same critical ByteDance AI agent (UI-TARS) vulnerability.",
+"checked_at": "2027-01-01"
+},
+"4b44ad07ba099284": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports cover the same JetBrains TeamCity authentication bypass, CVE-2026-136858, one on disclosure and patches and the other on exploitation.",
+"checked_at": "2027-01-01"
+},
+"24ce3156ada23e72": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports cover the TURNTAG ICS malware that targeted internet-exposed Rockwell PLCs.",
+"checked_at": "2027-01-01"
+},
+"64fb1484e6b65afc": {
+"same_event": true,
+"outliers": [
+"5391739d3b081f29"
+],
+"reason": "Four reports cover the Ivanti ITSM flaw and its exploitation or patching, while the SAP Patch Day report is about a different vendor's fixes.",
+"checked_at": "2027-01-01"
+},
+"f79690a74e9ad5f3": {
+"same_event": true,
+"outliers": [],
+"reason": "All three reports cover the same breach of a British tax agency that exposed 8.5 million people's data, including the agency's denial of cover-up claims.",
+"checked_at": "2027-01-01"
+},
+"b5d6ed55ffecb5c0": {
+"same_event": false,
+"outliers": [
+"9dae1759e84f6d45"
+],
+"reason": "One report covers fake AI agent skills on skills.sh spreading a Windows infostealer, while the other is a CISA advisory on Siemens COMOS, so they are unrelated.",
+"checked_at": "2027-01-01"
+},
+"483c9ebca5842ffd": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports cover the same campaign of edge appliance compromise involving a firmware-resistant bootkit (FLASHHILL) and memory-only tooling, with the NetScaler bootkit matching the PLUME CASTLE activity.",
+"checked_at": "2027-01-01"
+},
+"cc7c51fc81d90131": {
+"same_event": false,
+"outliers": [
+"0754c253199f9fae",
+"d87fe05e77143690",
+"f998a7d78b603624"
+],
+"reason": "The reports cover three unrelated incidents (Omaha ransomware attack, NYC pension fund vendor exposure, Accenture INC ransomware claim) with no shared event evident.",
+"checked_at": "2027-01-01"
+},
+"048e177a3ea32c2d": {
+"same_event": true,
+"outliers": [
+"5a0d4f04878480ca"
+],
+"reason": "Two reports cover the same critical Node.js JSON.parse vulnerability, while the other is a general piece on AI-powered attacks and threat intelligence.",
+"checked_at": "2027-01-01"
+},
+"57ea4ee445adfac3": {
+"same_event": false,
+"outliers": [
+"921bc8301b099a2b",
+"a8d91b3007eaadab"
+],
+"reason": "Most reports cover Citrix NetScaler exploitation and Citrix cloud breach, while the two Apache reports are about separate Apache vulnerability disclosures (HTTP/2 and Submarine).",
+"checked_at": "2027-01-01"
+},
+"92f7b7d0f14039e7": {
+"same_event": false,
+"outliers": [
+"2d7781fd88e64a9f",
+"399e2435fe2b3336",
+"85e7263061ac3e81"
+],
+"reason": "The reports split into a Cisco ASA/FTD vulnerability and Fortinet (FortiWeb/FortiManager) flaws, so they are not one event; the Fortinet items are the larger group but FortiManager is likely a separate flaw from FortiWeb.",
+"checked_at": "2027-01-01"
+},
+"b8c249a5a65d3dfa": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports cover Apiiro's analysis of GitHub commit histories exposing the GitDoor backdoor commands in Operation ShadowCloud.",
+"checked_at": "2027-01-01"
+},
+"28e5355a35c43453": {
+"same_event": false,
+"outliers": [
+"ae09608f5ff70189",
+"ebb75d44fa760a2f",
+"d872f2acc57e1353"
+],
+"reason": "The three reports cover unrelated topics: Lazarus BLINDINGCAN malware, Pentagon offensive cyber contracting, and post-quantum cryptography analysis.",
+"checked_at": "2027-01-01"
+},
+"76288c82e1b6e45b": {
+"same_event": true,
+"outliers": [
+"46ddb5d571c310ca",
+"2c67ea34376dc5a5",
+"e24ba72ff7ed0afa",
+"ff47f520d740a750",
+"3b653e803c63686d",
+"4c7e808fe58bf65f",
+"154613ed8adf2af8"
+],
+"reason": "Only the five ShinyHunters indictment reports (6cbf07ebfed7063f, bc872b7ed5670ead, c529b7d71ebbf889, 4dd8e20cb6ef8472, 9adcd3568737c0bc) cover the same event; the rest are unrelated topics.",
+"checked_at": "2027-01-01"
+},
+"e92cc8024933e3e3": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports cover the exploitation of the same set of eight Mitel MiCollab/MiVoice vulnerabilities.",
+"checked_at": "2027-01-01"
+},
+"a9a3442de3404146": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports describe the exploitation of a critical ServiceNow platform vulnerability allowing unauthenticated code execution.",
+"checked_at": "2027-01-01"
+},
+"15d47624ef199e58": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports likely concern the same CODESYS-related PLC vulnerabilities, as Schneider Modicon/PacDrive products use CODESYS runtime, though the CISA summary is empty so the link is inferred.",
+"checked_at": "2027-01-01"
+},
+"3a9791424d61ff31": {
+"same_event": true,
+"outliers": [],
+"reason": "All three reports describe the same investment scam campaign using Android rooting malware and iOS malware to target crypto wallet apps, including the GhostBroker and DarkSwordBroker tools named by ESET.",
+"checked_at": "2027-01-01"
+},
+"c530a7e594d0a46c": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports cover the same Apache Traffic Server patch release fixing many vulnerabilities, including max-severity (CVSS 10.0) flaws.",
+"checked_at": "2027-01-01"
+},
+"dcf760d21486f04f": {
+"same_event": true,
+"outliers": [
+"64944d28a85cc91a",
+"8dd1c81d199f430b",
+"5913593d48b3ca47"
+],
+"reason": "Only the Kazakhstan/Uzbekistan espionage report and the Caspian Raven report appear to cover the same Russia-linked campaign; the others are an arrest story, an AI overview and a predictions piece.",
+"checked_at": "2027-01-01"
+},
+"75de4d316e666bbf": {
+"same_event": true,
+"outliers": [
+"a4330164b88186ce"
+],
+"reason": "Two reports describe the TA393 hack-for-hire credential phishing against Gulf targets, while the Patchwork BADNEWS espionage report is a different actor and campaign.",
+"checked_at": "2027-01-01"
+},
+"15c645dcb0a15251": {
+"same_event": true,
+"outliers": [],
+"reason": "All three reports describe exploitation of the same critical Vite vulnerability, including backdoor and Havoc payload deployment.",
+"checked_at": "2027-01-01"
+},
+"049243e73906b47c": {
+"same_event": false,
+"outliers": [
+"8823f98bd34d121b",
+"7c882282404a7b93"
+],
+"reason": "Two reports cover Apple patching an iOS zero-day exploited in targeted attacks, while the AirDrop certificate flaw is a different issue and the AI model launch is unrelated.",
+"checked_at": "2027-01-01"
+},
+"c49d3b3a84774fe0": {
+"same_event": false,
+"outliers": [
+"b43b7dbabbc0b224",
+"d701f336a61ad901",
+"c3b19866b4e38964",
+"8dd5a2defac949e1",
+"7ad7d1ad5b679869"
+],
+"reason": "Only the CISA KEV catalog update reports (ac44a25a3f5027e5, 0def7276f8308b72, 5c20871dabb9180a, d93225689c761ac0) plausibly cover one event; the rest are vendor-specific stories on Quantum CatDV, Movable Type or SonicWall SMA 1000.",
+"checked_at": "2027-01-01"
+},
+"706792494bf3f3d2": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports cover the exploitation of the newly patched PAN-OS SAML vulnerability in Palo Alto firewalls.",
+"checked_at": "2027-01-01"
+},
+"3837552763aa625d": {
+"same_event": true,
+"outliers": [],
+"reason": "Both reports cover the same PHP security update that patched critical code execution flaws.",
+"checked_at": "2027-01-01"
+},
+"a574ad28f9e12937": {
+"same_event": false,
+"outliers": [
+"9258b8cd722fecce"
+],
+"reason": "One report covers an FBI exposure of a North Korea-linked fake blockchain firm, while the other is a general explainer on whether Macs can get viruses.",
+"checked_at": "2027-01-01"
+},
+"acbf40dc66cfab3c": {
+"same_event": false,
+"outliers": [
+"a325a7c33da245ba",
+"49379f800c979e13",
+"193061f2018e2962"
+],
+"reason": "Only the Oracle24Shell report is clearly about a specific Oracle database flaw; the others cover a Linux kernel bug, Oracle's patch roundup, and a Siemens ICS advisory, which are unrelated.",
+"checked_at": "2027-01-01"
+},
+"65e811f9befb830d": {
+"same_event": true,
+"outliers": [
+"a02c7138c441d42c"
+],
+"reason": "Two reports cover Microsoft's analysis of ShadowWraith and FrostyMorph malware used by Secret Blizzard, while the third is about UK sanctions on the FSB over an energy sector attack.",
+"checked_at": "2027-01-01"
+},
+"401b07a0b5196328": {
+"same_event": false,
+"outliers": [
+"28c1c0e3862a227a"
+],
+"reason": "The reports span several products (HaloPSA, PaperCut, Trellix HX, vCenter) and a CISA KEV batch; the unrelated Apache ActiveMQ flaw does not fit any of them, and the list is too mixed to call one event.",
+"checked_at": "2027-01-01"
 }
 },
 "attribution": {
@@ -932,9 +989,101 @@
 "supported": "unclear",
 "reason": "The quote only says Metreweli warned Russia may increase misinformation use with AI, which is a forward-looking warning rather than attribution of observed activity, and the summary frames the piece as general AI warfare.",
 "checked_at": "2026-12-08"
+},
+"7713251e8a62058a|CyberAv3ngers": {
+"supported": "yes",
+"reason": "The summary directly attributes the campaign against US and UK water and energy PLCs/ICS to TGR-STA-1128, described as Cyber Av3ngers/GreenJuliett, which is an alias of the named actor.",
+"checked_at": "2027-01-01"
 }
 },
-"spot": [],
+"spot": [
+{
+"date": "2027-01-01",
+"article": "bb6d18169a654a91",
+"title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+"found": [
+"CVE-2026-107101",
+"CVE-2026-107105",
+"CVE-2026-13403",
+"CVE-2026-149566",
+"CVE-2026-160616",
+"CVE-2026-160618",
+"CVE-2026-160619",
+"CVE-2026-94182"
+],
+"false_positives": [],
+"missed": []
+},
+{
+"date": "2027-01-01",
+"article": "2c67ea34376dc5a5",
+"title": "What happens after infection? A look at common C2 communication methods",
+"found": [
+"Mythic",
+"Cobalt Strike"
+],
+"false_positives": [
+"Mythic",
+"Cobalt Strike"
+],
+"missed": [
+"Metasploit",
+"Hacking Cat",
+"Gorilla RAT",
+"4BID",
+"AdaptixC2"
+]
+},
+{
+"date": "2027-01-01",
+"article": "46ddb5d571c310ca",
+"title": "Happy 17th Birthday to KrebsOnSecurity.com",
+"found": [
+"TeamPCP",
+"ShinyHunters",
+"The Gentlemen",
+"Qilin"
+],
+"false_positives": [],
+"missed": [
+"Kimwolf",
+"Popa"
+]
+},
+{
+"date": "2027-01-01",
+"article": "d93225689c761ac0",
+"title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+"found": [
+"CVE-2020-15175",
+"CVE-2026-149358",
+"CVE-2026-161211",
+"CVE-2026-52728"
+],
+"false_positives": [],
+"missed": []
+},
+{
+"date": "2027-01-01",
+"article": "5a0d4f04878480ca",
+"title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+"found": [
+"CVE-2026-143945"
+],
+"false_positives": [],
+"missed": [
+"Storm-3429"
+]
+},
+{
+"date": "2027-01-01",
+"article": "538006770148f75b",
+"title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+"found": [],
+"false_positives": [],
+"missed": []
+}
+],
 "daily": {
 "2026-12-01": 191,
 "2026-12-02": 20,
@@ -1489,9 +1638,9 @@
 }
 },
 "usage": {
-"input_tokens": 205983,
-"output_tokens": 26958,
-"requests": 328
+"input_tokens": 245407,
+"output_tokens": 30460,
+"requests": 368
 },
 "victims": {}
 }
