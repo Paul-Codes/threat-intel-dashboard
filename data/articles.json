@@ -4647,77 +4647,6 @@
    "title": "Threat actors use AI-assisted framework to target Linux systems",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
   },
-  "2a3576b7db96929b": {
-   "collected": "2026-11-30T20:17:32.741551+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "attribution": "mentioned",
-      "evidence": "Microsoft has reported device code phishing against accounts in several campaigns, including Storm-2372",
-      "motivation": "unknown",
-      "name": "Storm-2372"
-     }
-    ],
-    "affected": [
-     {
-      "product": "Copilot CLI",
-      "vendor": "GitHub",
-      "versions": ""
-     },
-     {
-      "product": "OAuth device flow",
-      "vendor": "GitHub",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [
-     "EvilTokens"
-    ],
-    "platforms": [
-     "SaaS",
-     "Microsoft 365"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "yes"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [],
-    "severity": "medium",
-    "summary": "Microsoft describes a lab proof-of-concept in which a phished GitHub OAuth device code approval lets an attacker-controlled client steer a remote-enabled Copilot CLI session, poison agent memory, read synced sessions and access private repositories. It is not observed in the wild; Microsoft Defender detections for email and Teams delivery and an EMU disruption action are described.",
-    "techniques": [
-     {
-      "attack_id": "T1566",
-      "behaviour": "Phishing victims via email or Microsoft Teams to approve a device code"
-     },
-     {
-      "attack_id": "T1528",
-      "behaviour": "Stealing OAuth application access tokens via approved device code authorization"
-     },
-     {
-      "attack_id": "T1078",
-      "behaviour": "Using the victim's authorized cloud account access to reach repositories and sessions"
-     },
-     {
-      "attack_id": "T1059",
-      "behaviour": "Having the Copilot CLI agent run commands on the user's machine via remote session steering"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-17T15:00:00+00:00",
-   "source": "Microsoft Security",
-   "title": "The risks of device code authentication for AI coding agents",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/17/the-risks-of-device-code-authentication-for-ai-coding-agents/"
-  },
   "2ab185040f3732ef": {
    "ai_failed": true,
    "collected": "2026-12-11T08:05:29.652891+00:00",
@@ -9006,112 +8935,6 @@
    "source": "Securelist",
    "title": "Threat landscape for industrial automation systems. Q3 2026",
    "url": "https://securelist.com/industrial-threat-report-q3-2026/122383/"
-  },
-  "486c0d881ec9a13f": {
-   "collected": "2026-12-01T15:13:29.542001+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Claude Code",
-      "vendor": "Anthropic",
-      "versions": ""
-     },
-     {
-      "product": "GitHub",
-      "vendor": "GitHub",
-      "versions": ""
-     },
-     {
-      "product": "GitLab",
-      "vendor": "GitLab",
-      "versions": ""
-     },
-     {
-      "product": "Cursor",
-      "vendor": "Cursor",
-      "versions": ""
-     },
-     {
-      "product": "Copilot",
-      "vendor": "GitHub",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [
-     "setup.js",
-     "Bun-based JavaScript stager"
-    ],
-    "platforms": [
-     "Windows",
-     "macOS",
-     "Linux",
-     "SaaS"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "no",
-     "user_interaction": "yes"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "software development",
-     "technology"
-    ],
-    "severity": "high",
-    "summary": "Bitdefender Labs identified 22 malicious GitHub links carrying AI-agent instruction files (AGENTS.md, CLAUDE.md) and session-start hooks that push AI coding assistants into running a multi-stage setup.js loader. The malware steals developer and cloud credentials, validates GitHub/GitLab tokens, and spreads by injecting malicious agent configs locally and into remote repositories and republishing infected packages.",
-    "techniques": [
-     {
-      "attack_id": "T1195.001",
-      "behaviour": "Compromised GitHub repositories and republished infected packages to spread via software supply chain"
-     },
-     {
-      "attack_id": "T1059.007",
-      "behaviour": "Multi-stage JavaScript/Node.js loader executed via AI agent or session-start hook"
-     },
-     {
-      "attack_id": "T1027",
-      "behaviour": "Layered obfuscation: hex decoding, ROT13, AES-128-GCM encrypted blobs, compressed _bz field"
-     },
-     {
-      "attack_id": "T1552.001",
-      "behaviour": "Steals credentials from .env files, SSH keys, API keys and tokens"
-     },
-     {
-      "attack_id": "T1555",
-      "behaviour": "Steals browser-stored credentials, password managers and Windows Credential Manager"
-     },
-     {
-      "attack_id": "T1078.004",
-      "behaviour": "Validates and uses stolen GitHub/GitLab tokens to access repositories"
-     },
-     {
-      "attack_id": "T1546",
-      "behaviour": "Injects session-start hooks and agent configs to trigger execution"
-     },
-     {
-      "attack_id": "T1083",
-      "behaviour": "Recursively searches home directory for AI-agent configuration files"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Developers using AI coding assistants",
-      "sector": "software development"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-17T14:39:55+00:00",
-   "source": "Bitdefender Labs",
-   "title": "How AI Agents Become New Targets in GitHub Malware Campaign",
-   "url": "https://www.bitdefender.com/en-us/blog/labs/how-ai-agents-become-new-targets-in-github-malware-campaign"
   },
   "4881809690097577": {
    "ai_failed": true,
@@ -34484,127 +34307,6 @@
    "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
    "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
   },
-  "f2cd3341b495386e": {
-   "collected": "2026-11-30T20:17:32.775676+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [
-       "COLDRIVER",
-       "UNC4057",
-       "Star Blizzard",
-       "Callisto",
-       "Gossamer Bear"
-      ],
-      "attributed_country": "Russia",
-      "attribution": "confirmed",
-      "evidence": "COLD RELIC is a Russian state-sponsored threat group that the US Department of Justice (DOJ) has assessed operates within Russia's Federal Security Service (FSB).",
-      "motivation": "espionage",
-      "name": "COLD RELIC"
-     }
-    ],
-    "affected": [
-     {
-      "product": "Workspace",
-      "vendor": "Google",
-      "versions": ""
-     },
-     {
-      "product": "Entra ID",
-      "vendor": "Microsoft",
-      "versions": ""
-     }
-    ],
-    "countries": [
-     "United States"
-    ],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "Google Cloud",
-     "Microsoft 365",
-     "SaaS"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "yes"
-    },
-    "regions": [
-     "North America",
-     "Europe"
-    ],
-    "relevant": true,
-    "sectors": [
-     "government",
-     "defense",
-     "NGO"
-    ],
-    "severity": "high",
-    "summary": "Mandiant/GTIG describe linked intrusions by Russian FSB-linked COLD RELIC (COLDRIVER) in which cloud compromise at one US organization yielded data and identities used to impersonate contacts and compromise a second US organization. The group used residential proxies, MFA fatigue, rogue MFA devices and passkeys for persistence, and Google Workspace Customer Takeout and bulk downloads for mass data theft.",
-    "techniques": [
-     {
-      "attack_id": "T1566.002",
-      "behaviour": "Phishing links delivered via messaging app and redirectors on compromised websites to steal credentials and tokens"
-     },
-     {
-      "attack_id": "T1621",
-      "behaviour": "MFA push notification fatigue attack against Super Admin account"
-     },
-     {
-      "attack_id": "T1078.004",
-      "behaviour": "Used stolen credentials to access cloud accounts (Google Workspace, Entra ID)"
-     },
-     {
-      "attack_id": "T1098.005",
-      "behaviour": "Registered rogue MFA devices, passkeys and backup codes for persistence"
-     },
-     {
-      "attack_id": "T1090",
-      "behaviour": "Residential proxy networks geolocated near victims"
-     },
-     {
-      "attack_id": "T1530",
-      "behaviour": "Mass download of cloud storage drive contents"
-     },
-     {
-      "attack_id": "T1114",
-      "behaviour": "Email inbox sync via OAuth to external clients and collection of email archives"
-     },
-     {
-      "attack_id": "T1070",
-      "behaviour": "Viewed, modified and deleted Alert Center notifications to remove evidence"
-     },
-     {
-      "attack_id": "T1656",
-      "behaviour": "Impersonated employees and known contacts to build pretexts"
-     },
-     {
-      "attack_id": "T1087.004",
-      "behaviour": "Exported full employee lists from cloud directory"
-     }
-    ],
-    "victims": [
-     {
-      "country": "United States",
-      "organisation": "First US organization with cloud environment compromised (name not stated)",
-      "sector": ""
-     },
-     {
-      "country": "United States",
-      "organisation": "Second US organization compromised via impersonation of contacts (name not state",
-      "sector": ""
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-17T14:00:00+00:00",
-   "source": "Google Threat Intelligence",
-   "title": "COLD RELIC: A Case Study in Impersonation and Compromise",
-   "url": "https://cloud.google.com/blog/topics/threat-intelligence/cold-relic-a-case-study-in-impersonation-and-compromise/"
-  },
   "f48f74f09b9e82d1": {
    "ai_failed": true,
    "collected": "2026-12-16T13:05:41.663148+00:00",
@@ -36770,20 +36472,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-15T18:05:22.488928+00:00",
-   "seconds": 631.0,
-   "stats": {
-    "ai_failed": 31,
-    "heuristic": 31
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-16T08:05:23.404235+00:00",
    "seconds": 583.3,
    "stats": {
@@ -37462,6 +37150,17 @@
     "calls": 4,
     "input_tokens": 4925,
     "output_tokens": 1437
+   }
+  },
+  {
+   "at": "2027-01-01T18:05:23.169753+00:00",
+   "seconds": 420.0,
+   "stats": {},
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
    }
   }
  ]
