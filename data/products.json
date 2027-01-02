@@ -355,9 +355,17 @@
 "vendor": "Fortinet",
 "product": "FortiGate"
 },
+"Foxit|Account": {
+"vendor": "Foxit",
+"product": "Account"
+},
 "Foxit|Admin Console": {
 "vendor": "Foxit",
 "product": "Admin Console"
+},
+"Foxit|eSign": {
+"vendor": "Foxit",
+"product": "eSign"
 },
 "GeoServer|GeoServer": {
 "vendor": "GeoServer",
@@ -898,6 +906,18 @@
 "Plerdy|SEO Tracker": {
 "vendor": "Plerdy",
 "product": "SEO Tracker"
+},
+"ProjectDiscovery|Nuclei": {
+"vendor": "ProjectDiscovery",
+"product": "Nuclei"
+},
+"ProjectDiscovery|actions": {
+"vendor": "ProjectDiscovery",
+"product": "actions"
+},
+"ProjectDiscovery|interactsh-server": {
+"vendor": "ProjectDiscovery",
+"product": "Interactsh Server"
 },
 "ProjectDiscovery|nuclei-action": {
 "vendor": "ProjectDiscovery",
