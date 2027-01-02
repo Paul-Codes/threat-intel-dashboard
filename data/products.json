@@ -127,6 +127,10 @@
 "vendor": "Apple",
 "product": "BoringSSL"
 },
+"Apple|Safari": {
+"vendor": "Apple",
+"product": "Safari"
+},
 "Apple|iOS code-signing (.p12 certificates)": {
 "vendor": "Apple",
 "product": "iOS code signing"
@@ -134,6 +138,10 @@
 "Apple|iOS/iPadOS, macOS, watchOS, visionOS": {
 "vendor": "Apple",
 "product": "iOS, iPadOS, macOS, watchOS, visionOS"
+},
+"Apple|iPadOS": {
+"vendor": "Apple",
+"product": "iPadOS"
 },
 "Apple|iPhone": {
 "vendor": "Apple",

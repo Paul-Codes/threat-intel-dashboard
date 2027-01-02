@@ -1158,35 +1158,6 @@
    "title": "How Project Hyenas found a missing reference in ksmbd",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
   },
-  "0c7617c3ded4f936": {
-   "collected": "2026-11-30T20:17:32.708741+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": false,
-    "sectors": [],
-    "severity": "low",
-    "summary": "Microsoft Ignite 2026 announcement of Microsoft Perception, ISOC in Defender and the AI Transparency Initiative; primarily product marketing. It cites context such as PHP RCE disclosures and rising CVE volumes but provides no specific threat campaign, actor or indicators.",
-    "techniques": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-17T18:14:00+00:00",
-   "source": "Microsoft Security",
-   "title": "Security for the agentic era, powered by Microsoft Perception",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/11/17/security-for-the-agentic-era-powered-by-microsoft-perception/"
-  },
   "0ceda0ab8370e6bd": {
    "ai_failed": true,
    "collected": "2026-12-09T18:05:31.384997+00:00",
@@ -10005,121 +9976,6 @@
    "title": "Oh, is it Thanksgiving? I hadn’t noticed!",
    "url": "https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/"
   },
-  "510cee7774af189c": {
-   "collected": "2026-11-30T20:17:31.693427+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "attribution": "confirmed",
-      "evidence": "Analysis indicates OpsAgent was used by AuditTeam.",
-      "motivation": "financial",
-      "name": "AuditTeam"
-     }
-    ],
-    "affected": [],
-    "countries": [
-     "Russia",
-     "Italy",
-     "Philippines",
-     "Hong Kong",
-     "Senegal",
-     "Finland",
-     "China"
-    ],
-    "cves": [],
-    "iocs": [
-     {
-      "role": "compromised_or_legitimate",
-      "type": "url",
-      "value": "hxxps://github[.]com/RonaldCMalcolm1983/staticPage"
-     }
-    ],
-    "malware": [
-     "OpsAgent",
-     "Mimikatz"
-    ],
-    "platforms": [
-     "Windows"
-    ],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "unknown",
-     "user_interaction": "unknown"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [],
-    "severity": "high",
-    "summary": "Securelist details AuditTeam, a group active since January 2026 that uses the OpsAgent framework (C++ then Rust) with an AV/EDR killer driver and a cryptor module to compromise organizations in at least seven countries. Victims receive a ransom note demanding an \"Audit & Consulting fee\" in exchange for a vulnerability report instead of a data leak.",
-    "techniques": [
-     {
-      "attack_id": "T1055",
-      "behaviour": "Shellcode injection into msiexec.exe and notepad.exe via loaders and named pipes"
-     },
-     {
-      "attack_id": "T1562.001",
-      "behaviour": "AV/EDR killer module uses a signed Jiangmin driver to terminate security products"
-     },
-     {
-      "attack_id": "T1486",
-      "behaviour": "Cryptor module encrypts files with AES-CBC or ChaCha20"
-     },
-     {
-      "attack_id": "T1056.001",
-      "behaviour": "Keylogging via monitor command"
-     },
-     {
-      "attack_id": "T1113",
-      "behaviour": "Screenshot capture"
-     },
-     {
-      "attack_id": "T1003",
-      "behaviour": "Credential dumping via mimikatz_spawn"
-     },
-     {
-      "attack_id": "T1550.002",
-      "behaviour": "Pass-the-hash via pth_spawn"
-     },
-     {
-      "attack_id": "T1134",
-      "behaviour": "Token creation and theft (make_token, steal_token)"
-     },
-     {
-      "attack_id": "T1090",
-      "behaviour": "SOCKS proxy and network pivoting through linked agents"
-     },
-     {
-      "attack_id": "T1102",
-      "behaviour": "C2 address retrieved from public GitHub repository"
-     },
-     {
-      "attack_id": "T1568",
-      "behaviour": "C2 uses Amazon CloudFront subdomains"
-     },
-     {
-      "attack_id": "T1027",
-      "behaviour": "OLLVM obfuscation and API hashing"
-     },
-     {
-      "attack_id": "T1657",
-      "behaviour": "Extortion demanding an Audit & Consulting fee under threat of data leak"
-     },
-     {
-      "attack_id": "T1569",
-      "behaviour": "Remote service-less execution via shell and run commands"
-     }
-    ],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-18T07:00:07+00:00",
-   "source": "Securelist",
-   "title": "The forced audit: how AuditTeam’s OpsAgent framework masks ransomware as consulting",
-   "url": "https://securelist.com/auditteam-opsagent-forced-audit/122031/"
-  },
   "519f96845a143a8e": {
    "ai_failed": true,
    "collected": "2026-12-23T13:05:37.759669+00:00",
@@ -13096,6 +12952,130 @@
    "source": "SecurityWeek",
    "title": "Deloitte Notifies US Employees of Payroll Data Breach",
    "url": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/"
+  },
+  "6f107b622ae4a9c3": {
+   "collected": "2027-01-02T08:05:26.698930+00:00",
+   "extraction": {
+    "actors": [
+     {
+      "aliases": [],
+      "attributed_country": "Turkey",
+      "attribution": "suspected",
+      "evidence": "attributed with moderate confidence to Turkish-speaking attackers based on Turkish language comments and the websites used to load the kit",
+      "motivation": "unknown",
+      "name": "Turkish-speaking attackers"
+     }
+    ],
+    "affected": [
+     {
+      "product": "iOS",
+      "vendor": "Apple",
+      "versions": "27.0, 27.0.1, 27.2, 27.2.1"
+     },
+     {
+      "product": "iPadOS",
+      "vendor": "Apple",
+      "versions": "before 27.3"
+     },
+     {
+      "product": "Safari",
+      "vendor": "Apple",
+      "versions": ""
+     },
+     {
+      "product": "Brotli",
+      "vendor": "Google",
+      "versions": "1.0.3 through 1.2.0"
+     }
+    ],
+    "countries": [],
+    "cves": [
+     "CVE-2026-132519",
+     "CVE-2026-113897",
+     "CVE-2026-112615",
+     "CVE-2026-111497"
+    ],
+    "iocs": [
+     {
+      "role": "c2",
+      "type": "domain",
+      "value": "contextworld[.]net"
+     }
+    ],
+    "malware": [
+     "d0wnp0ur",
+     "sl0pra1n",
+     "QuietFrame",
+     "DarkSword",
+     "Coruna",
+     "GhostWave"
+    ],
+    "platforms": [
+     "iOS",
+     "web application"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "consumer",
+     "media and entertainment"
+    ],
+    "severity": "high",
+    "summary": "iVerify and Report URI found d0wnp0ur, the first known iOS 27 exploit kit, served from compromised websites. It chains WebKit flaws CVE-2026-132519 and CVE-2026-113897 to steal Safari cookies, keychain and other data, and it is still unreliable. Ohey also reported a second kit, QuietFrame, using a different sl0pra1n-based chain.",
+    "techniques": [
+     {
+      "attack_id": "T1189",
+      "behaviour": "Drive-by compromise via hacked websites serving the exploit kit"
+     },
+     {
+      "attack_id": "T1203",
+      "behaviour": "Exploiting WebKit vulnerabilities for code execution in Safari"
+     },
+     {
+      "attack_id": "T1185",
+      "behaviour": "Reading Safari cookies and browsing history"
+     },
+     {
+      "attack_id": "T1113",
+      "behaviour": "Screen recording"
+     },
+     {
+      "attack_id": "T1414",
+      "behaviour": "Clipboard data capture"
+     },
+     {
+      "attack_id": "T1634.001",
+      "behaviour": "Querying the iCloud Keychain"
+     },
+     {
+      "attack_id": "T1659",
+      "behaviour": "Scripts delivered through compromised websites"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "iPhone and iPad users running iOS 27.0 to 27.2.1 visiting compromised sites",
+      "sector": "consumer"
+     },
+     {
+      "country": "",
+      "organisation": "Turkish-language streaming sites and an Arabic-language adult video site (suspected compromised)",
+      "sector": "media and entertainment"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2027-01-02T01:52:58+00:00",
+   "source": "The Hacker News",
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
   },
   "6f697361e13c658a": {
    "ai_failed": true,
@@ -18615,89 +18595,6 @@
    "source": "The Hacker News",
    "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
    "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html"
-  },
-  "918174e4844d2ee2": {
-   "collected": "2026-11-30T20:17:32.417505+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Web Experimentation",
-      "vendor": "Optimizely",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [
-     "Coruna",
-     "DarkSword"
-    ],
-    "platforms": [
-     "web application",
-     "SaaS",
-     "iOS"
-    ],
-    "preconditions": {
-     "auth_required": "unknown",
-     "internet_facing": "yes",
-     "user_interaction": "yes"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "media",
-     "technology",
-     "finance"
-    ],
-    "severity": "high",
-    "summary": "On Nov. 16, 2026, an unattributed actor exploited a vulnerability in Optimizely's Web Experimentation platform to inject malicious JavaScript into customer Project JavaScript fields, which was served from the vendor's legitimate CDN to visitors of at least 178 organizations. The code swapped cryptocurrency wallet addresses, skimmed payment cards and tried to deliver the Coruna and DarkSword exploit kits to iPhones and iPads; Optimizely patched and cleaned up on Nov. 17.",
-    "techniques": [
-     {
-      "attack_id": "T1195.002",
-      "behaviour": "Compromised a trusted vendor platform to deliver malicious JavaScript to downstream customer sites"
-     },
-     {
-      "attack_id": "T1190",
-      "behaviour": "Exploited a vulnerability in Optimizely's Web Experimentation platform"
-     },
-     {
-      "attack_id": "T1059.007",
-      "behaviour": "Injected malicious JavaScript via the Project JavaScript field"
-     },
-     {
-      "attack_id": "T1185",
-      "behaviour": "Browser-side code replaced copied cryptocurrency wallet addresses"
-     },
-     {
-      "attack_id": "T1056.003",
-      "behaviour": "Skimmed payment card details from checkout forms"
-     },
-     {
-      "attack_id": "T1189",
-      "behaviour": "Delivered exploit kits to visitors' iPhones and iPads via compromised websites"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Optimizely",
-      "sector": "technology"
-     },
-     {
-      "country": "",
-      "organisation": "At least 178 Optimizely Web Experimentation customer organizations",
-      "sector": "media, technology, finance"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-17T20:43:14+00:00",
-   "source": "Unit 42",
-   "title": "Borrowed Code, Real Consequences: What OPTIMJACK Teaches Us",
-   "url": "https://unit42.paloaltonetworks.com/optimjack-supply-chain-attack/"
   },
   "91ce0a264489b2ee": {
    "collected": "2026-12-03T16:59:47.145433+00:00",
@@ -27250,95 +27147,6 @@
    "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
    "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
   },
-  "c5599644421883df": {
-   "collected": "2026-11-30T20:17:31.736240+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Experimentation",
-      "vendor": "Optimizely",
-      "versions": ""
-     },
-     {
-      "product": "iPhone and iPad (older, outdated devices)",
-      "vendor": "Apple",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [
-     "DarkSword",
-     "Coruna"
-    ],
-    "platforms": [
-     "web application",
-     "iOS",
-     "SaaS"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "media",
-     "finance",
-     "technology",
-     "e-commerce"
-    ],
-    "severity": "high",
-    "summary": "On November 16, an unauthorized party exploited a vulnerability in Optimizely Experimentation to inject malicious JavaScript into customer projects, so 178 top websites served a data-stealing malware kit and iOS exploit kits to visitors. Report URI estimates about $7,500 in cryptocurrency was stolen plus an unknown number of payment card records; Optimizely says it has remediated the flaw.",
-    "techniques": [
-     {
-      "attack_id": "T1195.002",
-      "behaviour": "Compromised third-party vendor platform (Optimizely) to push malicious JavaScript to downstream websites"
-     },
-     {
-      "attack_id": "T1189",
-      "behaviour": "Visitors infected by drive-by malicious JavaScript served on legitimate websites"
-     },
-     {
-      "attack_id": "T1059.007",
-      "behaviour": "Malicious JavaScript executed in visitors' browsers"
-     },
-     {
-      "attack_id": "T1185",
-      "behaviour": "Malware kit stole payment card data, cookies and screenshots from the browser"
-     },
-     {
-      "attack_id": "T1565.001",
-      "behaviour": "Swapped cryptocurrency payment addresses with attacker's addresses"
-     },
-     {
-      "attack_id": "T1027",
-      "behaviour": "Payload rebuilt 26 times during the day"
-     }
-    ],
-    "victims": [
-     {
-      "country": "",
-      "organisation": "Optimizely (Optimizely Experimentation customers)",
-      "sector": "technology"
-     },
-     {
-      "country": "",
-      "organisation": "178 top websites using Optimizely Experimentation",
-      "sector": "media, finance, technology, e-commerce"
-     }
-    ]
-   },
-   "kind": "news",
-   "method": "ai",
-   "published": "2026-11-18T02:52:04+00:00",
-   "source": "Krebs on Security",
-   "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-   "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/"
-  },
   "c56c5ab286a00876": {
    "ai_failed": true,
    "collected": "2026-12-24T18:05:36.064732+00:00",
@@ -29522,53 +29330,6 @@
    "source": "SecurityWeek",
    "title": "2027 Prediction: The Agentic AI Pendulum Swings Back Toward Human Control",
    "url": "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/"
-  },
-  "d365ad8c28621b79": {
-   "collected": "2026-11-30T20:17:31.760374+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Java",
-      "vendor": "OpenJDK",
-      "versions": "17.0.6 and later on x86-64 CPUs with AVX-512 VBMI"
-     }
-    ],
-    "countries": [],
-    "cves": [
-     "CVE-2026-114938"
-    ],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "Windows",
-     "Linux",
-     "macOS",
-     "other"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [],
-    "severity": "high",
-    "summary": "Cisco Talos is tracking CVE-2026-114938 (\"Java4Shell\"), a critical OpenJDK flaw (CVSS 4.0 9.2) where malformed Base64 input can lead to unauthenticated RCE on JVMs running on x86-64 CPUs with AVX-512 VBMI. No in-the-wild exploitation has been observed yet, but probing is expected after disclosure; mitigations include patching or starting the JVM with AVX-512 disabled.",
-    "techniques": [
-     {
-      "attack_id": "T1190",
-      "behaviour": "Exploiting malformed Base64 input to achieve unauthenticated RCE in Java applications"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-18T01:53:03+00:00",
-   "source": "Cisco Talos",
-   "title": "CVE-2026-114938: Critical vulnerability in OpenJDK Java",
-   "url": "https://blog.talosintelligence.com/java4shell/"
   },
   "d366bcc090590666": {
    "ai_failed": true,
@@ -36347,144 +36108,130 @@
   }
  },
  "briefing": {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T08:12:47.062460+00:00",
-  "headline": "Unpatched Exchange zero-day leads a day of actively exploited flaws across mail, IT and backup tools",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T08:17:40.679353+00:00",
+  "headline": "Exchange zero-day with no patch leads a day of exploited flaws across enterprise software",
   "items": [
    {
-    "action": "Apply the CVE-2026-42897 mitigation on all Exchange servers now and hunt for suspicious emails opened in Outlook Web Access.",
-    "ask_for": "Confirmation that Microsoft's workaround is in place on every Exchange server, and a plan to update once a fix is released.",
-    "ask_question": "Do we run Microsoft Exchange Server for our email?",
+    "action": "Apply the Microsoft mitigation used for CVE-2026-42897 on all Exchange servers and hunt for suspicious OWA email activity.",
+    "ask_for": "Confirmation that Microsoft's workaround is in place on every Exchange server we run, and a plan for the full fix.",
+    "ask_question": "Do we run Microsoft Exchange Server with web email access?",
     "ask_who": "the IT team",
     "cves": [
      "CVE-2026-145693",
      "CVE-2026-42897"
     ],
-    "detail": "Microsoft warned that CVE-2026-145693 (CVSS 9.3), a spoofing flaw in Exchange Server, is exploited in the wild. Crafted emails run JavaScript when opened in Outlook Web Access. No patch exists, but the mitigation for CVE-2026-42897 also covers it.",
+    "detail": "Microsoft warns that CVE-2026-145693 (CVSS 9.3), an Exchange Server spoofing flaw, is exploited in the wild. Crafted emails run JavaScript when opened in Outlook Web Access. No patch exists yet, but the mitigation used for CVE-2026-42897 also covers it.",
     "facts": {
      "attacks": true,
      "cisa": true,
      "code": true,
      "ransomware": false
     },
-    "plain_impact": "Attackers could read or send email as our staff, steal data, or trick customers and colleagues.",
-    "plain_summary": "Microsoft Exchange, the business email server software, has a flaw attackers are using now. Opening a booby-trapped email in the web mail page can run attacker code. No full fix exists yet, but Microsoft has a workaround.",
-    "plain_title": "Attackers are taking over email through Microsoft Exchange",
+    "plain_impact": "Attackers could run malicious code in staff web email sessions and potentially get at mailboxes and sensitive data.",
+    "plain_summary": "Microsoft Exchange, the email server software, has a flaw attackers are using through specially crafted emails. No full fix exists yet, but Microsoft has published a workaround.",
+    "plain_title": "Attackers are abusing a flaw in Microsoft Exchange email servers",
     "severity": "critical",
-    "story_id": "bc8757e404d2053e",
-    "title": "Exchange zero-day exploited via crafted emails; no patch yet",
+    "story_id": "154613ed8adf2af8",
+    "title": "Unpatched Exchange zero-day exploited through Outlook Web Access emails",
     "urgency": "week"
    },
    {
-    "action": "Update self-hosted HaloPSA instances, review logs for unexpected logins or ticket activity, and restrict internet exposure.",
-    "ask_for": "Confirmation that every HaloPSA system is updated and has been checked for signs of break-ins.",
-    "ask_question": "Do we or our suppliers run a self-hosted HaloPSA system?",
+    "action": "Update self-hosted HaloPSA immediately and review logs and tickets for unauthorised access or odd ticket creation.",
+    "ask_for": "Confirmation that every HaloPSA system we run is updated and has been checked for signs of break-in.",
+    "ask_question": "Do we host our own HaloPSA service desk system?",
     "ask_who": "the IT team",
     "cves": [
      "CVE-2026-160777"
     ],
-    "detail": "CISA added CVE-2026-160777 (Halo2Shell) to KEV after Halo confirmed exploitation of unpatched self-hosted HaloPSA. Halo reports widespread automated scanning with agentic frameworks like ARTEX. Separately, Lupovis saw an earlier attack on a Halo tenant via ticket creation.",
+    "detail": "CISA added CVE-2026-160777 (Halo2Shell) to KEV after Halo confirmed exploitation of unpatched self-hosted instances. Halo also reports automated scanning with agentic frameworks such as ARTEX. The federal patch deadline is January 3, 2027.",
     "facts": {
      "attacks": true,
      "cisa": true,
      "code": true,
      "ransomware": false
     },
-    "plain_impact": "Attackers could get into our support system, see customer and company data, and use it to reach other systems.",
-    "plain_summary": "HaloPSA, help desk and service management software, has a flaw attackers are using against self-hosted copies that have not been updated. A fix exists.",
-    "plain_title": "Attackers are breaking into HaloPSA help desk systems",
+    "plain_impact": "Attackers could get into our service desk, reach customer and internal data, and run commands on the system.",
+    "plain_summary": "HaloPSA, the IT service desk software, has a flaw attackers are using against self-hosted copies. A fix exists. Automated tools are scanning for vulnerable systems.",
+    "plain_title": "Attackers are taking over HaloPSA support systems",
     "severity": "high",
     "story_id": "5f79b1219512982b",
-    "title": "HaloPSA authentication bypass exploited; CISA sets deadline",
+    "title": "HaloPSA authentication bypass exploited; CISA sets federal deadline",
     "urgency": "today"
    },
    {
-    "action": "Audit Apereo CAS servers for compromise, and rotate TOTP seeds, keytabs and signing keys if exposure is possible.",
-    "ask_for": "Confirmation that our Apereo CAS servers have been checked for break-ins and that login secrets have been replaced if needed.",
-    "ask_question": "Do we use Apereo CAS for staff or customer sign-in?",
+    "action": "Inventory Apereo CAS servers, restrict exposure, rotate TOTP seeds, keytabs and signing keys if compromise is suspected, and hunt for SpEL injection.",
+    "ask_for": "Confirmation of whether we use Apereo CAS and, if so, that its login secrets have been checked and replaced if needed.",
+    "ask_question": "Do we use Apereo CAS for staff single sign-on?",
     "ask_who": "the IT team",
     "cves": [],
-    "detail": "CrowdStrike reports an unattributed, AI-assisted attacker compromised Apereo CAS servers at three insurance and logistics firms between Oct 4-9, 2026, likely through an unauthenticated SpEL injection with no CVE. It took credentials, about 9,000 TOTP seeds, Kerberos keytabs and SAML/OAuth signing keys, consistent with initial access broker activity.",
+    "detail": "CrowdStrike reports an unattributed, LLM-assisted attacker compromised Apereo CAS servers at three insurance and logistics firms in October 2026, likely via an unauthenticated SpEL injection with no CVE. It took credentials, about 9,000 TOTP seeds, Kerberos keytabs and SAML/OAuth signing keys, consistent with initial access broker activity.",
     "facts": {
      "attacks": false,
      "cisa": false,
      "code": false,
      "ransomware": false
     },
-    "plain_impact": "Stolen login secrets could let attackers pose as our staff and bypass extra login checks, exposing data and systems.",
-    "plain_summary": "Attackers, helped by AI tools, broke into Apereo CAS, a single sign-on login system, at three firms. They took thousands of codes used for two-step login and other keys. No official fix is named.",
-    "plain_title": "Attackers stole login secrets from company sign-in servers",
+    "plain_impact": "Stolen login secrets could let attackers sign in as staff and bypass two-step checks, exposing data and systems.",
+    "plain_summary": "Attackers broke into Apereo CAS, single sign-on software, at three companies. They took secrets used for two-step login and signing keys. No official fix identifier is known.",
+    "plain_title": "Attackers stole login secrets from single sign-on servers",
     "severity": "high",
     "story_id": "47cfcce55aebdc67",
-    "title": "Apereo CAS servers breached; about 9,000 MFA secrets stolen",
+    "title": "AI-assisted attacker steals about 9,000 MFA secrets from Apereo CAS servers",
     "urgency": "week"
    },
    {
-    "action": "Update the Acronis Backup plugin on cPanel & WHM servers and review access logs for unusual requests.",
-    "ask_for": "Confirmation that the Acronis plugin is updated on every affected server.",
-    "ask_question": "Do any of our web servers use the Acronis Backup plugin with cPanel or WHM?",
-    "ask_who": "our hosting provider",
+    "action": "Update the Acronis Backup plugin on all cPanel & WHM hosts and review access logs for unexpected requests.",
+    "ask_for": "Confirmation that the Acronis backup add-on is updated everywhere we use it.",
+    "ask_question": "Do we use Acronis Backup with cPanel or WHM hosting?",
+    "ask_who": "the web team",
     "cves": [
      "CVE-2026-87887"
     ],
-    "detail": "Acronis patched CVE-2026-87887, an improper authorization flaw in its Backup plugin for cPanel & WHM, exploited in limited targeted attacks to disclose sensitive information. CISA added it to KEV with a December 17 deadline. It is the second plugin zero-day in three months.",
+    "detail": "Acronis patched CVE-2026-87887, an improper authorization flaw in its Backup plugin for cPanel & WHM. It was exploited in limited, targeted attacks and discloses sensitive information. CISA added it to KEV with a December 17 deadline.",
     "facts": {
      "attacks": true,
      "cisa": true,
      "code": false,
      "ransomware": false
     },
-    "plain_impact": "Attackers could see sensitive information held on our hosting servers, including data tied to customers or websites.",
-    "plain_summary": "Acronis makes backup software. Its add-on for cPanel and WHM, web hosting control tools, had a flaw used in targeted attacks. Acronis has released a fix.",
-    "plain_title": "Attackers are targeting a backup add-on for web hosting",
+    "plain_impact": "Attackers could read sensitive information held on our hosting servers, which may include customer or website data.",
+    "plain_summary": "Acronis's backup add-on for cPanel, the web hosting control panel, had a flaw attackers used in targeted attacks. A fix exists.",
+    "plain_title": "Attackers are abusing a flaw in Acronis backup software for web hosting",
     "severity": "high",
     "story_id": "bfbb9f36e58091c0",
-    "title": "Acronis Backup plugin zero-day exploited for cPanel & WHM",
+    "title": "Acronis Backup plugin for cPanel hit by second zero-day in three months",
     "urgency": "week"
    },
    {
-    "action": "Find and retire any Apache Submarine deployments, and update Apache HTTP Server, Axis and Roller.",
-    "ask_for": "A list of our Apache systems, with any retired ones removed and the rest updated.",
-    "ask_question": "Do we use Apache Submarine, or other Apache web or application software?",
+    "action": "Find and remove or isolate any Apache Submarine deployments, and update Apache HTTP Server, Axis and Roller.",
+    "ask_for": "A list of any Apache Submarine systems and a plan to retire them, plus confirmation other Apache products are updated.",
+    "ask_question": "Do we run Apache Submarine or other Apache server software?",
     "ask_who": "the IT team",
     "cves": [
      "CVE-2026-129817"
     ],
-    "detail": "Apache disclosed CVE-2026-129817 (CVSS 9.8), an authentication bypass in the retired Apache Submarine ML platform, with no patch planned because the project is archived. A critical mod_http2 flaw in Apache HTTP Server was fixed, and Apache Axis and Roller flaws are under active exploitation.",
+    "detail": "CVE-2026-129817 lets attackers bypass API authorization in the retired Apache Submarine ML platform. The project is in the Apache Attic, so no fix is planned. Separately, a critical mod_http2 flaw was fixed, and Apache Axis and Roller flaws are under active exploitation.",
     "facts": {
      "attacks": true,
      "cisa": false,
      "code": false,
      "ransomware": false
     },
-    "plain_impact": "Attackers could get into systems without a password, exposing data or disrupting services.",
-    "plain_summary": "Apache Submarine, a retired machine learning tool, has a serious flaw that will not be fixed. Other Apache products have flaws, some already being attacked, and fixes exist for some.",
-    "plain_title": "Some Apache software has serious flaws, and one will never be fixed",
+    "plain_impact": "Attackers could reach systems and data without logging in, and we cannot rely on an update to close the gap.",
+    "plain_summary": "Apache Submarine, a machine-learning platform, is retired and will not get a fix for a serious login-bypass flaw. Other Apache products are also being attacked.",
+    "plain_title": "A retired Apache machine-learning tool has a serious flaw with no fix",
     "severity": "high",
     "story_id": "921bc8301b099a2b",
-    "title": "Apache Submarine flaw will never be patched; other Apache bugs exploited",
+    "title": "Apache Submarine flaw rated 9.8 will never be patched",
     "urgency": "today"
    }
   ],
-  "overview": "Microsoft Exchange has a new exploited zero-day with no patch yet, while CISA added HaloPSA, Trellix HX Console, PaperCut, VMware vCenter and other flaws to its exploited list. Acronis, Apache and Apereo CAS stories show attackers targeting management, authentication and backup software. Recurring themes are unpatched or unpatchable systems, credential and MFA secret theft, and automated or AI-assisted attack tooling.",
-  "plain_headline": "Attackers are actively abusing widely used business software, and some products have no fix yet.",
-  "plain_overview": "Today's items share one theme: attackers are breaking into email, support, backup and login systems that many organisations rely on. Some have no fix yet, so we need to know quickly where we use them."
+  "overview": "An unpatched Exchange Server spoofing flaw (CVE-2026-145693) is being exploited via crafted emails in Outlook Web Access, with a mitigation available. HaloPSA, Acronis Backup for cPanel and several CISA-listed products are also under active exploitation, and Apache Submarine has a critical flaw with no fix planned. A common thread is attackers targeting internet-facing business platforms and stealing credentials, as seen in the Apereo CAS intrusions that took about 9,000 MFA secrets.",
+  "plain_headline": "Attackers are actively targeting email, support and backup software that many organisations rely on.",
+  "plain_overview": "Several widely used business tools are being attacked right now, and for some there is no fix yet. Attackers want access to email, logins and customer data, so we should check quickly whether we use them."
  },
  "runs": [
-  {
-   "at": "2026-12-16T08:05:23.404235+00:00",
-   "seconds": 583.3,
-   "stats": {
-    "ai_failed": 7,
-    "heuristic": 7
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
   {
    "at": "2026-12-16T13:05:25.103006+00:00",
    "seconds": 483.0,
@@ -37161,6 +36908,19 @@
     "calls": 0,
     "input_tokens": 0,
     "output_tokens": 0
+   }
+  },
+  {
+   "at": "2027-01-02T08:05:21.450903+00:00",
+   "seconds": 739.2,
+   "stats": {
+    "ai": 1
+   },
+   "usage": {
+    "cache_read_input_tokens": 0,
+    "calls": 2,
+    "input_tokens": 3072,
+    "output_tokens": 974
    }
   }
  ]

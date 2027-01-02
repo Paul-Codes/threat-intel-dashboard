@@ -1,5 +1,105 @@
 {
-"pending": null,
+"pending": {
+"batch_id": "msgbatch_015jahWVnBqTUjkdH6U5DxQi",
+"submitted_at": "2027-01-02T08:17:21+00:00",
+"items": {
+"story-0": {
+"kind": "story",
+"sig": "87dec96146134c35"
+},
+"story-1": {
+"kind": "story",
+"sig": "0d27773bf3a6f282"
+},
+"story-2": {
+"kind": "story",
+"sig": "903c49ad481aba14"
+},
+"attribution-3": {
+"kind": "attribution",
+"key": "6f107b622ae4a9c3|Turkish-speaking attackers"
+},
+"ioc-4": {
+"kind": "ioc",
+"key": "domain:contextworld.net"
+},
+"ioc-5": {
+"kind": "ioc",
+"key": "url:https://chatgpt.com/backend-api/wham/analytics-events/events"
+},
+"spot-6": {
+"kind": "spot",
+"article": "37ef9f0cb0a3cf78",
+"title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+"found": [
+"CVE-2025-21204"
+]
+},
+"spot-7": {
+"kind": "spot",
+"article": "a6dd26e2925d3123",
+"title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+"found": []
+},
+"spot-8": {
+"kind": "spot",
+"article": "f4d5056330572427",
+"title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+"found": []
+},
+"spot-9": {
+"kind": "spot",
+"article": "a995f76f36d4345b",
+"title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+"found": []
+},
+"spot-10": {
+"kind": "spot",
+"article": "9a35b8d8d09e3bea",
+"title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+"found": []
+},
+"spot-11": {
+"kind": "spot",
+"article": "85955e3491444df4",
+"title": "Defending against a critical JSON.parse vulnerability in Node.js",
+"found": [
+"CVE-2026-143945"
+]
+},
+"spot-12": {
+"kind": "spot",
+"article": "cf9436cdbd7c1766",
+"title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+"found": []
+},
+"spot-13": {
+"kind": "spot",
+"article": "bf67ea5aabbb30ae",
+"title": "How I taught a fly to detect vishing emails",
+"found": []
+},
+"spot-14": {
+"kind": "spot",
+"article": "9643fec95523c772",
+"title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+"found": []
+},
+"spot-15": {
+"kind": "spot",
+"article": "c529b7d71ebbf889",
+"title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+"found": [
+"ShinyHunters",
+"Scattered Spider",
+"LAPSUS$",
+"TeamPCP",
+"Umbreon",
+"Pandora"
+]
+}
+}
+},
 "stories": {
 "8136241381b63eea": {
 "same_event": true,
@@ -1093,7 +1193,8 @@
 "2026-12-06": 2,
 "2026-12-07": 10,
 "2026-12-08": 15,
-"2027-01-01": 40
+"2027-01-01": 40,
+"2027-01-02": 16
 },
 "iocs": {
 "domain:oskeysetup.com": {
