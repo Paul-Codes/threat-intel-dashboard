@@ -43,6 +43,14 @@
 "vendor": "Adobe",
 "product": "Various products"
 },
+"Alby|Alby Cloud": {
+"vendor": "Alby",
+"product": "Alby Cloud"
+},
+"Alby|Alby Hub": {
+"vendor": "Alby",
+"product": "Alby Hub"
+},
 "Alibaba Cloud|Alibaba Cloud CLI": {
 "vendor": "Alibaba Cloud",
 "product": "Alibaba Cloud CLI"
@@ -507,6 +515,10 @@
 "vendor": "Adobe",
 "product": "Magento"
 },
+"MantisBT|MantisBT": {
+"vendor": "MantisBT",
+"product": "MantisBT"
+},
 "MeshCentral|MeshCentral Agent": {
 "vendor": "MeshCentral",
 "product": "MeshCentral Agent"
@@ -538,6 +550,10 @@
 "Meta|WhatsApp": {
 "vendor": "Meta",
 "product": "WhatsApp"
+},
+"Meta|WhatsApp Business Cloud API": {
+"vendor": "Meta",
+"product": "WhatsApp Business Cloud API"
 },
 "Microsoft|Active Directory Certificate Services": {
 "vendor": "Microsoft",
@@ -1410,6 +1426,10 @@
 "easyDNS|easyRoute53 integration": {
 "vendor": "easyDNS",
 "product": "easyRoute53"
+},
+"myNode|myNode (Alby Hub app)": {
+"vendor": "myNode",
+"product": "myNode"
 },
 "npm|npm": {
 "vendor": "npm",

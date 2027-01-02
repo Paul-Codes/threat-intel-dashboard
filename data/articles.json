@@ -1509,32 +1509,6 @@
    "title": "Do you need a SIEM? How to evaluate it for your organization",
    "url": "https://www.eset.com/blog/en/business-topics/prevention-and-awareness/do-you-need-a-siem/"
   },
-  "122413bd849f4f44": {
-   "collected": "2026-11-30T20:17:31.461005+00:00",
-   "extraction": {
-    "actors": [],
-    "countries": [
-     "United States"
-    ],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "relevant": true,
-    "sectors": [
-     "government"
-    ],
-    "severity": "medium",
-    "summary": "CISA added four vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog based on evidence of active exploitation, but the article does not name the CVEs. It also describes BOD 26-04, which requires FCEB agencies to prioritize rapid remediation of high-risk KEV vulnerabilities on publicly exposed assets and to check for pre-patch compromise.",
-    "techniques": [],
-    "victims": []
-   },
-   "kind": "news",
-   "method": "ai",
-   "published": "2026-11-18T12:00:00+00:00",
-   "source": "CISA Advisories",
-   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "url": "https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-  },
   "1264dbf91ab382fa": {
    "collected": "2026-12-03T08:29:05.267485+00:00",
    "extraction": {
@@ -1825,6 +1799,79 @@
    "source": "The Hacker News",
    "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
    "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+  },
+  "13b462a739524c4d": {
+   "collected": "2027-01-02T13:05:28.933894+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "Alby Cloud",
+      "vendor": "Alby",
+      "versions": ""
+     },
+     {
+      "product": "Alby Hub",
+      "vendor": "Alby",
+      "versions": ""
+     },
+     {
+      "product": "myNode (Alby Hub app)",
+      "vendor": "myNode",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [
+     {
+      "role": "exfiltration",
+      "type": "other",
+      "value": "bc1pgvga44ggra5ltqsjlddzq0mrqd4mfus9j9zcj2qtj5c95pvrya3ssx9z6a"
+     }
+    ],
+    "malware": [],
+    "platforms": [
+     "SaaS",
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "cryptocurrency",
+     "financial services"
+    ],
+    "severity": "high",
+    "summary": "Attackers breached Alby's systems and drained bitcoin from some Alby Cloud-hosted Alby Hub wallets, and Alby told self-hosters with linked accounts to shut down their Hubs. The initial access method, number of victims and total loss are unconfirmed, though on-chain analysis shows about 3.23 BTC (~$152,000) sent to a single address.",
+    "techniques": [
+     {
+      "attack_id": "T1657",
+      "behaviour": "Drained bitcoin funds from Alby Cloud hosted wallets and swept on-chain balances and Lightning swap-outs to a single address"
+     },
+     {
+      "attack_id": "T1190",
+      "behaviour": "Attackers gained access to Alby systems (method not disclosed)"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "Alby (Alby Cloud customers and linked self-hosted Alby Hub users)",
+      "sector": "cryptocurrency"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2027-01-02T12:30:52+00:00",
+   "source": "The Hacker News",
+   "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+   "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html"
   },
   "13cb8a387c28fb83": {
    "ai_failed": true,
@@ -11349,31 +11396,6 @@
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
   },
-  "608dbf15bb0b1e82": {
-   "ai_failed": true,
-   "collected": "2026-12-21T18:05:48.248929+00:00",
-   "extraction": {
-    "actors": [],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "relevant": true,
-    "sectors": [
-     "finance",
-     "manufacturing"
-    ],
-    "severity": "low",
-    "summary": "",
-    "techniques": []
-   },
-   "kind": "research",
-   "method": "heuristic",
-   "published": "2026-11-18T10:00:00+00:00",
-   "source": "ESET WeLiveSecurity",
-   "title": "Who was that trying to phone me just now? How one-ring phone scams work",
-   "url": "https://www.eset.com/blog/en/home-topics/cybersecurity-protection/who-was-trying-phone-how-one-ring-phone-scams-work/"
-  },
   "6094a408a0c15d60": {
    "ai_failed": true,
    "collected": "2026-12-15T18:05:36.337928+00:00",
@@ -17384,6 +17406,91 @@
    "title": "How to Prove Your AI Guardrails Stop Real Attacks",
    "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
   },
+  "8a7c0776a5c40088": {
+   "collected": "2027-01-02T13:05:33.900886+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "WhatsApp Business Cloud API",
+      "vendor": "Meta",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "SaaS",
+     "other"
+    ],
+    "preconditions": {
+     "auth_required": "no",
+     "internet_facing": "yes",
+     "user_interaction": "yes"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "finance",
+     "retail",
+     "government",
+     "telecommunications"
+    ],
+    "severity": "high",
+    "summary": "CloudSEK reports an ongoing campaign harvesting at least 23,926 Meta WhatsApp Business access tokens, plus account IDs and phone numbers, mainly by compromising business messaging providers, which lets attackers message customers from real, verified business accounts. Collection was largely run by AI agents using MCP servers, and a test message was delivered from a major bank's verified account, though no customer fraud is claimed.",
+    "techniques": [
+     {
+      "attack_id": "T1528",
+      "behaviour": "Stole Meta access tokens and API keys used to authorize WhatsApp messages"
+     },
+     {
+      "attack_id": "T1195.002",
+      "behaviour": "Compromised messaging providers to expose many downstream customers"
+     },
+     {
+      "attack_id": "T1552.001",
+      "behaviour": "Collected secrets left in public code and repositories"
+     },
+     {
+      "attack_id": "T1555",
+      "behaviour": "Used credentials from infostealer logs and leak markets"
+     },
+     {
+      "attack_id": "T1078",
+      "behaviour": "Used valid stolen tokens to send messages as legitimate businesses"
+     },
+     {
+      "attack_id": "T1595",
+      "behaviour": "AI agents with security scanners and breach search services collected credentials"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "WhatsApp Business messaging providers (at least 90 targeted, 55 potentially compromised)",
+      "sector": "technology"
+     },
+     {
+      "country": "",
+      "organisation": "Unnamed major bank",
+      "sector": "finance"
+     },
+     {
+      "country": "",
+      "organisation": "Businesses, stores and government agencies using WhatsApp Business (est. 16,000+)",
+      "sector": "multiple"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2027-01-02T12:25:16+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+   "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html"
+  },
   "8b06de24739f252f": {
    "ai_failed": true,
    "collected": "2026-12-17T18:05:34.949474+00:00",
@@ -18772,109 +18879,6 @@
    "source": "The Hacker News",
    "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
    "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
-  },
-  "92333b5b9c3bfc02": {
-   "collected": "2026-12-01T15:13:24.170023+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [
-     {
-      "product": "Java SE 8 (performance builds)",
-      "vendor": "Oracle",
-      "versions": "8u511-perf (fixed in 8u513)"
-     },
-     {
-      "product": "Java SE / OpenJDK 17",
-      "vendor": "Oracle/OpenJDK",
-      "versions": "17.0.6 to 17.0.21 (fixed in 17.0.21.1)"
-     },
-     {
-      "product": "Java SE / OpenJDK 21",
-      "vendor": "Oracle/OpenJDK",
-      "versions": "21.0.13 and earlier (fixed in 21.0.13.1)"
-     },
-     {
-      "product": "Java SE / OpenJDK 25",
-      "vendor": "Oracle/OpenJDK",
-      "versions": "25.0.5 and earlier (fixed in 25.0.5.1)"
-     },
-     {
-      "product": "Java SE / OpenJDK 27",
-      "vendor": "Oracle/OpenJDK",
-      "versions": "27.0.1 and earlier (fixed in 27.0.1.1)"
-     },
-     {
-      "product": "GraalVM for JDK 17 and 21",
-      "vendor": "Oracle",
-      "versions": ""
-     },
-     {
-      "product": "Temurin",
-      "vendor": "Eclipse",
-      "versions": ""
-     },
-     {
-      "product": "Corretto",
-      "vendor": "Amazon",
-      "versions": ""
-     },
-     {
-      "product": "Zulu",
-      "vendor": "Azul",
-      "versions": ""
-     },
-     {
-      "product": "Build of OpenJDK",
-      "vendor": "Microsoft",
-      "versions": ""
-     },
-     {
-      "product": "Liberica",
-      "vendor": "BellSoft",
-      "versions": ""
-     },
-     {
-      "product": "SapMachine",
-      "vendor": "SAP",
-      "versions": ""
-     },
-     {
-      "product": "build of OpenJDK",
-      "vendor": "Red Hat",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [
-     "CVE-2026-114938"
-    ],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "Windows",
-     "Linux",
-     "macOS",
-     "web application"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "yes",
-     "user_interaction": "no"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [],
-    "severity": "high",
-    "summary": "Oracle and OpenJDK released fixes on 17 November 2026 for CVE-2026-114938 (CVSS 8.1), a memory corruption flaw in the OpenJDK Base64 intrinsic that causes DoS and in some cases unauthenticated RCE. Exploitation requires an x86-64 CPU with AVX-512/BMI2 and attacker-controlled Base64 data reaching the decoder; workarounds are to disable the intrinsic or AVX-512.",
-    "techniques": [],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-18T10:11:05+00:00",
-   "source": "CERT-EU",
-   "title": "2026-021: High Severity Vulnerability in Java SE and OpenJDK",
-   "url": "https://cert.europa.eu/publications/security-advisories/2026-021/"
   },
   "924d711ef7d7810e": {
    "ai_failed": true,
@@ -22403,141 +22407,6 @@
    "title": "Port of Rotterdam investigating theft of employee data",
    "url": "https://therecord.media/rotterdam-port-cyberattack-data"
   },
-  "a3cef9df02f8e3a4": {
-   "collected": "2026-11-30T20:17:31.497638+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": "North Korea",
-      "evidence": "Talos assesses with low confidence that UAT-12643 is a North Korea-aligned advanced persistent threat (APT) actor",
-      "motivation": "financial",
-      "name": "UAT-12643"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "North Korea",
-      "evidence": "The threat cluster called UNK_DeadDrop, likely a North Korean threat actor, had employed the Overlord RAT in their earlier campaigns",
-      "motivation": "unknown",
-      "name": "UNK_DeadDrop"
-     },
-     {
-      "aliases": [],
-      "attributed_country": "North Korea",
-      "evidence": "This technique was first reported in March 2026, employed by the Lazarus APT group.",
-      "motivation": "unknown",
-      "name": "Lazarus"
-     }
-    ],
-    "countries": [
-     "Europe"
-    ],
-    "cves": [],
-    "iocs": [
-     {
-      "type": "ip",
-      "value": "41[.]216[.]188[.]11"
-     },
-     {
-      "type": "domain",
-      "value": "gofile[.]io"
-     },
-     {
-      "type": "other",
-      "value": "win-8oa3ccqae4d"
-     }
-    ],
-    "malware": [
-     "Overlord RAT",
-     "Good Game stealer",
-     "clipboard hijacker",
-     "Python stealer"
-    ],
-    "relevant": true,
-    "sectors": [
-     "finance",
-     "accounting",
-     "telecommunications",
-     "cryptocurrency",
-     "gaming"
-    ],
-    "severity": "high",
-    "summary": "Cisco Talos tracks UAT-12643, a suspected (low confidence) North Korea-aligned actor that delivers an Overlord RAT variant, a Good Game stealer and a clipboard hijacker via LNK, HTA and MSBuild XML initial access vectors. The Go-based RAT uses Solana blockchain memo transactions for resilient C2 discovery, WinRE persistence and a BSoD kill flag, and data is exfiltrated via Discord webhook and gofile.io.",
-    "techniques": [
-     {
-      "attack_id": "T1204.002",
-      "behaviour": "Malicious LNK, HTA and lure files executed by user"
-     },
-     {
-      "attack_id": "T1218.005",
-      "behaviour": "HTA executed via mshta.exe"
-     },
-     {
-      "attack_id": "T1127.001",
-      "behaviour": "MSBuild runs inline C# task from XML project file"
-     },
-     {
-      "attack_id": "T1105",
-      "behaviour": "Payload download via MpCmdRun -DownloadFile and certutil -urlcache"
-     },
-     {
-      "attack_id": "T1036",
-      "behaviour": "Double-extension PDF-spoofing shortcuts and payload saved as RuntimeBroker.exe"
-     },
-     {
-      "attack_id": "T1547.001",
-      "behaviour": "Registry autorun entry for persistence"
-     },
-     {
-      "attack_id": "T1056.001",
-      "behaviour": "Keylogging with GetAsyncKeyState"
-     },
-     {
-      "attack_id": "T1113",
-      "behaviour": "Desktop screen capture"
-     },
-     {
-      "attack_id": "T1123",
-      "behaviour": "Microphone and desktop audio capture"
-     },
-     {
-      "attack_id": "T1125",
-      "behaviour": "Webcam streaming"
-     },
-     {
-      "attack_id": "T1090",
-      "behaviour": "Reverse SOCKS proxy tunnel through victim network"
-     },
-     {
-      "attack_id": "T1620",
-      "behaviour": "Reflective DLL loading of plugins in memory"
-     },
-     {
-      "attack_id": "T1102",
-      "behaviour": "C2 address discovery via Solana blockchain memo transactions"
-     },
-     {
-      "attack_id": "T1567",
-      "behaviour": "Exfiltration via Discord webhook and gofile.io"
-     },
-     {
-      "attack_id": "T1134",
-      "behaviour": "Acquires SeDebugPrivilege"
-     },
-     {
-      "attack_id": "T1005",
-      "behaviour": "Keyword-based file harvesting of documents"
-     }
-    ],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-18T11:00:00+00:00",
-   "source": "Cisco Talos",
-   "title": "UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing",
-   "url": "https://blog.talosintelligence.com/uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing/"
-  },
   "a3ec891cb2cd13a0": {
    "collected": "2026-12-03T08:29:18.881601+00:00",
    "extraction": {
@@ -22793,59 +22662,6 @@
    "source": "The Hacker News",
    "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
    "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html"
-  },
-  "a44ba87e2d30880e": {
-   "collected": "2026-11-30T20:17:31.667383+00:00",
-   "extraction": {
-    "actors": [],
-    "affected": [],
-    "countries": [
-     "United States",
-     "United Kingdom"
-    ],
-    "cves": [],
-    "iocs": [],
-    "malware": [],
-    "platforms": [
-     "other"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "no",
-     "user_interaction": "yes"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "telecommunications"
-    ],
-    "severity": "low",
-    "summary": "Wangiri (one-ring) phone scams use spoofed or international numbers to hang up after one ring and lure victims into calling back premium-rate numbers, with scammers earning a revenue share. The GLF reports 45% of carriers saw high volumes of this fraud, up from 38% in 2021, with the US and UK the most targeted countries.",
-    "techniques": [
-     {
-      "attack_id": "T1656",
-      "behaviour": "Caller ID spoofing to make international calls appear local and persuade callback"
-     }
-    ],
-    "victims": [
-     {
-      "country": "United States",
-      "organisation": "Telecommunications carriers and their customers (targets of Wangiri one-ring sca",
-      "sector": "telecommunications"
-     },
-     {
-      "country": "United Kingdom",
-      "organisation": "Telecommunications carriers and their customers (targets of Wangiri one-ring sca",
-      "sector": "telecommunications"
-     }
-    ]
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-18T10:00:00+00:00",
-   "source": "ESET WeLiveSecurity",
-   "title": "Who was that trying to phone me just now? How one-ring phone scams work",
-   "url": "https://www.welivesecurity.com/en/scams/who-was-trying-phone-how-one-ring-phone-scams-work/"
   },
   "a46c3832b06021f2": {
    "collected": "2026-12-02T08:49:38.567122+00:00",
@@ -24272,6 +24088,59 @@
    "source": "The Record",
    "title": "European Commission: Meta likely broke the law by allowing scam ads",
    "url": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads"
+  },
+  "aff5ac26cafc946d": {
+   "collected": "2027-01-02T13:05:38.837231+00:00",
+   "extraction": {
+    "actors": [],
+    "affected": [
+     {
+      "product": "MantisBT",
+      "vendor": "MantisBT",
+      "versions": ""
+     }
+    ],
+    "countries": [],
+    "cves": [],
+    "iocs": [],
+    "malware": [],
+    "platforms": [
+     "web application",
+     "Linux"
+    ],
+    "preconditions": {
+     "auth_required": "unknown",
+     "internet_facing": "yes",
+     "user_interaction": "no"
+    },
+    "regions": [],
+    "relevant": true,
+    "sectors": [
+     "technology",
+     "open source software"
+    ],
+    "severity": "medium",
+    "summary": "AlmaLinux reset passwords for all accounts that ever signed in to its MantisBT-based bug tracker after attackers compromised the server via a suspected zero-day in MantisBT, reported to the project by Anthropic. The project blocked four systems, found no sign of user account compromise or spread beyond the server, and is withholding flaw details until a patch is released.",
+    "techniques": [
+     {
+      "attack_id": "T1190",
+      "behaviour": "Exploited suspected zero-day flaw in MantisBT bug tracker"
+     }
+    ],
+    "victims": [
+     {
+      "country": "",
+      "organisation": "AlmaLinux",
+      "sector": "technology"
+     }
+    ]
+   },
+   "kind": "news",
+   "method": "ai",
+   "published": "2027-01-02T12:00:38+00:00",
+   "source": "The Hacker News",
+   "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+   "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html"
   },
   "b002b83678acb386": {
    "ai_failed": true,
@@ -32026,105 +31895,6 @@
    "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
    "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html"
   },
-  "e3a24527dd73e527": {
-   "collected": "2026-11-30T20:17:31.465348+00:00",
-   "extraction": {
-    "actors": [
-     {
-      "aliases": [],
-      "attributed_country": null,
-      "attribution": "confirmed",
-      "evidence": "financially motivated threat actor group tracked as UNC5142 and reported by researchers in October 2025, widely associated with the ClearFake distribution campaign",
-      "motivation": "financial",
-      "name": "UNC5142"
-     },
-     {
-      "aliases": [
-       "Contagious Interview"
-      ],
-      "attributed_country": "North Korea",
-      "attribution": "confirmed",
-      "evidence": "the North Korean state-sponsored threat cluster UNC5342 (linked to social engineering campaigns known as Contagious Interview) adopted EtherHiding",
-      "motivation": "espionage",
-      "name": "UNC5342"
-     }
-    ],
-    "affected": [
-     {
-      "product": "Smart contracts",
-      "vendor": "Ethereum",
-      "versions": ""
-     },
-     {
-      "product": "BNB Smart Chain",
-      "vendor": "BNB Chain",
-      "versions": ""
-     },
-     {
-      "product": "Bitcoin blockchain",
-      "vendor": "Bitcoin",
-      "versions": ""
-     }
-    ],
-    "countries": [],
-    "cves": [],
-    "iocs": [],
-    "malware": [
-     "Glupteba",
-     "Cerber",
-     "ClearFake",
-     "EtherHiding"
-    ],
-    "platforms": [
-     "other"
-    ],
-    "preconditions": {
-     "auth_required": "no",
-     "internet_facing": "unknown",
-     "user_interaction": "yes"
-    },
-    "regions": [],
-    "relevant": true,
-    "sectors": [
-     "cryptocurrency"
-    ],
-    "severity": "medium",
-    "summary": "Talos explains how threat actors use public blockchains (Bitcoin transactions, Ethereum/BNB Smart Chain smart contracts via EtherHiding) as takedown-resistant dead drop resolvers for C2 configuration. It cites Glupteba, UNC5142/ClearFake and North Korean UNC5342 (Contagious Interview) as examples and covers the history of C2 resilience techniques.",
-    "techniques": [
-     {
-      "attack_id": "T1102",
-      "behaviour": "Dead drop resolvers on public web services and blockchains to retrieve C2 addresses"
-     },
-     {
-      "attack_id": "T1568.002",
-      "behaviour": "Domain generation algorithms for C2 resolution"
-     },
-     {
-      "attack_id": "T1090.004",
-      "behaviour": "Domain fronting via CDN to mask C2 traffic"
-     },
-     {
-      "attack_id": "T1573",
-      "behaviour": "AES-encrypted C2 configuration payloads retrieved from blockchain"
-     },
-     {
-      "attack_id": "T1189",
-      "behaviour": "Drive-by download lures and fake browser updates (ClearFake)"
-     },
-     {
-      "attack_id": "T1566",
-      "behaviour": "Social engineering of cryptocurrency developers (Contagious Interview)"
-     }
-    ],
-    "victims": []
-   },
-   "kind": "research",
-   "method": "ai",
-   "published": "2026-11-18T11:00:00+00:00",
-   "source": "Cisco Talos",
-   "title": "The challenge of defending against bulletproof dead drops on public blockchains",
-   "url": "https://blog.talosintelligence.com/the-challenge-of-defending-against-bulletproof-dead-drops-on-public-blockchains/"
-  },
   "e46542bc369e9b53": {
    "ai_failed": true,
    "collected": "2026-12-17T08:05:32.974257+00:00",
@@ -36233,20 +36003,6 @@
  },
  "runs": [
   {
-   "at": "2026-12-16T13:05:25.103006+00:00",
-   "seconds": 483.0,
-   "stats": {
-    "ai_failed": 18,
-    "heuristic": 18
-   },
-   "usage": {
-    "cache_read_input_tokens": 0,
-    "calls": 0,
-    "input_tokens": 0,
-    "output_tokens": 0
-   }
-  },
-  {
    "at": "2026-12-16T18:05:22.142287+00:00",
    "seconds": 440.3,
    "stats": {
@@ -36921,6 +36677,19 @@
     "calls": 2,
     "input_tokens": 3072,
     "output_tokens": 974
+   }
+  },
+  {
+   "at": "2027-01-02T13:05:21.966150+00:00",
+   "seconds": 739.0,
+   "stats": {
+    "ai": 3
+   },
+   "usage": {
+    "cache_read_input_tokens": 8254,
+    "calls": 4,
+    "input_tokens": 4154,
+    "output_tokens": 1647
    }
   }
  ]

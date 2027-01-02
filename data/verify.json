@@ -1,105 +1,5 @@
 {
-"pending": {
-"batch_id": "msgbatch_015jahWVnBqTUjkdH6U5DxQi",
-"submitted_at": "2027-01-02T08:17:21+00:00",
-"items": {
-"story-0": {
-"kind": "story",
-"sig": "87dec96146134c35"
-},
-"story-1": {
-"kind": "story",
-"sig": "0d27773bf3a6f282"
-},
-"story-2": {
-"kind": "story",
-"sig": "903c49ad481aba14"
-},
-"attribution-3": {
-"kind": "attribution",
-"key": "6f107b622ae4a9c3|Turkish-speaking attackers"
-},
-"ioc-4": {
-"kind": "ioc",
-"key": "domain:contextworld.net"
-},
-"ioc-5": {
-"kind": "ioc",
-"key": "url:https://chatgpt.com/backend-api/wham/analytics-events/events"
-},
-"spot-6": {
-"kind": "spot",
-"article": "37ef9f0cb0a3cf78",
-"title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
-"found": [
-"CVE-2025-21204"
-]
-},
-"spot-7": {
-"kind": "spot",
-"article": "a6dd26e2925d3123",
-"title": "Behind the prompts: What agentic attackers’ own conversations reveal",
-"found": []
-},
-"spot-8": {
-"kind": "spot",
-"article": "f4d5056330572427",
-"title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-"found": []
-},
-"spot-9": {
-"kind": "spot",
-"article": "a995f76f36d4345b",
-"title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
-"found": []
-},
-"spot-10": {
-"kind": "spot",
-"article": "9a35b8d8d09e3bea",
-"title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-"found": []
-},
-"spot-11": {
-"kind": "spot",
-"article": "85955e3491444df4",
-"title": "Defending against a critical JSON.parse vulnerability in Node.js",
-"found": [
-"CVE-2026-143945"
-]
-},
-"spot-12": {
-"kind": "spot",
-"article": "cf9436cdbd7c1766",
-"title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-"found": []
-},
-"spot-13": {
-"kind": "spot",
-"article": "bf67ea5aabbb30ae",
-"title": "How I taught a fly to detect vishing emails",
-"found": []
-},
-"spot-14": {
-"kind": "spot",
-"article": "9643fec95523c772",
-"title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
-"found": []
-},
-"spot-15": {
-"kind": "spot",
-"article": "c529b7d71ebbf889",
-"title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-"found": [
-"ShinyHunters",
-"Scattered Spider",
-"LAPSUS$",
-"TeamPCP",
-"Umbreon",
-"Pandora"
-]
-}
-}
-},
+"pending": null,
 "stories": {
 "8136241381b63eea": {
 "same_event": true,
@@ -812,6 +712,38 @@
 ],
 "reason": "The reports span several products (HaloPSA, PaperCut, Trellix HX, vCenter) and a CISA KEV batch; the unrelated Apache ActiveMQ flaw does not fit any of them, and the list is too mixed to call one event.",
 "checked_at": "2027-01-01"
+},
+"0d27773bf3a6f282": {
+"same_event": false,
+"outliers": [
+"28c1c0e3862a227a",
+"4370c708615bc4e1",
+"d3b684888db88531"
+],
+"reason": "The reports split across HaloPSA, PaperCut, Trellix HX and VMware vCenter exploitation, so they are not one incident, and the ActiveMQ flaw, the generic defensive-framework piece and the vCenter-only story are unrelated to the rest.",
+"checked_at": "2027-01-02"
+},
+"87dec96146134c35": {
+"same_event": true,
+"outliers": [
+"46ddb5d571c310ca",
+"2c67ea34376dc5a5",
+"e24ba72ff7ed0afa",
+"ff47f520d740a750",
+"3b653e803c63686d",
+"4c7e808fe58bf65f",
+"154613ed8adf2af8"
+],
+"reason": "Only the five ShinyHunters indictment reports (6cbf07ebfed7063f, bc872b7ed5670ead, c529b7d71ebbf889, 4dd8e20cb6ef8472, 9adcd3568737c0bc) cover the same event; the rest are unrelated topics.",
+"checked_at": "2027-01-02"
+},
+"903c49ad481aba14": {
+"same_event": false,
+"outliers": [
+"7c0546592b7ab868"
+],
+"reason": "The d0wnp0ur iOS exploit kit report is unrelated to the CISA advisory on a Schneider Electric Google Brotli Decoder issue, and with only two reports there is no shared event.",
+"checked_at": "2027-01-02"
 }
 },
 "attribution": {
@@ -1094,6 +1026,11 @@
 "supported": "yes",
 "reason": "The summary directly attributes the campaign against US and UK water and energy PLCs/ICS to TGR-STA-1128, described as Cyber Av3ngers/GreenJuliett, which is an alias of the named actor.",
 "checked_at": "2027-01-01"
+},
+"6f107b622ae4a9c3|Turkish-speaking attackers": {
+"supported": "yes",
+"reason": "The quote explicitly attributes the d0wnp0ur activity to Turkish-speaking attackers with moderate confidence, citing Turkish comments and the websites that load the kit.",
+"checked_at": "2027-01-02"
 }
 },
 "spot": [
@@ -1182,6 +1119,108 @@
 "found": [],
 "false_positives": [],
 "missed": []
+},
+{
+"date": "2027-01-02",
+"article": "f4d5056330572427",
+"title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+"found": [],
+"false_positives": [],
+"missed": []
+},
+{
+"date": "2027-01-02",
+"article": "37ef9f0cb0a3cf78",
+"title": "Detecting OS vulnerabilities: the problems we faced and how we solved them in Kaspersky VM",
+"found": [
+"CVE-2025-21204"
+],
+"false_positives": [],
+"missed": []
+},
+{
+"date": "2027-01-02",
+"article": "9643fec95523c772",
+"title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+"found": [],
+"false_positives": [],
+"missed": [
+"ARTEX",
+"Storm-3358"
+]
+},
+{
+"date": "2027-01-02",
+"article": "85955e3491444df4",
+"title": "Defending against a critical JSON.parse vulnerability in Node.js",
+"found": [
+"CVE-2026-143945"
+],
+"false_positives": [],
+"missed": []
+},
+{
+"date": "2027-01-02",
+"article": "bf67ea5aabbb30ae",
+"title": "How I taught a fly to detect vishing emails",
+"found": [],
+"false_positives": [],
+"missed": []
+},
+{
+"date": "2027-01-02",
+"article": "c529b7d71ebbf889",
+"title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+"found": [
+"ShinyHunters",
+"Scattered Spider",
+"LAPSUS$",
+"TeamPCP",
+"Umbreon",
+"Pandora"
+],
+"false_positives": [
+"TeamPCP",
+"Pandora"
+],
+"missed": []
+},
+{
+"date": "2027-01-02",
+"article": "a995f76f36d4345b",
+"title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+"found": [],
+"false_positives": [],
+"missed": []
+},
+{
+"date": "2027-01-02",
+"article": "9a35b8d8d09e3bea",
+"title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+"found": [],
+"false_positives": [],
+"missed": [
+"Storm-3429"
+]
+},
+{
+"date": "2027-01-02",
+"article": "cf9436cdbd7c1766",
+"title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+"found": [],
+"false_positives": [],
+"missed": []
+},
+{
+"date": "2027-01-02",
+"article": "a6dd26e2925d3123",
+"title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+"found": [],
+"false_positives": [],
+"missed": [
+"CyberStrikeAI",
+"DeepSeek Harness (DSH)"
+]
 }
 ],
 "daily": {
@@ -1736,12 +1775,22 @@
 "verdict": "unclear",
 "reason": "The IP appears only in a report about a HashiCorp CI attack with no role, attribution, or context given, so it cannot be judged malicious or benign.",
 "checked_at": "2026-12-08"
+},
+"domain:contextworld.net": {
+"verdict": "malicious",
+"reason": "The reports list this domain as C2 tied to the d0wnp0ur iOS exploit kit and related malware families used by Turkish-speaking attackers via hacked websites.",
+"checked_at": "2027-01-02"
+},
+"url:https://chatgpt.com/backend-api/wham/analytics-events/events": {
+"verdict": "likely_benign",
+"reason": "This is a chatgpt.com backend analytics endpoint on a legitimate service's domain, and the report concerns data-sharing practices by a company, not attacker infrastructure.",
+"checked_at": "2027-01-02"
 }
 },
 "usage": {
-"input_tokens": 245407,
-"output_tokens": 30460,
-"requests": 368
+"input_tokens": 272418,
+"output_tokens": 31371,
+"requests": 384
 },
 "victims": {}
 }
